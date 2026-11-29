@@ -8,33 +8,33 @@
 
 \olfileid[pt]{pt}{nat}{seq}
 
-\olsection{Dedução natural com sequentes: \Log{N2c} e~\Log{N2i}}
+\olsection{Dedução Natural com Sequentes: \Log{N2c} e~\Log{N2i}}
 
 !!^a{proof}~$\delta$ em \Log{G1c} ou \Log{G1i} mostra que sua
-!!{formula} final~$!A$ decorre de suas hipóteses abertas. Se $\Gamma$ é
+!!{formula} final~$!A$ segue de suas hipóteses abertas. Se $\Gamma$ é
 o conjunto das !!{formula}s~$!B$ para as quais $!B^x$ ocorre como
 hipótese aberta em~$\delta$, podemos escrever isso como $\delta \Proves
-\Gamma \Sequent !A$. Isso sugere que também podemos formular um sistema
-de dedução natural para sequentes. Nesse sistema, cada sequente contém a
+\Gamma \Sequent !A$. Isso sugere que podemos formular um sistema
+de dedução natural também para sequentes. Nesse sistema, cada sequente contém a
 informação sobre as hipóteses abertas das quais depende a !!{formula} à
-direita, isto é, sobre quais hipóteses estão abertas na sub-!!{proof} que
+direita, i.e., sobre quais hipóteses estão abertas na sub-!!{proof} que
 termina em um sequente. Trata-se da dedução natural com sequentes, ou
 dedução natural ``em estilo de sequentes'', e chamamos os sistemas
 resultantes de \Log{N2c} e~\Log{N2i}.
 
-Para aproximar a correspondência entre \Log{N1} e \Log{N2}, tomemos os
+Para tornar mais estreita a correspondência entre \Log{N1} e \Log{N2}, tomemos os
 conjuntos~$\Gamma$ à esquerda como conjuntos de !!{formula}s
 rotuladas~$x:!B$. Como as regras de \Log{N1} operam apenas sobre as
-!!{formula}s nas premissas, isto é, as !!{formula}s finais das
+!!{formula}s nas premissas, i.e., as !!{formula}s finais das
 sub-!!{proof}s imediatas, as regras de \Log{N2} operam apenas sobre o
 sucedente do sequente. Assim, podemos chamar simplesmente de
 contexto as fórmulas rotuladas à esquerda dos sequentes.
 
-Em vez de hipóteses, as provas de \Log{N2} têm como sequentes superiores
+Em vez de hipóteses, as provas de \Log{N2} têm como sequentes no topo
 axiomas da forma
 \[x:!A \Sequent !A.\]
 As regras correspondem exatamente às regras de \Log{N1} e são
-apresentadas em \olref{tab:N2}.
+apresentadas na \olref{tab:N2}.
 
 \subfile{rules-N2}
 
@@ -53,7 +53,7 @@ $!B^x$ é uma hipótese aberta de~$\delta$.
 \end{prop}
 
 \begin{proof}
-  Procedemos por indução em $n=\pheight{\delta}$. Se $n=0$, $\delta$ é
+  Por indução em $n=\pheight{\delta}$. Se $n=0$, $\delta$ é
   uma única hipótese aberta~$!A^x$. Então $\Gamma = \{x:!A\}$ e
   $\Gamma \Sequent !A$ é um axioma de \Log{N2c} ou~\Log{N2i}.
 
@@ -136,7 +136,7 @@ todo $x:!B \in \Gamma$.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  Pela hipótese de indução, existe !!a{proof} de~$!C$ em~\Log{N1c}
+  Pela hipótese indutiva, existe !!a{proof} de~$!C$ em~\Log{N1c}
   (\Log{N1i}). No primeiro caso, $!B^x$ é uma hipótese aberta
   de~$\delta'$; no segundo, não é. Podemos tomar a !!{proof}~$\delta'$
   como

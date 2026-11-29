@@ -8,13 +8,13 @@
 
 \olfileid[pt]{pt}{nat}{qua}
 
-\olsection{\usetoken{P}{proof} regulares e substituição}
+\olsection{\usetoken{P}{proof} Regulares e Substituição}
 
 As regras dos quantificadores introduzem algumas complicações devido
 às ``condições de variável própria'' que se aplicam às regras
 \Elim{\lexists} e~\Intro{\lforall}. A maioria dessas complicações pode
-ser resolvida garantindo que a !!{constant}~$c$ nessas inferências
-nunca seja reutilizada. Introduzamos a seguinte definição.
+ser resolvida garantindo que o !!{constant}~$c$ nessas inferências
+nunca seja reutilizado. Introduzamos a seguinte definição.
 
 \begin{defn}
 Uma !!{proof}~$\delta$ em dedução natural é \emph{regular} se
@@ -28,7 +28,7 @@ Uma !!{proof}~$\delta$ em dedução natural é \emph{regular} se
 \end{defn}
 
 \begin{lem}\ollabel{lem:subst-regular} Se $\delta$ é regular, termina
-em~$!C$, $c$ é !!a{constant} não usada como variável própria
+em~$!C$, $c$ é !!a{constant} não usado como variável própria
 em~$\delta$, e $t$~é um termo que não contém nenhuma variável própria
 de~$\delta$, então $\Subst{\delta}{t}{c}$, resultante de~$\delta$ pela
 substituição de toda ocorrência de~$c$ por~$t$, é uma !!{proof}
@@ -137,7 +137,7 @@ variáveis próprias.
 \end{prop}
 
 \begin{proof}
-Somente para os fins da demonstração, chame uma inferência de variável
+Somente para os fins da prova, chame uma inferência de variável
 própria de~$\delta$ de \emph{limpa} se sua variável própria não é a
 variável própria de outra inferência nem ocorre em qualquer lugar
 de~$\delta$, exceto na sub-!!{proof} imediata da inferência; caso
@@ -145,7 +145,7 @@ contrário, chame-a de \emph{suja}. Seja $n$ o número de inferências de
 variável própria sujas em~$\delta$. Mostramos, por indução em~$n$, que
 $\delta$~pode ser transformada na !!{proof} regular exigida~$\delta'$.
 Se $n=0$, todas as inferências de variável própria em~$\delta$ são
-limpas; portanto, $\delta$ é regular e não há nada a demonstrar. Caso
+limpas; portanto, $\delta$ é regular e não há nada a provar. Caso
 contrário, escolha uma inferência de variável própria mais alta,
 digamos \Intro{\lforall}. A sub-!!{proof}~$\delta_1$ de~$\delta$ que
 termina nela tem a forma
@@ -157,10 +157,10 @@ termina nela tem a forma
     \UnaryInfC{$\lforall[x][!A(x)]$}
     \DisplayProof
     \]
-Observe que, como $c$ é uma variável própria, ela não ocorre
+Note que, como $c$ é uma variável própria, ela não ocorre
 em~$\lforall[x][!A(x)]$ nem em uma hipótese aberta. A prova $\delta_2$
 é regular, pois não contém nenhuma inferência de variável própria.
-Seja $a$ !!a{constant} que não ocorre em~$\delta$. Por
+Seja $a$ !!a{constant} que não ocorre em~$\delta$. Pelo
 \olref{lem:subst-regular}, $\Subst{\delta_2}{a}{c}$ é uma prova regular
 de $!A(a)$. Pela condição de variável própria, nenhuma hipótese aberta
 de~$\delta_2$ contém~$c$; portanto, nenhuma hipótese aberta de
@@ -177,21 +177,21 @@ pela prova $\delta_1'$,
     \]
 teremos substituído uma inferência de variável própria suja por uma
 limpa, e a única diferença é a substituição da variável própria $c$
-por~$a$. A prova resultante tem $n-1$ inferências de variável própria
-sujas, e o resultado segue da hipótese de indução.
+por~$a$. A prova resultante tem menos de $n$ inferências de variável própria
+sujas, e o resultado segue da hipótese indutiva.
 \end{proof}
 
 \begin{prob}
-Descreva o caso da demonstração de \olref{prop:regular} em que a
-inferência de variável própria mais alta é~\Elim{\lexists}.
+Descreva o caso da prova da \olref{prop:regular} em que a
+inferência de variável própria mais acima é~\Elim{\lexists}.
 \end{prob}
 
 Não recorreremos explicitamente à proposição que acabamos de
-demonstrar, mas assumiremos que todas as !!{proof}s consideradas são
+provar, mas assumiremos que todas as !!{proof}s consideradas são
 regulares---se não forem, sempre poderemos substituir as variáveis
 próprias para torná-las regulares.
 
 \Olref{lem:subst-regular} e \olref{prop:regular} também valem para
-\Log{N2c} e~\Log{N2i}. Deixamos as demonstrações como exercícios.
+\Log{N2c} e~\Log{N2i}. Deixamos as provas como exercícios.
 
 \end{document}

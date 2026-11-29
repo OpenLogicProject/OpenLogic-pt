@@ -29,15 +29,15 @@ $!B \lif !A$ com a !!{proof} de~$!B$ para obter
 \BinaryInfC{$!A$}
 \DisplayProof
 \]
-Isso é direto, mas um tanto deselegante: por que introduzir $\lif$ apenas
+Isso é direto, mas um tanto feio: por que introduzir $\lif$ apenas
 para eliminá-lo imediatamente? Deveria ser possível evitar esse tipo
-de ``desvio'' por meio de $!B \lif !A$. (O fato de que esses desvios
-sempre podem ser evitados é justamente o conteúdo do teorema da normalização.)
+de ``desvio'' passando por $!B \lif !A$. (Que eles
+sempre possam ser evitados é de fato o conteúdo do teorema da normalização.)
 
-Em \Log{N1c} e~\Log{N1i}, podemos de fato evitá-lo com bastante facilidade neste caso:
-basta substituir as hipóteses~$!B^x$ pela !!{proof} inteira
-de~$!B$. Esse ``enxerto'' de !!{proof}s nas hipóteses de outras provas
-é bastante útil, por isso o registramos em uma definição.
+Em \Log{N1c} e~\Log{N1i}, podemos na verdade evitá-lo com bastante facilidade neste caso:
+podemos simplesmente substituir as hipóteses~$!B^x$ pela !!{proof} inteira
+de~$!B$. Esse ``enxerto'' de !!{proof}s nas hipóteses de outras
+é bastante útil, por isso o registramos como uma definição.
 
 \begin{defn}
 Se $\delta_1$ é uma \Log{N1c}-!!{proof} (ou \Log{N1i}-!!{proof})
@@ -54,7 +54,7 @@ $\Subst{\delta_1}{\delta_2}{!B^x}$ resultante é uma !!{proof} correta,
 e suas hipóteses abertas são as de $\delta_1$ juntamente com as
 de~$\delta_2$. Ao enxertar !!{proof}s, essas condições normalmente
 serão satisfeitas. A primeira é satisfeita sempre que $\delta_1$ e
-$\delta_2$ são subprovas de uma !!{proof} maior. Se a segunda não for
+$\delta_2$ são subderivações de uma !!{proof} maior. Se a segunda não for
 satisfeita, podemos renomear as variáveis próprias de~$\delta_1$ para
 que ela seja satisfeita.
 
