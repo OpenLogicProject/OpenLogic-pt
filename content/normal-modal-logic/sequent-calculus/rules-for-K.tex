@@ -51,7 +51,8 @@ premissa da regra $\Box$ deve conter no máximo uma
 \iftag{notprvBox}{O lado esquerdo da premissa da regra $\Diamond$
 deve conter no máximo uma !!{formula}~$!A$. }{}%
 \iftag{prvBox}{$\Gamma$\iftag{prvDiamond}{~e~}{}}{}\iftag{prvDiamond}{$\Delta$}{}
-podem ser vazios; nesse caso, a parte correspondente
+\iftag{notprvBox,notprvDiamond}{pode ser vazio}{podem ser vazios}; nesse
+caso, a parte correspondente
 \iftag{prvBox}{$\Box\Gamma$\iftag{prvDiamond}{~e~}{}}{}\iftag{prvDiamond}{$\Diamond\Delta$}{}
 do sequente de conclusão também é vazia.
 
