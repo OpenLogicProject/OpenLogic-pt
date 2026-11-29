@@ -16,7 +16,7 @@ elas. A mais simples destas é a noção de \emph{validade} de
 uma sentença. Uma sentença é válida se é satisfeita em toda
 !!{structure}. Sentenças válidas são aquelas que são satisfeitas independentemente de
 como os símbolos não lógicos nela são interpretados. Sentenças válidas
-são, portanto, também chamadas de \emph{verdades lógicas}---elas são verdadeiras, isto é,
+são, portanto, também chamadas de \emph{verdades lógicas}---elas são verdadeiras, i.e.,
 satisfeitas, em qualquer !!{structure} e, portanto, sua verdade depende apenas dos
 símbolos lógicos que nelas ocorrem e de sua !!{structure} sintática, mas não
 dos símbolos não lógicos ou de sua interpretação.
@@ -135,23 +135,23 @@ $\Sat{M}{!A}$, $\Sat{M}{!B}$. Portanto, sempre que $\Sat{M}{\Gamma \cup \{
     \tagitem{prvEx}{%
       \iftag{probEx}{Exercício.}{Suponha $\Sat{M}{!A(t)}$. Seja $s$ uma
         atribuição de variáveis com $s(x) = \Value{t}{M}$. Então
-        $\Sat{M}{!A(t)}[s]$ já que $!A(t)$ é !!a{sentence}. Por
-        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(x)}[s]$. Por
+        $\Sat{M}{!A(t)}[s]$ já que $!A(t)$ é !!a{sentence}. Pela
+        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(x)}[s]$. Pela
         \olref[ass]{prop:sat-quant},
         $\Sat{M}{\lexists[x][!A(x)]}$.}}{}
     \tagitem{prvAll}{%
       \iftag{probAll}{Exercício.}{Suponha
         $\Sat{M}{\lforall[x][!A(x)]}$. Seja $s$ uma atribuição de
-        variáveis com $s(x) = \Value{t}{M}$. Por
-        \olref[ass]{prop:sat-quant}, $\Sat{M}{!A(x)}[s]$.  Por
-        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(t)}[s]$. Por
+        variáveis com $s(x) = \Value{t}{M}$. Pela
+        \olref[ass]{prop:sat-quant}, $\Sat{M}{!A(x)}[s]$.  Pela
+        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(t)}[s]$. Pela
         \olref[ass]{prop:sentence-sat-true}, $\Sat{M}{!A(t)}$ já que
         $!A(t)$ é !!a{sentence}.}}{}
   \end{tagenumerate}
 \end{proof}
 
 \begin{probtag}{probEx,probAll}
-  Complete a prova de \olref[fol][syn][sem]{prop:quant-terms}.
+  Complete a prova da \olref[fol][syn][sem]{prop:quant-terms}.
 \end{probtag} 
 
 \end{document}

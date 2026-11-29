@@ -87,7 +87,7 @@ Nos dois últimos casos, demonstramos apenas a direção direta do
     \in \Assign{R}{M}.
     \]
     Para $i = 1$, \dots,~$k$, $\Value{t_i}{M}[s_1] =
-    \Value{t_i}{M}[s_2]$ por \olref{prop:valindep}. Então também temos
+    \Value{t_i}{M}[s_2]$ pela \olref{prop:valindep}. Então também temos
     $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$, e portanto $\Sat{M}{\indfrm}[s_2]$.}
 \item
@@ -95,11 +95,11 @@ Nos dois últimos casos, demonstramos apenas a direção direta do
     Então $\Value{t_1}{M}[s_1] = \Value{t_2}{M}[s_1]$. Assim,
     \begin{align*}
       \Value{t_1}{M}[s_2] & = \Value{t_1}{M}[s_1]
-      & \text{(por \olref{prop:valindep})} \\
+      & \text{(pela \olref{prop:valindep})} \\
       & = \Value{t_2}{M}[s_1] 
       & \text{(já que $\Sat{M}{\eq[t_1][t_2]}[s_1]$)}\\
       &= \Value{t_2}{M}[s_2]
-      & \text{(por \olref{prop:valindep}),}
+      & \text{(pela \olref{prop:valindep}),}
     \end{align*}
     então $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
@@ -187,7 +187,7 @@ se aplica a~$!B$.
       definimos $s_1'$ e~$s_2'$. Então a hipótese de indução
       se aplica a~$!B$ e~$s_1'$, $s_2'$, e temos
       $\Sat{M}{!B}[s_2']$. Isso se aplica a todo $m \in \Domain{M}$,
-      isto é, $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ para todo~$m \in
+      i.e., $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ para todo~$m \in
       \Domain{M}$, então $\Sat{M}{\indfrm}[s_2]$.}}}
 \end{enumerate}
 Por indução, obtemos que $\Sat{M}{!A}[s_1]$ sse $\Sat{M}{!A}[s_2]$
@@ -196,7 +196,7 @@ e $s_1(x_i)=s_2(x_i)$ para $i = 1$, \dots,~$n$.
 \end{proof}
 
 \begin{probtag}{probNot,probOr,probAnd,probIf,probIff,probEx,probAll}
-Complete a prova de \olref[fol][syn][ass]{prop:satindep}.
+Complete a prova da \olref[fol][syn][ass]{prop:satindep}.
 \end{probtag}
 
 \begin{explain}
@@ -221,7 +221,7 @@ variáveis~$s'$.
   Seja $s'$ uma atribuição de variáveis qualquer. Como $!A$ é !!a{sentence}, ela
   não tem variáveis livres, e assim toda atribuição de variáveis~$s'$
   trivialmente atribui as mesmas coisas a todas as variáveis livres de~$!A$ que
-  faz~$s$. Então a condição de \olref{prop:satindep} é satisfeita,
+  faz~$s$. Então a condição da \olref{prop:satindep} é satisfeita,
   e temos $\Sat{M}{!A}[s]$ sse $\Sat{M}{!A}[s']$.
 \end{proof}
 
