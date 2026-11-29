@@ -24,7 +24,7 @@
 \DisplayProof
 \end{defish}
 
-Em \LeftR{\lforall}, $t$ é um termo fechado (isto é, um termo sem
+Em \LeftR{\lforall}, $t$ é um termo fechado (i.e., um termo sem
 variáveis). Em \RightR{\lforall}, $a$~é !!a{constant} que não pode
 ocorrer em lugar algum do sequente inferior da regra \RightR{\lforall}.
 Chamamos $a$ de \emph{variável própria} da inferência
@@ -63,7 +63,7 @@ poderíamos também escrever a regra \RightR{\lexists} como:
   \RightLabel{\RightR{\lexists}}
   \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!A]$
 \end{prooftree}
-Note que $t$ pode já ocorrer em~$!A$, por exemplo, $!A$~poderia
+Note que $t$ pode já ocorrer em~$!A$, p.ex., $!A$~poderia
 ser~$\Atom{\Obj P}{t,x}$. Assim, inferir $\Gamma \Sequent \Delta,
 \lexists[x][\Atom{\Obj P}{t,x}]$ de~$\Gamma \Sequent \Delta,
 \Atom{\Obj P}{t,t}$ é uma aplicação correta
@@ -82,7 +82,7 @@ o termo~$t$. Por outro lado, nas regras \LeftR{\lexists} e
 \RightR{\lforall}, a condição de variável própria exige que a
 !!{constant}~$a$ não ocorra em lugar algum fora de~$!A(a)$ no
 sequente superior. Isso é necessário para garantir que o sistema seja correto,
-isto é, que só !!{derive} sequentes que sejam válidos. Sem essa
+i.e., que só !!{derive} sequentes que sejam válidos. Sem essa
 condição, o seguinte seria permitido:
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$

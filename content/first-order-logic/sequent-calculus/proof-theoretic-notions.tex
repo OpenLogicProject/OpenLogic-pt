@@ -35,7 +35,7 @@ em~$\Log{LK}$ do sequente $\quad \Sequent !A$.  Escrevemos $\Proves
 
 \begin{defn}[!!^{derivability}]
 !!^a{sentence}~$!A$ é \emph{!!{derivable} de} um conjunto de
-!!{sentence}s~$\Gamma$, $\Gamma \Proves !A$, se, e somente se, há um
+!!{sentence}s~$\Gamma$, $\Gamma \Proves !A$, sse há um
 subconjunto finito~$\Gamma_0 \subseteq \Gamma$ e uma sequência $\Gamma_0'$
 das !!{sentence}s em~$\Gamma_0$ tal que $\Log{LK}$ !!{derive}
 $\Gamma_0' \Sequent !A$.  Se $!A$ não é !!{derivable} de $\Gamma$,
@@ -50,7 +50,7 @@ $\Gamma_0'' \Sequent !A$ para qualquer $\Gamma_0''$ que contenha as mesmas
 então tanto $\Gamma_0' = \tuple{!B, !B, !C}$ quanto $\Gamma_0'' =
 \tuple{!C, !C, !B}$ são sequências que contêm apenas as !!{sentence}s
 em~$\Gamma_0$. Se um sequente contendo uma delas é !!{derivable}, o
-outro também é, por exemplo:
+outro também é, p.ex.:
 \begin{prooftree}
   \AxiomC{}
   \Deduce$!B, !B, !C \fCenter !A$
@@ -67,10 +67,10 @@ antecedente é uma sequência de !!{sentence}s em~$\Gamma_0$, e incluiremos
 tacitamente contrações, trocas e enfraquecimentos se necessário.
 
 \begin{defn}[Consistência]
-Um conjunto de sentenças~$\Gamma$ é \emph{inconsistente} se, e somente se, há um
+Um conjunto de sentenças~$\Gamma$ é \emph{inconsistente} sse há um
 subconjunto finito~$\Gamma_0 \subseteq \Gamma$ tal que $\Log{LK}$
 !!{derive} $\Gamma_0 \Sequent \quad$. Se $\Gamma$ não é
-inconsistente, isto é, se para todo $\Gamma_0 \subseteq \Gamma$ finito,
+inconsistente, i.e., se para todo $\Gamma_0 \subseteq \Gamma$ finito,
 $\Log{LK}$ não !!{derive} $\Gamma_0 \Sequent \quad$, dizemos que é
 \emph{consistente}.
 \end{defn}
@@ -92,7 +92,7 @@ Se $\Gamma \subseteq \Delta$ e $\Gamma \Proves !A$, então $\Delta
 \end{prop}
 
 \begin{proof}
-Suponha $\Gamma \Proves !A$, isto é, há um $\Gamma_0
+Suponha $\Gamma \Proves !A$, i.e., há um $\Gamma_0
 \subseteq \Gamma$ finito tal que $\Gamma_0 \Sequent !A$ é
 !!{derivable}. Como $\Gamma \subseteq \Delta$, então $\Gamma_0$ também
 é um subconjunto finito de~$\Delta$. A !!{derivation} de $\Gamma_0
@@ -132,7 +132,7 @@ $\Gamma \Proves !B$.
 
 \begin{prop}
 \ollabel{prop:incons}
-$\Gamma$ é inconsistente se, e somente se, $\Gamma \Proves {!A}$ para toda
+$\Gamma$ é inconsistente sse $\Gamma \Proves {!A}$ para toda
   sentença~$!A$.
 \end{prop}
 
@@ -141,7 +141,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][seq][ptn]{prop:incons}
+Prove \olref{prop:incons}
 \end{prob}
 
 \begin{prop}[Compacidade]
