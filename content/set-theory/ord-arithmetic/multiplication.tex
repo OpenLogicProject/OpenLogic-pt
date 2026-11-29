@@ -6,31 +6,31 @@
 
 \olsection{Multiplicação Ordinal}
 
-Passamos agora à multiplicação ordinal, abordando-a de forma muito
-semelhante à adição ordinal. Suponha-se que se pretende multiplicar $\alpha$
-por~$\beta$. Pode imaginar-se uma grelha retangular, com largura $\alpha$
-e altura $\beta$; o produto de $\alpha$ e $\beta$ é então o
-resultado de percorrer cada linha e depois passar à linha seguinte\ldots\
-até percorrer toda a grelha. Dito de outro modo,
-o produto de $\alpha$ e $\beta$ obtém-se substituindo \emph{cada}
-elemento de $\beta$ por uma cópia de $\alpha$.
+Agora nos voltamos para a multiplicação ordinal, e a abordamos de modo muito
+parecido com a adição ordinal. Então, suponha que queremos multiplicar $\alpha$ por~$\beta$.
+Para fazer isso, você pode imaginar uma grade retangular, com largura $\alpha$
+e altura $\beta$; o produto de $\alpha$ e $\beta$ é agora o
+resultado de percorrer cada linha, depois percorrer a próxima
+linha\ldots até que você tenha percorrido a grade inteira. Dito de outro modo,
+o produto de $\alpha$ e $\beta$ surge ao substituir \emph{cada}
+elemento em $\beta$ por uma cópia de $\alpha$.
 
-Para formalizar, usa-se simplesmente a ordem lexicográfica inversa
+Para tornar isso formal, simplesmente usamos a ordem lexicográfica inversa
 no produto cartesiano de $\alpha$ e $\beta$:
 
 \begin{defn}
-Para quaisquer ordinais $\alpha, \beta$, o seu produto $\alpha \ordtimes \beta = \ordtype{\alpha \times \beta, \rlexless}$.
+Para quaisquer ordinais $\alpha, \beta$, seu produto é $\alpha \ordtimes \beta = \ordtype{\alpha \times \beta, \rlexless}$.
 \end{defn}
 \noindent
-É preciso de novo confirmar que esta definição está bem formada:
+Devemos novamente confirmar que essa é uma definição bem formada:
 
 \begin{lem}\ollabel{ordtimeslessiswo}
-$\tuple{\alpha \times \beta, \rlexless}$ é um bom ordenamento, para quaisquer
+$\tuple{\alpha \times \beta, \rlexless}$ é uma boa ordenação, para quaisquer
 ordinais $\alpha$ e $\beta$.
 \end{lem}
 
 \begin{proof}
-Exatamente como para \olref[add]{ordsumlessiswo}.
+Exatamente como no \olref[add]{ordsumlessiswo}.
 \end{proof}
 \noindent
 E não é difícil provar que a multiplicação se comporta assim:
@@ -51,9 +51,9 @@ Para quaisquer ordinais $\alpha, \beta$:
 Deixado como exercício.
 \end{proof}
 
-De fato, tal como no caso da adição, poderíamos ter definido a
-multiplicação ordinal por estas equações recursivas, em vez de dar uma
-definição direta. Tal como na adição, certo comportamento é
+De fato, assim como no caso da adição, poderíamos ter definido a
+multiplicação ordinal por meio dessas equações de recursão, em vez de oferecer uma
+definição direta. Igualmente, como na adição, certo comportamento é
 familiar:
 
 \begin{lem}\ollabel{ordinalmultiplicationisnice}
@@ -77,10 +77,10 @@ Se $\alpha, \beta, \gamma$ são ordinais, então:
 Deixado como exercício.
 \end{proof}
 
-Pode provar-se (ou consultar) outros resultados, à vontade.
-Mas, dado
+Você pode provar (ou consultar) outros resultados, à vontade.
+Mas, dada
 \olref[ord-arithmetic][add]{ordsumnotcommute}, o
-que se segue não deve surpreender:
+seguinte não deveria ser uma surpresa:
 
 \begin{prop}
 A multiplicação ordinal não é comutativa: $2 \ordtimes \omega  =
@@ -91,13 +91,14 @@ A multiplicação ordinal não é comutativa: $2 \ordtimes \omega  =
 $2 \ordtimes \omega = \supstrict_{n < \omega}(2\ordtimes  n) = \omega \in \supstrict_{n < \omega}(\omega \ordplus n) = \omega \ordplus \omega = \omega \ordtimes 2$.
 \end{proof}
 \noindent
-De novo, a justificação intuitiva é direta. Para calcular $2
-\ordtimes \omega$, substitui-se cada número natural por duas entidades.
-Obtém-se o mesmo tipo de ordem se simplesmente se inserirem todos os
-números ``meios'' nos naturais, isto é, se se considerar a
-ordem natural em $\Setabs{\nicefrac{n}{2}}{n \in \omega}$. Assim posto, o tipo de ordem é claramente o mesmo que o de $\omega$
-em si. Mas, para calcular $\omega \ordtimes 2$, dispõem-se duas
-cópias de $\omega$, uma a seguir à outra.
+De novo, a justificativa intuitiva é bastante direta. Para computar $2
+\ordtimes \omega$, você substitui cada número natural por duas entidades.
+Você obteria o mesmo tipo de ordem se simplesmente inserisse todos os
+números ``meios'' entre os números naturais, i.e., se considerasse a
+ordem natural em $\Setabs{\nicefrac{n}{2}}{n \in \omega}$. E, posto
+dessa forma, o tipo de ordem é claramente o mesmo que o do próprio
+$\omega$. Mas, para computar $\omega \ordtimes 2$, você dispõe duas
+cópias de $\omega$, uma depois da outra.
 
 \begin{prob}
 Prove
