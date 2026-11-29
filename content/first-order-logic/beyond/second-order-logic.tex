@@ -54,7 +54,7 @@ Mais geralmente, podemos querer permitir inferências da forma
 onde $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$ denota o resultado
 de substituir cada !!{formula} atômica da forma
 $\Obj{R}{t_1,\dots,t_k}$ em~$!A$ por $!B(t_1, \dots, t_k)$. Esta última
-regra é equivalente a ter um {\em esquema de compreensão}, isto é, um
+regra é equivalente a ter um {\em esquema de compreensão}, i.e., um
 axioma da forma
 \[
 \lexists[R][\lforall[x_1, \dots, x_k][(!A(x_1, \dots, x_k) \liff
@@ -170,7 +170,7 @@ por exemplo, uma função unária~$f$ pode ser identificada com uma relação
 binária~$R$ que satisfaz $\lforall[x][\lexists![y][R(x,y)]]$. Como resultado, pode-se
 também quantificar sobre funções. Usando a semântica plena, pode-se
 então definir a classe de !!{structure}s infinitas como a classe de
-!!{structure}s $\Struct M$ para as quais há uma função injetiva do
+!!{structure}s $\Struct M$ para as quais há uma função injetora do
 !!{domain} de $\Struct M$ para um subconjunto próprio de si mesma:
 \[
 \lexists[f][(\lforall[x][\lforall[y][(\eq[f(x)][f(y)] \lif \eq[x][y])]]

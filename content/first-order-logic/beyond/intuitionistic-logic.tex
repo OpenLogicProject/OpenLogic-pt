@@ -94,7 +94,7 @@ Há uma interpretação construtiva informal dos conectivos intuicionistas,
 usualmente conhecida como interpretação BHK (em homenagem a Brouwer,
 Heyting e Kolmogorov). Ela funciona assim: uma prova de $!A
 \land !B$ consiste em uma prova de $!A$ emparelhada com uma prova de
-$B$; uma prova de $!A \lor !B$ consiste em uma prova de $!A$, ou uma
+$!B$; uma prova de $!A \lor !B$ consiste em uma prova de $!A$, ou uma
 prova de $!B$, onde temos informação explícita sobre qual é o caso; uma
 prova de $!A \lif !B$ consiste em um procedimento que transforma uma
 prova de $!A$ em uma prova de~$!B$; uma prova de $\lforall[x][!A(x)]$
@@ -127,7 +127,7 @@ intuicionista, apresentados como formalizações do intuicionismo de
 Brouwer, são devidos, independentemente, a Kolmogorov, Glivenko e
 Heyting. A primeira formalização da lógica intuicionista de primeira
 ordem (e partes da matemática intuicionista) é devida a Heyting. Embora
-vários esquemas válidos clássicamente não sejam válidos
+vários esquemas válidos classicamente não sejam válidos
 intuicionisticamente, muitos o são.
 
 A \emph{tradução de dupla negação} descreve uma relação importante
@@ -208,12 +208,12 @@ $\mSat{M}{!A}[w]$ estende essa relação a !!{formula}s arbitrárias na
 linguagem; leia $\mSat{M}{!A}[w]$ como ``$!A$ é verdadeira no
 estado~$w$.'' A relação é definida indutivamente, da seguinte forma:
 \begin{enumerate}
-\item $\mSat{M}{\Obj p_i}[w]$ se, e somente se, $\Obj p_i$ é uma das
+\item $\mSat{M}{\Obj p_i}[w]$ sse $\Obj p_i$ é uma das
   variáveis proposicionais atribuídas a~$w$.
 \item $\mSat/{M}{\lfalse}[w]$.
-\item $\mSat{M}{(!A \land !B)}[w]$ se, e somente se, $\mSat{M}{!A}[w]$ e $\mSat{M}{!B}[w]$.
-\item $\mSat{M}{(!A \lor !B)}[w]$ se, e somente se, $\mSat{M}{!A}[w]$ ou $\mSat{M}{!B}[w]$.
-\item $\mSat{M}{(!A \lif !B)}[w]$ se, e somente se, sempre que $w' \geq w$ e
+\item $\mSat{M}{(!A \land !B)}[w]$ sse $\mSat{M}{!A}[w]$ e $\mSat{M}{!B}[w]$.
+\item $\mSat{M}{(!A \lor !B)}[w]$ sse $\mSat{M}{!A}[w]$ ou $\mSat{M}{!B}[w]$.
+\item $\mSat{M}{(!A \lif !B)}[w]$ sse, sempre que $w' \geq w$ e
   $\mSat{M}{!A}[w']$, então $\mSat{M}{!B}[w']$.
 \end{enumerate}
 É um bom exercício tentar mostrar que $\lnot (p \land q) \lif
