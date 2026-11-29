@@ -94,9 +94,9 @@ recursivas primitivas.
   disjunção delas define a propriedade $\fn{IsAx}(n)$, ``$n$~é o
   número de G\"odel de um axioma''.
 \item A $i$-ésima linha de $\delta$ é justificada por modus ponens sse
-  existem linhas $j$ e $k < i$ nas quais a !!{sentence} da linha~$j$
+  existem linhas $j$ e $k < i$ tais que a !!{sentence} da linha~$j$
   é alguma fórmula $!A$, a sentença da linha~$k$ é $!A \lif
-  !B$, e a sentença da linha~$i$ é~$!B$.
+  !B$ e a sentença da linha~$i$ é~$!B$.
   \begin{multline*}
     \fn{MP}(d, i) \defiff \bexists{j < i}{\bexists{k < i}{}}\\
     (d)_k = \Gn{(} \concat (d)_j
@@ -141,7 +141,7 @@ recursivas primitivas.
 
   Deixamos a outra versão de \QR{} como exercício.
 \item $d$ é o número de G\"odel de uma !!{derivation} correta sse cada
-  linha nela é um axioma ou é justificada por modus ponens ou~\QR.
+  linha dela é um axioma ou é justificada por modus ponens ou~\QR.
   Portanto:
   \[
   \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
@@ -178,7 +178,7 @@ Pela proposição anterior, a propriedade $\fn{Deriv}(x)$, que vale sse
 $x$ é o código de uma !!{derivation} correta~$\delta$, é recursiva
 primitiva. Contudo, essa definição não levou em conta o conjunto
 $\Gamma$ como uma maneira adicional de justificar linhas na
-!!{derivation}. Nosso teste recursivo primitivo de se uma linha é
+!!{derivation}. Nosso teste recursivo primitivo para saber se uma linha é
 justificada por \QR{} tampouco levou em conta a exigência de que a
 constante~$c$ não possa ocorrer em~$\Gamma$. É possível modificar
 nossa definição para que leve $\Gamma$ diretamente em conta, mas é
