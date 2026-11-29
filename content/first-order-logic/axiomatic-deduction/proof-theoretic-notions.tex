@@ -10,17 +10,17 @@
       {\olfileid[pt]{fol}{axd}{ptn}}
       {\olfileid[pt]{pl}{axd}{ptn}}
 
-\olsection{Noções da teoria da prova}
+\olsection{Noções da Teoria da Prova}
 
 \begin{explain}
 Assim como definimos várias noções semânticas importantes
 (\iftag{FOL}{validade}{tautologia}, consequência, satisfatibilidade),
-agora definimos as \emph{noções da teoria da prova} correspondentes.
-Elas não são definidas por meio da satisfação de !!{sentence}s em
-!!{structure}s, mas por meio da !!{derivability} ou da
-!!{nonderivability} de certas fórmulas. A descoberta de que essas
-noções coincidem foi importante. Essa coincidência é o conteúdo dos
-teoremas da \emph{correção} e da \emph{completude}.
+agora definimos \emph{noções da Teoria da Prova} correspondentes.
+Elas não são definidas por apelo à satisfação de !!{sentence}s em
+!!{structure}s, mas por apelo à !!{derivability} ou
+!!{nonderivability} de certas fórmulas. Foi uma descoberta importante
+que essas noções coincidem. Que coincidem é o conteúdo dos
+teoremas de \emph{correção} e \emph{completude}.
 \end{explain}
 
 \begin{defn}[!!^{derivability}]
@@ -36,8 +36,9 @@ teorema e $\Proves/ !A$ se não é.
 \end{defn}
 
 \begin{defn}[Consistência]
-Um conjunto $\Gamma$ de !!{formula}s é \emph{consistente} se, e somente
-se, $\Gamma\Proves/ \lfalse$; caso contrário, é \emph{inconsistente}.
+Um conjunto $\Gamma$ de !!{formula}s é \emph{consistente}
+se, e somente se, $\Gamma\Proves/ \lfalse$; caso contrário, é
+\emph{inconsistente}.
 \end{defn}
 
 \begin{prop}[Reflexividade]
@@ -56,8 +57,8 @@ Se $\Gamma \subseteq \Delta$ e $\Gamma \Proves !A$, então $\Delta
 \end{prop}
 
 \begin{proof}
-Toda !!{derivation} de $!A$ a partir de $\Gamma$ também é !!a{derivation}
-de $!A$ a partir de~$\Delta$.
+Qualquer !!{derivation} de $!A$ a partir de $\Gamma$ é também
+!!a{derivation} de $!A$ a partir de~$\Delta$.
 \end{proof}
 
 \begin{prop}[Transitividade]
@@ -71,7 +72,7 @@ Se $\Gamma \Proves !A$ e $\{!A\} \cup \Delta \Proves
   !!a{derivation} $!B_1$, \dots, $!B_l = !B$ a partir de~$\{!A\} \cup
   \Delta$. Alguns passos dessa !!{derivation} serão corretos por uma
   regra que se refere a uma linha anterior~$!B_i = !A$. Por hipótese,
-  existe !!a{derivation} de~$!A$ a partir de~$\Gamma$, O.s.\@,
+  existe !!a{derivation} de~$!A$ a partir de~$\Gamma$, i.e.,
   !!a{derivation}~$!A_1$, \dots, $!A_k = !A$ na qual cada $!A_i$ é um
   axioma, !!a{element} de~$\Gamma$ ou é correto por uma regra de
   inferência. Considere agora a sequência
@@ -83,14 +84,14 @@ Se $\Gamma \Proves !A$ e $\{!A\} \cup \Delta \Proves
   que justifica~$!A_k = !A$.
 \end{proof}
 
-Observe que isso significa, em particular, que, se $\Gamma \Proves !A$
-e $!A \Proves !B$, então $\Gamma \Proves !B$. Segue também que, se
+Note que isso significa, em particular, que se $\Gamma \Proves !A$
+e $!A \Proves !B$, então $\Gamma \Proves !B$. Segue-se também que se
 $!A_1, \dots, !A_n \Proves !B$ e $\Gamma \Proves !A_i$ para cada~$i$,
 então $\Gamma \Proves !B$.
 
 \begin{prop}
 \ollabel{prop:incons}
-$\Gamma$ é inconsistente se, e somente se, $\Gamma \Proves !A$ para todo~$!A$.
+$\Gamma$ é inconsistente sse $\Gamma \Proves !A$ para todo~$!A$.
 \end{prop}
 
 \begin{proof}
@@ -99,20 +100,20 @@ Exercício.
 
 \tagprob{FOL}
 \begin{prob}
-Demonstre \olref[fol][axd][ptn]{prop:incons}.
+Prove \olref[fol][axd][ptn]{prop:incons}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Demonstre \olref[pl][axd][ptn]{prop:incons}.
+Prove \olref[pl][axd][ptn]{prop:incons}.
 \end{prob}
 \tagendprob
 
 \begin{prop}[Compacidade]
 \ollabel{prop:proves-compact}
   \begin{enumerate}
-  \item Se $\Gamma \Proves !A$, então existe um subconjunto finito $\Gamma_0
+  \item Se $\Gamma \Proves !A$, então há um subconjunto finito $\Gamma_0
     \subseteq \Gamma$ tal que $\Gamma_0 \Proves !A$.
   \item Se todo subconjunto finito de~$\Gamma$ é
     consistente, então $\Gamma$ é consistente.
@@ -125,10 +126,10 @@ Demonstre \olref[pl][axd][ptn]{prop:incons}.
       !!{formula}s $!A_1$, \dots,~$!A_n$ tal que $!A \ident !A_n$ e
       cada $!A_i$ é um axioma lógico, !!a{element} de~$\Gamma$ ou
       decorre de !!{formula}s anteriores por modus ponens. Tome
-      $\Gamma_0$ como o conjunto dos $!A_i$ que pertencem a~$\Gamma$.
-      Então a !!{derivation} também é !!a{derivation} a partir
+      como $\Gamma_0$ aqueles $!A_i$ que estão em~$\Gamma$.
+      Então a !!{derivation} é igualmente !!a{derivation} a partir
       de~$\Gamma_0$, e portanto $\Gamma_0 \Proves !A$.
-    \item Esta é a contrapositiva de~(1) para o caso especial $!A
+    \item Isso é a contrapositiva de~(1) no caso especial $!A
       \ident \lfalse$.
 \end{enumerate}
 \end{proof}

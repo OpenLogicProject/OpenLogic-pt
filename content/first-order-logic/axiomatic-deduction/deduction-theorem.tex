@@ -13,14 +13,14 @@
       {\olfileid[pt]{fol}{axd}{ded}}
       {\olfileid[pt]{pl}{axd}{ded}}
 
-\olsection{O teorema da dedução}
+\olsection{O Teorema da Dedução}
 
-Como vimos, fornecer !!{derivation}s em um sistema axiomático é
+Como vimos, dar !!{derivation}s em um sistema axiomático é
 trabalhoso, e pode ser difícil encontrar !!{derivation}s. Em vez de
 escrever efetivamente longas listas de !!{formula}s, em geral é mais
-fácil argumentar que tais !!{derivation}s existem usando alguns
+fácil argumentar que tais !!{derivation}s existem, fazendo uso de alguns
 resultados simples. Já estabelecemos três resultados desse tipo:
-\olref[ptn]{prop:reflexivity} diz que sempre podemos afirmar $\Gamma
+\olref[ptn]{prop:reflexivity} diz que sempre podemos afirmar que $\Gamma
 \Proves !A$ quando sabemos que $!A \in \Gamma$.
 \olref[ptn]{prop:monotonicity} diz que, se $\Gamma \Proves !A$, então
 também $\Gamma \cup \{!B\} \Proves !A$. E
@@ -34,52 +34,52 @@ simples, uma versão ``meta'' do modus ponens:
 \end{prop}
 
 \begin{proof}
-  Temos $\{!A, !A \lif !B\} \Proves !B$:
+  Temos que $\{!A, !A \lif !B\} \Proves !B$:
   \begin{derivation}
     1. & $!A$ & Hip.\\
     2. & $!A \lif !B$ & Hip.\\
     3. & $!B$ & 1, 2, MP
   \end{derivation}
-  Por \olref[ptn]{prop:transitivity}, $\Gamma \Proves !B$.
+  Pela \olref[ptn]{prop:transitivity}, $\Gamma \Proves !B$.
 \end{proof}
 
 O resultado mais importante que usaremos neste contexto é o teorema da
 dedução:
 
-\begin{thm}[Teorema da dedução]
+\begin{thm}[Teorema da Dedução]
 \ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ se, e
 somente se, $\Gamma \Proves !A \lif !B$.
 \end{thm}
 
 \begin{proof}
 A direção ``se'' é imediata. Se $\Gamma \Proves !A \lif !B$, então
-também $\Gamma \cup \{!A\} \Proves !A \lif !B$ por
+também $\Gamma \cup \{!A\} \Proves !A \lif !B$ pela
 \olref[ptn]{prop:monotonicity}. Além disso,
-$\Gamma \cup \{!A\} \Proves !A$ por \olref[ptn]{prop:reflexivity}.
-Logo, por \olref{prop:mp}, $\Gamma \cup \{!A\} \Proves !B$.
+$\Gamma \cup \{!A\} \Proves !A$ pela \olref[ptn]{prop:reflexivity}.
+Logo, pela \olref{prop:mp}, $\Gamma \cup \{!A\} \Proves !B$.
 
 Para a direção ``somente se'', procedemos por indução sobre o
 comprimento da !!{derivation} de $!B$ a partir de
 $\Gamma \cup \{!A\}$.
 
-Na base da indução, demonstramos a afirmação para toda !!{derivation} de
+Para a base da indução, provamos a afirmação para toda !!{derivation} de
 comprimento~$1$. !!^a{derivation} de~$!B$ a partir de
-$\Gamma \cup \{!A\}$ com comprimento~$1$ consiste apenas em $!B$; se
-ela está correta, $!B$ ou está $\in \Gamma \cup \{!A\}$ ou é um axioma.
+$\Gamma \cup \{!A\}$ de comprimento~$1$ consiste em $!B$ por si só; e, se
+ela é correta, $!B$ ou é $\in \Gamma \cup \{!A\}$ ou é um axioma.
 Se $!B \in \Gamma$ ou é um axioma, então $\Gamma \Proves !B$. Também
-temos $\Gamma \Proves !B \lif (!A \lif !B)$ por
-\olref[prp]{ax:lif1}, e \olref{prop:mp} fornece
+temos que $\Gamma \Proves !B \lif (!A \lif !B)$ pela
+\olref[prp]{ax:lif1}, e a \olref{prop:mp} dá
 $\Gamma \Proves !A \lif !B$. Se $!B \in \{ !A\}$, então
 $\Gamma \Proves !A \lif !B$, pois a última !!{sentence}~$!A \lif !B$ é
-a mesma que $!A \lif !A$, e já !!{derive}d isso em
+a mesma que $!A \lif !A$, e já !!{derive}mos isso no
 \olref[pro]{ex:identity}.
 
-No passo de indução, suponha que !!a{derivation} de~$!B$ a partir de
+Para o passo indutivo, suponha que !!a{derivation} de~$!B$ a partir de
 $\Gamma \cup \{!A\}$ termine em um passo~$!B$ justificado por modus
 ponens. (Se ele não for justificado por modus ponens, $!B \in \Gamma$,
 $!B \ident !A$ ou $!B$ será um axioma, e se aplicará o mesmo raciocínio
 da base da indução.) Então alguns passos anteriores da !!{derivation}
-são $!C \lif !B$ e $!C$, para alguma !!{formula}~$!C$, O.s.\@,
+são $!C \lif !B$ e $!C$, para alguma !!{formula}~$!C$, i.e.,
 $\Gamma \cup \{!A\} \Proves !C \lif !B$ e $\Gamma \cup \{!A\}
 \Proves !C$, e as respectivas !!{derivation}s são mais curtas; portanto,
 a hipótese de indução se aplica a elas. Assim, temos ambos:
@@ -92,12 +92,12 @@ Mas também
 \Gamma \Proves (!A \lif (!C \lif !B)) \lif
 ((!A\lif !C)  \lif (!A \lif !B)),
 \]
-por \olref[prp]{ax:lif2}, e duas aplicações de \olref{prop:mp} fornecem
-$\Gamma \Proves !A \lif !B$, como desejado.
+pela \olref[prp]{ax:lif2}, e duas aplicações da \olref{prop:mp} dão
+$\Gamma \Proves !A \lif !B$, como requerido.
 \end{proof}
 
-Observe como \olref[prp]{ax:lif1} e \olref[prp]{ax:lif2} foram escolhidos
-precisamente para que o teorema da dedução fosse válido.
+Note como a \olref[prp]{ax:lif1} e a \olref[prp]{ax:lif2} foram escolhidas
+precisamente para que o Teorema da Dedução valesse.
 
 Apresentamos a seguir alguns fatos úteis sobre !!{derivability}, que
 deixamos como exercícios.
@@ -111,9 +111,9 @@ deixamos como exercícios.
   \Proves \lnot !B$, então $\Gamma \cup \{ !B\} \Proves
   !A$ (Contraposição); \ollabel{derivfacts:b}
 \item  $\{ !A, \lnot!A\} \Proves
-    !B$ (Ex Falso Quodlibet, explosão); \ollabel{derivfacts:c}
+    !B$ (Ex Falso Quodlibet, Explosão); \ollabel{derivfacts:c}
 \item  $\{ \lnot\lnot!A\} \Proves
-  !A$ (Eliminação da dupla negação);\ollabel{derivfacts:d}
+  !A$ (Eliminação da Dupla Negação);\ollabel{derivfacts:d}
 \item Se $\Gamma \Proves \lnot\lnot!A$, então $\Gamma \Proves
   !A$;\ollabel{derivfacts:e}
 \end{enumerate}
@@ -121,13 +121,13 @@ deixamos como exercícios.
 
 \tagprob{FOL}
 \begin{prob}
-  Demonstre \olref[fol][axd][ded]{prop:derivfacts}
+  Prove \olref[fol][axd][ded]{prop:derivfacts}
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-  Demonstre \olref[pl][axd][ded]{prop:derivfacts}
+  Prove \olref[pl][axd][ded]{prop:derivfacts}
 \end{prob}
 \tagendprob
 

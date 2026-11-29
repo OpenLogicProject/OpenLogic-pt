@@ -10,11 +10,11 @@
       {\olfileid[pt]{fol}{axd}{prv}}
       {\olfileid[pt]{pl}{axd}{prv}}
 
-\olsection{\usetoken{S}{derivability} e consistência}
+\olsection{\usetoken{S}{derivability} e Consistência}
 
-Estabeleceremos agora algumas propriedades da relação de
-!!{derivability}. Elas são interessantes por si mesmas, e cada uma
-desempenhará um papel na demonstração do teorema da completude.
+Estabeleceremos agora várias propriedades da relação de
+!!{derivability}. Elas são independentemente interessantes, mas cada
+uma desempenhará um papel na prova do teorema da completude.
 
 \begin{prop}\ollabel{prop:provability-contr}
   Se $\Gamma \Proves !A$ e $\Gamma \cup \{!A\}$ é inconsistente,
@@ -23,38 +23,38 @@ desempenhará um papel na demonstração do teorema da completude.
 
 \begin{proof}
   Se $\Gamma \cup \{!A\}$ é inconsistente, então $\Gamma \cup \{!A\}
-  \Proves \lfalse$. Por \olref[ptn]{prop:reflexivity}, $\Gamma \Proves
+  \Proves \lfalse$. Pela \olref[ptn]{prop:reflexivity}, $\Gamma \Proves
   !B$ para todo $!B \in \Gamma$. Como também $\Gamma \Proves !A$ por
   hipótese, $\Gamma \Proves !B$ para todo $!B \in \Gamma \cup
-  \{!A\}$. Por \olref[ptn]{prop:transitivity}, $\Gamma \Proves
-  \lfalse$, O.s.\@, $\Gamma$ é inconsistente.
+  \{!A\}$. Pela \olref[ptn]{prop:transitivity}, $\Gamma \Proves
+  \lfalse$, i.e., $\Gamma$ é inconsistente.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ se, e somente se, $\Gamma \cup \{\lnot !A\}$ é inconsistente.
+$\Gamma \Proves !A$ sse $\Gamma \cup \{\lnot !A\}$ é inconsistente.
 \end{prop}
 
 \begin{proof}
-Primeiro, suponha $\Gamma \Proves !A$. Então $\Gamma \cup \{\lnot !A\}
-\Proves !A$ por \olref[ptn]{prop:monotonicity}. Temos também
-$\Gamma \cup \{\lnot !A\} \Proves \lnot !A$ por
+Primeiro suponha que $\Gamma \Proves !A$. Então $\Gamma \cup \{\lnot !A\}
+\Proves !A$ pela \olref[ptn]{prop:monotonicity}.
+$\Gamma \cup \{\lnot !A\} \Proves \lnot !A$ pela
 \olref[ptn]{prop:reflexivity}. Também temos
-$\Proves \lnot !A \lif (!A \lif \lfalse)$ por \olref[prp]{ax:lnot2}.
-Portanto, por duas aplicações de \olref[ded]{prop:mp}, temos $\Gamma
+$\Proves \lnot !A \lif (!A \lif \lfalse)$ pela \olref[prp]{ax:lnot2}.
+Assim, por duas aplicações da \olref[ded]{prop:mp}, temos $\Gamma
 \cup \{\lnot !A\} \Proves \lfalse$.
 
-Agora suponha que $\Gamma \cup \{\lnot !A\}$ seja inconsistente, O.s.\@,
+Agora suponha que $\Gamma \cup \{\lnot !A\}$ é inconsistente, i.e.,
 $\Gamma \cup \{\lnot !A\} \Proves \lfalse$. Pelo teorema da dedução,
-$\Gamma \Proves \lnot !A \lif \lfalse$. Temos $\Gamma \Proves (\lnot !A
-\lif \lfalse) \lif \lnot\lnot !A$ por \olref[prp]{ax:lfalse2}; logo,
-$\Gamma \Proves \lnot\lnot !A$ por \olref[ded]{prop:mp}. Como $\Gamma
-\Proves \lnot\lnot !A \lif !A$ (\olref[prp]{ax:dne}), temos novamente
-$\Gamma \Proves !A$ por \olref[ded]{prop:mp}.
+$\Gamma \Proves \lnot !A \lif \lfalse$. $\Gamma \Proves (\lnot !A
+\lif \lfalse) \lif \lnot\lnot !A$ pela \olref[prp]{ax:lfalse2}, de modo que
+$\Gamma \Proves \lnot\lnot !A$ pela \olref[ded]{prop:mp}. Como $\Gamma
+\Proves \lnot\lnot !A \lif !A$ (\olref[prp]{ax:dne}), temos
+$\Gamma \Proves !A$ pela \olref[ded]{prop:mp} novamente.
 \end{proof}
 
 \begin{prob}
-Demonstre que $\Gamma \Proves \lnot !A$ se, e somente se,
+Prove que $\Gamma \Proves \lnot !A$ sse
 $\Gamma \cup \{!A\}$ é inconsistente.
 \end{prob}
 
@@ -64,8 +64,8 @@ $\Gamma \cup \{!A\}$ é inconsistente.
 \end{prop}
 
 \begin{proof}
-  $\Gamma \Proves \lnot !A \lif (!A \lif \lfalse)$ por \olref[prp]{ax:lnot2}.
-  $\Gamma \Proves \lfalse$ por duas aplicações de \olref[ded]{prop:mp}.
+  $\Gamma \Proves \lnot !A \lif (!A \lif \lfalse)$ pela \olref[prp]{ax:lnot2}.
+  $\Gamma \Proves \lfalse$ por duas aplicações da \olref[ded]{prop:mp}.
 \end{proof}
 
 
@@ -80,13 +80,13 @@ Exercício.
 
 \tagprob{FOL}
 \begin{prob}
-  Demonstre \olref[fol][axd][prv]{prop:provability-exhaustive}
+  Prove \olref[fol][axd][prv]{prop:provability-exhaustive}
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-  Demonstre \olref[pl][axd][prv]{prop:provability-exhaustive}
+  Prove \olref[pl][axd][prv]{prop:provability-exhaustive}
 \end{prob}
 \tagendprob
 

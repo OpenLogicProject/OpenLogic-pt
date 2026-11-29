@@ -16,7 +16,7 @@
 \olsection{Propriedades da \usetoken{S}{derivability}}
 
 \begin{prop}[Monotonicidade] Se $\Gamma \subseteq \Delta$ e $\Gamma \Proves !A$,
-então também $\Delta \Proves !A$. \end{prop}
+então também $\Delta \Proves !A$ \end{prop}
 
 \begin{proof} Todo $\Gamma_0 \subseteq \Gamma$ finito também é um subconjunto
 finito de~$\Delta$; portanto, !!a{derivation} de $\Gamma_0 \Proves !A$ também mostra
@@ -91,7 +91,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & hip.\\ 
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
 5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\ 
-6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & corte 3, 5 \\
+6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & Corte 3, 5 \\
 \end{derivation}
 
 Como $\Gamma_0 \subseteq \Gamma$ e $\Gamma_1 \subseteq \Gamma$,
@@ -111,7 +111,7 @@ Suponhamos que $\Gamma_0 \Proves !A$.
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
-Portanto, $\Gamma \Proves !A \lor !B$. A demonstração para o caso em que $\Gamma \Proves
+Portanto, $\Gamma \Proves !A \lor !B$. A prova para o caso em que $\Gamma \Proves
 !B$ é semelhante.}}
 
 % prop:provability-land-left 
@@ -124,7 +124,7 @@ Suponha que $\Gamma_0 \Proves !A \land !B$
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
-Logo, $\Gamma \Proves !A$. !!{derivation} semelhante mostra que
+Logo, $\Gamma \Proves !A$. Uma !!{derivation} semelhante mostra que
 $\Gamma \Proves !B$.}}
 
 % prop:provability-land-right
@@ -153,7 +153,7 @@ suponha que $\Gamma \Proves \lnot !A$.
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2\\ \end{derivation}
 
-A demonstração para $\Gamma \Proves !B$ é semelhante:
+A prova para $\Gamma \Proves !B$ é semelhante:
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !B$ & hip. \\
@@ -164,7 +164,7 @@ A demonstração para $\Gamma \Proves !B$ é semelhante:
 \end{enumerate} 
 \end{proof}
 
-\begin{probtag}{probOr,probAnd,probIf} Complete a demonstração de
+\begin{probtag}{probOr,probAnd,probIf} Complete a prova da
 \olref[fol][axd][prv]{prop:provability}. 
 \end{probtag}
 
@@ -184,23 +184,23 @@ indução, $\Gamma \Proves \lforall[x][!B]$ e $\Gamma \Proves
 e duas aplicações de MP fornecem $\Gamma \Proves \lforall[x][!A]$, como
 desejado. \end{proof}
 
-\begin{thm}\ollabel{thm:WeakGen} (\emph{Generalização fraca sobre constantes})
+\begin{thm}\ollabel{thm:WeakGen} (\emph{Generalização Fraca sobre Constantes})
 Se $\Gamma \Proves !A$ e $c$ é !!a{constant} que não ocorre em
 $\Gamma$, então existe uma variável $x$ que não ocorre em $!A$ tal que $\Gamma
-\Proves \lforall[x][\Subst{!A}{x}{c}]$, e a demonstração não envolve $c$.
+\Proves \lforall[x][\Subst{!A}{x}{c}]$, e a prova não envolve $c$.
 \end{thm}
 
-\begin{proof} Seja $!A_1,\ldots,!A_n$ uma demonstração de $!A$ a partir de $\Gamma$, de modo
+\begin{proof} Seja $!A_1,\ldots,!A_n$ uma prova de $!A$ a partir de $\Gamma$, de modo
 que $!A=!A_n$. Escolha uma variável $x$ que não ocorra em $!A_1,\ldots,!A_n$ e considere
 a nova sequência: $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ Essa
-sequência é uma demonstração de $\Subst{!A}{x}{c}$ a partir de $\Gamma$. De fato, para cada
+sequência é uma prova de $\Subst{!A}{x}{c}$ a partir de $\Gamma$. De fato, para cada
 $i=1,\ldots,n$: \begin{itemize} \item se $!A$ é um axioma, então
 $\Subst{!A_i}{x}{c}$ também é; \item se $!A_i \in \Gamma$, como $c$ não ocorre em
 $\Gamma$, temos $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item se $!A_i$
 é obtida de $!A_j$ e $!A_j \lif !A_i$, então $\Subst{!A_i}{x}{c}$
 decorre por MP de $\Subst{!A_j}{x}{c}$ e $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$. \end{itemize} É claro
-que a !!{constant} $c$ já não ocorre na nova sequência. Seja agora
+que o !!{constant} $c$ não ocorre mais na nova sequência. Seja agora
 $\Gamma'$ o conjunto das !!{formula}s de $\Gamma$ que aparecem na
 !!{derivation} de $\Subst{!A}{x}{c}$; então $x$ não é livre em nenhuma
 !!{formula} de $\Gamma'$ e $\Gamma' \Proves \Subst{!A}{x}{c}$. Por
@@ -210,11 +210,11 @@ generalização (\olref{thm:Generalization}), $\Gamma'
 \end{proof}
 
 \begin{explain}
-Nosso objetivo é substituir a exigência, em \olref{thm:WeakGen}, de que $x$
+Nosso objetivo é substituir a exigência, no \olref{thm:WeakGen}, de que $x$
 não ocorra em $!A$ (de modo algum) pelas exigências mais fracas de que $x$
-não seja livre em $!A$ e seja !!{free for} $c$ em $!A$. Isso pode ser
-obtido por uma mudança de !!{variable} ligada --- e é isso que
-provaremos primeiro.
+não seja livre em $!A$ e seja !!{free for} $c$ em $!A$. Claramente, isso
+pode ser obtido por uma mudança de !!{variable} ligada --- de modo que é
+isso que nos propomos a provar primeiro.
 \end{explain}
 
 \begin{lem}
@@ -231,18 +231,18 @@ ocorrência de $c$ está no escopo de $\lforall[x]$, e $x$ não é
 !!{free for} $c$ em $!A$. 
 \end{proof}
 
-\begin{lem}[Mudança de variável ligada]
-\ollabel{lem:ChangeBdVar} 
-Se $x$ e $y$ não são livres em $!A$ e ambos são !!{free for} $c$
+\begin{lem}[Mudança de Variável Ligada]
+\ollabel{lem:ChangeBdVar}
+Se $x$ e $y$ não são livres em $!A$ e ambos são !!{free for}s $c$
 em $!A$, então $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
-\lforall[y][\Subst{!A}{y}{c}]$ (e a demonstração não envolve $c$).
+\lforall[y][\Subst{!A}{y}{c}]$ (e a prova não envolve $c$).
 \end{lem}
 
 \begin{proof} 
 Pelas hipóteses, $y$ é !!{free for} $c$ em $!A$ e $x$ não é
-livre em $!A$; portanto, pela \olref{lem:free-for} anterior, $y$ é
+livre em $!A$; portanto, pelo \olref{lem:free-for} anterior, $y$ é
 !!{free for} $x$ em $\Subst{!A}{x}{c}$. Segue que
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 é um axioma (\textbf{Ax1}). Como $x$ não é livre em $!A$, temos
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$, de modo que 
 \[
@@ -254,14 +254,14 @@ $\lforall[x][\Subst{!A}{x}{c}]$; assim, por Generalização,
 $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$,
 e o Teorema da Dedução fornece novamente $\Proves
 \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$.
-A demonstração de $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
+A prova de $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 [\Subst{!A}{x}{c}]$ é perfeitamente simétrica; portanto, a conclusão
 decorre por Taut.
 \end{proof}
 
-\begin{thm}[Generalização forte sobre constantes]
-\ollabel{thm:StrongGen} 
-Se $\Gamma \Proves !A$, a !!{constant} $c$ não ocorre em
+\begin{thm}[Generalização Forte sobre Constantes]
+\ollabel{thm:StrongGen}
+Se $\Gamma \Proves !A$, o !!{constant} $c$ não ocorre em
 $\Gamma$, e $x$ não é livre em $!A$, mas é !!{free for} $c$ em $!A$,
 então $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$. 
 \end{thm}

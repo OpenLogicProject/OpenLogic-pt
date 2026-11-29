@@ -14,20 +14,20 @@
 \olsection{\usetoken{S}{derivability} e os Quantificadores}
 
 \begin{explain}
-  O teorema da completude também exige que as deduções axiomáticas
-  forneçam os fatos sobre~$\Proves$ estabelecidos nesta seção.
+  O teorema da completude também requer que as deduções axiomáticas
+  produzam os fatos sobre~$\Proves$ estabelecidos nesta seção.
 \end{explain}
 
 \begin{thm}
-\ollabel{thm:strong-generalization} Se $c$ for !!a{constant} que não ocorre
-em $\Gamma$ nem em $!A(x)$ e $\Gamma \Proves !A(c)$, então $\Gamma
+\ollabel{thm:strong-generalization} Se $c$ é !!a{constant} que não ocorre
+em $\Gamma$ ou $!A(x)$ e $\Gamma \Proves !A(c)$, então $\Gamma
 \Proves \lforall[x][!A(x)]$.
 \end{thm}
 
 \begin{proof}
 Pelo teorema da dedução, $\Gamma \Proves \ltrue \lif !A(c)$. Como
-$c$ não ocorre em $\Gamma$ nem em~$\top$, obtemos $\Gamma \Proves
-\ltrue \lif \lforall[x][!A(x)]$. Aplicando novamente o teorema da dedução, $\Gamma \Proves
+$c$ não ocorre em $\Gamma$ ou~$\top$, obtemos $\Gamma \Proves
+\ltrue \lif \lforall[x][!A(x)]$. Pelo teorema da dedução novamente, $\Gamma \Proves
 \lforall[x][!A(x)]$.
 \end{proof}
 
@@ -42,8 +42,8 @@ $c$ não ocorre em $\Gamma$ nem em~$\top$, obtemos $\Gamma \Proves
 
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{Por \olref[qua]{ax:q2} e pelo teorema da dedução.}{}
-\tagitem{prvAll}{Por \olref[qua]{ax:q1} e pelo teorema da dedução.}{}
+\tagitem{prvEx}{Pela \olref[qua]{ax:q2} e pelo teorema da dedução.}{}
+\tagitem{prvAll}{Pela \olref[qua]{ax:q1} e pelo teorema da dedução.}{}
 \end{tagenumerate}
 \end{proof}
 

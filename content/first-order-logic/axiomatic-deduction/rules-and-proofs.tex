@@ -18,7 +18,7 @@
   uma sequência de !!{formula}s. Para contar como !!a{derivation}, cada
   !!{formula} da sequência deve ser uma instância de um axioma ou decorrer,
   por uma regra de inferência, de uma ou mais !!{formula}s que a precedem
-  na sequência. !!^a{derivation} !!{derive}s sua última !!{formula}.
+  na sequência. !!^a{derivation} !!{derive} sua última !!{formula}.
 \end{explain}
 
 \begin{defn}[!!^{derivability}]
@@ -27,7 +27,7 @@ Se $\Gamma$ é um conjunto de !!{formula}s de $\Lang L$, então uma
 \dots,~$!A_n$ de !!{formula}s tal que, para cada $i \le n$, ocorre uma
 das seguintes possibilidades:
 \begin{enumerate}
-\item $!A_i \in \Gamma$; or
+\item $!A_i \in \Gamma$; ou
 \item $!A_i$ é um axioma; ou
 \item $!A_i$ decorre, por uma regra de inferência, de algum $!A_j$ (e
   $!A_k$) com $j < i$ (e $k < i$).
@@ -36,7 +36,7 @@ das seguintes possibilidades:
 
 O que conta como uma !!{derivation} correta depende das regras de
 inferência que admitimos (e, naturalmente, do que tomamos como axiomas).
-Uma regra de inferência é uma afirmação condicional que nos diz que, sob
+E uma regra de inferência é uma afirmação condicional que nos diz que, sob
 certas condições, um passo~$A_i$ em !!a{derivation} é um passo de
 inferência correto.
 
@@ -62,24 +62,25 @@ O caso fica mais interessante quando a regra de inferência recorre a
 !!{formula}s que aparecem antes do passo considerado. A regra seguinte
 se chama \emph{modus ponens:}
 \begin{quote}
-  Se $!B \lif !A$ e $!B$ ocorrem anteriormente na !!{derivation},
+  Se $!B \lif !A$ e $!B$ ocorrem mais acima na !!{derivation},
   então~$!A$ é um passo de inferência correto.
 \end{quote}
 Se esta for a única regra de inferência, então nossa definição de
 !!{derivation} acima equivale ao seguinte: $!A_1$, \dots,~$!A_n$ é
-!!a{derivation} se, e somente se, para cada $i \le n$ ocorre uma das
+!!a{derivation} sse para cada $i \le n$ ocorre uma das
 seguintes possibilidades:
 \begin{enumerate}
-\item $!A_i \in \Gamma$; or
+\item $!A_i \in \Gamma$; ou
 \item $!A_i$ é um axioma; ou
 \item para algum $j < i$, $!A_j$ é $!B \lif !A_i$ e, para algum $k < i$,
   $!A_k$ é~$!B$.
 \end{enumerate}
 A última cláusula diz que $!A_i$ decorre de~$!A_j$ ($!B \lif !A_i$) e
 $!A_k$ ($!B$) por modus ponens. Se podemos avançar de $1$ até~$n$ e,
-a cada passo, encontramos !!a{formula}~$!A_i$ que está em~$\Gamma$, é um
+a cada vez, encontramos !!a{formula}~$!A_i$ que está em~$\Gamma$, é um
 axioma ou é declarada passo de inferência correto por uma regra de
-inferência, então a sequência inteira conta como !!{derivation} correta.
+inferência, então a sequência inteira conta como uma !!{derivation}
+correta.
 
 \begin{defn}[!!^{derivability}]
 Uma !!{formula}~$!A$ é \emph{!!{derivable}} a partir de $\Gamma$, o que

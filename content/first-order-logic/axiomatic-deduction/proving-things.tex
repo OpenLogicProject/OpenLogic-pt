@@ -16,19 +16,19 @@
 \begin{ex}
 Suponha que queiramos provar $(\lnot !D \lor !E) \lif (!D \lif
 !E)$. É claro que essa não é uma instância de nenhum de nossos
-axiomas, de modo que precisamos usar a regra \MP{} para !!{derive} essa fórmula.
-Nossa única regra é MP, que, dados $!A$ e $!A \lif !B$, permite
-justificar~$!B$. Uma estratégia seria usar \olref[prp]{ax:lor3} com
+axiomas, de modo que precisamos usar a regra \MP{} para derivá-la.
+Nossa única regra é~MP, que, dados $!A$ e $!A \lif !B$, nos permite
+justificar~$!B$. Uma estratégia seria usar a \olref[prp]{ax:lor3} com
 $!A$ igual a $\lnot !D$, $!B$ igual a $!E$ e $!C$ igual a $!D \lif
-!E$, O.s.\@, a instância
+!E$, i.e., a instância
 \[
 (\lnot !D \lif (!D \lif !E)) \lif ((!E \lif (!D \lif !E)) \lif ((\lnot
 !D \lor !E) \lif (!D \lif !E))).
 \]
 Por quê? Duas aplicações de MP produzem a última parte, que é o que
 queremos. E vemos facilmente que $\lnot !D \lif (!D \lif !E)$ é uma
-instância de \olref[prp]{ax:lnot2}, e $!E \lif (!D \lif !E)$ é uma
-instância de \olref[prp]{ax:lif1}. Portanto, nossa !!{derivation} é:
+instância da \olref[prp]{ax:lnot2}, e $!E \lif (!D \lif !E)$ é uma
+instância da \olref[prp]{ax:lif1}. Portanto, nossa !!{derivation} é:
 \begin{derivation}
   1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\
   2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\
@@ -40,35 +40,35 @@ instância de \olref[prp]{ax:lif1}. Portanto, nossa !!{derivation} é:
 \end{ex}
 
 \begin{ex}\ollabel{ex:identity}
-Vamos tentar encontrar !!a{derivation} de $!D \lif !D$. Ela não é uma
+Vamos tentar encontrar !!a{derivation} de $!D \lif !D$. Isso não é uma
 instância de um axioma, de modo que precisamos usar \MP{} para
-!!{derive} essa fórmula. \olref[prp]{ax:lif1} é um axioma da forma~$!A \lif !B$
-ao qual poderíamos aplicar~\MP. Para que fosse útil, é claro, o $!B$
-que \MP{} justificaria como um passo correto nesse caso teria de ser
-$!D \lif !D$, pois é isso que queremos !!{derive}. Isso significa que
-$!A$ também teria de ser $!D$, O.s.\@, poderíamos examinar esta
-instância de \olref[prp]{ax:lif1}:
+derivá-lo. \olref[prp]{ax:lif1} é um axioma da forma~$!A \lif !B$
+ao qual poderíamos aplicar~\MP. Para ser útil, é claro, o $!B$
+que \MP{} justificaria como um passo correto nesse caso teria que
+ser~$!D \lif !D$, pois é isso que queremos derivar. Isso significa que
+$!A$ também teria que ser $!D$, i.e., poderíamos examinar esta
+instância da \olref[prp]{ax:lif1}:
 \[
 !D \lif (!D \lif !D)
 \]
 Para aplicar \MP, também precisaríamos justificar a segunda premissa
-correspondente, isto é,~$!A$. Mas, em nosso caso, ela seria~$!D$, e não
-conseguiremos !!{derive}~$!D$ isoladamente. Portanto, precisamos de uma
+correspondente, a saber~$!A$. Mas, em nosso caso, ela seria~$!D$, e não
+conseguiremos derivar~$!D$ por si só. Portanto, precisamos de uma
 estratégia diferente.
 
-O outro axioma que envolve apenas~$\lif$ é \olref[prp]{ax:lif2}, O.s.\@,
+O outro axioma que envolve apenas~$\lif$ é a \olref[prp]{ax:lif2}, i.e.,
 \[
 (!A \lif (!B \lif !C)) \lif ((!A \lif !B) \lif (!A \lif !C))
 \]
-Poderíamos chegar à última condicional encaixada aplicando \MP{} duas
-vezes. Novamente, isso significaria que queremos uma instância de
+Poderíamos chegar ao último condicional aninhado aplicando \MP{} duas
+vezes. Novamente, isso significaria que queremos uma instância da
 \olref[prp]{ax:lif2} na qual $!A \lif !C$ seja $!D \lif !D$, a
 !!{formula} que buscamos. Então, é claro, $!A$ e $!C$ são ambos~$!D$.
 Como devemos escolher~$!B$ para que tanto $!A \lif (!B \lif !C)$ quanto
-$!A \lif !B$, O.s.\@, em nosso caso $!D \lif (!B \lif !D)$ e $!D \lif
-!B$, sejam também !!{derivable}? Bem, a primeira já é uma instância de
+$!A \lif !B$, i.e., em nosso caso $!D \lif (!B \lif !D)$ e $!D \lif
+!B$, sejam também !!{derivable}s? Bem, a primeira delas já é uma instância da
 \olref[prp]{ax:lif1}, seja qual for nossa escolha de $!B$. E $!D \lif
-!B$ seria outra instância de \olref[prp]{ax:lif1} se $!B$ fosse $(!D
+!B$ seria outra instância da \olref[prp]{ax:lif1} se $!B$ fosse $(!D
 \lif !D)$. Portanto, nossa !!{derivation} é:
 \begin{derivation}
   1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\
@@ -82,8 +82,8 @@ $!A \lif !B$, O.s.\@, em nosso caso $!D \lif (!B \lif !D)$ e $!D \lif
 
 \begin{ex}\ollabel{ex:chain}
 Às vezes, queremos mostrar que existe !!a{derivation} de alguma
-!!{formula} a partir de outras !!{formula}s~$\Gamma$. Por exemplo,
-mostremos que podemos !!{derive} $!A \lif !C$ a partir de $\Gamma =
+!!{formula} a partir de algumas outras !!{formula}s~$\Gamma$. Por exemplo,
+mostremos que podemos derivar $!A \lif !C$ a partir de $\Gamma =
 \{!A \lif !B, !B \lif !C\}$.
 \begin{derivation}
   1. & $!A \lif !B$ & \Hyp\\
@@ -111,7 +111,7 @@ nessa linha é !!a{element} de~$\Gamma$.
   de~$\Gamma$. Combine-as em uma única !!{derivation}, concatenando-as.
   Agora acrescente as linhas 3--7 da !!{derivation} do exemplo anterior.
   Isso é !!a{derivation} de $!A \lif !C$---que é a última linha da nova
-  !!{derivation}---a partir de~$\Gamma$. Observe que as justificativas
+  !!{derivation}---a partir de~$\Gamma$. Note que as justificativas
   das linhas 4 e~7 continuam válidas se a referência à linha número~1
   for substituída por uma referência à última linha da !!{derivation}
   de~$!A \lif !B$, e a referência à linha número~2 por uma referência à
