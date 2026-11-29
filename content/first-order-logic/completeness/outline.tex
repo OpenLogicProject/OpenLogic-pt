@@ -60,15 +60,15 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$.  Até aqui, tudo bem.
 E se $\Gamma$ contiver fórmulas complexas, não atômicas? Digamos que ele
 contenha $!A \land !B$. Para tornar isso verdadeiro, devemos proceder como se
 tanto $!A$ quanto $!B$ estivessem em~$\Gamma$.  E se $!A \lor !B \in \Gamma$,
-então teremos que tornar pelo menos um deles verdadeiro, i.e., proceder como
-se um deles estivesse em~$\Gamma$.
+então teremos que tornar pelo menos uma delas verdadeira, i.e., proceder como
+se uma delas estivesse em~$\Gamma$.
 
 Isso sugere a seguinte ideia: adicionamos !!{formula}s adicionais
 a~$\Gamma$ de modo a (a)~manter o conjunto resultante consistente e
 (b)~garantir que, para toda !!{sentence}~$!A$ atômica possível,
 ou $!A$ está no conjunto resultante, ou $\lnot !A$ está, e (c)~tais que,
 sempre que $!A \land !B$ está no conjunto, então tanto $!A$ quanto $!B$
-também estão; se $!A \lor !B$ está no conjunto, pelo menos um dentre $!A$
+também estão; se $!A \lor !B$ está no conjunto, pelo menos uma dentre $!A$
 ou $!B$ também está, etc.  Continuamos fazendo isso (potencialmente para
 sempre).  Chame o conjunto de todas as
 !!{formula}s assim adicionadas de~$\Gamma^*$.  Então a nossa construção acima
@@ -136,7 +136,7 @@ $\eq[(\Obj 0+ \Obj 0)][\Obj 0]$ será verdadeira nesta
 Então, aqui está o que faremos. Primeiro investigamos as propriedades dos
 conjuntos consistentes !!{complete}s; em particular, provamos que
 um conjunto consistente !!{complete} contém $!A \land !B$ sse contém
-tanto $!A$ quanto~$!B$, contém $!A \lor !B$ sse contém pelo menos um deles,
+tanto $!A$ quanto~$!B$, contém $!A \lor !B$ sse contém pelo menos uma delas,
 etc. (\olref[ccs]{prop:ccs}).\iftag{FOL}{ Em seguida, definimos e
   investigamos conjuntos ``saturados'' de sentenças. Um conjunto saturado é aquele
   que contém condicionais que ligam cada !!{sentence} quantificada
