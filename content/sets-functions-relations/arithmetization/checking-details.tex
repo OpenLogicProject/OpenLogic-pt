@@ -10,44 +10,43 @@
 \olfileid[pt]{sfr}{arith}{check}
 \olsection{Anéis e Corpos Ordenados}
 
-Ao longo deste capítulo, afirmamos que certas definições se comportam ``como
-devem''. Neste apêndice técnico, explicitaremos o que queremos dizer com isso e
-(esboçaremos como) mostrar que as definições se comportam ``corretamente''.
+Ao longo deste capítulo, afirmamos que certas definições se comportam
+``como devem''. Neste apêndice técnico, vamos explicitar o que
+queremos dizer e (esboçar como) mostrar que as definições de fato se comportam
+``corretamente''.
 
-Na \olref[int]{sec}, definimos adição e multiplicação em $\Int$. Queremos mostrar
-que, assim definidas, conferem a $\Int$ a estrutura que ``quereríamos'' que
-tivesse. Em particular, a estrutura em causa é a de um anel comutativo.
+Na \olref[int]{sec}, definimos adição e multiplicação em $\Int$.
+Queremos mostrar que, tal como definidas, elas dotam $\Int$ da estrutura
+que ``gostaríamos'' que ele tivesse. Em particular, a estrutura em questão
+é a de um anel comutativo.
 
 \begin{defn}
-	Um \emph{anel comutativo} é um conjunto $S$, equipado com elementos
-	distintos $0$ e $1$ e operações $+$ e $\times$, que satisfazem estas oito
-	condições:
+	Um \emph{anel comutativo} é um conjunto $S$, equipado com elementos específicos $0$ e $1$ e operações $+$ e $\times$, que satisfaz estas oito fórmulas:
 	\begin{align*}
 		\emph{Associatividade}&&a + (b+ c) & = (a + b) + c \\
 		&& (a \times b) \times c & = a \times (b\times c)\\
 		\emph{Comutatividade}&&a + b &= b+ a  \\
 		&&  a \times b&= b\times a\\ 
-		\emph{Neutros}&&a + 0 &= a \\
+		\emph{Identidades}&&a + 0 &= a \\
 		&& a \times 1 &= a\\
-		\emph{Simétrico aditivo}&&(\exists b\in S)0&=a + b\\
+		\emph{Inverso Aditivo}&&(\exists b\in S)0&=a + b\\
 		\emph{Distributividade}&&a \times (b+ c ) &= (a \times b) + (a \times c)
 	\end{align*}
-	Implicitamente, todas estas fórmulas estão quantificadas universalmente sobre
-	$S$. Note-se que os elementos $0$ e~$1$ aqui não têm de ser os números naturais
-	com o mesmo nome.
+	Implicitamente, todas elas estão ligadas por quantificadores universais restritos a $S$. E note que os elementos $0$ e~$1$ aqui não precisam ser os números naturais de mesmo nome.
 \end{defn}
 
-Logo, para verificar que os inteiros formam um anel comutativo, basta verificar
-estas oito condições. Nenhuma é \emph{difícil} de estabelecer, mas o trabalho é um
-pouco laborioso. Por exemplo, eis como provar \emph{associatividade}, no caso da
-adição:
+Então, para verificar que os inteiros formam um anel comutativo, só precisamos
+verificar que satisfazemos essas oito condições. Nenhuma das condições
+é {difícil} de estabelecer, mas isso é um pouco trabalhoso. Por exemplo,
+eis como provar a \emph{Associatividade}, no caso da adição:
 
-\begin{proof} 
+\begin{proof}
 Fixemos $i, j, k \in \Int$. Então existem $a_1, b_1, a_2, b_2, a_3, b_3 \in
 \Nat$ tais que $i = \equivrep{a_1, b_1}{}$ e $j =
-\equivrep{a_2,b_2}{}$ e $k = \equivrep{a_3, b_3}{}$. (Por legibilidade, escrevemos
-``$\equivrep{x, y}{}$'' em vez de ``$\equivrep{x, y}{\Intequiv}$''; faremos o
-mesmo ao longo desta secção.) Então:
+\equivrep{a_2,b_2}{}$ e $k = \equivrep{a_3, b_3}{}$. (Para
+legibilidade, escrevemos ``$\equivrep{x, y}{}$'' em vez de
+``$\equivrep{x, y}{\Intequiv}$''; faremos isso ao longo desta
+seção.) Agora:
 \begin{align*}
 	i + (j + k) &= \equivrep{a_1, b_1}{}+(\equivrep{a_2, b_2}{} + \equivrep{a_3, b_3}{}) \\
 	&= \equivrep{a_1,  b_1}{} + \equivrep{a_2+a_3, b_2+b_3}{}\\
@@ -57,26 +56,26 @@ mesmo ao longo desta secção.) Então:
 	&= (\equivrep{a_1, b_1}{} + \equivrep{a_2, b_2}{}) + \equivrep{a_3, b_3}{}\\
 	&= (i+j) + k
 \end{align*}
-apoiando-nos livremente no comportamento da adição em $\Nat$.
+valendo-nos livremente do comportamento da adição em $\Nat$.
 \end{proof}
 
-Do mesmo modo, eis uma prova do \emph{simétrico aditivo}:
+Igualmente, eis como provar o \emph{Inverso Aditivo}:
 
 \begin{proof}
 Fixemos $i \in \Int$, de modo que $i = \equivrep{a,b}{}$ para alguns $a,b \in
-\Nat$. Seja $j = \equivrep{b,a}{} \in \Int$. Apoiando-nos no comportamento dos
-naturais, $(a+b) + 0 = 0 + (a+b)$, logo $\tuple{a+b, b+a} \sim_\Int \tuple{0,0}$
-por definição, e portanto $\equivrep{a+b, b+a}{} = \equivrep{0, 0}{} = 0_\Int$.
-Assim $i + j =
+\Nat$. Seja $j = \equivrep{b,a}{} \in \Int$. Valendo-nos do
+comportamento dos naturais, $(a+b) + 0 = 0 + (a+b)$, de modo que
+$\tuple{a+b, b+a} \sim_\Int \tuple{0,0}$ por definição, e portanto
+$\equivrep{a+b, b+a}{} = \equivrep{0, 0}{} = 0_\Int$. Então agora $i + j =
 \equivrep{a,b}{}+\equivrep{b,a}{}=\equivrep{a+b, b+a}{}= \equivrep{0,
 0}{} = 0_\Int$.
 \end{proof}
 
-E eis uma prova da \emph{distributividade}:
+E eis uma prova da \emph{Distributividade}:
 
 \begin{proof}
 Como acima, fixemos $i = \equivrep{a_1, b_1}{}$ e $j =
-\equivrep{a_2,b_2}{}$ e $k = \equivrep{a_3, b_3}{}$. Então:
+\equivrep{a_2,b_2}{}$ e $k = \equivrep{a_3, b_3}{}$. Agora:
 \begin{align*}
 	i \times (j + k) 
 	&= \equivrep{a_1, b_1}{} \times (\equivrep{a_2,b_2}{} + \equivrep{a_3, b_3}{})\\
@@ -90,26 +89,28 @@ Como acima, fixemos $i = \equivrep{a_1, b_1}{}$ e $j =
 \end{align*}
 \end{proof}
 
-Deixamos como exercício provar as cinco condições restantes. Tendo feito isso,
-mostramos que $\Int$ constitui um anel comutativo, isto é, que a adição e a
-multiplicação (assim definidas) se comportam como devem.
+Deixamos como exercício provar as cinco condições restantes.
+Tendo feito isso, teremos mostrado que $\Int$ constitui um anel
+comutativo, i.e., que a adição e a multiplicação (tal como definidas) se
+comportam como deveriam.
 
 \begin{prob}
-Mostre que $\Int$ é um anel comutativo.
+Prove que $\Int$ é um anel comutativo.
 \end{prob}
 
-Mas a tarefa não termina. Para além de definir adição e multiplicação em $\Int$,
-definimos uma relação de ordem, $\leq$, e há que verificar que esta se comporta
-como deve. Com mais pormenor, há que mostrar que $\Int$ constitui um \emph{anel
-ordenado}.\footnote{Como na \olref[sfr][rel][ord]{def:linearorder}, uma
-	ordem total é uma relação reflexiva, transitiva, antissimétrica e conexa.
-	No contexto de relações de ordem, a conexividade é por vezes chamada
-	\emph{tricotomia}, pois, para quaisquer $a$ e $b$, temos $a \leq b \lor a
-	= b \lor a \geq b$.} 
+Mas nossa tarefa não acabou. Além de definir adição e
+multiplicação sobre $\Int$, definimos uma relação de ordem, $\leq$,
+e devemos verificar que ela se comporta como deveria. Em mais detalhe,
+devemos mostrar que $\Int$ constitui um anel \emph{ordenado}.\footnote{Lembre-se,
+	da \olref[sfr][rel][ord]{def:linearorder}, de que uma ordem total
+	é uma relação que é reflexiva, transitiva, antissimétrica e conexa.
+	No contexto de relações de ordem, a conexidade é às vezes chamada de
+	\emph{tricotomia}, pois para quaisquer $a$ e $b$ temos $a \leq b \lor a
+	= b \lor a \geq b$.}
 
 \begin{defn}
-Um \emph{anel ordenado} é um anel comutativo que está também equipado com uma
-relação de ordem total, $\leq$, tal que:
+Um \emph{anel ordenado} é um anel comutativo que também está equipado
+com uma relação de ordem total, $\leq$, tal que:
 \begin{align*}
 	a \leq b &\lif a + c \leq b + c\\
 	(a \leq b \land 0 \leq c) &\lif a \times c \leq b \times c
@@ -117,72 +118,74 @@ relação de ordem total, $\leq$, tal que:
 \end{defn}
 
 \begin{prob}
-Mostre que $\Int$ é um anel ordenado. 
+Prove que $\Int$ é um anel ordenado.
 \end{prob}
 
-Como antes, é laborioso mas rotineiro mostrar que~$\Int$, tal como construído, é
-um anel ordenado. Deixamo-lo ao leitor.
+Como antes, é trabalhoso mas rotineiro mostrar que~$\Int$, tal como
+construído, é um anel ordenado. Deixaremos isso para você.
 
-Isto trata dos inteiros. Mas agora precisamos de mostrar coisas muito parecidas
-para os racionais. Em particular, há que mostrar que os racionais formam um
-\emph{corpo ordenado}, com as nossas definições de $+$, $\times$ e $\leq$:
+Isso dá conta dos inteiros. Mas agora precisamos mostrar coisas muito
+parecidas sobre os racionais. Em particular, precisamos agora mostrar que os
+racionais formam um \emph{corpo} ordenado, sob as definições que demos de
+$+$, $\times$ e $\leq$:
 \begin{defn}\ollabel{orderedfield}
 Um \emph{corpo ordenado} é um anel ordenado que também satisfaz:
 \begin{align*}
-	\emph{Inverso multiplicativo}& & (\forall a \in S \setminus \{0\})(\exists b \in S) a\times b& = 1
+	\emph{Inverso Multiplicativo}& & (\forall a \in S \setminus \{0\})(\exists b \in S) a\times b& = 1
 \end{align*}
 \end{defn}
 
-Uma vez mostrado que $\Int$ constitui um anel ordenado, é fácil mas laborioso
-mostrar que $\Rat$ constitui um corpo ordenado.
+Uma vez que você tenha mostrado que $\Int$ constitui um anel ordenado, é
+fácil mas trabalhoso mostrar que $\Rat$ constitui um corpo ordenado.
 
 \begin{prob}
-Mostre que $\Rat$ é um corpo ordenado.
+Prove que $\Rat$ é um corpo ordenado.
 \end{prob}
 
-Tendo tratado dos inteiros e dos racionais, só restam os reais. Em particular,
-há que mostrar que $\Real$ constitui um corpo ordenado \emph{completo}, isto é, um
-corpo ordenado com a propriedade de completude. Agora,
-\olref[cuts]{realcompleteness} estabeleceu que $\Real$ tem a propriedade de
-completude. Contudo, cumpre ainda percorrer a tediosa verificação de que $\Real$ é
-um corpo ordenado.
+Tendo lidado com os inteiros e os racionais, só resta
+lidar com os reais. Em particular, precisamos mostrar que $\Real$
+constitui um corpo ordenado \emph{completo}, i.e., um corpo ordenado
+com a Propriedade da Completude. Agora, o \olref[cuts]{realcompleteness}
+estabeleceu que $\Real$ tem a Propriedade da Completude. No entanto,
+resta percorrer a tarefa (tediosa) de verificar que $\Real$ é um
+corpo ordenado.
 
-Antes de nos lançarmos a \emph{esse} exercício laborioso, há que confirmar algumas
-coisas mais ``imediatas''. Por exemplo, precisamos de garantia de que
-$\alpha + \beta$, tal como definida, é de fato um \emph{corte}, para quaisquer
-cortes $\alpha$ e $\beta$. Segue-se uma prova desse fato:
+Antes de nos lançarmos \emph{nesse} exercício trabalhoso, precisamos
+verificar algumas coisas mais ``imediatas''. Por exemplo, precisamos de uma garantia
+de que $\alpha + \beta$, tal como definido, é de fato um \emph{corte}, para quaisquer
+cortes $\alpha$ e $\beta$. Eis uma prova desse fato:
 
-\begin{proof}	
+\begin{proof}
 Como $\alpha$ e $\beta$ são ambos cortes, $\alpha + \beta = \Setabs{p
 + q}{p \in \alpha \land q \in \beta}$ é um subconjunto próprio não vazio de
 $\Rat$. Suponhamos agora $x < p + q$ para alguns $p \in \alpha$ e $q \in \beta$.
 Então $x - p < q$, logo $x - p \in \beta$, e $x = p + (x - p) \in
 \alpha + \beta$. Logo $\alpha + \beta$ é um segmento inicial de $\Rat$.
 Finalmente, para qualquer $p + q \in \alpha + \beta$, como $\alpha$ e
-$\beta$ são cortes, existem $p_1 \in \alpha$ e $q_1 \in \beta$
+$\beta$ são ambos cortes, existem $p_1 \in \alpha$ e $q_1 \in \beta$
 tais que $p < p_1$ e $q < q_1$; logo $p + q < p_1 + q_1 \in \alpha +
-\beta$; logo $\alpha + \beta$ não tem máximo. 
+\beta$; logo $\alpha + \beta$ não tem máximo.
 \end{proof}
 
-Esforços semelhantes permitem verificar que $\alpha - \beta$ e
+Esforços semelhantes permitirão a você verificar que $\alpha - \beta$ e
 $\alpha \times \beta$ e $\alpha \div \beta$ são cortes (no último
-caso, ignorando o caso em que $\beta$ é o corte zero). De novo, deixamo-lo ao
-leitor.
+caso, ignorando o caso em que $\beta$ é o corte zero). Novamente, porém,
+simplesmente deixaremos isso para você.
 
 \begin{prob}
-Mostre que $\Real$ é um corpo ordenado.
+Prove que $\Real$ é um corpo ordenado.
 \end{prob}
 
-Mas eis um pequeno fio solto a atar. Em
+Mas eis uma pequena ponta solta para amarrar. Na
 \olref[cuts]{sec}, sugerimos que podemos tomar $\sqrt{2} =
-\Setabs{p \in \Rat}{p < 0 \text{ ou }p^2 < 2}$. Mas há que mostrar
-que este conjunto é de fato um \emph{corte}. Segue-se uma prova desse fato:
+\Setabs{p \in \Rat}{p < 0 \text{ ou }p^2 < 2}$. Mas precisamos, sim, mostrar
+que esse conjunto é um \emph{corte}. Eis uma prova desse fato:
 
 \begin{proof}
-Claramente isto é um segmento inicial próprio não vazio dos racionais; basta pois
-mostrar que não tem máximo. Em particular, basta mostrar que, sendo $p$ um
-racional positivo com $p^2 < 2$ e $q =
-\frac{2p+2}{p+2}$, se tem $p < q$ e $q^2 < 2$. Para ver que $p < q$,
+Claramente esse é um segmento inicial próprio não vazio dos racionais; então
+basta mostrar que ele não tem máximo. Em particular, basta
+mostrar que, onde $p$ é um racional positivo com $p^2 < 2$ e $q =
+\frac{2p+2}{p+2}$, tanto $p < q$ quanto $q^2 < 2$. Para ver que $p < q$,
 basta notar:
 \begin{align*}
 	p^2 &< 2\\
