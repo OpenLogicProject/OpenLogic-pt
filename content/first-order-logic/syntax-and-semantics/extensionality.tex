@@ -14,7 +14,7 @@
 A extensionalidade, às vezes chamada de relevância, pode ser expressa
 informalmente da seguinte forma: os únicos fatores que influenciam a
 satisfação de !!{formula}~$!A$ em !!a{structure}~$\Struct M$
-em relação a uma atribuição de variáveis~$s$ são o tamanho do
+em relação a uma atribuição de !!{variable}s~$s$ são o tamanho do
 !!{domain} e as atribuições feitas por~$\Struct M$ e~$s$ aos
 elementos da linguagem que aparecem de fato em~$!A$.
 
@@ -122,11 +122,11 @@ Prove a \olref[fol][syn][ext]{prop:ext-formulas}
   o seguinte. Suponha que temos um termo $t$ ou !!a{formula}~$!A$ e
   algum termo~$t'$, e queremos saber o valor de $\Subst{t}{t'}{x}$
   ou se $\Subst{!A}{t'}{x}$ é ou não satisfeita em
-  !!a{structure}~$\Struct M$ em relação a uma atribuição de variáveis~$s$.
+  !!a{structure}~$\Struct M$ em relação a uma atribuição de !!{variable}s~$s$.
   Então podemos ou realizar a substituição primeiro e depois considerar
   o valor ou a satisfação em relação a $\Struct{M}$ e~$s$, ou
   podemos primeiro determinar o valor~$m = \Value{t'}{M}[s]$ de $t'$ em
-  $\Struct{M}$ em relação a~$s$, mudar a atribuição de variáveis
+  $\Struct{M}$ em relação a~$s$, mudar a atribuição de !!{variable}s
   para~$\Subst{s}{m}{x}$ e então considerar o valor de~$t$ em
   $\Struct{M}$ e~$\Subst{s}{m}{x}$, ou se
   $\Sat{M}{!A}[\Subst{s}{m}{x}]$.
