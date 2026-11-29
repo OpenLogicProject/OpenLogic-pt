@@ -13,7 +13,7 @@
 \begin{explain}
   A prova do teorema da completude não mostra apenas que, se
   $\Entails !A$, então $\Proves !A$; ela também nos fornece um método
-  para construir contramodelos para~$!A$ se $\Entails/ A$. No caso
+  para construir contramodelos para~$!A$ se $\Entails/ !A$. No caso
   de~$\Log{K}$, esse método constitui um \emph{procedimento de decisão}.
   Pois suponha $\Entails/ !A$. A prova da
   \olref[cpl]{prop:complete-tableau} fornece então um método para construir
@@ -207,12 +207,12 @@
   \end{oltableau}
   É claro que o !!{tableau} ainda não está terminado. No passo seguinte,
   consideramos a única linha sem marca de verificação: a !!{formula}
-  prefixada $\sFmla{\True}{\Diamond(p \land q)}[1]$ na linha~$3$. A construção
+  prefixada $\sFmla{\False}{\Diamond(p \land q)}[1]$ na linha~$3$. A construção
   do tableau fechado determina a aplicação da regra
-  $\TRule{\True}{\Diamond}$ a todo prefixo usado no ramo, i.e., tanto a
+  $\TRule{\False}{\Diamond}$ a todo prefixo usado no ramo, i.e., tanto a
   $1.1$ quanto a $1.2$:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -289,7 +289,7 @@
   $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ e a atribuição $V(p) =
   \{1.1\}$ (pois a linha~6 contém $\sFmla{\True}{p}[1.1]$) e
   $V(q) = \{1.2\}$ (pois a linha~7 contém
-  $\sFmla{\True}{q}[1.1]$). O modelo é representado na
+  $\sFmla{\True}{q}[1.2]$). O modelo é representado na
   \olref{fig:counter-Diamond}, e você pode verificar que ele é um
   contramodelo para $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$.
   \begin{figure}

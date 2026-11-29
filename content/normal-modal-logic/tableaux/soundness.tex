@@ -135,7 +135,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   que $\mModel{M}$ satisfaz tanto $\sFmla{\True}{!B}[\sigma]$ quanto
   $\sFmla{\True}{!C}[\sigma]$ com respeito a~$f$.
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\lor}$ a
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Exercício.
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Exercício.
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\lif}$ a
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Isso produz duas
   novas !!{signed formula}s no ramo: $\sFmla{\True}{!B}[\sigma]$ e
@@ -160,10 +160,10 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\Box}$ a
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Exercício.}{Isso produz uma nova !!{signed
-      formula}~$\sFmla{\False}{!A}[\sigma.n]$, em que $\sigma.n$ é um
+      formula}~$\sFmla{\False}{!B}[\sigma.n]$, em que $\sigma.n$ é um
     prefixo novo no ramo, i.e., $\sigma.n \notin P(\Gamma)$. Como
-    $\Gamma$ é satisfatível, há uma $\Struct{M}$ e uma interpretação~$f$
-    de $P(\Gamma)$ tais que $\Sat{M}{\Gamma}[f]$, em particular
+    $\Gamma$ é satisfatível, há um $\mModel{M}$ e uma interpretação~$f$
+    de $P(\Gamma)$ tais que $\mSat{M}{\Gamma}[f]$, em particular
     $\mSat/{M}{\Box !B}[f(\sigma)]$. Precisamos mostrar que
     $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$ é satisfatível. Para
     isso, definimos uma interpretação de $P(\Gamma) \cup \{\sigma.n\}$
@@ -184,10 +184,10 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
 \item O ramo é expandido pela aplicação de $\TRule{\True}{\Diamond}$ a
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Exercício.}{Isso produz uma nova !!{signed
-      formula}~$\sFmla{\True}{!A}[\sigma.n]$, em que $\sigma.n$ é um
+      formula}~$\sFmla{\True}{!B}[\sigma.n]$, em que $\sigma.n$ é um
     prefixo novo no ramo, i.e., $\sigma.n \notin P(\Gamma)$. Como
-    $\Gamma$ é satisfatível, há uma $\Struct{M}$ e uma interpretação~$f$
-    de $P(\Gamma)$ tais que $\Sat{M}{\Gamma}[f]$, em particular
+    $\Gamma$ é satisfatível, há um $\mModel{M}$ e uma interpretação~$f$
+    de $P(\Gamma)$ tais que $\mSat{M}{\Gamma}[f]$, em particular
     $\mSat{M}{\Diamond !B}[f(\sigma)]$. Precisamos mostrar que
     $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$ é satisfatível. Para
     isso, definimos uma interpretação de $P(\Gamma) \cup \{\sigma.n\}$
@@ -252,7 +252,7 @@ Se $\Gamma \Proves !A$, então $\Gamma \Entails !A$.
   de~$P(\Delta)$ em~$\mModel{M}$, e $\mModel{M}$ satisfaz~$\Delta$ com
   respeito a~$f$. Mas, pelo \olref{thm:tableau-soundness}, $\Delta$ é
   insatisfatível, pois tem um !!{tableau} fechado, uma contradição.
-  Logo, afinal devemos ter $\Gamma \Proves !A$.
+  Logo, afinal devemos ter $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{cor}

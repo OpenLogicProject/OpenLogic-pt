@@ -46,16 +46,16 @@
 \begin{explain}
 Por exemplo, um ramo completo contém $\sFmla{\True}{!B}[\sigma]$ e
 $\sFmla{\True}{!C}[\sigma]$ sempre que contém $\sFmla{\True}{!B
-  \land !C}$. Se contém $\sFmla{\True}{!B \lor !C}[\sigma]$, contém
-ao menos uma entre $\sFmla{\False}{!B}[\sigma]$ e
+  \land !C}[\sigma]$. Se contém $\sFmla{\True}{!B \lor !C}[\sigma]$, contém
+ao menos uma entre $\sFmla{\True}{!B}[\sigma]$ e
 $\sFmla{\True}{!C}[\sigma]$. Se contém \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma]$} {$\sFmla{\True}{\Diamond}[\sigma]$}
-também contém \iftag{prvBox} {$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$} para ao menos um~$n$. E, sempre
-que contém \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$}, também contém \iftag{prvBox}
-{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$} para todo~$n$ tal que
+{$\sFmla{\False}{\Box !B}[\sigma]$} {$\sFmla{\True}{\Diamond !B}[\sigma]$}
+também contém \iftag{prvBox} {$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$} para ao menos um~$n$. E, sempre
+que contém \iftag{prvBox} {$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$}, também contém \iftag{prvBox}
+{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$} para todo~$n$ tal que
 $\sigma.n$ seja usado no ramo.
 \end{explain}
 
@@ -75,7 +75,7 @@ $\sigma.n$ seja usado no ramo.
   e o número de prefixos usados no ramo é finito, esse procedimento
   eventualmente\ntrad{eventualmente} produz (possivelmente muitos) ramos que estendem o ramo original.
   Aplique o procedimento a cada um e repita. Mas, por construção, todo
-  ramo é fechado.
+  ramo é completo.
 \end{proof}
 
 \begin{thm}[Completude]
@@ -138,7 +138,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!B}[\sigma] \in \Delta$, ou
       $\sFmla{\False}{!C}[\sigma] \in \Delta$, pois o ramo é completo.
       Pela hipótese de indução, ou $\mSat/{M(\Delta)}{!B}[\sigma]$, ou
-      $\mSat/{M(\Delta)}{!B}[\sigma]$. Portanto,
+      $\mSat/{M(\Delta)}{!C}[\sigma]$. Portanto,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Exercício.}{Se
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, então ou
@@ -152,7 +152,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ quanto
       $\sFmla{\False}{!C}[\sigma] \in \Delta$, pois o ramo é completo.
       Pela hipótese de indução, tanto $\mSat/{M(\Delta)}{!B}[\sigma]$
-      quanto $\mSat/{M(\Delta)}{!B}[\sigma]$. Portanto,
+      quanto $\mSat/{M(\Delta)}{!C}[\sigma]$. Portanto,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Exercício.}{Se
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, então ou
@@ -166,7 +166,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ quanto
       $\sFmla{\False}{!C}[\sigma] \in \Delta$, pois o ramo é completo.
       Pela hipótese de indução, tanto $\mSat{M(\Delta)}{!B}[\sigma]$
-      quanto $\mSat/{M(\Delta)}{!B}[\sigma]$. Portanto,
+      quanto $\mSat/{M(\Delta)}{!C}[\sigma]$. Portanto,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{Exercício.}{Se
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, então, como o ramo é
