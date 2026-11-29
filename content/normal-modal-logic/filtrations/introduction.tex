@@ -30,7 +30,7 @@ simplesmente computando o valor de verdade de~$!A$ em cada um deles. É
 claro que também devemos verificar todas as relações de acessibilidade
 possíveis, mas também há apenas um número finito de relações em~$n$ mundos
 (especificamente, o número de subconjuntos de $W \times W$, i.e.,
-$2^{n^2}$.
+$2^{n^2}$).
 
 Se não estamos interessados na lógica~\Log{K}, mas em uma lógica
 definida por alguma classe de modelos (p.ex., os modelos
@@ -89,8 +89,8 @@ era. Isso exige que definamos da maneira correta tanto a partição
 quanto a relação de acessibilidade de~$\mModel{M^*}$.
 
 Para ver como isso funcionaria, imagine primeiro que não temos relação
-de acessibilidade. $\mSat{M}{\Box !B}[w]$ sse para algum
-$v \in W$, $\mSat{M}{\Box !B}[v]$, e o mesmo vale para
+de acessibilidade. $\mSat{M}{\Box !B}[w]$ sse para todo
+$v \in W$, $\mSat{M}{!B}[v]$, e o mesmo vale para
 $\mModel{M^*}$, mas com $[w]$ e $[v]$. Como primeira ideia, digamos que
 dois mundos $u$ e $v$ são equivalentes (pertencem à mesma partição) se
 concordam em todas as !!{propositional variable}s em~$\mModel{M}$,
@@ -99,7 +99,7 @@ $V^*(p) = \Setabs{[w]}{\mSat{M}{p}[w]}$. Nosso objetivo é mostrar que
 $\mSat{M}{!A}[w]$ sse $\mSat{M^*}{!A}[{[w]}]$.
 Obviamente, provaríamos isso por indução: o caso base seria
 $!A \equiv p$. Primeiro, suponha $\mSat{M}{p}[w]$. Então
-$[w] \in V^*$ por definição, logo $\mSat{M^*}{p}[{[w]}]$. Suponha
+$[w] \in V^*(p)$ por definição, logo $\mSat{M^*}{p}[{[w]}]$. Suponha
 agora que $\mSat{M^*}{p}[{[w]}]$. Isso significa que
 $[w] \in V^*(p)$, i.e., para algum $v$ equivalente a~$w$,
 $\mSat{M}{p}[v]$. Mas ``$w$ equivalente a $v$'' significa ``$w$ e

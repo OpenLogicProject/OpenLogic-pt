@@ -101,7 +101,7 @@ possível.
 
 \begin{ex}
   Sejam $W = \PosInt$, $Rnm$ sse $m = n + 1$, e
-  $V(p) = \Setabs{2n}{n \in \Nat}$. O modelo $\mModel{M} =
+  $V(p) = \Setabs{2n}{n \in \PosInt}$. O modelo $\mModel{M} =
   \tuple{W, R, V}$ é representado na \olref{fig:ex-filtration}. Os
   mundos são $1$, $2$, etc.; cada mundo pode acessar exatamente um outro
   mundo---seu sucessor---e $p$ é verdadeira em todos e somente os
@@ -173,8 +173,8 @@ possível.
   $W = \Setabs{0\sigma}{\sigma \in \Bin^*}$ é o conjunto das sequências
   de $0$s e~$1$s que começam por~$0$, com $R\sigma\sigma'$ sse
   $\sigma' = \sigma 0$ ou $\sigma' = \sigma 1$, e
-  $V(p) = \Setabs{\sigma 0}{\sigma \in \Bin^*}$ e
-  $V(q) = \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$.
+  $V(p) = \Setabs{\sigma 0}{\sigma 0 \in W}$ e
+  $V(q) = \Setabs{\sigma 1}{\sigma 1 \in W}$.
   Eis uma representação:
   \begin{center}
     \begin{tikzpicture}[modal,
