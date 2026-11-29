@@ -21,7 +21,7 @@ $\fn{Fac}$ desse modo, pois o próprio $\fn{Fac}$ ocorre no lado
 direito. Definições recursivas desse tipo, que envolvem autorreferência,
 não fazem parte do cálculo lambda. Definir um termo, p.ex., por
 \[
-\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) 0]
+\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) \num{0}]
 \]
 envolve apenas termos previamente definidos no lado direito, como
 $\fn{Add}$. Sempre podemos eliminar $\fn{Add}$ substituindo-o por seu
@@ -128,7 +128,7 @@ Considere, por exemplo, o fatorial. Defina $\fn{Fac}$ como $Y\, \fn{Fac}'$
   &\ident (\lambd[x][\lambd[n][\fn{IsZero} \, n\, \num 1\,
       (\fn{Mult}\, n\, (x (\fn{Pred}\, n)))]]) \, \fn{Fac} \, \num 0\\
   & \red \fn{IsZero} \, \num 0\, \num 1\,
-      (\fn{Mult}\, \num 0\, (\fn{Fac} (\fn{Pred}\, \num 0))).\\
+      (\fn{Mult}\, \num 0\, (\fn{Fac} (\fn{Pred}\, \num 0)))\\
   &\red \num 1.
   \intertext{Portanto, em conjunto,}
   \fn{Fac}\,\num 3
