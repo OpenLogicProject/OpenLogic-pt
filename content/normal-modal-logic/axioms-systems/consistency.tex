@@ -15,14 +15,14 @@ A consistência é uma propriedade importante dos conjuntos de
 contradição, como~$\lfalse$, é !!{derivable} a partir dele; caso
 contrário, é consistente. Se um conjunto é inconsistente, suas
 !!{formula}s não podem ser todas verdadeiras em um mundo de um modelo.
-Para o teorema da completude, demonstramos a recíproca: todo conjunto
+Para o teorema da completude, provamos a recíproca: todo conjunto
 consistente é verdadeiro em um mundo de um modelo, a saber, no
 ``modelo canônico''.
 
 \begin{defn}
   Um conjunto $\Gamma$ é \emph{consistente} relativamente a um
-  sistema~$\Sigma$, ou, como diremos, $\Sigma$-consistente, se e
-  somente se $\Gamma
+  sistema~$\Sigma$ ou, como diremos, $\Sigma$-consistente, se, e
+  somente se, $\Gamma
   \Proves/[\Sigma] \lfalse$.
 \end{defn}
 
@@ -35,11 +35,11 @@ $\{ \Diamond p, \Box\Diamond p \lif q, \lnot q \}$ não é
 \begin{prop}\ollabel{prop:consistencyfacts}
   Seja $\Gamma$ um conjunto de !!{formula}s. Então:
   \begin{enumerate}
-  \item $\Gamma$ é $\Sigma$-consistente se e somente se existe
+  \item $\Gamma$ é $\Sigma$-consistente se, e somente se, existe
     alguma !!{formula}~$!A$ tal que $\Gamma \Proves/[\Sigma]
     !A$.
   \item \ollabel{prop:consistencyfacts-b}%
-    $\Gamma \Proves[\Sigma] !A$ se e somente se $\Gamma \cup \{
+    $\Gamma \Proves[\Sigma] !A$ se, e somente se, $\Gamma \cup \{
     \lnot!A \}$ não é $\Sigma$-consistente.
   \item \ollabel{prop:consistencyfacts-c}%
     Se $\Gamma$ é $\Sigma$-consistente, então, para qualquer
@@ -50,7 +50,7 @@ $\{ \Diamond p, \Box\Diamond p \lif q, \lnot q \}$ não é
 \end{prop}
 
 \begin{proof}
-  Esses fatos decorrem facilmente da lógica proposicional clássica.
+  Esses fatos decorrem facilmente usando a lógica proposicional clássica.
   Apresentamos o argumento para \olref{prop:consistencyfacts-c}.
   Proceda por contraposição e suponha que nem $\Gamma \cup \{ !A \}$
   nem $\Gamma \cup \{ \lnot!A \}$ seja $\Sigma$-consistente. Então,
@@ -60,7 +60,7 @@ $\{ \Diamond p, \Box\Diamond p \lif q, \lnot q \}$ não é
   $\Gamma \Proves[\Sigma] !A \to \lfalse$ e
   $\Gamma \Proves[\Sigma] \lnot!A \lif \lfalse$. Mas $(!A \lif
   \lfalse) \lif ((\lnot!A \lif \lfalse) \lif \lfalse)$ é uma
-  instância tautológica; portanto, por
+  instância tautológica; portanto, pela
   \olref[prp]{prop:derivabilityfacts}\olref[prp]{prop:derivabilityfacts-ruleT},
   $\Gamma \Proves[\Sigma] \lfalse$.
 \end{proof}

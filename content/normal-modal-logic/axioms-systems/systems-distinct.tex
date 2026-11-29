@@ -8,10 +8,10 @@
 
 \olfileid[pt]{nml}{prf}{dis}
 
-\olsection{Como mostrar que sistemas são distintos}
+\olsection{Mostrando que Sistemas são Distintos}
 
-Em \olref[prs]{sec}, vimos como demonstrar que dois sistemas de lógica
-modal são, na verdade, o mesmo sistema. \olref[snd]{thm:soundness} nos
+Na \olref[prs]{sec}, vimos como provar que dois sistemas de lógica
+modal são, de fato, o mesmo sistema. O \olref[snd]{thm:soundness} nos
 permite mostrar que dois sistemas modais $\Sigma$ e $\Sigma'$ são
 distintos encontrando !!a{formula}~$!A$ tal que $\Sigma' \Proves !A$,
 mas que falha em um modelo de~$\Sigma$.
@@ -24,12 +24,12 @@ mas que falha em um modelo de~$\Sigma$.
   toda relação reflexiva é serial. Para mostrar $\Log{KD} \subseteq
   \Log{KT}$, precisamos ver que $\Log{KD} \Proves !B$ implica
   $\Log{KT} \Proves !B$, o que decorre de $\Log{KT} \Proves
-  \Log{D}$, como mostrado em
+  \Log{D}$, como mostrado na
   \olref[prs]{prop:S5facts}\olref[prs]{prop:S5facts-KT-D}. Para mostrar
-  que a inclusão é própria, pela correção
+  que a inclusão é própria, pela Correção
   (\olref[snd]{thm:soundness}), basta exibir um modelo de \Log{KD} no
-  qual \Ax{T}, O.s.\@, $\Box p \lif p$, falha (uma tarefa fácil deixada
-  como exercício), pois então, pela correção, $\Log{KD}
+  qual \Ax{T}, i.e., $\Box p \lif p$, falha (uma tarefa fácil deixada
+  como exercício), pois então, pela Correção, $\Log{KD}
   \Proves/ \Box p \lif p$.
 \end{proof}
 
@@ -41,9 +41,9 @@ mas que falha em um modelo de~$\Sigma$.
   Construímos um modelo simétrico no qual alguma instância de \Ax{4}
   falha; como a instância é obviamente !!{derivable} para \Log{K4},
   mas não em \Log{KB}, seguirá que $\Log{K4} \nsubseteq \Log{KB}$.
-  Considere o modelo simétrico $\mModel{M}$ de \olref{fig:Bnot4}. Como
+  Considere o modelo simétrico $\mModel{M}$ da \olref{fig:Bnot4}. Como
   o modelo é simétrico, \Ax{K} e~\Ax{B} são verdadeiros em~$\mModel{M}$
-  (por \olref[syn][sch]{prop:Kvalid} e
+  (pela \olref[syn][sch]{prop:Kvalid} e pelo
   \olref[frd][acc]{thm:soundschemas}, respectivamente). Contudo,
   $\mSat/{M}{\Box p \lif \Box\Box p}[w_1]$.
 \end{proof}
@@ -67,13 +67,13 @@ mas que falha em um modelo de~$\Sigma$.
 \end{thm}
 
 \begin{proof}
-  Por \olref[frd][acc]{thm:soundschemas}, sabemos que todas as
+  Pelo \olref[frd][acc]{thm:soundschemas}, sabemos que todas as
   instâncias de \Ax{T} e \Ax{B} são verdadeiras em todo modelo
-  reflexivo e simétrico, respectivamente. Portanto, pela correção,
+  reflexivo e simétrico (respectivamente). Portanto, pela correção,
   basta encontrar um modelo reflexivo e simétrico que contenha um
   mundo no qual alguma instância de~\Ax{4} falhe, e fazer o mesmo
   para~\Ax{5}. Usamos o mesmo modelo para ambas as afirmações.
-  Considere o modelo simétrico e reflexivo em \olref{fig:KTBnot45}.
+  Considere o modelo simétrico e reflexivo na \olref{fig:KTBnot45}.
   Então $\mSat/{M}{\Box p \to \Box \Box p}[w_1]$, logo \Ax{4} falha em
   $w_1$. De modo semelhante, $\mSat/{M}{\Diamond \lnot p \lif \Box
     \Diamond \lnot p}[w_2]$, logo a instância de~\Ax{5} com
@@ -99,7 +99,7 @@ mas que falha em um modelo de~$\Sigma$.
     \draw[->, bend left] (w3) to (w2);  
     \draw[->, bend left] (w2) to (w1);  
   \end{tikzpicture}
-  \caption{O modelo de \olref{thm:KTBnot45}.}
+  \caption{O modelo para o \olref{thm:KTBnot45}.}
   \ollabel{fig:KTBnot45}
 \end{figure}
 
@@ -108,11 +108,11 @@ mas que falha em um modelo de~$\Sigma$.
 \end{thm}
 
 \begin{proof}
-  Por \olref[frd][acc]{thm:soundschemas}, sabemos que todas as
+  Pelo \olref[frd][acc]{thm:soundschemas}, sabemos que todas as
   instâncias de \Ax{D} e~\Ax{5} são verdadeiras em todos os modelos
   seriais e euclidianos. Portanto, basta encontrar um modelo serial e
   euclidiano que contenha um mundo no qual alguma instância de~\Ax{4}
-  falhe. Considere o modelo de \olref{fig:KD5not4} e observe que
+  falhe. Considere o modelo da \olref{fig:KD5not4} e observe que
   $\mSat/{M}{\Box p \lif \Box\Box p}[w_1]$.
 \end{proof}
 
@@ -137,12 +137,12 @@ mas que falha em um modelo de~$\Sigma$.
     \draw[->, bend left=15] (w3) to (w4);
     \draw[->, bend left=15] (w4) to (w3);  
   \end{tikzpicture}
-  \caption{O modelo de \olref{thm:KD5not4}.}
+  \caption{O modelo para o \olref{thm:KD5not4}.}
   \ollabel{fig:KD5not4}
 \end{figure}
 
 \begin{prob}
-  Dê uma demonstração alternativa de
+  Dê uma prova alternativa do
   \olref[nml][prf][dis]{thm:KD5not4} usando um modelo com $3$ mundos.
 \end{prob}
 

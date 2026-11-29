@@ -8,28 +8,28 @@
 
 \olfileid[pt]{nml}{prf}{prf}
 
-\olsection{\usetoken{P}{derivation} e sistemas modais}
+\olsection{\usetoken{P}{derivation} e Sistemas Modais}
 
 Primeiro definimos o que é !!a{derivation} para lógicas modais
 normais. Em linhas gerais, !!a{derivation} é uma sequência de
 !!{formula}s na qual cada !!{element} é ou (uma instância de
-substituição de) um de certos \emph{axiomas}, ou decorre de
+substituição de) um de certos \emph{axiomas}, ou segue de
 !!{element}s anteriores por uma de algumas regras de inferência. Para
 lógicas modais normais, todas as instâncias de
 tautologias\iftag{prvDiamond}{, \Ax{K} e~\Dual{}}{ e~\Ax{K}}
 contam como axiomas. Isso resulta no sistema modal~$\Log{K}$, a menor
-lógica modal normal. Podemos, contudo, querer acrescentar axiomas para
-obter outros sistemas. As regras são sempre modus ponens~\MP{} e
+lógica modal normal. Podemos, contudo, querer acrescentar axiomas
+adicionais para obter outros sistemas. As regras são sempre modus ponens~\MP{} e
 necessitação~\Nec.
 
 \begin{defn}
   Dado um sistema modal $\Log{K} !A_1 \dots !A_n$ e !!a{formula}~$!B$,
   dizemos que $!B$ é \emph{!!{derivable}} em $\Log{K} !A_1 \dots
-  !A_n$, e escrevemos $\Log{K} !A_1 \dots !A_n \Proves !B$, se e
-  somente se existem !!{formula}s $!C_1$, \dots, $!C_k$ tais que
+  !A_n$, e escrevemos $\Log{K} !A_1 \dots !A_n \Proves !B$, se, e
+  somente se, existem !!{formula}s $!C_1$, \dots, $!C_k$ tais que
   $!C_k = !B$ e cada $!C_i$ é ou uma instância tautológica, ou uma
-  instância de um dos axiomas $\Ax{K}$,\iftag{prvDiamond}{ $\Dual$,}{}
-  $!A_1$, \dots, $!A_n$, ou decorre de !!{formula}s anteriores por
+  instância de um dentre $\Ax{K}$,\iftag{prvDiamond}{ $\Dual$,}{}
+  $!A_1$, \dots, $!A_n$, ou segue de !!{formula}s anteriores por
   meio das regras \MP{} ou~\Nec.
 \end{defn}
 
@@ -41,25 +41,25 @@ exibindo uma $\Sigma$-!!{derivation} de~$!B$.
 \end{prop}
 
 \begin{proof}
-  Usamos indução no comprimento de !!{derivation}s para mostrar que
+  Usamos indução sobre o comprimento das !!{derivation}s para mostrar que
   $\Setabs{!B}{\Log{K} !A_1 \dots !A_n \Proves !B} \subseteq
   \Log{K} !A_1 \dots !A_n$.
 
   Se a !!{derivation} de~$!B$ tem comprimento~$1$, ela contém uma única
-  !!{formula}. Essa !!{formula} não pode decorrer de fórmulas anteriores
+  !!{formula}. Essa !!{formula} não pode seguir de fórmulas anteriores
   por \MP{} ou \Nec, portanto deve ser uma instância tautológica, uma
   instância de \Ax{K},\iftag{prvDiamond}{ $\Dual$,}{} ou uma instância
-  de um dos axiomas $!A_1$, \dots,~$!A_n$. Mas
-  $\Log{K}!A_1\dots!A_n$ também contém essas instâncias, logo
+  de um dentre $!A_1$, \dots,~$!A_n$. Mas
+  $\Log{K}!A_1\dots!A_n$ também as contém, logo
   $!B \in \Log{K}!A_1 \dots !A_n$.
 
   Se a !!{derivation} de $!B$ tem comprimento~$> 1$, então $!B$ também
   pode ser obtida por \MP{} ou \Nec{} a partir de !!{formula}s que não
-  ocorrem como a última linha da !!{derivation}. Se $!B$ decorre de
+  ocorrem como a última linha da !!{derivation}. Se $!B$ segue de
   $!C$ e $!C \lif !B$ (por \MP), então $!C$ e $!C \lif !B \in
   \Log{K}!A_1 \dots !A_n$ pela hipótese de indução. Mas toda lógica
   modal é fechada sob modus ponens, logo $!B \in \Log{K}!A_1 \dots
-  !A_n$. Se $!B \equiv \Box !C$ decorre de $!C$ por \Nec, então $!C
+  !A_n$. Se $!B \equiv \Box !C$ segue de $!C$ por \Nec, então $!C
   \in \Log{K}!A_1 \dots !A_n$ pela hipótese de indução. Mas toda
   lógica modal normal é fechada sob $\Nec$, logo $!B \in
   \Log{K}!A_1\dots!A_n$.
@@ -75,22 +75,22 @@ exibindo uma $\Sigma$-!!{derivation} de~$!B$.
       as tautologias.
     \item Se $\Log{K}!A_1\dots!A_n \Proves !C$ e
       $\Log{K}!A_1\dots!A_n \Proves !C \lif !B$, então
-      $\Log{K}!A_1\dots!A_n \Proves !B$: combinamos a !!{derivation} de
-      $!C$ com a de $!C \lif !B$ e acrescentamos a linha~$!B$. A última
+      $\Log{K}!A_1\dots!A_n \Proves !B$: combine a !!{derivation} de
+      $!C$ com a de $!C \lif !B$ e acrescente a linha~$!B$. A última
       linha é justificada por \MP{}. Portanto, $\Sigma$ é fechada sob
       modus ponens.
     \item Se $!B$ tem !!a{derivation}, então toda instância de
-      substituição de~$!B$ também tem !!a{derivation}: aplicamos a
+      substituição de~$!B$ também tem !!a{derivation}: aplique a
       substituição a cada !!{formula} da !!{derivation}. (Exercício:
-      prove, por indução no comprimento de !!{derivation}s, que o
-      resultado também é uma !!{derivation} correta.) Portanto,
-      $\Sigma$ é fechada sob substituição uniforme. (Já estabelecemos
+      prove, por indução sobre o comprimento das !!{derivation}s, que o
+      resultado também é uma !!{derivation} correta). Portanto,
+      $\Sigma$ é fechada sob substituição uniforme. (Estabelecemos agora
       que $\Sigma$ satisfaz todas as condições de uma lógica modal.)
     \item Temos $\Log{K}!A_1\dots!A_n \Proves \Ax{K}$, logo $K \in \Sigma$.
     \tagitem{prvDiamond}{Temos
       $\Log{K}!A_1\dots!A_n \Proves \Dual$, logo $\Dual \in \Sigma$.}{}
-    \item Se $\Log{K}!A_1\dots!A_n \Proves !C$, a linha adicional
-      $\Box !C$ é justificada por~\Nec. Consequentemente, $\Sigma$ é
+    \item Se $\Log{K}!A_1\dots!A_n \Proves !C$, a linha
+      adicional~$\Box !C$ é justificada por~\Nec. Consequentemente, $\Sigma$ é
       fechada sob~\Nec. Assim, $\Sigma$ é normal.
   \end{enumerate}
 \end{proof}

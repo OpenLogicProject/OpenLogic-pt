@@ -10,14 +10,14 @@
 
 \olsection{Correção}
 
-!!^a{derivation} é dito correto se tudo o que pode ser !!{derive}d é
-válido. Ao considerar sistemas modais, O.s.\@, !!{derivation}s nas
+Um sistema de !!{derivation} é dito correto se tudo o que pode ser
+derivado é válido. Ao considerar sistemas modais, i.e., !!{derivation}s nas
 quais, além de \Ax{K}, podemos usar instâncias de certas !!{formula}s
 $!A_1$, \dots,~$!A_n$, queremos que toda fórmula !!{derivable} seja
 verdadeira em qualquer modelo no qual $!A_1$, \dots, $!A_n$ sejam
 verdadeiras.
 
-\begin{thm}[Teorema da correção]\ollabel{thm:soundness}
+\begin{thm}[Teorema da Correção]\ollabel{thm:soundness}
   Se toda instância de $!A_1$, \dots, $!A_n$ é válida nas classes de
   modelos $\mClass{C}_1$, \dots, $\mClass{C}_n$, respectivamente,
   então $\Log{K}!A_1\dots !A_n \Proves !B$ implica que $!B$ é válida
@@ -26,32 +26,32 @@ verdadeiras.
 \end{thm}
 
 \begin{proof}
-  Por indução no comprimento das demonstrações. Para abreviar, ponha $\mClass{C} =
+  Por indução sobre o comprimento das provas. Para abreviar, ponha $\mClass{C} =
   \mClass{C}_1 \cap \dots \cap \mClass{C}_n$.
   \begin{enumerate}
-  \item Base da indução: Se $!B$ tem uma demonstração de
+  \item Base da indução: Se $!B$ tem uma prova de
     comprimento~$1$, então ela é ou uma instância tautológica, ou uma
     instância de~\Ax{K},\iftag{prvDiamond}{ ou de~\Dual{},}{} ou uma
-    instância de um dos axiomas $!A_1$, \dots,~$!A_n$. No primeiro
+    instância de um dentre $!A_1$, \dots,~$!A_n$. No primeiro
     caso, $!B$ é válida em $\mClass{C}$, pois instâncias tautológicas
-    são válidas em \emph{qualquer} classe de modelos, por
+    são válidas em \emph{qualquer} classe de modelos, pela
     \olref[syn][tau]{prop:valid-taut}. O mesmo vale no segundo caso,
-    por \olref[syn][sch]{prop:Kvalid}\iftag{prvDiamond}{ e
+    pela \olref[syn][sch]{prop:Kvalid}\iftag{prvDiamond}{ e pela
       \olref[syn][sch]{prop:Dual-valid}}{}. Finalmente, no terceiro
     caso, como $!B$ é válida em $\mClass{C}_i$ e $\mClass{C} \subseteq
-    \mClass{C}_i$, temos que $!B$ também é válida em $\mClass{C}$ por
+    \mClass{C}_i$, temos que $!B$ também é válida em $\mClass{C}$ pela
     \olref[syn][val]{prop:subset-class}.
-  \item Passo indutivo: Suponha que $!B$ tenha uma demonstração de
+  \item Passo indutivo: Suponha que $!B$ tenha uma prova de
     comprimento $k>1$. Se $!B$ é uma instância tautológica ou uma
-    instância de um dos axiomas $!A_1$, \dots, $!A_n$, procedemos como
+    instância de um dentre $!A_1$, \dots, $!A_n$, procedemos como
     no passo anterior. Suponha, portanto, que $!B$ seja obtida por
     \MP{} a partir das !!{formula}s anteriores $!C \lif !B$ e $!C$.
-    Então $!C \lif !B$ e $!C$ têm demonstrações de comprimento $<k$ e,
-    pela hipótese de indução, são válidas em~$\mClass{C}$. Por
+    Então $!C \lif !B$ e $!C$ têm provas de comprimento $<k$ e,
+    pela hipótese de indução, são válidas em~$\mClass{C}$. Pela
     \olref[syn][sch]{prop:soundMP}, $!B$ também é válida em
     $\mClass{C}$. Finalmente, suponha que $!B$ seja obtida por \Nec{}
     a partir de $!C$ (de modo que $!B = \Box!C$). Pela hipótese de
-    indução, $!C$ é válida em $\mClass{C}$, e por
+    indução, $!C$ é válida em $\mClass{C}$, e pela
     \olref[syn][val]{prop:Nec-rule}, $!B$ também o é.
   \end{enumerate}
 \end{proof}

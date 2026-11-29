@@ -8,12 +8,12 @@
 
 \olfileid[pt]{nml}{prf}{nor}
 
-\olsection{Lógicas modais normais}
+\olsection{Lógicas Modais Normais}
 
 Nem todo conjunto de !!{formula}s modais pode ser facilmente caracterizado
-como o conjunto das !!{formula}s deriváveis de um conjunto de axiomas.
+como aquelas !!{formula}s deriváveis de um conjunto de axiomas.
 Queremos que as lógicas modais se comportem bem. Em primeiro lugar, tudo o que
-podemos !!{derive} na lógica proposicional clássica deve continuar sendo
+podemos derivar na lógica proposicional clássica deve continuar sendo
 !!{derivable}, levando naturalmente em conta que as !!{formula}s agora também
 podem conter \iftag{prvBox}{$\Box$\iftag{prvDiamond}{
     e~}{}}{}\iftag{prvDiamond}{$\Diamond$}{}. Para isso, exigimos que uma
@@ -24,12 +24,12 @@ modus ponens.
   Uma \emph{lógica modal} é um conjunto~$\Sigma$ de !!{formula}s modais que
   \begin{enumerate}
   \item contém todas as tautologias, e
-  \item é fechado sob substituição, O.s.\@, se $!A \in \Sigma$, e
+  \item é fechado sob substituição, i.e., se $!A \in \Sigma$, e
     $!D_1$, \dots, $!D_n$ são !!{formula}s, então
     \[
     \SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}} \in \Sigma,
     \]
-    \item é fechado sob \emph{modus ponens}, O.s.\@, se $!A$ e
+    \item é fechado sob \emph{modus ponens}, i.e., se $!A$ e
       $!A \lif !B \in \Sigma$, então $!B \in \Sigma$.
   \end{enumerate}
 \end{defn}
@@ -37,7 +37,7 @@ modus ponens.
 Para usar a semântica relacional das lógicas modais, também precisamos exigir
 que todas as !!{formula}s válidas em todos os modelos modais estejam
 incluídas. Ocorre que essa exigência é satisfeita assim que todas as instâncias
-de \Ax{K}\iftag{prvDiamond}{ e de~\Dual{}}{} são !!{derivable}, e sempre que
+de \Ax{K}\iftag{prvDiamond}{ e de~\Dual{}}{} são !!{derivable}s, e sempre que
 !!a{formula}~$!A$ é !!{derivable}, também o é~$\Box !A$. Uma lógica modal que
 satisfaz essas condições é chamada de \emph{normal}. (Naturalmente, também
 existem lógicas modais não normais, mas os modelos relacionais usuais não são
@@ -50,12 +50,12 @@ adequados para elas.)
     \iftag{prvDiamond}{\\
       \tag{\Dual} & \Diamond p \liff \lnot\Box\lnot p}{}
   \end{align*}
-  e é fechada sob \emph{necessitação}, O.s.\@, se $!A \in \Sigma$, então
+  e é fechada sob \emph{necessitação}, i.e., se $!A \in \Sigma$, então
   $\Box !A \in \Sigma$.
 \end{defn}
 
-Observe que, enquanto a implicação tautológica tem uma granularidade
-suficientemente fina para preservar a \emph{verdade em um mundo}, a regra
+Observe que, enquanto a implicação tautológica tem ``granularidade fina''
+o suficiente para preservar a \emph{verdade em um mundo}, a regra
 \Nec{} preserva apenas a \emph{verdade em um modelo} (e, portanto, também a
 validade em um frame ou em uma classe de frames).
 
@@ -95,7 +95,7 @@ validade em um frame ou em uma classe de frames).
 \end{prop}
 
 \begin{prob}
-  Demonstre \olref[nml][prf][nor]{prop:notDiamondBot}.
+  Prove \olref[nml][prf][nor]{prop:notDiamondBot}.
 \end{prob}
 
 \begin{prop}

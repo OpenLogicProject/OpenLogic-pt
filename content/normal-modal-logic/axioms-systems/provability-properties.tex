@@ -11,7 +11,7 @@
 \olsection{Propriedades da \usetoken{S}{derivability}}
 
 \begin{prop}\ollabel{prop:derivabilityfacts}
-  Seja $\Sigma$ um sistema modal e $\Gamma$ um conjunto de
+  Sejam $\Sigma$ um sistema modal e $\Gamma$ um conjunto de
   !!{formula}s modais. Valem as seguintes propriedades:
   \begin{enumerate}
   \item\ollabel{prop:derivabilityfacts-monotonicity} \emph{Monotonicidade}: Se
@@ -24,7 +24,7 @@
     \Proves[\Sigma] !A$ e $\Delta \cup \{!A\} \Proves[\Sigma] !B$,
     então $\Gamma \cup \Delta \Proves[\Sigma] !B$;
   \item\ollabel{prop:derivabilityfacts-deduction} \emph{Teorema da dedução}: $\Gamma \cup \{!B\}
-    \Proves[\Sigma] !A$ se e somente se $\Gamma \Proves[\Sigma] !B \lif
+    \Proves[\Sigma] !A$ se, e somente se, $\Gamma \Proves[\Sigma] !B \lif
       !A$;
   \item \ollabel{prop:derivabilityfacts-ruleT}% \emph{Regra T}: Se
     $\Gamma \Proves[\Sigma] !A_1$ e \dots e $\Gamma
@@ -34,8 +34,8 @@
   \end{enumerate}
 \end{prop}
 
-A demonstração é um exercício fácil. A parte
-\olref{prop:derivabilityfacts-ruleT} de \olref{prop:derivabilityfacts}
+A prova é um exercício fácil. A parte
+\olref{prop:derivabilityfacts-ruleT} da \olref{prop:derivabilityfacts}
 nos dá, por exemplo, que, se $\Gamma \Proves[\Sigma] !A \lor !B$ e
 $\Gamma \Proves[\Sigma] \lnot !A$, então $\Gamma \Proves[\Sigma]
 !B$. Além disso, daqui em diante escrevemos
@@ -44,7 +44,7 @@ $\Gamma \cup \{ !A\} \Proves[\Sigma] !B$.
 
 \begin{defn}
   Um conjunto $\Gamma$ é \emph{dedutivamente fechado} relativamente a
-  um sistema $\Sigma$ se e somente se $\Gamma \Proves[\Sigma] !A$ implica
+  um sistema $\Sigma$ se, e somente se, $\Gamma \Proves[\Sigma] !A$ implica
   $!A \in \Gamma$.
 \end{defn}
 
