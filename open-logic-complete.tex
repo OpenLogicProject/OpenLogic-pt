@@ -45,21 +45,28 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-Complete Build
+Compilação Completa
 \ifdefined\ollangid
-  \quad (\ollanguage~/ \ollangid)
+  \quad (português do Brasil~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-Revision\gitRel: \gitAbbrevHash{} (\gitBranch)\\
+Revisão\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
 
 \vfill
 
+% Na licença da capa o autor é o Projeto Open Logic: «do» em vez de «de».
+\renewcommand*{\ollicensetext}[3]
+  {\textit{#1},
+  do
+  #2,
+  está licenciado sob uma
+  #3.}
 \ollicense
 
 \end{titlingpage}
