@@ -23,7 +23,7 @@ terá um papel na prova do teorema da completude.
 
 \begin{proof}
 Há $\Gamma_0 = \{!B_1, \dots, !B_n\}$ e $\Gamma_1
-  =\{!C_1, \dots, !C_n\} \subseteq \Gamma$ finitos tais que
+  =\{!C_1, \dots, !C_m\} \subseteq \Gamma$ finitos tais que
   \begin{align*}
     \{\sFmla{\False}{!A}, &
     \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \\
@@ -85,13 +85,13 @@ $\Gamma \cup \{!A\}$ é inconsistente.
 
 \begin{proof}
   Suponha $\Gamma \Proves !A$ e $\lnot !A \in \Gamma$.  Então há
-  $!B_1$, \dots, $!B_n \in \Gamma$ tais que \
+  $!B_1$, \dots, $!B_n \in \Gamma$ tais que
   \[
   \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
   \]
   tem um tableau fechado. Substitua a hipótese \sFmla{\False}{!A} por
   \sFmla{\True}{\lnot !A} e insira, depois das hipóteses, a conclusão de
-  \TRule{\True}{\lnot} aplicada a \sFmla{\False}{!A}. Qualquer
+  \TRule{\True}{\lnot} aplicada a \sFmla{\True}{\lnot !A}. Qualquer
   !!{sentence} no !!{tableau} justificada por referência à linha~$1$ do
   !!{tableau} antigo passa a ser justificada por referência à linha~$n+1$.
   Portanto, se o !!{tableau} antigo era fechado, o novo também é. Ele mostra

@@ -126,19 +126,19 @@ Primeiro, consideramos as inferências possíveis que não resultam na divisão 
 \iftag{FOL}{%
 \item O ramo é expandido aplicando-se $\TRule{\True}{\lforall}$ a
   $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$: Isso resulta em uma
-  nova !!{signed formula}~$\sFmla{\True}{!A(t)}$ no ramo.
+  nova !!{signed formula}~$\sFmla{\True}{!B(t)}$ no ramo.
   Suponha $\Sat{M}{\Gamma}$, em particular,
-  $\Sat{M}{\lforall[x][!A(x)]}$. Pela
-  \olref[syn][sem]{prop:quant-terms}, $\Sat{M}{!A(t)}$. Consequentemente,
-  $\Struct{M}$ satisfaz $\sFmla{\True}{!A(t)}$.
+  $\Sat{M}{\lforall[x][!B(x)]}$. Pela
+  \olref[syn][sem]{prop:quant-terms}, $\Sat{M}{!B(t)}$. Consequentemente,
+  $\Struct{M}$ satisfaz $\sFmla{\True}{!B(t)}$.
 
 \item O ramo é expandido aplicando-se $\TRule{\False}{\lforall}$ a
   $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$: Isso resulta em uma
-  nova !!{signed formula}~$\sFmla{\False}{!A(a)}$, em que $a$ é
+  nova !!{signed formula}~$\sFmla{\False}{!B(a)}$, em que $a$ é
   !!a{constant} que não ocorre em~$\Gamma$. Como $\Gamma$ é
   satisfatível, há uma $\Struct{M}$ tal que $\Sat{M}{\Gamma}$, em
   particular $\Sat/{M}{\lforall[x][!B(x)]}$. Temos de mostrar que
-  $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ é satisfatível. Para isso,
+  $\Gamma \cup \{\sFmla{\False}{!B(a)}\}$ é satisfatível. Para isso,
   definimos uma $\Struct{M'}$ adequada da seguinte maneira.
 
   Pela \olref[syn][ass]{prop:sat-quant}, $\Sat/{M}{\lforall[x][!B(x)]}$
@@ -149,11 +149,11 @@ Primeiro, consideramos as inferências possíveis que não resultam na divisão 
   $\sFmla{\False}{!C} \in \Gamma$, $\Sat/{M'}{!C}$, pois $a$ não
   ocorre em~$\Gamma$.
 
-  Pela \olref[syn][ext]{prop:extensionality}, $\Sat/{M'}{!A(x)}[s]$. Pela
-  \olref[syn][ext]{prop:ext-formulas}, $\Sat/{M'}{!A(a)}[s]$. Como
-  $!A(a)$ é !!a{sentence}, pela
-  \olref[syn][ass]{prop:sentence-sat-true}, $\Sat/{M'}{!A(a)}$, i.e.,
-  $\Struct{M'}$ satisfaz $\sFmla{\False}{!A(a)}$.
+  Pela \olref[syn][ext]{prop:extensionality}, $\Sat/{M'}{!B(x)}[s]$. Pela
+  \olref[syn][ext]{prop:ext-formulas}, $\Sat/{M'}{!B(a)}[s]$. Como
+  $!B(a)$ é !!a{sentence}, pela
+  \olref[syn][ass]{prop:sentence-sat-true}, $\Sat/{M'}{!B(a)}$, i.e.,
+  $\Struct{M'}$ satisfaz $\sFmla{\False}{!B(a)}$.
 \item O ramo é expandido aplicando-se $\TRule{\True}{\lexists}$ a
   $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$: Exercício.
 \item O ramo é expandido aplicando-se $\TRule{\False}{\lexists}$ a

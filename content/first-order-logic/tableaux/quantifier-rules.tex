@@ -14,7 +14,7 @@
 
 \begin{defish}
 \AxiomC{\sFmla{\True}{\lforall[x][!A(x)]}}
-\RightLabel{\TRule{\True}{\forall}}
+\RightLabel{\TRule{\True}{\lforall}}
 \UnaryInfC{\sFmla{\True}{!A(t)}}
 \DisplayProof
 \hfill
@@ -28,7 +28,7 @@ Em \TRule{\True}{\lforall}, $t$ é um termo fechado (i.e., um termo sem
 variáveis). Em \TRule{\False}{\lforall}, $a$~é !!a{constant} que
 não pode ocorrer em lugar algum do ramo acima da regra
 \TRule{\False}{\lforall}. Chamamos $a$ de \emph{variável própria} da
-inferência \TRule{\False}{\forall}.\footnote{Usamos o termo
+inferência \TRule{\False}{\lforall}.\footnote{Usamos o termo
 ``variável própria'' embora $a$ na regra acima seja !!a{constant}.
 Isso tem razões históricas.}
 
