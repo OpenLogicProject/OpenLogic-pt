@@ -22,7 +22,7 @@ axiomatizada pelo conjunto
 \end{align*}
 Ela captura completamente as !!{structure}s pretendidas: toda ordem linear
 estrita é um modelo deste sistema de axiomas e, vice-versa, se $R$
-é uma ordem linear sobre um conjunto $X$, então a estrutura $\Struct M$ com
+é uma ordem linear estrita sobre um conjunto $X$, então a estrutura $\Struct M$ com
 $\Domain M = X$ e $\Assign{<}{M} = R$ é um modelo desta teoria.
 \end{ex}
 
@@ -72,7 +72,7 @@ O seguinte poderia ser considerado um sistema de axiomas para uma teoria dos
 conjuntos puros:
 \begin{align*}
 & \lexists[x][\lnot \lexists[y][y \in x]]\\
-& \lforall[x][\lforall[y][(\lforall[z](z \in x \liff z \in y) \lif 
+& \lforall[x][\lforall[y][(\lforall[z][(z \in x \liff z \in y)] \lif 
 \eq[x][y])]]\\
 & \lforall[x][\lforall[y][\lexists[z][\lforall[u][(u \in z \liff
 (\eq[u][x] \lor \eq[u][y]))]]]]\\
