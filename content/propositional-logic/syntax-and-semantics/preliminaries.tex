@@ -10,9 +10,9 @@
 
 \olsection{Preliminares}
 
-\begin{thm}[\emph{Princípio da indução sobre !!{formula}s}]
-  \ollabel{thm:induction}  
-  Se alguma propriedade~$P$ vale para todas as !!{formula}s atômicas e é
+\begin{thm}[\emph{Princípio de indução sobre !!{formula}s}]
+  \ollabel{thm:induction}
+  Se uma propriedade~$P$ vale para todas as !!{formula}s atômicas e é
   tal que
   \begin{enumerate}
     \tagitem{prvNot}{ela vale para $\lnot !A$ sempre que vale
@@ -32,19 +32,19 @@
 \begin{proof}
   Seja $S$ a coleção de todas as !!{formula}s com a
   propriedade~$P$. Claramente, $S \subseteq \Frm[L_0]$. $S$~satisfaz todas as
-  condições de \olref[fml]{defn:formulas}: contém todas as
+  condições da \olref[fml]{defn:formulas}: contém todas as
   !!{formula}s atômicas e é fechada sob os !!{operator}s. $\Frm[L_0]$ é
   a menor classe desse tipo, portanto $\Frm[L_0] \subseteq S$. Logo, $\Frm[L_0] = S$, e
   toda fórmula tem a propriedade~$P$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:balanced}
-   Toda !!{formula} em~$\Frm[L_0]$ é \emph{balanceada}, pois tem
+   Toda !!{formula} em~$\Frm[L_0]$ é \emph{equilibrada}, no sentido de que tem
    tantos parênteses esquerdos quanto direitos.
 \end{prop}
 
 \begin{prob}
-Demonstre \olref[pl][syn][pre]{prop:balanced}
+Prove \olref[pl][syn][pre]{prop:balanced}
 \end{prob}
 
 \begin{prop} \ollabel{prop:noinit}
@@ -52,10 +52,10 @@ Nenhum segmento inicial próprio de !!a{formula} é !!a{formula}.
 \end{prop}
 
 \begin{prob}
-  Demonstre \olref[pl][syn][pre]{prop:noinit}
+  Prove \olref[pl][syn][pre]{prop:noinit}
 \end{prob}
 
-\begin{prop}[Leitura Unívoca]
+\begin{prop}[Leitura Única]
 Toda !!{formula}~$!A$ em $ \Frm[L_0]$ tem exatamente uma análise sintática em uma das
 seguintes formas:
 \begin{enumerate}
@@ -81,10 +81,10 @@ Além disso, essa análise sintática é \emph{única}.
 \begin{proof}
 Por indução sobre $!A$. Por exemplo, suponha que $!A$ tenha duas
 leituras distintas como $(!B \lif !C)$ e $(!B' \lif !C')$. Então, $!B$ e $!B'$
-devem ser iguais (caso contrário, um seria um segmento inicial próprio do
-outro); assim, se as duas leituras de $!A$ forem distintas, isso deve ocorrer porque
+devem ser a mesma (caso contrário, uma seria um segmento inicial próprio da
+outra); assim, se as duas leituras de $!A$ forem distintas, isso deve ocorrer porque
 $!C$ e $!C'$ são leituras distintas da mesma sequência de símbolos,
-o que é impossível pela hipótese de indução.
+o que é impossível pela hipótese indutiva.
 \end{proof}
 
 

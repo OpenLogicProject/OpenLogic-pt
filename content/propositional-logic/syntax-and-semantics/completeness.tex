@@ -8,24 +8,24 @@
 
 \olfileid[pt]{pl}{prp}{com}
 
-\olsection{Completude da lógica proposicional}
+\olsection{Completude da Lógica Proposicional}
 
 \begin{defn}
 \ollabel{def:MaxCon}
-Um conjunto $\Gamma$ de !!{formula}s é \emph{maximalmente consistente}
-se é consistente e, sempre que $\Delta$ é um conjunto consistente tal
-que $\Gamma \subseteq \Delta$, temos $\Gamma = \Delta$.
+Um conjunto $\Gamma$ de !!{formula}s é \emph{maximamente consistente}
+se é consistente e, se $\Delta$ é um conjunto consistente tal
+que $\Gamma \subseteq \Delta$, então $\Gamma = \Delta$.
 \end{defn}
 
-\begin{lem}[Lema da verdade]
+\begin{lem}[Lema da Verdade]
   \ollabel{lem:truth}
-Seja $\Gamma$ maximalmente consistente; então:
+Seja $\Gamma$ maximamente consistente; então:
 \begin{enumerate}
 \item \ollabel{lem:truth-1} $!A \in \Gamma$ se, e somente se, $\lnot !A
   \notin \Gamma$;
 \item \ollabel{lem:truth-2} $\Gamma \Proves !A$ se, e somente se, $!A \in \Gamma$; 
 \item \ollabel{lem:truth-3} $!A \lif !B \in \Gamma$ se, e somente se,
-  $!A \notin \Gamma$ ou $!B \in \Gamma$.
+  ou $!A \notin \Gamma$ ou $!B \in \Gamma$.
 \end{enumerate}
 \end{lem}
 
@@ -33,9 +33,9 @@ Seja $\Gamma$ maximalmente consistente; então:
 \begin{enumerate}
 \item Suponha $!A \in \Gamma$. Se também $\lnot !A \in \Gamma$, então
   $\Gamma$ é inconsistente; e, se nem $!A$ nem $\lnot!A$ pertencem a
-  $\Gamma$, então, por \olref[axd]{prop:phi}, um dos conjuntos
+  $\Gamma$, então, pela \olref[axd]{prop:phi}, um dos conjuntos
   $\Gamma\cup\{!A\}$ e $\Gamma \cup \{\lnot !A\}$ é consistente, o que
-  significa que $\Gamma$ não é maximal. A outra direção é demonstrada
+  significa que $\Gamma$ não é maximal. A outra direção é provada
   da mesma maneira.
 \item Se $!A \in \Gamma$, então, naturalmente, $\Gamma \Proves !A$.
   Por outro lado, suponha $\Gamma \Proves !A$. Se $!A \notin \Gamma$,
@@ -45,12 +45,12 @@ Seja $\Gamma$ maximalmente consistente; então:
 \end{enumerate}
 \end{proof}
 
-A direção da esquerda para a direita de \olref{lem:truth}\olref{lem:truth-2}
-mostra que $\Gamma$ é \emph{dedutivamente fechado}, O.s.\@, se
+A direção da esquerda para a direita do \olref{lem:truth}\olref{lem:truth-2}
+mostra que $\Gamma$ é \emph{dedutivamente fechado}, i.e., se
 $\Gamma \Proves !A$, então $!A \in \Gamma$ para todo~$!A$.
 
 \begin{prob}
-  Complete a demonstração de \olref{lem:truth}.
+  Complete a prova do \olref{lem:truth}.
 \end{prob}
 
 \begin{thm}[Completude] 
@@ -59,7 +59,7 @@ Se $\Gamma$ é consistente, então $\Gamma$ é satisfatível.
 \end{thm}
 
 \begin{proof}
-Seja $!A_0$, $!A_1$,~\dots uma enumeração exaustiva de todas as
+Seja $!A_0$, $!A_1$,~\dots uma listagem exaustiva de todas as
 !!{formula}s da linguagem. Definimos recursivamente uma sequência
 crescente de conjuntos de !!{formula}s $\Gamma_0$, $\Gamma_1$,~\dots,
 estabelecendo:
@@ -76,14 +76,15 @@ Defina, então:
 \[
 \Gamma^* = \bigcup_{0\le n}\Gamma_n.
 \]
-A demonstração prossegue estabelecendo, na ordem, os seguintes fatos:
+A prova prossegue agora estabelecendo, um após o outro, os seguintes
+fatos:
 \begin{enumerate}
 \item Para cada $n$, o conjunto $\Gamma_n$ é consistente (por indução
   sobre $n$, usando \olref[axd]{prop:phi});
 \item $\Gamma^*$ é consistente;
 \item $\Gamma^*$ é maximal.
 \end{enumerate}
-Defina uma valoração $v$ estabelecendo $v(p_i) = \True$ se, e somente
+Defina então uma valoração $v$ estabelecendo $v(p_i) = \True$ se, e somente
 se, $p_i \in \Gamma^*$. Por indução sobre $!A$, mostra-se então que a
 pertença a $\Gamma^*$ coincide com a verdade segundo $v$ também para
 !!{sentence}s mais complexas: $\overline{v}(!A) = \True$ se, e somente
@@ -98,11 +99,11 @@ Se $\Gamma \Entails !A$, então $\Gamma \Proves !A$.
 
 \begin{proof}
 Se $\Gamma\Proves/ !A$, então $\Gamma \cup \{\lnot !A\}$ é consistente,
-por \olref[axd]{prop:prov-incons}. Portanto, pelo teorema da completude,
+pela \olref[axd]{prop:prov-incons}. Portanto, pelo teorema da completude,
 $\Gamma \cup \{\lnot !A\}$ é satisfatível, e $\Gamma \Entails/ !A$.
 \end{proof}
 
-\begin{prop}[Teorema da compacidade]
+\begin{prop}[Teorema da Compacidade]
 \ollabel{prop:compactness}
 $\Gamma$ é satisfatível se, e somente se, todo subconjunto \emph{finito}
 $\Gamma_0$ de $\Gamma$ é satisfatível.

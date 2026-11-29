@@ -8,7 +8,7 @@
 
 \olfileid[pt]{pl}{syn}{sem}
 
-\olsection{Noções semânticas}
+\olsection{Noções Semânticas}
 
 Definimos as seguintes noções semânticas:
 
@@ -21,8 +21,8 @@ Definimos as seguintes noções semânticas:
   todas as !!{valuation}s~$\pAssign{v}$;
 \item !!^a{formula}~$!A$ é \emph{contingente} se é satisfatível, mas
   não é uma tautologia;
-\item Se $\Gamma$ é um conjunto de !!{formula}s, $\Gamma \Entails !A$ (``$\Gamma$
-  tem $!A$ como consequência'') se, e somente se, $\pSat{v}{!A}$ para toda
+\item Se $\Gamma$ é um conjunto de !!{formula}s, $\Gamma \Entails !A$ (``$!A$
+  é consequência de $\Gamma$'') se, e somente se, $\pSat{v}{!A}$ para toda
   !!{valuation}~$\pAssign{v}$ para a qual $\pSat{v}{\Gamma}$.
 \item Se $\Gamma$ é um conjunto de !!{formula}s, $\Gamma$ é
   \emph{satisfatível} se existe !!a{valuation}~$\pAssign{v}$ para a qual
@@ -64,7 +64,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[pl][syn][sem]{prop:semanticalfacts}
+Prove \olref[pl][syn][sem]{prop:semanticalfacts}
 \end{prob}
 
 \begin{prop}\ollabel{prop:entails-unsat}
@@ -77,10 +77,10 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[pl][syn][sem]{prop:entails-unsat}
+Prove \olref[pl][syn][sem]{prop:entails-unsat}
 \end{prob}
 
-\begin{thm}[Teorema semântico da dedução]
+\begin{thm}[Teorema da Dedução Semântica]
   \ollabel{thm:sem-deduction} $\Gamma \Entails !A \lif !B$ se, e somente
   se, $\Gamma \cup \{!A\} \Entails !B$.
 \end{thm}
@@ -90,7 +90,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[pl][syn][sem]{thm:sem-deduction}
+Prove \olref[pl][syn][sem]{thm:sem-deduction}
 \end{prob}
 
 \end{document}

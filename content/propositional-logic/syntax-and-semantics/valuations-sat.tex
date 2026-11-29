@@ -14,7 +14,7 @@
 Seja $\{\True, \False\}$ o conjunto dos dois valores de verdade,
 ``verdadeiro'' e ``falso''. Uma \emph{!!{valuation}} para $\Lang{L_0}$ é
 uma função~$\pAssign{v}$ que atribui $\True$ ou $\False$ às
-!!{propositional variable}s da linguagem, O.s.\@, $\pAssign{v} \colon
+!!{propositional variable}s da linguagem, i.e., $\pAssign{v} \colon
 \PVar \to \{\True, \False \}$.
 \end{defn}
 
@@ -57,7 +57,7 @@ uma função~$\pAssign{v}$ que atribui $\True$ ou $\False$ às
 \end{defn}
 
 \begin{explain}
-As cláusulas correspondem às seguintes tabelas de verdade:
+As cláusulas correspondem às seguintes tabelas-verdade:
 \begin{center}
 \iftag{prvNot}{
   \begin{tabular}{|c||c|} \hline
@@ -127,16 +127,15 @@ com avaliação dada por
     \text{se $\pValue{v}(!A) = \False $}.
   \end{cases}
 \end{gather*}
-Escreva a tabela de verdade desse conectivo.
+Escreva a tabela-verdade para esse conectivo.
 \end{prob}
 
 \begin{thm}[Determinação Local]
 \ollabel{thm:LocalDetermination} Suponha que $\pAssign{v_1}$ e
-$\pAssign{v_2}$ sejam !!{valuation}s que coincidam nas !!{propositional
-variable}s que ocorrem em $!A$, O.s.\@, $\pAssign{v_1}(\Obj p_n) =
-\pAssign{v_2}(\Obj p_n)$ sempre que $\Obj p_n$ ocorrer em alguma
-!!{formula}~$!A$. Então $\pValue{v_1}$ e $\pValue{v_2}$ também coincidem
-em~$!A$, O.s.\@, $\pValue{v_1}(!A) = \pValue{v_2}(!A)$.
+$\pAssign{v_2}$ sejam !!{valuation}s que concordam nas !!{propositional
+variable}s que ocorrem em $!A$, i.e., $\pAssign{v_1}(\Obj p_n) =
+\pAssign{v_2}(\Obj p_n)$ sempre que $\Obj p_n$ ocorre em~$!A$. Então $\pValue{v_1}$ e $\pValue{v_2}$ também concordam
+em~$!A$, i.e., $\pValue{v_1}(!A) = \pValue{v_2}(!A)$.
 \end{thm}
 
 \begin{proof}
@@ -146,8 +145,8 @@ Por indução sobre $!A$.
 \begin{defn}[Satisfação]
 \ollabel{defn:satisfaction} Podemos definir indutivamente a noção de
   \emph{satisfação de !!a{formula}~$!A$ por
-  !!a{valuation}~$\pAssign{v}$}, $\pSat{v}{!A}$, da seguinte maneira.
-  (Escrevemos $\pSat/{v}{!A}$ com o significado de ``não $\pSat{v}{!A}$.'')
+  !!a{valuation}~$\pAssign{v}$}, $\pSat{v}{!A}$, como segue.
+  (Escrevemos $\pSat/{v}{!A}$ para significar ``não $\pSat{v}{!A}$''.)
 \begin{enumerate}
 \tagitem{prvFalse}{%
   \indcase{!A}{\lfalse}{$\pSat/{v}{\indfrm}$.}}{}
@@ -175,7 +174,7 @@ Por indução sobre $!A$.
     ou $\pSat{v}{!C}$ (ou ambos).}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ sse ambos
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ sse ou ambos
     $\pSat{v}{!B}$ e $\pSat{v}{!C}$, ou nem $\pSat{v}{!B}$
     nem $\pSat{v}{!C}$.}}{}
 \end{enumerate}
@@ -192,7 +191,7 @@ $\pSat{v}{!A}$ para todo~$!A \in \Gamma$.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[pl][syn][val]{prop:sat-value}
+  Prove \olref[pl][syn][val]{prop:sat-value}
 \end{prob}
 
 \end{document}
