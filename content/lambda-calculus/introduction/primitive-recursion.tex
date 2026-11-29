@@ -11,18 +11,18 @@
 
 Quando chegamos à recursão primitiva, finalmente precisamos trabalhar um
 pouco. Teremos de avançar por estágios. Como antes, na suposição de que já temos
-termos $G$ e $H$ que !!{lambda define}s as funções $g$ e~$h$,
-respectivamente, queremos um termo $H$ que $\lambda$-defina a função~$f$
+termos $G'$ e $H'$ que !!{lambda define}s as funções $g$ e~$h$,
+respectivamente, queremos um termo $F$ que $\lambda$-defina a função~$f$
 definida por
 \begin{align*}
 f(0, \vec z) & = g(\vec z) \\
-f(x+1, \vec z) & = h(z, f(x,\vec z), \vec z).
+f(x+1, \vec z) & = h(x, f(x,\vec z), \vec z).
 \end{align*}
 Assim, em geral, dados os termos lambda $G'$ e~$H'$, basta encontrar um
 termo~$F$ tal que
 \begin{align*}
-F(\num{0}, \vec z) & \equiv G(\vec z) \\
-F(\overline{n+1}, \vec z) & \equiv H(\num{n}, F(\num{n}, \vec z), \vec z)
+F(\num{0}, \vec z) & \equiv G'(\vec z) \\
+F(\overline{n+1}, \vec z) & \equiv H'(\num{n}, F(\num{n}, \vec z), \vec z)
 \end{align*}
 para todo número natural~$n$; o fato de que $G'$ e~$H'$ !!{lambda define}s
 $g$ e~$h$ significa que, sempre que inserirmos numerais $\num{\vec m}$ no
