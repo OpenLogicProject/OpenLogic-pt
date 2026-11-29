@@ -21,7 +21,7 @@ G\"odel~$\LogGod[\infty]$ é definida pela matriz:
   \item A linguagem proposicional padrão $\Lang L_0$ com
   $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V_\infty$.
-  \item $1$ é o único valor designado, O.s.\@, $V^+ = \{1\}$.
+  \item $1$ é o único valor designado, i.e., $V^+ = \{1\}$.
   \item As funções de verdade são dadas pelas seguintes funções:
   \begin{align*}
     \tf{\lfalse} & = 0\\
@@ -37,19 +37,19 @@ G\"odel~$\LogGod[\infty]$ é definida pela matriz:
     \end{cases}
     \end{align*}
 \end{enumerate}
-A lógica $m$-valorada de G\"odel é definida da mesma maneira, exceto
+A lógica $m$-valente de G\"odel é definida da mesma maneira, exceto
 que $V = V_m$.
 \end{defn}
 
 \begin{prop}
-  A lógica $\LogGod[3]$ definida por \olref[thr][god]{defn:goedel}
-  é a mesma que $\LogGod[3]$ definida por \olref{def:goedel}.
+  A lógica $\LogGod[3]$ definida pela \olref[thr][god]{defn:goedel}
+  é a mesma que $\LogGod[3]$ definida pela \olref{def:goedel}.
 \end{prop}
 
 \begin{proof}
-  Isso pode ser visto comparando as tabelas de verdade dos conectivos
-  dadas em \olref[thr][god]{defn:goedel} com as tabelas de verdade
-  determinadas pelas equações em \olref{def:goedel}:
+  Isso pode ser visto comparando as tabelas-verdade dos conectivos
+  dadas na \olref[thr][god]{defn:goedel} com as tabelas-verdade
+  determinadas pelas equações na \olref{def:goedel}:
   \begin{center}
     \begin{tabular}{c|c} 
       $\tf{\lnot}[\LogGod[3]]$ & \\ 
@@ -95,10 +95,10 @@ que $V = V_m$.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[mvl][inf][god]{prop:god-infty-m}.
+  Prove \olref[mvl][inf][god]{prop:god-infty-m}.
 \end{prob}
 
-Na verdade, a recíproca também vale.
+De fato, a recíproca também vale.
 
 Assim como $\LogGod[3]$, $\LogGod[\infty]$ tem como tautologias todas
 as !!{formula}s válidas intuicionisticamente, e os mesmos exemplos de
@@ -111,11 +111,11 @@ não tautologias são não tautologias de~$\LogGod[\infty]$:
 O exemplo de uma !!{formula} inválida intuicionisticamente que, não
 obstante, é uma tautologia de~$\LogGod[3]$,
 $(p \lif q) \lor (q \lif p)$, também é uma tautologia em
-$\LogGod[\infty]$. Na verdade, $\LogGod[\infty]$ pode ser
+$\LogGod[\infty]$. De fato, $\LogGod[\infty]$ pode ser
 caracterizada como a lógica intuicionista à qual se acrescenta o
-esquema $(!A \lif !B) \lor (!B \lif !A)$. Isso foi demonstrado por
+esquema $(!A \lif !B) \lor (!B \lif !A)$. Isso foi mostrado por
 Michael Dummett e, por isso, $\LogGod[\infty]$ é frequentemente chamada
-lógica de G\"odel--Dummett~$\Log{LC}$.
+de lógica de G\"odel--Dummett~$\Log{LC}$.
 
 \begin{prob}
   Mostre que $(p \lif q) \lor (q \lif p)$ é uma
