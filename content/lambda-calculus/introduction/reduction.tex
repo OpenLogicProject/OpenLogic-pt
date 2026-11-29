@@ -7,11 +7,11 @@
 \begin{document}
 
 \olfileid[pt]{lam}{int}{red}
-\olsection{Redução de termos lambda}
+\olsection{Redução de Termos Lambda}
 
 O que se pode fazer com termos lambda? Simplificá-los. Se $M$ e $N$ são
 termos lambda quaisquer e $x$ é uma variável qualquer, podemos usar
-$\Subst{M}{N}{x}$ para denotar o resultado de tomar $N$ como substituto de~$x$
+$\Subst{M}{N}{x}$ para denotar o resultado de substituir~$x$ por~$N$
 em~$M$, depois de renomear quaisquer variáveis ligadas de $M$ que, após a
 substituição, interfeririam com as variáveis livres de~$N$. Por exemplo,
 \[
@@ -28,13 +28,13 @@ significado; o ato de substituir o primeiro termo pelo segundo é chamado de
 \emph{$\beta$-contração}. $(\lambd[x][M])N$ é chamado de \emph{redex}, e
 $\Subst{M}{N}{x}$, de seu \emph{contractum}. Em geral, se é possível
 transformar um termo $P$ em~$P'$ por uma $\beta$-contração de algum
-subtermo, dizemos que $P$ \emph{$\beta$-reduz-se a $P'$ em um passo} e
-escrevemos $P \redone P'$. Se, a partir de $P$, podemos obter~$P'$ por algum
+subtermo, dizemos que $P$ \emph{se $\beta$-reduz a $P'$ em um passo} e
+escrevemos $P \redone P'$. Se, a partir de $P$, podemos obter~$P'$ com algum
 número de reduções em um passo (possivelmente nenhuma), então $P$
-\emph{$\beta$-reduz-se} a~$P'$; em símbolos, $P \red P'$. Um termo que não
+\emph{se $\beta$-reduz} a~$P'$; em símbolos, $P \red P'$. Um termo que não
 pode mais ser $\beta$-reduzido é chamado de \emph{$\beta$-irredutível}, ou
-\emph{$\beta$-normal}. Diremos ``reduz-se'' em vez de
-``$\beta$-reduz-se'' etc. quando o contexto for claro.
+\emph{$\beta$-normal}. Diremos ``se reduz'' em vez de
+``se $\beta$-reduz'', etc., quando o contexto for claro.
 
 Consideremos alguns exemplos.
 \begin{enumerate}
@@ -50,7 +50,7 @@ Consideremos alguns exemplos.
 & \redone (\lambd[x][xxy])(\lambd[x][xxy])yy \\
 & \redone \dots
 \end{align*}
-\item A redução também pode deixar um termo inalterado:
+\item Também pode deixar um termo inalterado:
 \[
 (\lambd[x][xx])(\lambd[x][xx]) \redone (\lambd[x][xx])(\lambd[x][xx]).
 \]
@@ -63,12 +63,12 @@ contraindo a aplicação mais externa; e
 \[
 (\lambd[x][(\lambd[y][yx]) z)] v \redone (\lambd[x][zx]) v
 \]
-contraindo a mais interna. Observe, porém, que nesse caso ambos os termos se
-reduzem depois ao mesmo termo, $zv$.
+contraindo a mais interna. Note, porém, que, nesse caso, ambos os termos se
+reduzem ainda ao mesmo termo, $zv$.
 \end{enumerate}
 
-O resultado final no último exemplo não é coincidência; ele ilustra uma
-propriedade profunda e importante do cálculo lambda, conhecida como
+O resultado final no último exemplo não é uma coincidência, mas antes ilustra
+uma propriedade profunda e importante do cálculo lambda, conhecida como
 ``propriedade de Church--Rosser''.
 
 \end{document}

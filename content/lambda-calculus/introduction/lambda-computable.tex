@@ -7,21 +7,21 @@
 \begin{document}
 
 \olfileid[pt]{lam}{int}{cmp}
-\olsection{Funções \usetoken{S}{lambda definable} são computáveis}
+\olsection{Funções \usetoken{P}{lambda definable} são Computáveis}
 
 \begin{thm}
 \ollabel{thm:lambda-computable}
-Se uma função parcial $f$ é !!{lambda defined} por um termo lambda, então é
+Se uma função parcial $f$ é $\lambda$-definida por um termo lambda, ela é
 computável.
 \end{thm}
 
 \begin{proof}
-Suponha que uma função~$f$ seja !!{lambda defined} por um termo lambda~$X$.
-Descreveremos um procedimento informal para calcular~$f$. Com entrada
+Suponha que uma função~$f$ seja $\lambda$-definida por um termo lambda~$X$.
+Descrevamos um procedimento informal para computar~$f$. Na entrada
 $m_0$, \dots,~$m_{n-1}$, escreva o termo $X \num m_0 \ldots \num
 m_{n-1}$. Construa uma árvore: primeiro, escreva todas as reduções em um
 passo do termo original; abaixo delas, escreva todas as reduções em um passo
-desses termos (O.s.\@, as reduções em dois passos do termo original); e
+desses termos (i.e., as reduções em dois passos do termo original); e
 continue. Se em algum momento você chegar a um numeral, devolva-o como
 resposta; caso contrário, a função não está definida.
 
@@ -30,10 +30,10 @@ melhor de provar o teorema seria dar uma descrição recursiva desse
 procedimento de busca. Por exemplo, poderíamos definir uma sequência de
 funções e relações recursivas primitivas: ``$\fn{IsASubterm}$'',
 ``$\fn{Substitute}$'', ``$\fn{ReducesToInOneStep}$'',
-``$\fn{ReductionSequence}$'', ``$\fn{Numeral}$'' etc. O procedimento
-recursivo parcial para calcular $f(m_0, \dots, m_{n-1})$ consiste então em
-procurar uma sequência de reduções em um passo que comece em
-$X \num{m_0} \dots \num{m_{n-1}}$ e termine em um numeral, e devolver o
+``$\fn{ReductionSequence}$'', ``$\fn{Numeral}$'', etc. O procedimento
+recursivo parcial para computar $f(m_0, \dots, m_{n-1})$ consiste então em
+procurar uma sequência de reduções em um passo que comece com
+$X \num{m_0} \dots \num{m_{n-1}}$ e termine com um numeral, e devolver o
 número correspondente a esse numeral. Os detalhes são longos e tediosos,
 mas, fora isso, rotineiros.
 \end{proof}

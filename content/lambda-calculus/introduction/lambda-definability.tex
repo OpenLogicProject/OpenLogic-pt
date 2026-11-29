@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{lam}{int}{rep}
-\olsection{Funções aritméticas \usetoken{S}{lambda definable}}
+\olsection{Funções Aritméticas \usetoken{P}{lambda definable}}
 
 Como o cálculo lambda pode servir como modelo de computação? De início, nem
 sequer está claro como dar sentido a essa afirmação. Para falar de
@@ -17,21 +17,18 @@ surpreendentemente bem.
 
 \begin{defn}
 Para cada número natural~$n$, defina o \emph{numeral de Church} $\num{n}$
-como o termo lambda
-\[
-  \lambd[x][\lambd[y][(x(x(x(\dots x(y)))))]],
-\]
-onde há ao todo $n$ ocorrências de $x$.
+como o termo lambda $\lambd[x][\lambd[y][(x(x(x(\dots
+x(y)))))]]$, onde há $n$ ocorrências de $x$ ao todo.
 \end{defn}
 
-Os termos $\num{n}$ são ``iteradores'': ao receber $f$, $\num{n}$ devolve a
-função que leva $y$ a $f^n(y)$. Observe que cada numeral está em forma
-normal. Podemos agora dizer o que significa um termo lambda ``computar''
+Os termos $\num{n}$ são ``iteradores'': na entrada $f$, $\num{n}$ devolve a
+função que mapeia $y$ para $f^n(y)$. Note que cada numeral é normal.
+Podemos agora dizer o que significa um termo lambda ``computar''
 uma função nos números naturais.
 
 \begin{defn}
 Seja $f(x_0, \dots, x_{k-1})$ uma função parcial $n$-ária de $\Nat$ para
-$\Nat$. Dizemos que um termo-$\lambd$~$F$ \emph{!!{lambda define}s}~$f$ sse,
+$\Nat$. Dizemos que um $\lambd$-termo~$F$ \emph{!!{lambda define}}~$f$ sse
 para toda sequência de números naturais $n_0$, \dots,~$n_{k-1}$,
 \[
 F\, \num{n_0}\, \num{n_1} \dots \num{n_{k-1}} \red \num{f(n_0, n_1, \dots,
@@ -43,15 +40,15 @@ se $f(n_0, \dots, n_{k-1})$ está definida, e $F, \num{n_0}\, \num{n_1}
 
 \begin{thm}
 \ollabel{thm:lambda-def}
-Uma função $f$ é parcialmente computável se, e somente se, é
-!!{lambda defined} por um termo lambda.
+Uma função $f$ é uma função parcial computável se, e somente se, é
+$\lambda$-definida por um termo lambda.
 \end{thm}
 
 \begin{explain}
 Esse teorema é um tanto surpreendente. Como modelo de computação, o cálculo
-lambda é bastante simples; as únicas operações são abstração lambda e
-aplicação!{} Contudo, com esses recursos escassos é possível implementar
-qualquer procedimento computacional.
+lambda é um cálculo bastante simples; as únicas operações são abstração
+lambda e aplicação!{} A partir desses recursos escassos, porém, é possível
+implementar qualquer procedimento computacional.
 \end{explain}
 
 \end{document}

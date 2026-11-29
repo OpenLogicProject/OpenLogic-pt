@@ -7,9 +7,9 @@
 \begin{document}
 
 \olfileid[pt]{lam}{int}{syn}
-\olsection{A sintaxe do cálculo lambda}
+\olsection{A Sintaxe do Cálculo Lambda}
 
-Começamos com uma sequência de variáveis $x$, $y$, $z$,~\dots e alguns
+Começa-se com uma sequência de variáveis $x$, $y$, $z$,~\dots e alguns
 símbolos de constante $a$, $b$, $c$,~\dots. O conjunto dos termos é definido
 indutivamente da seguinte maneira:
 \begin{enumerate}
@@ -23,9 +23,9 @@ Termos da forma $(MN)$ são chamados de \emph{aplicações}, e os da forma
 $(\lambd[x][M])$, de \emph{abstrações}.
 
 O sistema sem constante alguma é chamado de cálculo lambda \emph{puro}.
-Trabalharemos principalmente no cálculo-$\lambd$ puro, de modo que todas as
+Trabalharemos principalmente no $\lambd$-cálculo puro, de modo que todas as
 letras minúsculas representarão variáveis. Usamos letras maiúsculas ($M$,
-$N$ etc.) para representar termos do cálculo-$\lambd$.
+$N$, etc.) para representar termos do $\lambd$-cálculo.
 
 Seguiremos algumas convenções de notação:
 
@@ -34,8 +34,8 @@ Seguiremos algumas convenções de notação:
 \item Quando os parênteses são omitidos, a aplicação é feita da esquerda
   para a direita. Por exemplo, se $M$, $N$, $P$ e $Q$ são termos, então
   $MNPQ$ abrevia $(((MN)P)Q)$.
-\item Novamente, quando os parênteses são omitidos, a abstração lambda recebe
-  o maior escopo possível. Por exemplo, $\lambd[x][MNP]$ é lido como
+\item Novamente, quando os parênteses são omitidos, a abstração lambda deve
+  receber o escopo mais amplo possível. Por exemplo, $\lambd[x][MNP]$ é lido como
   $(\lambd[x][((MN)P)])$.
 \item Um lambda pode ser usado para abstrair várias variáveis. Por exemplo,
   $\lambd[xyz][M]$ abrevia

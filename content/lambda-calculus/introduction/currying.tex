@@ -9,30 +9,31 @@
 \olfileid[pt]{lam}{rep}{cur} 
 \olsection{Currying}
 
-Uma abstração-$\lambd$ $\lambd[x][M]$ representa uma função de um
-argumento, o que é bastante limitante quando queremos definir uma função que
-aceita vários argumentos. Uma maneira de fazer isso seria estender o
-cálculo-$\lambd$ para permitir a formação de pares, triplas etc.; nesse
-caso, digamos, uma função ternária $\lambd[x][M]$ esperaria que seu argumento
-fosse uma tripla. Contudo, é mais conveniente fazer isso por meio de
+Uma $\lambd$-abstração $\lambd[x][M]$ representa uma função de um
+argumento, o que é uma limitação considerável quando queremos definir uma
+função que aceita vários argumentos. Uma maneira de fazer isso seria estender
+o $\lambd$-cálculo para permitir a formação de pares, triplas, etc., caso em
+que, digamos, uma função de três lugares $\lambd[x][M]$ esperaria que seu
+argumento fosse uma tripla. Contudo, é mais conveniente fazer isso por meio de
 \emph{Currying}.
 
 Consideremos um exemplo. Fingiremos por um momento que temos uma operação
-$+$ no cálculo-$\lambd$. A função de adição é de $2$ argumentos, O.s.\@, recebe dois
-argumentos. Mas uma abstração-$\lambd$ só nos dá funções de um argumento: a
+$+$ no $\lambd$-cálculo. A função de adição é de $2$ lugares, i.e., recebe dois
+argumentos. Mas uma $\lambd$-abstração só nos dá funções de um argumento: a
 sintaxe não permite expressões como $\lambd[(x,y)][(x+y)]$. Podemos, porém,
-considerar a função unária~$f_x(y)$ dada por $\lambd[y][(x+y)]$, que soma
+considerar a função de um lugar~$f_x(y)$ dada por $\lambd[y][(x+y)]$, que soma
 $x$ a seu único argumento~$y$. Na verdade, essa não é uma única função, mas
 uma família de funções diferentes, ``somar $x$'', uma para cada número~$x$.
-Podemos agora definir outra função unária~$g$ como $\lambd[x][f_x]$.
+Podemos agora definir outra função de um lugar~$g$ como $\lambd[x][f_x]$.
 Aplicada ao argumento $x$, $g(x)$ devolve a função~$f_x$---portanto, seus
 valores são outras funções. Agora, se aplicarmos $g$ a $x$ e depois o
-resultado a~$y$, obtemos: $(g(x))y = f_x(y) = x+y$. Desse modo, a função
-unária~$g$ pode cumprir a mesma tarefa que a função binária de adição.
-``Currying'' designa simplesmente esse artifício de transformar funções
-binárias em funções unárias (cujos valores são funções unárias).
+resultado a~$y$, obtemos: $(g(x))y = f_x(y) = x+y$. Desse modo, a função de
+um lugar~$g$ pode fazer o mesmo trabalho que a função de adição de dois
+lugares. ``Currying'' refere-se simplesmente a esse truque para transformar
+funções de dois lugares em funções de um lugar (cujos valores são funções de
+um lugar).
 
-Eis um exemplo propriamente na sintaxe do cálculo-$\lambd$. Como
+Eis um exemplo propriamente na sintaxe do $\lambd$-cálculo. Como
 representamos a função $f(x,y) = x$? Se queremos definir uma função que
 aceita dois argumentos e devolve o primeiro, podemos escrever
 $\lambd[x][\lambd[y][x]]$, que literalmente é uma função que aceita um
@@ -60,8 +61,8 @@ argumentos, obtemos:
   \bredone {} &\Subst{\Subst{P}{M_1}{x_1}\ldots}{M_n}{x_n}
   \end{aligned}
 \end{multline*}
-A última linha significa literalmente tomar $M_i$ como substituto de $x_i$ no corpo
-da definição da função, exatamente o que queremos ao aplicar vários
+A última linha significa literalmente substituir $x_i$ por $M_i$ no corpo
+da definição da função, que é exatamente o que queremos ao aplicar vários
 argumentos a uma função.
 \end{document}
 

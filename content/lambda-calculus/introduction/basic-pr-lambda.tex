@@ -7,21 +7,21 @@
 \begin{document}
 
 \olfileid[pt]{lam}{int}{bas}
-\olsection{As funções recursivas primitivas básicas são \usetoken{S}{lambda definable}}
+\olsection{As Funções Recursivas Primitivas Básicas são \usetoken{P}{lambda definable}}
 
 \begin{lem}
-As funções $\Zero$, $\Succ$ e $\Proj{n}{i}$ são !!{lambda definable}.
+As funções $\Zero$, $\Succ$ e $\Proj{n}{i}$ são !!{lambda definable}s.
 \end{lem}
 
 \begin{proof}
 $\Zero$ é simplesmente
 $\lambd[x][\lambd[y][y]]$.
 
-A função sucessor~$\Succ$ é definida por
-$\fn{Succ}(u) = \lambd[x][\lambd[y][x(uxy)]]$. Você deve pensar por que isso
-funciona; para cada numeral $\num{n}$, considerado um iterador, e cada
-função~$f$, $\fn{Succ}(\num{n},f)$ é uma função que, com entrada~$y$, aplica
-$f$ $n$ vezes a partir de~$y$ e depois a aplica mais uma vez.
+A função sucessora~$\Succ$ é definida por
+$\fn{Succ}(u) = \lambd[x][\lambd[y][x(uxy)]]$. Você deve pensar sobre por que
+isso funciona; para cada numeral $\num{n}$, pensado como um iterador, e cada
+função~$f$, $\fn{Succ}(\num{n},f)$ é uma função que, na entrada~$y$, aplica
+$f$ $n$ vezes começando com~$y$ e depois a aplica mais uma vez.
 
 Não há nada a dizer sobre projeções: $\fn{Proj}^n_i(x_0, \dots,
 x_{n-1}) = x_i$. Em outras palavras, segundo nossas convenções,
