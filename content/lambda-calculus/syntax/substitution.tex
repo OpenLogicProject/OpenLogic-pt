@@ -11,7 +11,7 @@
 
 \begin{explain}
 Variáveis livres são referências a variáveis de ambiente, portanto faz
-sentido usar efetivamente um valor específico no lugar de uma variável
+sentido usar na verdade um valor específico no lugar de uma variável
 livre. Por exemplo,
 podemos querer substituir $f$ em $\lambd[x][f x]$ por um termo específico,
 como a função identidade $\lambd[y][y]$. Isso resulta em
@@ -81,7 +81,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
       \text{por \olref{defn:substitution-4}}\\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} &&
       \text{pela \olref[fv]{def:fv}\olref[fv]{def:fv2}}\\
-      & = \FV{P} \setminus \{y\} && \text{pela hipótese de indução} \\
+      & = \FV{P} \setminus \{y\} && \text{pela hipótese indutiva} \\
       & = \FV{\lambd[y][P]} && \text{pela \olref[fv]{def:fv}\olref[fv]{def:fv2}}
     \end{aligned}
     \end{multline*}
@@ -105,7 +105,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
     $\Subst{(PQ)}{N}{y}$ está definida, ela deve ser
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$, com ambas as substituições
     definidas. Além disso, como $x \in \FV{PQ}$, temos $x \in \FV{P}$ ou
-    $x \in \FV{Q}$, ou ambos. O restante fica como exercício.
+    $x \in \FV{Q}$, ou ambos. O restante é deixado como exercício.
   \item $M$ é da forma $\lambd[y][P]$. Como
     $\Subst{\lambd[y][P]}{N}{x}$ está definida, ela deve ser
     $\lambd[y][\Subst{P}{N}{x}]$, com $\Subst{P}{N}{x}$
@@ -117,7 +117,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
       & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
-       && \text{pela hipótese de indução} \\
+       && \text{pela hipótese indutiva} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
        && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
@@ -158,7 +158,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
       \Subst{\Subst{(PQ)}{y}{x}}{x}{y}
       &=\Subst{((\Subst{P}{y}{x})(\Subst{Q}{y}{x}))}{x}{y} \\
       &= (\Subst{\Subst{P}{y}{x}}{x}{y})(\Subst{\Subst{Q}{y}{x}}{x}{y}) \\
-      &= (PQ) \text{ pela hipótese de indução}
+      &= (PQ) \text{ pela hipótese indutiva}
     \end{align*}
   \item $M$ é da forma $\lambd[z][N]$. Como
     $\Subst{\lambd[z][N]}{y}{x}$ está definida, sabemos que
@@ -167,7 +167,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
       \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\
       & = \lambd[z][\Subst{\Subst{N}{y}{x}}{x}{y}] \\
-      &= \lambd[z][N] \text{ pela hipótese de indução} 
+      &= \lambd[z][N] \text{ pela hipótese indutiva} 
     \end{align*}
   \end{enumerate}
 \end{proof}
