@@ -153,9 +153,9 @@ estejamos usando a semântica plena de segunda ordem. Dada qualquer
 função~$f$ de $\Nat$ para o !!{domain} de $\Struct{M}$ usando
 recursão ordinária em $\Nat$, de modo que $f(0) = \Assign{\Obj 0}{M}$ e
 $f(x+1) = \Assign{\prime}{M}(f(x))$. Usando indução ordinária
-em~$\Nat$ e o fato de que os axiomas (1) e~(2) valem em~$\Struct M$, vemos
+sobre~$\Nat$ e o fato de que os axiomas (1) e~(2) valem em~$\Struct M$, vemos
 que $f$ é !!{injective}. Para ver que $f$ é !!{surjective},
-seja~$P$ o conjunto de elementos de~$\Domain{M}$ que estão no alcance
+seja~$P$ o conjunto de elementos de~$\Domain{M}$ que estão na imagem
 de~$f$. Como $\Struct M$ é plena, $P$ está no !!{domain} de segunda ordem.
 Pela construção de~$f$, sabemos que $\Assign{\Obj
   0}{M}$ está em~$P$, e que $P$~é fechado sob
@@ -163,9 +163,9 @@ $\Assign{\prime}{M}$. O fato de que o axioma de indução vale em
 $\Struct M$ (em particular, para~$P$) garante que $P$~é igual a
 todo o !!{domain} de primeira ordem de~$\Struct M$. Isso mostra que $f$
 é !!a{bijection}. Mostrar que $f$ é um homomorfismo não é mais
-difícil, usando indução ordinária em $\Nat$ repetidamente.
+difícil, usando indução ordinária sobre $\Nat$ repetidamente.
 
-Em termos teórico-conjuntistas, uma função é apenas um tipo especial de relação;
+Em termos conjunto-teoréticos, uma função é apenas um tipo especial de relação;
 por exemplo, uma função unária~$f$ pode ser identificada com uma relação
 binária~$R$ que satisfaz $\lforall[x][\lexists![y][R(x,y)]]$. Como resultado, pode-se
 também quantificar sobre funções. Usando a semântica plena, pode-se
@@ -179,14 +179,14 @@ então definir a classe de !!{structure}s infinitas como a classe de
 A negação dessa sentença define então a classe de !!{structure}s
 finitas.
 
-Além disso, pode-se definir a classe de ordens bem-fundadas, adicionando o
+Além disso, pode-se definir a classe de boas ordenações, adicionando o
 seguinte à definição de uma ordenação linear:
 \[
 \lforall[P][(\lexists[x][\Atom{P}{x}] \lif \lexists[x][(\Atom{P}{x}
     \land \lforall[y][(y < x \lif \lnot \Atom{P}{y})])])].
 \]
-Isso afirma que todo conjunto não vazio tem um elemento mínimo, módulo a
-identificação de ``conjunto'' com ``relação unária''. Como outro
+Isso afirma que todo conjunto não vazio tem um menor elemento, módulo a
+identificação de ``conjunto'' com ``relação de um lugar''. Como outro
 exemplo, pode-se expressar a noção de conexidade para grafos, dizendo
 que não há separação não trivial dos vértices em partes desconectadas:
 \[
