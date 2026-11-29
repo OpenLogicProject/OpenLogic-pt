@@ -14,13 +14,13 @@ Mostramos agora que o algoritmo de busca de provas é infalível, i.e.,
 que, se ele abortar ou nunca parar, não haverá !!{proof} do sequente
 de partida~$\Gamma \Sequent \Delta$. Para isso, definimos
 !!a{structure}~$\Struct M$ tal que, para todo $!A \in \Gamma$,
-$\Sat{M}{!A}$, e, para todo~$! \in \Delta$, $\Sat/{M}{!A}$. Em outras
+$\Sat{M}{!A}$, e, para todo~$!A \in \Delta$, $\Sat/{M}{!A}$. Em outras
 palavras, todas as !!{formula}s de~$\Gamma$ são verdadeiras e todas as
 !!{formula}s de~$\Delta$ são falsas em~$\Struct M$, i.e., $\Gamma
 \Sequent \Delta$ não é válido. Como \Log{G3c} é correto, $\Gamma
 \Sequent \Delta$ não tem !!{proof}.
 
-Definimos $\Struct{M}$ a partir de um par $\Theta, \Xi$ de
+Definimos $\Struct{M}$ a partir de um par $\Theta, \Xi$ de conjuntos de
 !!{formula}s e de um conjunto~$C$ de !!{constant}s. Obtemos $\Theta,
 \Xi$ e~$C$ de um \emph{ramo de falha} da execução malsucedida (abortada
 ou não terminante) da busca de provas. Um ramo de falha é uma sequência
@@ -31,7 +31,7 @@ final $\Gamma \Sequent \Delta$, e $\Pi_{n+1} \Sequent \Lambda_{n+1}$
 para a qual o algoritmo não encontra !!a{proof}. Uma premissa desse
 tipo deve obviamente existir para cada~$n$, pois, do contrário, o
 algoritmo teria encontrado !!a{proof}. Seja $C_n$ o conjunto de
-!!{constant}s associado a~$\Pi_n \Sequent \Delta_n$.
+!!{constant}s associado a~$\Pi_n \Sequent \Lambda_n$.
 
 Se o algoritmo abortar em um sequente mais acima constituído apenas por
 !!{formula}s atômicas, o ramo que termina nesse sequente será um ramo
@@ -58,17 +58,17 @@ formados a partir de~$C$ e dos !!{function}s em~$\Gamma \Sequent
 \item Se $c \in \Domain{M}$, $\Assign{c}{M} = c$.
 \item Se $f$ for um !!{function} de $m$ lugares em $\Gamma \Sequent
 \Delta$, e $t_1$, \dots, $t_m \in \Domain{M}$, então
-$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_n)$.
+$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_m)$.
 \item Se $R$ for um !!{predicate} de $m$ lugares em $\Gamma \Sequent
 \Delta$, então $\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
-\Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$.
+\Domain{M}^m}{R(t_1, \dots, t_m) \in \Theta}$.
 \end{enumerate}
 $\Struct{M}$ é um \emph{modelo de termos}, pois seu domínio é um
 conjunto de termos, e os !!{constant}s e os !!{function}s são
 interpretados de modo a garantir que $\Value{t}{M} = t$. As
 !!{formula}s atômicas em~$\Theta$ são usadas para definir
-$\Assign{R}{M}$ de modo a garantir que $\Sat{M}{R(t_1, \dots, t_n)}$
-sse $R(t_1, \dots, t_n) \in \Theta$.
+$\Assign{R}{M}$ de modo a garantir que $\Sat{M}{R(t_1, \dots, t_m)}$
+sse $R(t_1, \dots, t_m) \in \Theta$.
 
 \begin{lem}\ollabel{lem:truth}
 Para todo $!A \in \Theta \cup \Xi$:
@@ -120,16 +120,16 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   \item $!A \in \Theta$ e $!A \ident !B \land !C$. Então, para algum
   $n$, $\Pi_n = \Pi_n', (!B \land !C)^i$. $\Pi_{n+1} \Sequent
   \Lambda_{n+1}$ é a premissa correspondente de~\LeftR{\land}, i.e.,
-  $\Pi_{n+1} = \Pi_n', !B^k, !C^{k+1}$. Consequentemente, $!B, !C \in
+  $\Pi_{n+1} = \Pi_n', !B^{k+1}, !C^{k+2}$. Consequentemente, $!B, !C \in
   \Theta$. Pela hipótese indutiva, $\Sat{M}{!B}$ e $\Sat{M}{!C}$.
   Pela definição de $\Sat{M}{}$, temos $\Sat{M}{!B \land !C}$.
 
   \item $!A \in \Xi$ e $!A \ident !B \land !C$. Então, para algum $n$,
-  $\Lambda_n = \Lambda_n', !B \land !C$. $\Pi_{n+1} \Sequent
+  $\Lambda_n = \Lambda_n', (!B \land !C)^i$. $\Pi_{n+1} \Sequent
   \Lambda_{n+1}$ é uma das duas premissas de~\RightR{\land} com
-  conclusão $\Pi_n \Sequent \Lambda'_n, !B \land !C$, i.e.,
-  $\Lambda_{n+1} = \Lambda_n', !B^k$ ou $\Lambda_{n+1} = \Lambda_n',
-  !C^k$. Consequentemente, ou $!B \in \Xi$, ou $!C \in \Xi$. Pela
+  conclusão $\Pi_n \Sequent \Lambda'_n, (!B \land !C)^i$, i.e.,
+  $\Lambda_{n+1} = \Lambda_n', !B^{k+1}$ ou $\Lambda_{n+1} = \Lambda_n',
+  !C^{k+1}$. Consequentemente, ou $!B \in \Xi$, ou $!C \in \Xi$. Pela
   hipótese indutiva, ou $\Sat/{M}{!B}$, ou $\Sat/{M}{!C}$. Pela
   definição de $\Sat{M}{}$, temos $\Sat/{M}{!B \land !C}$.
   
@@ -139,7 +139,7 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   \item $!A \in \Theta$ e $!A \ident \lexists[x][!B(x)]$. Então, para
   algum $n$, $\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$. $\Pi_{n+1}
   \Sequent \Lambda_{n+1}$ é a premissa correspondente
-  de~\LeftR{\lexists}, i.e., $\Pi_{n+1} = \Pi_n', !B(c)^k$ para
+  de~\LeftR{\lexists}, i.e., $\Pi_{n+1} = \Pi_n', !B(c)^{k+1}$ para
   algum~$c$. Consequentemente, $!B(c) \in \Theta$ e~$c \in C$. Pela
   hipótese indutiva, $\Sat{M}{!B(c)}$. Pela definição de
   $\Sat{M}{}$, temos $\Sat{M}{\lexists[x][!B(x)]}$.
