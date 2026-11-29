@@ -13,43 +13,43 @@
 Todo modelo não padrão de~$\Th{TA}$ também é um modelo de~$\Th{PA}$.
 Sabemos que existem modelos não padrão de~$\Th{TA}$ e, portanto,
 de~$\Th{PA}$. Sabemos ainda que esses modelos não padrão contêm
-``números'' não padrão, O.s.\@, !!{element}s do domínio que estão
-``além'' de todos os ``números'' padrão. Mas como eles se organizam?
+``números'' não padrão, i.e., !!{element}s do domínio que estão
+``além'' de todos os ``números'' padrão. Mas como eles estão dispostos?
 Quantos existem? Vimos que modelos da teoria mais fraca~$\Th{Q}$ podem
 conter apenas um único número não padrão. Essas !!{structure}s simples,
 porém, não são modelos de $\Th{PA}$ nem de $\Th{TA}$.
 
 A chave para compreender a estrutura dos modelos de $\Th{PA}$ ou
-$\Th{TA}$ é examinar quais fatos são !!{derivable} nessas teorias. Por
-exemplo, $\Th{PA}$ já demonstra $\lforall[x][\eq/[x][x']]$ e
-$\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$; isso exclui como modelos
-de~$\Th{PA}$ as estruturas simples nas quais essas !!{sentence}s são
-falsas.
+$\Th{TA}$ é ver quais fatos são !!{derivable}s nessas teorias. Por
+exemplo, $\Th{PA}$ já prova que $\lforall[x][\eq/[x][x']]$ e
+$\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$, de modo que isso exclui
+estruturas simples (nas quais essas !!{sentence}s são falsas) como
+modelos de~$\Th{PA}$.
 
 Suponha que~$\Struct{M}$ seja um modelo de~$\Th{PA}$. Então, se
 $\Th{PA} \Proves !A$, temos $\Sat{M}{!A}$. Voltemos a usar $\nszero$
 para $\Assign{\Obj{0}}{M}$, $\nssucc$ para $\Assign{\prime}{M}$,
 $\nsplus$ para $\Assign{+}{M}$, $\nstimes$ para
 $\Assign{\times}{M}$ e $\nsless$ para $\Assign{<}{M}$. Toda
-!!{sentence}~$!A$ enuncia, assim, alguma condição sobre $\nszero$,
-$\nssucc$, $\nsplus$, $\nstimes$ e $\nsless$; se $\Sat{M}{!A}$, essa
-condição deve ser satisfeita. Por exemplo, se $\Sat{M}{!Q_1}$, O.s.\@,
+!!{sentence}~$!A$ enuncia, então, alguma condição sobre $\nszero$,
+$\nssucc$, $\nsplus$, $\nstimes$ e $\nsless$, e, se $\Sat{M}{!A}$, essa
+condição deve ser satisfeita. Por exemplo, se $\Sat{M}{!Q_1}$, i.e.,
 $\Sat{M}{\lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]]}$,
 então $\nssucc$ deve ser !!{injective}.
 \end{explain}
 
 \begin{prop}
-Em $\Struct{M}$, $\nsless$ é uma ordem linear estrita, O.s.\@,
+Em $\Struct{M}$, $\nsless$ é uma ordem linear estrita, i.e.,
 satisfaz:
 \begin{enumerate}
 \item Não vale $x \nsless x$ para nenhum~$x \in \Domain{M}$.
 \item Se $x \nsless y$ e $y \nsless z$, então $x \nsless z$.
-\item Para quaisquer $x \neq y$, vale $x \nsless y$ ou $y \nsless x$.
+\item Para quaisquer $x \neq y$, vale $x \nsless y$ ou $y \nsless x$
 \end{enumerate}
 \end{prop}
 
 \begin{proof}
-$\Th{PA}$ demonstra:
+$\Th{PA}$ prova:
 \begin{enumerate}
 \item $\lforall[x][\lnot x < x]$
 \item $\lforall[x][\lforall[y][\lforall[z][((x < y \land y < z) \lif x < z)]]]$
@@ -60,7 +60,7 @@ $\Th{PA}$ demonstra:
 \begin{prop}
 \ollabel{prop:M-discrete} $\nszero$ é o menor !!{element}
 de~$\Domain{M}$ na ordenação $\nsless$. Para todo $x$, $x \nsless
-x^\nssucc$, e $x^\nssucc$ é o menor !!{element} segundo $\nsless$ com
+x^\nssucc$, e $x^\nssucc$ é o $\nsless$-menor !!{element} com
 essa propriedade. Para todo $x$, existe um único $y$ tal que
 $y^\nssucc = x$. (Chamamos $y$ de ``predecessor'' de~$x$ em
 $\Struct{M}$ e o denotamos por~$^\nssucc x$.)
@@ -73,7 +73,7 @@ Exercício.
 \begin{prob}
 Encontre !!{sentence}s em~$\Lang{L_A}$ !!{derivable}s em~$\Th{PA}$ (e,
 portanto, verdadeiras em~$\Struct{N}$) que garantam as propriedades de
-$\nszero$, $\nssucc$ e $\nsless$ em
+$\nszero$, $\nssucc$ e $\nsless$ na
 \olref[mod][mar][mpa]{prop:M-discrete}
 \end{prob}
 
@@ -84,12 +84,12 @@ $\nsless$) que todos os !!{element}s não padrão.
 
 \begin{proof}
 Usaremos $n$ como abreviação de $\Value{\num{n}}{M}$, um
-!!{element} padrão de~$\Struct{M}$. $\Th{Q}$ já demonstra que, para
-todo~$n \in \Nat$, $\lforall[x][(x < \num{n}' \lif
-(\eq[x][\num{0}] \lor \eq[x][\num{1}] \lor \dots \lor
-\eq[x][\num{n}]))]$. Não há !!{element}s que sejam $\nsless
-\nszero$. Portanto, se $n$ é padrão e $x$ é não padrão, não podemos
-ter $x \nsless n$. Por definição, um elemento não padrão é aquele que
+!!{element} padrão de~$\Struct{M}$. $\Th{Q}$ já prova que, para todo~$n
+\in \Nat$, $\lforall[x][(x < \num{n}' \lif (\eq[x][\num{0}] \lor
+  \eq[x][\num{1}] \lor \dots \lor \eq[x][\num{n}]))]$. Não há
+!!{element}s que sejam $\nsless \nszero$. Portanto, se $n$ é padrão e $x$
+é não padrão, não podemos ter $x \nsless n$. Por definição, um
+elemento não padrão é aquele que
 não é $\Value{\num{n}}{M}$ para nenhum~$n \in \Nat$, logo também
 $x \neq n$. Como $\nsless$ é uma ordem linear, devemos ter
 $n \nsless x$.
@@ -113,16 +113,15 @@ $x \nsplus n = y$ ou $y \nsplus n = x$.
 !!{element}~$y$ de $\Domain{M}$ tem um único sucessor~$y^\nssucc$ e um
 único predecessor~$^\nssucc y$. Para !!{element}s sucessivos $y$,
 $y^\nssucc$, temos $y \nsless y^\nssucc$, e $y^\nssucc$ é o
-!!{element} $\nsless$-mínimo de~$\Domain{M}$ tal que $y$ é
+$\nsless$-menor !!{element} de~$\Domain{M}$ tal que $y$ é
 $\nsless$-menor que ele. Como
 sempre $^\nssucc y \nsless y$ e $y \nsless y^\nssucc$, $[x]$ não tem
 menor nem maior !!{element}. Se $y \in [x]$, então $x \in [y]$, pois
 nesse caso ou $y^{\nssucc\dots\nssucc} = x$ ou
 $x^{\nssucc\dots\nssucc} = y$. Se $y^{\nssucc\dots\nssucc} = x$ (com
-$n$ ocorrências de $\nssucc$), então $y \nsplus n = x$, e
-reciprocamente, pois $\Th{PA} \Proves
-\lforall[x][\eq[x^{\prime\dots\prime}][(x + \num{n})]]$ (se $n$ é o
-número de ocorrências de~$\prime$).
+$n$ ocorrências de $\nssucc$), então $y \nsplus n = x$, e reciprocamente, pois
+$\Th{PA} \Proves \lforall[x][\eq[x^{\prime\dots\prime}][(x +
+    \num{n})]]$ (se $n$ é o número de ocorrências de~$\prime$).
 \end{proof}
 
 \begin{prop}
@@ -131,7 +130,7 @@ e $v \in [y]$, temos $u \nsless v$.
 \end{prop}
 
 \begin{proof}
-Observe que $\Th{PA} \Proves \lforall[x][\lforall[y][(x < y \lif (x' < y
+Note que $\Th{PA} \Proves \lforall[x][\lforall[y][(x < y \lif (x' < y
     \lor x' = y))]]$. Portanto, se $u \nsless v$, também temos
 $u \nsplus n^\nssucc \nsless v$ para todo~$n$, desde que
 $[u] \neq [v]$.
@@ -139,9 +138,9 @@ $[u] \neq [v]$.
 Todo $u \in [x]$ é $\nsless y$: por hipótese, $x \nsless y$.
 Se $u \nsless x$, então $u \nsless y$ por transitividade. E, se
 $x \nsless u$, mas $u \in [x]$, temos $u = x\nsplus n^\nssucc$ para
-algum~$n$, logo $u \nsless y$ pelo fato que acabamos de demonstrar.
+algum~$n$, logo $u \nsless y$ pelo fato que acabamos de provar.
   
-Suponha agora que $v \in [y]$ seja $\nsless y$, O.s.\@,
+Suponha agora que $v \in [y]$ seja $\nsless y$, i.e.,
 $v \nsplus m^\nssucc = y$ para algum~$m$ padrão. Isso exclui
 $v \nsless x$; caso contrário, $y = v \nsplus m^\nssucc \nsless x$.
 Também é claro que $x \neq v$; caso contrário,
@@ -167,13 +166,13 @@ que $y \nsless x$ é análogo.
 
 \begin{explain}
 Isso significa que os próprios blocos podem ser ordenados de uma
-maneira que respeite $\nsless$: $[x] \nsless [y]$ se, e somente se,
+maneira que respeite $\nsless$: $[x] \nsless [y]$ sse
 $x \nsless y$, ou, de modo equivalente, se $u \nsless v$ para
 quaisquer $u \in [x]$ e $v \in [y]$. É claro que o bloco padrão $[0]$
 é o menor bloco. Ele não intersecta nenhum bloco não padrão, e dois
-blocos não padrão tampouco se intersectam. Em particular, não se pode
-``alcançar'' outro bloco tomando repetidamente sucessores ou
-predecessores.
+blocos não padrão tampouco se intersectam. Especificamente, você não
+pode ``alcançar'' um bloco diferente tomando repetidamente sucessores
+ou predecessores.
 \end{explain}
 
 \begin{prop}
@@ -198,10 +197,10 @@ Não existe menor bloco não padrão.
 
 \begin{proof}
 $\Th{PA} \Proves \lforall[x][\lexists[y][(\eq[(y+y)][x] \lor
-      \eq[(y+y)'][x])]]$, O.s.\@, todo $x$ é divisível por~$2$
+      \eq[(y+y)'][x])]]$, i.e., que todo $x$ é divisível por~$2$
   (possivelmente com resto~$1$). Se $x$ é não padrão, $y$ também é.
   Pela proposição anterior, $y \nsless y \nsplus y$ e $y \nsplus y
-  \notin [y]$. Assim, também $y \nsless (y \nsplus y)^\nssucc$ e $(y
+  \notin [y]$. Então também $y \nsless (y \nsplus y)^\nssucc$ e $(y
   \nsplus y)^\nssucc \notin [y]$. Mas $x = y \nsplus y$ ou $x = (y
   \nsplus y)^\nssucc$, logo $y \nsless x$ e $y \notin [x]$.
 \end{proof}
@@ -235,33 +234,34 @@ $z \nsless y$.
 \end{proof}
 
 \begin{prob}
-Escreva uma demonstração detalhada de
+Escreva uma prova detalhada da
 \olref[mod][mar][mpa]{prop:blocks-dense}. Qual !!{sentence} $\Th{PA}$
-deve !!{derive} para garantir a existência de~$z$? Por que
+deve derivar para garantir a existência de~$z$? Por que
 $x \nsless z$ e $z \nsless y$, e por que $[x] \neq [z]$ e
 $[z] \neq [y]$?
 \end{prob}
 
 \begin{explain}
 Os blocos não padrão são, portanto, ordenados como os racionais: eles
-formam uma ordenação linear densa !!{denumerable} sem extremidades. Pode-se mostrar
-que quaisquer duas ordenações !!{denumerable}s desse tipo são isomorfas. Segue-se
+formam uma ordem linear densa infinita enumerável sem extremos.
+Pode-se mostrar que quaisquer duas ordens infinitas enumeráveis
+desse tipo são isomorfas. Segue-se
 que, para quaisquer dois modelos não padrão !!{enumerable}s $\Struct{M}_1$ e
 $\Struct{M_2}$ da aritmética verdadeira, seus redutos à linguagem que contém
-apenas $<$ e $=$ são isomorfos. Com efeito, um isomorfismo $h$ pode ser
-definido do modo seguinte: as partes padrão de $\Struct{M_1}$ e
-$\Struct{M_2}$ são isomorfas ao modelo padrão $\Struct{N}$ e, portanto, entre
-si. Os blocos que compõem a parte não padrão são eles próprios ordenados como
-os racionais e, por conseguinte, isomorfos; um isomorfismo entre os blocos
+apenas $<$ e $=$ são isomorfos. De fato, um isomorfismo $h$ pode ser
+definido como segue: as partes padrão de $\Struct{M_1}$ e
+$\Struct{M_2}$ são isomorfas ao modelo padrão $\Struct{N}$ e, portanto, uma
+à outra. Os blocos que compõem a parte não padrão são eles próprios ordenados como
+os racionais e, portanto, isomorfos; um isomorfismo dos blocos
 pode ser estendido a um isomorfismo \emph{dentro} dos blocos emparelhando-se
-elementos arbitrários em cada um e fazendo-se então corresponder a imagem do
-sucessor de $x$ em $\Struct{M_1}$ ao sucessor da imagem de $x$ em
-$\Struct{M_2}$. Observe que disso \emph{não} se segue que
+elementos arbitrários em cada um e tomando-se então a imagem do
+sucessor de $x$ em $\Struct{M_1}$ como o sucessor da imagem de $x$ em
+$\Struct{M_2}$. Note que \emph{não} se segue que
 $\mathfrak{M}_1$ e $\mathfrak{M}_2$ sejam isomorfos na linguagem completa da
-aritmética (com efeito, o isomorfismo é sempre relativo a !!a{language}), pois
+aritmética (de fato, o isomorfismo é sempre relativo a !!a{language}), pois
 há maneiras não isomorfas de definir a adição e a multiplicação sobre
-$\Domain{M_1}$ e $\Domain{M_2}$. (Isso também decorre de um célebre teorema
-de Vaught segundo o qual o número de modelos enumeráveis de uma teoria
+$\Domain{M_1}$ e $\Domain{M_2}$. (Isso também decorre de um famoso teorema
+devido a Vaught segundo o qual o número de modelos enumeráveis de uma teoria
 completa não pode ser~2.)
 \end{explain}
 \end{document}
