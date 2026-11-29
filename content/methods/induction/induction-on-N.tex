@@ -25,7 +25,7 @@ $P(n)$ para todo $n \in \Nat$ consiste em:
 \end{enumerate}
 Para deixar isso bem claro, suponha que tenhamos tanto (1) quanto~(2).  Então
 (1) nos diz que $P(0)$ é verdadeiro.  Se também tivermos~(2), sabemos em
-particular que, se $P(0)$, então $P(0+1)$, isto é, $P(1)$. Isso decorre
+particular que, se $P(0)$, então $P(0+1)$, i.e., $P(1)$. Isso decorre
 da afirmação geral ``para qualquer~$k$, se $P(k)$ então $P(k+1)$'' ao
 pôr~$0$ no lugar de~$k$. Então, por modus ponens, temos que~$P(1)$. De (2)
 novamente, agora tomando $1$ por~$n$, temos: se $P(1)$ então~$P(2)$. Como
@@ -39,10 +39,10 @@ somas diferentes podemos lançar com $n$ dados.  Embora possa parecer
 bobo, vamos começar com $0$ dados.  Se você não tem dados, há apenas uma
 soma possível que você pode ``lançar'': nenhum ponto, que soma~$0$. Assim,
 o número de lançamentos possíveis diferentes é~$1$. Se você tem apenas um
-dado, isto é, $n=1$, há seis valores possíveis, de $1$ a~$6$. Com
+dado, i.e., $n=1$, há seis valores possíveis, de $1$ a~$6$. Com
 dois dados, podemos lançar qualquer soma de $2$ a $12$, ou seja, $11$
 possibilidades.  Com três dados, podemos lançar qualquer número de $3$ a
-$18$, isto é, $16$ possibilidades diferentes.  $1$, $6$, $11$, $16$: parece
+$18$, i.e., $16$ possibilidades diferentes.  $1$, $6$, $11$, $16$: parece
 um padrão: talvez a resposta seja $5n+1$?  É claro que $5n+1$ é o
 máximo possível, pois há apenas $5n+1$ números entre $n$,
 o menor valor que você pode lançar com $n$ dados (todos $1$) e $6n$, o
@@ -57,7 +57,7 @@ maior que você pode lançar (todos $6$).
 Seja $P(n)$ a afirmação: ``É possível lançar qualquer número entre
 $n$ e~$6n$ usando $n$~dados.''  Para usar a indução, provamos:
 \begin{enumerate}
-\item A \emph{base da indução} $P(1)$, isto é, com apenas um dado,
+\item A \emph{base da indução} $P(1)$, i.e., com apenas um dado,
   você pode lançar qualquer número entre $1$ e $6$.
 \item O \emph{passo da indução}, para todo $k$, se $P(k)$ então~$P(k+1)$.
 \end{enumerate}
@@ -67,7 +67,7 @@ todo número entre $1$ e~$6$ aparece em um dos lados. Então é
 possível lançar qualquer número entre $1$ e~$6$ usando um único
 dado.
 
-Para provar (2), supomos o antecedente do condicional, isto é,
+Para provar (2), supomos o antecedente do condicional, i.e.,
 $P(k)$. Essa suposição é chamada de \emph{hipótese indutiva}.  Nós a
 usamos para provar~$P(k+1)$. A parte difícil é encontrar um modo de pensar
 sobre os valores possíveis de um lançamento de $k+1$ dados em termos dos
@@ -82,14 +82,14 @@ e $6k+1$ lançando $k$~dados e depois rolando um~$1$ com o
 $(k+1)$-ésimo dado.  O que falta?  Os valores de $6k+2$ a $6k+6$.  Podemos
 obtê-los rolando $k$ dados em $6$ e depois um número entre $2$ e
 $6$ com nosso $(k+1)$-ésimo dado. Juntos, isso significa que, com $k+1$ dados,
-podemos lançar qualquer um dos números entre $k+1$ e $6(k+1)$, isto é,
+podemos lançar qualquer um dos números entre $k+1$ e $6(k+1)$, i.e.,
 provamos~$P(k+1)$ usando a suposição~$P(k)$, a hipótese
 indutiva.
 \end{proof}
 
 Muito frequentemente usamos a indução quando queremos provar algo sobre uma
 série de objetos (números, conjuntos, etc.) que é, ela própria, definida
-``indutivamente,'' isto é, definindo o $(n+1)$-ésimo objeto em termos do
+``indutivamente,'' i.e., definindo o $(n+1)$-ésimo objeto em termos do
 $n$-ésimo.  Por exemplo, podemos definir a soma~$s_n$ dos números naturais
 até~$n$ por
 \begin{align*}
