@@ -14,18 +14,18 @@ Quaisquer que sejam os conjuntos $a, b$, o conjunto $\{a, b\}$ existe.
 \]
 \end{axiom}
 
-Eis como justificar este axioma à luz da concepção iterativa. Suponhamos que $a$ está disponível no estágio $S$, e $b$ no estágio $T$. Seja $M$ o que quer que seja dos estágios $S$ e $T$ que ocorre mais tarde. Então, uma vez que $a$ e $b$ estão ambos disponíveis no estágio $M$, o conjunto $\{a,b\}$ é uma coleção possível disponível em qualquer estágio depois de $M$ (o que quer que seja o posterior).
+Eis como justificar esse axioma, usando a concepção iterativa. Suponha que $a$ está disponível no estágio $S$, e $b$ está disponível no estágio $T$. Seja $M$ aquele dos estágios $S$ e $T$ que vem depois. Então, como $a$ e $b$ estão ambos disponíveis no estágio $M$, o conjunto $\{a,b\}$ é uma coleção possível disponível em qualquer estágio depois de $M$ (seja qual for o maior).
 
-Mas espera!{} Porquê assumir que \emph{existem} estágios depois de $M$? Se não existir nenhum, a nossa justificação falha. Por isso, para justificar Pares, teremos de acrescentar outro princípio à história que contamos na \olref[sth][z][story]{sec}, nomeadamente:
+Mas espere!{} Por que assumir que \emph{há} estágios depois de $M$? Se não houver nenhum, então nossa justificativa falhará. Assim, para justificar Pares, teremos que acrescentar outro princípio à história que contamos na \olref[sth][z][story]{sec}, a saber:
 \begin{enumerate}
 	\item[] \stagessucc. Não há último estágio.
 \end{enumerate}
-Este princípio está justificado? Nada na história de Shoenfield afirmava
-\emph{explicitamente} que não há último estágio. Ainda assim, mesmo que seja
-(estritamente falando) um acréscimo à nossa história, encaixa bem na
-ideia básica de que os conjuntos se formam em estágios. Aceitá-lo-emos simplesmente no que se segue. E, assim, aceitaremos também o Axioma dos Pares.
+Esse princípio é justificado? Nada na história de Shoenfield afirmava
+\emph{explicitamente} que não há último estágio. Ainda assim, mesmo que ele seja
+(estritamente falando) um acréscimo extra à nossa história, ele se encaixa bem na
+ideia básica de que os conjuntos são formados em estágios. Vamos simplesmente aceitá-lo no que se segue. E, assim, aceitaremos também o Axioma dos Pares.
 
-Armados com este novo axioma, podemos provar a existência de muitos mais conjuntos. Por exemplo:
+Armados com esse novo Axioma, podemos provar a existência de muitos outros conjuntos. Por exemplo:
 
 \begin{prop}\ollabel{prop:pairsconsequences}
 Quaisquer que sejam os conjuntos $a$ e $b$, existem os seguintes conjuntos:
@@ -37,7 +37,7 @@ Quaisquer que sejam os conjuntos $a$ e $b$, existem os seguintes conjuntos:
 \end{prop}
 
 \begin{proof}
-\olref{singleton}. Por Pares, $\{a, a\}$ existe, o que é $\{a\}$ por
+\olref{singleton}. Por Pares, existe $\{a, a\}$, que é $\{a\}$ por
 Extensionalidade.
 
 \olref{binunion}. Por Pares, $\{a, b\}$ existe. Ora, $a \cup b = \bigcup
