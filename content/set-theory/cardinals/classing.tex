@@ -3,26 +3,26 @@
 \begin{document}
 
 \olfileid[pt]{sth}{cardinals}{classing}
-\olsection{Finito, Enumerável, Não Enumerável}
+\olsection{Finito, \usetoken{S}{enumerable}, \usetoken{S}{nonenumerable}}
 
-Agora que fomos introduzidos aos cardinais, vale a pena dedicar um
-pouco de tempo a variedades de cardinais;
-nomeadamente, cardinais finitos, !!{enumerable} e !!{nonenumerable}.
+Agora que fomos apresentados aos cardinais, vale a pena passar um
+pouco de tempo falando sobre diferentes variedades de cardinais;
+especificamente, cardinais finitos, !!{enumerable}s e !!{nonenumerable}s.
 
-Os nossos dois primeiros resultados implicam que os cardinais finitos serão exatamente
-os ordinais finitos, que definimos como os nossos \emph{números naturais}
-em \olref[z][infinity-again]{defnomega}:
+É consequência de nossos dois primeiros resultados que os cardinais finitos serão exatamente
+os ordinais finitos, que definimos como nossos \emph{números naturais}
+lá na \olref[z][infinity-again]{defnomega}:
 
 \begin{prop}\ollabel{finitecardisoequal}
 Sejam $n, m \in \omega$. Então $n = m$ sse $\cardeq{n}{m}$.
 \end{prop}
 
 \begin{proof}
-O sentido \emph{da esquerda para a direita} é trivial. Para provar \emph{da direita para a esquerda},
-suponha-se $\cardeq{n}{m}$ embora $n \neq m$. Por tricotomia, ou $n
-\in m$ ou $m \in n$; suponha-se, sem perda de generalidade, $n \in m$.
+A direção \emph{da esquerda para a direita} é trivial. Para provar \emph{da direita para a esquerda},
+suponha $\cardeq{n}{m}$ embora $n \neq m$. Pela Tricotomia, ou $n
+\in m$ ou $m \in n$; suponha $n \in m$, sem perda de generalidade.
 Então $n \subsetneq m$ e existe !!a{bijection} $f \colon m \to n$,
-logo $m$ é infinito de Dedekind, o que contradiz
+de modo que $m$ é infinito de Dedekind, o que contradiz a
 \olref[z][infinity-again]{naturalnumbersarentinfinite}.
 \end{proof}
 
@@ -38,7 +38,7 @@ Segue-se também que várias noções razoáveis do que possa significar
 descrever um cardinal como ``finito'' ou ``infinito'' coincidem:
 \begin{thm}\ollabel{generalinfinitycharacter}Para qualquer conjunto $A$, as seguintes afirmações são equivalentes:
 \begin{enumerate}
-	\item\ollabel{card:notinomega} $\card{A} \notin \omega$, isto é,
+	\item\ollabel{card:notinomega} $\card{A} \notin \omega$, i.e.,
 	$A$ não é um número natural;
 	\item\ollabel{card:omegaplus} $\omega \leq \card{A}$;
 	\item\ollabel{card:infinite} $A$ é infinito de Dedekind.
@@ -46,26 +46,26 @@ descrever um cardinal como ``finito'' ou ``infinito'' coincidem:
 \end{thm}
 
 \begin{proof}
-Por \olref[ord-arithmetic][using-addition]{ordinfinitycharacter},
-\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}, e
-\olref{naturalsarecardinals}.
+Pelo \olref[ord-arithmetic][using-addition]{ordinfinitycharacter},
+pelo \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} e
+pelo \olref{naturalsarecardinals}.
 \end{proof}
 
 Isto autoriza a seguinte \emph{definição} de algumas noções que usamos
-de forma informal na \olref[sfr][][]{part}:
+de forma bastante informal na \olref[sfr][][]{part}:
 
 \begin{defn}\ollabel{defnfinite}
-Diz-se que $A$ é \emph{finito} sse $\card{A}$ é um número natural,
-isto é, $\card{A} \in \omega$. Caso contrário, diz-se que $A$ é
+Dizemos que $A$ é \emph{finito} sse $\card{A}$ é um número natural,
+i.e., $\card{A} \in \omega$. Caso contrário, dizemos que $A$ é
 \emph{infinito}.
 \end{defn}
 \noindent
-Note-se que esta definição é apresentada no contexto de
-$\ZFC$. Afinal, precisamos do Bom ordenamento para garantir que todo o conjunto
-tem uma cardinalidade. E, de fato, sem o Bom ordenamento, pode existir um
-conjunto que nem é finito nem infinito de Dedekind. Voltaremos a
+Mas note que esta definição é apresentada contra o pano de fundo de
+$\ZFC$. Afinal, precisamos da Boa Ordenação para garantir que todo conjunto
+tem uma cardinalidade. E, de fato, sem a Boa Ordenação, pode haver um
+conjunto que não é nem finito nem infinito de Dedekind. Voltaremos a
 este tipo de questão no \olref[choice][]{chap}. Por ora, continuamos a
-assumir o Bom ordenamento.
+nos apoiar na Boa Ordenação.
 
 Passemos agora dos cardinais finitos aos cardinais infinitos.
 Eis dois pontos elementares:
@@ -77,28 +77,28 @@ $\omega$ é o menor cardinal infinito.
 \begin{proof}
 $\omega$ é um cardinal, pois $\omega$ é infinito de Dedekind e se
 $\cardeq{\omega}{n}$ para algum $n \in \omega$ então $n$ seria infinito de Dedekind,
-contrariando
-\olref[z][infinity-again]{naturalnumbersarentinfinite}. Ora,
+contradizendo a
+\olref[z][infinity-again]{naturalnumbersarentinfinite}. Agora,
 $\omega$ é o menor cardinal infinito por definição.
 \end{proof}
 
 \begin{cor}
-Todo o cardinal infinito é um ordinal limite.
+Todo cardinal infinito é um ordinal limite.
 \end{cor}
 
 \begin{proof}
-Seja $\alpha$ um ordinal sucessor infinito, logo $\alpha = \beta
-\ordplus 1$ para algum $\beta$. Por \olref{finitecardisoequal}, $\beta$
-também é infinito, logo $\cardeq{\beta}{\beta \ordplus 1}$ por
-\olref[ord-arithmetic][using-addition]{ordinfinitycharacter}. Ora,
-$\card{\beta} = \card{\beta\ordplus 1} = \card{\alpha}$ por
-\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}, logo
+Seja $\alpha$ um ordinal sucessor infinito, de modo que $\alpha = \beta
+\ordplus 1$ para algum $\beta$. Pela \olref[z][infinity-again]{defnomega}, $\beta$
+também é infinito, logo $\cardeq{\beta}{\beta \ordplus 1}$ pelo
+\olref[ord-arithmetic][using-addition]{ordinfinitycharacter}. Agora,
+$\card{\beta} = \card{\beta\ordplus 1} = \card{\alpha}$ pelo
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}, de modo que
 $\alpha \neq \card{\alpha}$.
 \end{proof}
 
-Já na \olref[sfr][siz][enm-alt]{defn:enumerable}, assinalamos que
-podemos distinguir conjuntos infinitos !!{enumerable} de conjuntos infinitos
-!!{nonenumerable}. Essa definição conduz naturalmente ao seguinte:
+Agora, já na \olref[sfr][siz][enm-alt]{defn:enumerable}, assinalamos que
+podemos distinguir entre conjuntos infinitos !!{enumerable}s e
+!!{nonenumerable}s. Essa definição leva naturalmente ao seguinte:
 
 \begin{prop}
 $A$ é !!{enumerable} sse $\card{A} \leq \omega$, e $A$ é
@@ -106,45 +106,45 @@ $A$ é !!{enumerable} sse $\card{A} \leq \omega$, e $A$ é
 \end{prop}
 
 \begin{proof}
-Por tricotomia, as duas afirmações são equivalentes, bastando provar
-que $A$ é !!{enumerable} sse $\card{A} \leq \omega$. Para
+Pela Tricotomia, as duas afirmações são equivalentes, de modo que basta provar
+que $A$ é !!{enumerable} sse $\card{A} \leq \omega$. Para a direção
 \emph{da direita para a esquerda}: se $\card{A} \leq \omega$, então
-$\cardle{A}{\omega}$ por
-\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} e
-\olref{omegaisacardinal}. Para \emph{da esquerda para a direita}: suponha-se $A$
-!!{enumerable}; então, por \olref[sfr][siz][enm-alt]{defn:enumerable}, há
+$\cardle{A}{\omega}$ pelo
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} e pelo
+\olref{omegaisacardinal}. Para a direção \emph{da esquerda para a direita}: suponha que $A$ é
+!!{enumerable}; então, pela \olref[sfr][siz][enm-alt]{defn:enumerable}, há
 três casos possíveis:
 \begin{enumerate}
-	\item se $A = \emptyset$, então $\card{A} = 0 \in \omega$, por
-	\olref{naturalsarecardinals} e
+	\item se $A = \emptyset$, então $\card{A} = 0 \in \omega$, pelo
+	\olref{naturalsarecardinals} e pelo
 	\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}.
-	\item se $\cardeq{n}{A}$, então $\card{A} = n \in \omega$, por
-	\olref{naturalsarecardinals} e
+	\item se $\cardeq{n}{A}$, então $\card{A} = n \in \omega$, pelo
+	\olref{naturalsarecardinals} e pelo
 	\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}.
-	\item se $\cardeq{\omega}{A}$, então $\card{A} = \omega$, por \olref{omegaisacardinal}.
+	\item se $\cardeq{\omega}{A}$, então $\card{A} = \omega$, pelo \olref{omegaisacardinal}.
 \end{enumerate}
-Em todos os casos, $\card{A} \leq \omega$.
+Logo, em todos os casos, $\card{A} \leq \omega$.
 \end{proof}
 \noindent
-De fato, $\omega$ tem um lugar especial. Embora existam muitos ordinais contáveis:
+De fato, $\omega$ tem um lugar especial. Embora haja muitos ordinais enumeráveis:
 
 \begin{cor}
 $\omega$ é o único cardinal infinito !!{enumerable}.
 \end{cor}
 
 \begin{proof}
-Seja $\cardfont{a}$ um cardinal infinito enumerável. Como
+Seja $\cardfont{a}$ um cardinal infinito !!{enumerable}. Como
 $\cardfont{a}$ é infinito, $\omega \leq \cardfont{a}$. Como
-$\cardfont{a}$ é um cardinal infinito enumerável, $\cardfont{a} =
-\card{\cardfont{a}} \leq \omega$. Logo $\cardfont{a} = \omega$ por
-tricotomia. \end{proof}
+$\cardfont{a}$ é um cardinal !!{enumerable}, $\cardfont{a} =
+\card{\cardfont{a}} \leq \omega$. Logo $\cardfont{a} = \omega$ pela
+Tricotomia. \end{proof}
 
-Claro que existem infinitos cardinais. Poderíamos perguntar:
+É claro que há infinitos cardinais. Assim, poderíamos perguntar:
 \emph{Quantos cardinais há?} Os resultados seguintes mostram que
-convém reconsiderar essa pergunta.
+talvez queiramos reconsiderar essa pergunta.
 
 \begin{prop}\ollabel{unioncardinalscardinal}
-Se todo o membro de $X$ é um cardinal, então $\bigcup X$ é um cardinal.
+Se todo membro de $X$ é um cardinal, então $\bigcup X$ é um cardinal.
 \end{prop}
 
 \begin{proof}
@@ -152,19 +152,19 @@ Se todo o membro de $X$ é um cardinal, então $\bigcup X$ é um cardinal.
 \bigcup X$ um ordinal; então $\alpha \in \cardfont{b} \in X$ para
 algum cardinal $\cardfont{b}$. Como $\cardfont{b}$ é um cardinal,
 $\cardless{\alpha}{\cardfont{b}}$. Como $\cardfont{b} \subseteq
-\bigcup X$, tem-se $\cardle{\cardfont{b}}{\bigcup X}$, e portanto
+\bigcup X$, temos $\cardle{\cardfont{b}}{\bigcup X}$, e portanto
 $\cardneq{\alpha}{\bigcup X}$. Generalizando, $\bigcup X$ é um
 cardinal.
 \end{proof}
 
 \begin{thm}\ollabel{lem:NoLargestCardinal}
-Não existe um cardinal máximo.
+Não existe um maior cardinal.
 \end{thm}
 
 \begin{proof}
-Para qualquer cardinal $\cardfont{a}$, o teorema de Cantor
-(\olref[sfr][siz][car]{thm:cantor}) e
-\olref[cardinals][cardsasords]{lem:CardinalsExist} implicam que
+Para qualquer cardinal $\cardfont{a}$, é consequência do Teorema de Cantor
+(\olref[sfr][siz][car]{thm:cantor}) e do
+\olref[cardinals][cardsasords]{lem:CardinalsExist} que
 $\cardfont{a} < \card{\Pow{\cardfont{a}}}$.
 \end{proof}
 
@@ -173,14 +173,14 @@ O conjunto de todos os cardinais não existe.
 \end{thm}
 
 \begin{proof}
-Por redução ao absurdo, suponha-se $C = \Setabs{\cardfont{a}}{\cardfont{a} \text{
-é um cardinal}}$. Ora, $\bigcup C$ é um cardinal por
-\olref{unioncardinalscardinal}, logo por \olref{lem:NoLargestCardinal}
-existe um cardinal $\cardfont{b} > \bigcup C$. Por definição
-$\cardfont{b} \in C$, logo $\cardfont{b} \subseteq \bigcup{C}$, donde
+Por redução ao absurdo, suponha $C = \Setabs{\cardfont{a}}{\cardfont{a} \text{
+é um cardinal}}$. Agora, $\bigcup C$ é um cardinal pela
+\olref{unioncardinalscardinal}, logo, pelo \olref{lem:NoLargestCardinal},
+existe um cardinal $\cardfont{b} > \bigcup C$. Por definição,
+$\cardfont{b} \in C$, logo $\cardfont{b} \subseteq \bigcup{C}$, de modo que
 $\cardfont{b} \leq \bigcup C$, uma contradição.
 \end{proof}
 
-Compare isto com o paradoxo de Russell e com Burali-Forti.
+Você deve comparar isto tanto com o Paradoxo de Russell quanto com Burali-Forti.
 
 \end{document}

@@ -5,73 +5,75 @@
 \olfileid[pt]{sth}{cardinals}{cardsasords}
 \olsection{Cardinais como Ordinais}
 
-De fato, a nossa teoria dos cardinais fará uso (descarado) da nossa
-teoria dos ordinais. Ou seja: definiremos os cardinais como certos
+De fato, nossa teoria dos cardinais simplesmente fará uso (descarado) de nossa
+teoria dos ordinais. Isto é: simplesmente definiremos os cardinais como certos
 ordinais específicos. Em particular, proporemos o seguinte:
 
 \begin{defn}\ollabel{defcardinalasordinal}
 Se $A$ pode ser bem ordenado, então $\card{A}$ é o menor ordinal
 $\gamma$ tal que $\cardeq{A}{\gamma}$. Para qualquer ordinal $\gamma$,
-diz-se que $\gamma$ é um \emph{cardinal} sse $\gamma = \card{\gamma}$.
+dizemos que $\gamma$ é um \emph{cardinal} sse $\gamma = \card{\gamma}$.
 \end{defn}
 
-Acabamos de usar a locução ``$A$ pode ser bem ordenado''. Como quase
-sempre em matemática, a locução modal aqui é apenas um atalho para uma asserção existencial: dizer ``$A$ pode ser
-bem ordenado'' é dizer ``existe uma relação que
+Acabamos de usar a expressão ``$A$ pode ser bem ordenado''. Como é quase
+sempre o caso em matemática, a locução modal aqui é apenas uma
+glosa informal de uma afirmação existencial: dizer ``$A$ pode ser
+bem ordenado'' é apenas dizer ``existe uma relação que
 bem ordena~$A$''.
 
-Há contudo um problema com \olref{defcardinalasordinal}. Gostaríamos
-que \emph{todo} o conjunto tivesse um tamanho, isto é, que
+Mas há um empecilho com a \olref{defcardinalasordinal}. Gostaríamos
+que \emph{todo} conjunto tivesse um tamanho, i.e., que
 $\card{A}$ existisse para todo~$A$. A definição que acabamos de dar,
-porém, começa por uma condicional: ``\emph{Se} $A$ pode ser
-bem ordenado\ldots''. Se existir algum conjunto $A$ que não possa ser
-bem ordenado, a nossa definição simplesmente deixa de definir um objeto~$\card{A}$.
+porém, começa com um condicional: ``\emph{Se} $A$ pode ser
+bem ordenado\ldots''. Se existe algum conjunto $A$ que não pode ser
+bem ordenado, então nossa definição simplesmente deixará de definir um objeto~$\card{A}$.
 
-Logo, para usar \olref{defcardinalasordinal}, precisamos de uma garantia de que
-todo o conjunto pode ser bem ordenado. Infelizmente, essa garantia não está
-disponível em~$\ZF$. Assim, se queremos usar
-\olref{defcardinalasordinal}, não há alternativa senão acrescentar um novo
+Assim, para usar a \olref{defcardinalasordinal}, precisamos de uma garantia de que
+todo conjunto pode ser bem ordenado. Infelizmente, porém, esta garantia não está
+disponível em~$\ZF$. Assim, se queremos usar a
+\olref{defcardinalasordinal}, não há alternativa a não ser acrescentar um novo
 axioma, tal como:
-\begin{axiom}[Bom ordenamento]
-Todo o conjunto pode ser bem ordenado.
+\begin{axiom}[Boa Ordenação]
+Todo conjunto pode ser bem ordenado.
 \end{axiom}
-Discutiremos se o axioma do bom ordenamento é aceitável em
-\olref[choice][]{chap}. Daqui em diante, porém, simplesmente o admitiremos. E, com ele, é bastante direto provar
-que os cardinais (tal como definidos na \olref{defcardinalasordinal}) existem e
-comportam-se bem:
+Discutiremos se o Axioma da Boa Ordenação é aceitável no
+\olref[choice][]{chap}. De agora em diante, porém, simplesmente nos
+serviremos dele. E, usando-o, é bastante simples provar
+que os cardinais (como definidos na \olref{defcardinalasordinal}) existem e
+se comportam bem:
 
 \begin{lem}\ollabel{lem:CardinalsExist}
-Para todo o conjunto $A$:
+Para todo conjunto $A$:
 \begin{enumerate}
 	\item\ollabel{cardaexists} $\card{A}$ existe e é único;
 	\item\ollabel{cardaapprox}  $\cardeq{\card{A}}{A}$;
-	\item\ollabel{cardaidem}  $\card{A}$ é um cardinal, isto é,
+	\item\ollabel{cardaidem}  $\card{A}$ é um cardinal, i.e.,
 	$\card{A} = \card{\card{A}}$;
 \end{enumerate}
 \end{lem}
 
 \begin{proof}
-Fixe $A$. Pelo Bom ordenamento, existe um bom ordenamento $\tuple{A, R}$. Por
+Fixe $A$. Pela Boa Ordenação, existe uma boa ordenação $\tuple{A, R}$. Pelo
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}, $\tuple{A,
-R}$ é isomorfo a um único ordinal, $\beta$. Logo
-$\cardeq{A}{\beta}$. Por indução transfinita, existe um único
-ordinal mínimo, $\gamma$, tal que $\cardeq{A}{\gamma}$. Logo $\card{A}
+R}$ é isomorfa a um único ordinal, $\beta$. Logo
+$\cardeq{A}{\beta}$. Por Indução Transfinita, existe um único
+menor ordinal, $\gamma$, tal que $\cardeq{A}{\gamma}$. Logo $\card{A}
 = \gamma$, o que estabelece \olref{cardaexists} e \olref{cardaapprox}.
-Para \olref{cardaidem}, note-se que se $\delta \in \gamma$ então
-$\cardless{\delta}{A}$, pela escolha de $\gamma$, logo também
-$\cardless{\delta}{\gamma}$ pois a equipotência é uma relação de equivalência
+Para estabelecer \olref{cardaidem}, note que, se $\delta \in \gamma$, então
+$\cardless{\delta}{A}$, pela nossa escolha de $\gamma$, de modo que também
+$\cardless{\delta}{\gamma}$, pois a equinumerosidade é uma relação de equivalência
 (\olref[sfr][siz][equ]{equinumerosityisequi}). Logo $\gamma =
 \card{\gamma}$.
 %So, for reductio, suppose that there is some ordinal $\delta \in \gamma$ such that $\cardeq{\gamma}{\delta}$. Then, $\cardeq{\cardeq{A}{\gamma}}{\delta}$ so that $\cardeq{A}{\delta}$ by \olref[sfr][set][equ]{equinumerosityisequi}, which contradicts the choice of $\gamma$ as the least ordinal such that $\cardeq{A}{\gamma}$.
 \end{proof}
 
-O resultado seguinte garante o Princípio de Cantor, e mais ainda.
-(Note-se que os cardinais herdam a ordem dos ordinais, isto é,
+O próximo resultado garante o Princípio de Cantor, e mais ainda.
+(Note que os cardinais herdam sua ordenação dos ordinais, i.e.,
 $\cardfont{a} < \cardfont{b}$ sse $\cardfont{a} \in \cardfont{b}$. Ao
 formular isto, usaremos letras Fraktur para objetos que sabemos serem
-cardinais. Isto é bastante usual. Uma alternativa comum é usar
-letras gregas, já que os cardinais são ordinais, escolhendo-as do
-meio do alfabeto, por exemplo $\kappa, \lambda$.):
+cardinais. Isto é bastante padrão. Uma alternativa comum é usar
+letras gregas, já que os cardinais são ordinais, mas escolhê-las do
+meio do alfabeto, p.ex.: $\kappa, \lambda$.):
 \begin{lem}\ollabel{lem:CardinalsBehaveRight}
 Para quaisquer conjuntos $A$ e $B$:
 \begin{align*}
@@ -82,9 +84,9 @@ Para quaisquer conjuntos $A$ e $B$:
 \end{lem}
 
 \begin{proof}
-Provaremos o sentido da esquerda para a direita da segunda afirmação (os
-outros casos são semelhantes e ficam como exercício). Considere-se
-o diagrama seguinte:
+Provaremos a direção da esquerda para a direita da segunda afirmação (os
+outros casos são semelhantes, e ficam como exercício). Assim, considere
+o seguinte diagrama:
 \begin{center}
 	\begin{tikzpicture}
 	\node (nodea) {$A$};
@@ -97,28 +99,30 @@ o diagrama seguinte:
 	\draw[->, dashed] (nodecarda)--(nodecardb);
 \end{tikzpicture}
 \end{center}
-As setas duplas indicam !!{bijection}s, cuja existência é
-garantida por \olref{lem:CardinalsExist}. Ao supor
-$\cardle{A}{B}$, existe !!a{injection}  $A\to B$. Seguindo
-as setas de $\card{A}$ para $A$, para $B$ e para $\card{B}$,
-obtém-se !!a{injection} $\card{A} \to \card{B}$ (a seta tracejada).
-\end{proof}\noindent Pode ainda usar-se \olref{lem:CardinalsBehaveRight}
-para voltar a provar Cantor--Bernstein. Trata-se da afirmação de que se
-$\cardle{A}{B}$ e $\cardle{B}{A}$ então $\cardeq{A}{B}$. A enunciamos
-como \olref[sfr][siz][sb]{thm:schroder-bernstein}, mas a provamos primeiro---com algum esforço---em \olref[sfr][infinite][card-sb]{sec}.
-Considere-se:
+As setas de duas pontas indicam !!{bijection}s, cuja existência é
+garantida pelo \olref{lem:CardinalsExist}. Ao supor que
+$\cardle{A}{B}$, existe !!a{injection}  $A\to B$. Agora, seguindo
+as setas de $\card{A}$ para $A$, para $B$, para $\card{B}$,
+obtemos !!a{injection} $\card{A} \to \card{B}$ (a seta tracejada).
+\end{proof}\noindent Podemos também usar o \olref{lem:CardinalsBehaveRight}
+para provar novamente Schr\"{o}der--Bernstein. Esta é a afirmação de que, se
+$\cardle{A}{B}$ e $\cardle{B}{A}$, então $\cardeq{A}{B}$. Nós a enunciamos
+como o \olref[sfr][siz][sb]{thm:schroder-bernstein}, mas a provamos pela
+primeira vez---com algum esforço---na \olref[sfr][infinite][card-sb]{sec}.
+Agora considere:
 
 \begin{proof}[Nova prova de Schr\"oder-Bernstein]
 Se $\cardle{A}{B}$ e $\cardle{B}{A}$, então $\card{A} \leq \card{B}$
-e $\card{B} \leq \card{A}$ por \olref{lem:CardinalsBehaveRight}. Logo
-$\card{A} = \card{B}$ e $\cardeq{A}{B}$ por tricotomia e
+e $\card{B} \leq \card{A}$ pelo \olref{lem:CardinalsBehaveRight}. Logo
+$\card{A} = \card{B}$ e $\cardeq{A}{B}$ pela Tricotomia e pelo
 \olref{lem:CardinalsBehaveRight}.
 \end{proof}
 \noindent
-Embora seja uma prova muito simples, apoia-se implicitamente na Substituição (para assegurar
-\olref[ordinals][ordtype]{thmOrdinalRepresentation}) e no
-Bom ordenamento (para garantir \olref{lem:CardinalsBehaveRight}). Em
-contraste, a prova na \olref[sfr][infinite][card-sb]{sec} era muito
-mais autônoma (de fato, pode efetuar-se em~$\Zminus$).
+Embora esta seja uma prova muito simples, ela depende implicitamente tanto da
+Substituição (para assegurar o
+\olref[ordinals][ordtype]{thmOrdinalRepresentation}) quanto da
+Boa Ordenação (para garantir o \olref{lem:CardinalsBehaveRight}). Em
+contraste, a prova da \olref[sfr][infinite][card-sb]{sec} era muito
+mais autossuficiente (de fato, ela pode ser realizada em~$\Zminus$).
 
 \end{document}
