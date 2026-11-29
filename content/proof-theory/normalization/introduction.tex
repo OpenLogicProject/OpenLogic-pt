@@ -13,7 +13,7 @@
 Se você derivou um condicional~$!A \lif !B$, talvez possa usá-lo
 em !!a{proof} de~$!B$ mediante~\Elim{\lif}. Isso, naturalmente, também
 exigiria !!a{proof}~$\delta_1$ de~$!A$. É bastante provável que sua
-!!{proof}~$\delta_1$ de~$!A \lif !B$ termine em~\Intro{\lif}, que
+!!{proof} de~$!A \lif !B$ termine em~\Intro{\lif}, que
 transforma !!a{proof}~$\delta_2$ de~$!B$ a partir da hipótese aberta~$!A$
 em uma de~$!A \lif !B$. Nesse caso, sua !!{proof} final tem
 a forma
@@ -24,7 +24,7 @@ a forma
 \DischargeRule{\Intro{\lif}}{x}
 \UnaryInfC{$!A \lif !B$}
 \AxiomC{}
-\RightLabel{$\delta_2$}
+\RightLabel{$\delta_1$}
 \DeduceC{$!A$}
 \RightLabel{\Elim{\lif}}
 \BinaryInfC{$!B$}

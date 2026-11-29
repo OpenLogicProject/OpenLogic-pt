@@ -64,7 +64,7 @@ conta todas essas possibilidades, definimos os desvios usando certos
 tipos de sequências de ocorrências de !!{formula} em uma
 \Log{N1i}-prova, chamadas \emph{segmentos}. Em nosso exemplo, trata-se de uma
 sequência de ocorrências de~$!A \lif !B$ em que uma premissa menor de
-$\Elim{\lor}$ ou de $\Elim{\lexists}$ sucede à conclusão correspondente.
+$\Elim{\lor}$ ou de $\Elim{\lexists}$ é seguida pela conclusão correspondente.
 No exemplo, há dois segmentos desse tipo, cada um com três ocorrências
 de~$!A \lif !B$. Eis a definição oficial.
 
@@ -77,7 +77,7 @@ $\delta$, na qual
   \item $!A_n$ não é uma premissa menor de \Elim{\lor} nem de
   \Elim{\lexists};
   \item Para $i = 1$, \dots,~$n-1$, $!A_i$ é uma premissa menor de
-  \Elim{\lor} ou de \Elim{\lexists}, e $A_{i+1}$ é a conclusão dessa
+  \Elim{\lor} ou de \Elim{\lexists}, e $!A_{i+1}$ é a conclusão dessa
   inferência.
 \end{enumerate}
 O \emph{comprimento} desse segmento é~$n$.
@@ -96,7 +96,7 @@ Note que um segmento de corte não precisa começar com a conclusão de
 uma regra de !!{introduction}. Exige-se apenas que ele termine com a
 premissa maior de uma regra de !!{elimination}. No entanto, um segmento
 de comprimento~$1$ precisa, sim, ser a conclusão de uma regra de
-!!{introduction} para contar como corte.
+!!{introduction} ou de~\FalseInt{} para contar como corte.
 
 \begin{defn}
 O \emph{posto} de um corte é~$\depth{!A}$. O \emph{posto de

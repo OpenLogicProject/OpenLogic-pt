@@ -19,7 +19,7 @@ conclusão de (\Elim{\lor} ou \Elim{\lexists}) e dependendo da inferência de
 !!{elimination} da qual ela é a premissa maior.
 
 Por exemplo, se as inferências envolvidas são \Elim{\lor} e
-\Elim{\land}, $!A \ident !B \lor !C$ e há uma
+\Elim{\land}, $!A \ident !B \land !C$ e há uma
 sub-!!{proof}~$\delta_1$ que termina em:
 \[
 \AxiomC{}
@@ -317,7 +317,7 @@ Dê as conversões de permutação para \Elim{\lor} seguida de
 
 \begin{prob}
 Dê as conversões de permutação para \Elim{\lexists} seguida de
-\Elim{\exists}. Explique por que nenhuma condição de variável própria é
+\Elim{\lexists}. Explique por que nenhuma condição de variável própria é
 violada nesta última.
 \end{prob}
 
@@ -372,7 +372,7 @@ poderíamos recear que a variável própria~$c$ ocorresse, digamos, em~$!D$.
 Afinal, a hipótese $!D$ é descarregada acima da
 $\Elim{\lexists}$ original e, portanto, na !!{proof} original ela não
 ocorre em uma hipótese que esteja aberta acima da premissa maior da
-inferência~\Elim{\exists}; assim, ali a condição de variável própria
+inferência~\Elim{\lexists}; assim, ali a condição de variável própria
 é satisfeita. Mas, na nova !!{proof}, $!D$~só é descarregada depois das
 inferências~\Elim{\lexists} e, portanto, a condição de variável própria
 seria violada. Lembre-se, contudo, de que supomos que nossas !!{proof}s são

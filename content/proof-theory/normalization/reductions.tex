@@ -63,8 +63,8 @@ cada inferência em~$\delta_3$ que descarrega hipóteses dá origem a
 possivelmente várias cópias, que descarregam as hipóteses
 correspondentes em~$\Subst{\delta_2}{\delta_3}{!B^x}$.
 
-Todo corte que esteja inteiramente dentro de $\delta_2$, $\delta_3$ ou
-$\delta_4$, ou inteiramente fora de~$\delta_1$ em~$\delta$, permanece
+Todo corte que esteja inteiramente dentro de $\delta_2$ ou
+$\delta_3$, ou inteiramente fora de~$\delta_1$ em~$\delta$, permanece
 inalterado: ele ainda envolve as mesmas !!{formula}s e passa pelas
 mesmas inferências; portanto, tem, em particular, o mesmo posto e o
 mesmo comprimento que o corte correspondente em~$\delta$. Removemos um
@@ -97,7 +97,7 @@ Contudo, duas coisas podem acontecer:
   uma inferência de !!{elimination}) ou a última ocorrência de
   !!{formula} de um segmento de corte (premissa maior de uma inferência
   de !!{elimination} e conclusão de~\Elim{\lor} ou \Elim{\lexists}).
-  Se $B^x$ era uma premissa menor
+  Se $!B^x$ era uma premissa menor
   de \Elim{\lor} ou \Elim{\lexists}, ela já era a primeira ocorrência
   de !!{formula} de um segmento, e possivelmente de um segmento de
   corte. Na nova !!{proof}, esse segmento pode agora ser mais longo.
@@ -303,10 +303,10 @@ substituíssemos
 \AxiomC{$\Discharge{!B}{x}$}
 \RightLabel{$\delta_3$}
 \DeduceC{$!D$}
-\AxiomC{$\Discharge{!C}{x}$}
+\AxiomC{$\Discharge{!C}{y}$}
 \RightLabel{$\delta_4$}
 \DeduceC{$!D$}
-\RightLabel{\Elim{\lor}}
+\DischargeRule{\Elim{\lor}}{x\,y}
 \TrinaryInfC{$!D$}
 \DisplayProof
 \quad\text{por}\quad

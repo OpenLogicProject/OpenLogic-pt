@@ -12,7 +12,7 @@
 
 !!^{proof}s em \Log{N2i} podem ser traduzidas para !!{proof}s em \Log{G2i}
 e vice-versa. Antes de mais nada, a tradução de !!{proof}s sem corte
-de \Log{2i} resulta em !!{proof}s normais de \Log{N2i}.
+de \Log{G2i} resulta em !!{proof}s normais de \Log{N2i}.
 
 Para enunciar o resultado, precisamos de um pouco de terminologia que nos
 permita relacionar mais facilmente os antecedentes de sequentes em~\Log{N2i}
@@ -24,7 +24,7 @@ em~$\Gamma$.
 
 \begin{cor}
 Se $\Log{G2i} \Proves \Gamma \Sequent \Delta$, então existe uma
-\Log{N2c}-!!{proof} normal~$\delta$ de $\Gamma' \Sequent !C$, em que o
+\Log{N2i}-!!{proof} normal~$\delta$ de $\Gamma' \Sequent !C$, em que o
 conjunto~$\Gamma'$ de !!{formula}s rotuladas corresponde ao
 multiconjunto~$\Gamma$, i.e., para toda !!{formula}~$!A$, o número de
 !!{element}s de~$\Gamma'$ da forma $x : !A$ é menor ou igual à
@@ -157,10 +157,10 @@ Se $\delta$ termina em uma regra de inferência, distinguimos casos:
   \]
   A hipótese de indução se aplica a $\delta_1$,
   pois o número de inferências em $\delta$ é o número
-  de inferências em $\delta'$ mais~$1$.
+  de inferências em $\delta_1$ mais~$1$.
 
   Pela hipótese de indução, existe uma \Log{G2i}-!!{proof} $\pi_1$ de
-  $x:!D, \Gamma_1 \Sequent !A$. 
+  $!D, \Gamma_1' \Sequent !A$.
   Obtemos a !!{proof}~$\pi$ aplicando \LeftR{\land}:
   \[
   \AxiomC{}
@@ -274,11 +274,11 @@ Se $\delta$ termina em uma regra de inferência, distinguimos casos:
   pois o número de inferências em $\delta$ é a soma dos números
   de inferências em $\delta_1$ e~$\delta_2$, mais~$1$ para contar a
   inferência \Elim{\lif} no início do ramo principal. (Se essa
-  inferência também for a última inferência~$R$ em $\delta$, então $\delta_1$
+  inferência também for a última inferência~$R$ em $\delta$, então $\delta_2$
   contém $0$ inferências.)
 
   Pela hipótese de indução, existem \Log{G2i}-!!{proof}s $\pi_1$ de
-  $\Gamma_1 \Sequent !D$ e $\pi_2$ de $!E, \Gamma_1' \Sequent !A$.
+  $\Gamma_1' \Sequent !D$ e $\pi_2$ de $!E, \Gamma_2' \Sequent !A$.
   Obtemos a !!{proof}~$\pi$ aplicando \LeftR{\lif}:
   \[
   \AxiomC{}
