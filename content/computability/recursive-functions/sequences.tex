@@ -144,8 +144,8 @@ Escreveremos $s \concat t$ em vez de $\fn{concat}(s,t)$.
 Será útil podermos limitar o código numérico de uma sequência em termos
 de seu comprimento e de seu maior elemento. Suponha que $s$ seja uma
 sequência de comprimento~$k$ cujos elementos sejam todos menores ou
-iguais a certo número~$x$. Então $s$ tem, no máximo, $k$ fatores primos,
-cada um deles, no máximo,~$p_{k-1}$, e cada um elevado, no máximo, a
+iguais a certo número~$x$. Então $s$ tem no máximo $k$ fatores primos,
+cada um deles no máximo igual a~$p_{k-1}$ e cada um elevado a no máximo
 $x+1$ na fatoração prima de~$s$. Em outras palavras, se definirmos
 \[
 \fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
