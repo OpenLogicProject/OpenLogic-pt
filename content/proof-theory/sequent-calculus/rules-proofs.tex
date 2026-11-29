@@ -65,7 +65,7 @@ dessas regras especificadas esquematicamente, juntamente com alguns
 sequentes (também especificados esquematicamente) que contam como axiomas.
 !!^{proof}s em tal sistema são árvores finitas de sequentes geradas
 indutivamente a partir de axiomas pelo uso das regras de inferência. Cada
-folha é um axioma, e qualquer outro sequente decorre dos sequentes
+folha é um axioma, e qualquer outro sequente segue dos sequentes
 imediatamente acima dele por uma das regras de inferência do sistema.
 
 \begin{defn}\ollabel{defn:proof}
@@ -74,7 +74,7 @@ sequentes definidas indutivamente da seguinte maneira:
 \begin{enumerate}
   \item\ollabel{defn:prf:axiom} Todo axioma é !!a{proof}.
   \item\ollabel{defn:prf:one-prem} Se $\pi_1$ é !!a{proof} que termina em
-  um sequente~$S_1$, e $S$ é um sequente que decorre de~$S_1$ por uma
+  um sequente~$S_1$, e $S$ é um sequente que segue de~$S_1$ por uma
   regra~$R$ de uma premissa, então
   \[
   \AxiomC{}
@@ -86,7 +86,7 @@ sequentes definidas indutivamente da seguinte maneira:
   \]
   é !!a{proof}.
   \item\ollabel{defn:prf:two-prem} Se $\pi_1$ e $\pi_2$ são !!{proof}s que terminam nos sequentes~$S_1$ e~$S_2$, e $S$ é um
-  sequente que decorre de~$S_1$ e~$S_2$ por uma regra~$R$ de duas premissas, então
+  sequente que segue de~$S_1$ e~$S_2$ por uma regra~$R$ de duas premissas, então
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
