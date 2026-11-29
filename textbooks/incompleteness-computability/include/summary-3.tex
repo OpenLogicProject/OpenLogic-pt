@@ -1,0 +1,31 @@
+A prova dos teoremas da incompletude requer que tenhamos uma maneira
+de falar sobre demonstrabilidade em uma teoria (como $\Th{PA}$) na
+linguagem da própria teoria, i.e., na linguagem da
+aritmética. Mas a linguagem da aritmética só trata de números,
+não de fórmulas ou !!{derivation}s.  A solução para esse problema é
+definir um mapeamento sistemático de !!{formula}s e !!{derivation}s para
+números. O número associado a !!a{formula} ou a !!a{derivation}
+é chamado de seu \textbf{número de G\"odel}.  Se $!A$ é !!a{formula},
+$\Gn{!A}$ é seu número de G\"odel. Mostramos que operações importantes sobre
+!!{formula}s se tornam funções recursivas
+primitivas sobre os respectivos números de
+G\"odel. Por exemplo, $\Subst{!A}{t}{x}$, a operação de
+substituir por um termo~$t$ toda ocorrência livre de~$x$ em~$!A$,
+corresponde a uma função aritmética $\fn{subst}(n,m,k)$ que, se
+aplicada aos números de G\"odel de $!A$, $t$ e $x$, produz o
+número de G\"odel de~$\Subst{!A}{t}{x}$. Em outras palavras,
+$\fn{subst}(\Gn{!A}, \Gn{t}, \Gn{x}) = \Gn{\Subst{!A}{t}{x}}$.
+Do mesmo modo, propriedades de !!{derivation}s
+se tornam relações recursivas primitivas sobre os respectivos números de
+G\"odel.  Em particular, a propriedade $\fn{Deriv}(n)$ que vale
+para~$n$ se ele é o número de G\"odel de uma !!{derivation} correta em
+dedução natural é recursiva primitiva.  Mostrar que elas são
+recursivas primitivas exigiu uma boa quantidade de trabalho, e por vezes alguma
+engenhosidade, e dependeu essencialmente do fato de que operar com
+sequências é recursivo primitivo.  Se uma teoria~$\Th{T}$ é
+!!{decidable}, então podemos usar $\fn{Deriv}$ para definir uma relação
+!!{decidable} $\Prf[\Th{T}](n, m)$ que vale se $n$ é o número de G\"odel
+de !!a{derivation} da !!{sentence} com número de G\"odel~$m$
+a partir de~$\Th{T}$.  Essa relação é recursiva primitiva se o conjunto de
+axiomas de~$\Th{T}$ o é, e meramente recursiva geral se os axiomas
+de~$\Th{T}$ são !!{decidable}s mas não recursivos primitivos.
