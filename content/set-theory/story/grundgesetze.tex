@@ -22,7 +22,7 @@ os detalhes.} Usando notação inspirada em Frege, escreveremos
 $\fregeext{x}{F(x)}$ para \emph{a extensão do conceito~$F$}. Este
 é um dispositivo que toma um \emph{predicado}, ``$F$'', e o transforma em um
 \emph{termo} (de primeira ordem), ``$\fregeext{x}{F(x)}$''. Usando esse
-dispositivo, Frege ofereceu a seguinte \emph{definição} de pertinência:
+dispositivo, Frege ofereceu a seguinte \emph{definição} de pertença:
 \[
 	a \in b =_\text{df} \exists G(b = \fregeext{x}{G(x)} \land Ga)
 \]
@@ -30,7 +30,7 @@ grosso modo: $a \in b$ sse $a$ cai sob um conceito cuja extensão é
 $b$. (Note que o quantificador ``$\exists G$'' é de segunda ordem.) Frege
 também sustentava o seguinte princípio, conhecido como \emph{Lei Básica V}:
 $$\fregeext{x}{F(x)} = \fregeext{x}{G(x)} \liff \forall x (Fx \liff Gx)$$
-grosso modo: conceitos têm extensões idênticas sse são coextensivos. (De novo, tanto ``$F$'' quanto ``$G$'' estão em posição de predicado.) Ora, um princípio simples conecta a pertinência à satisfação de propriedades:
+grosso modo: conceitos têm extensões idênticas sse são coextensivos. (De novo, tanto ``$F$'' quanto ``$G$'' estão em posição de predicado.) Ora, um princípio simples conecta a pertença à satisfação de propriedades:
 
 \begin{lem}[em \emph{Grundgesetze}]\ollabel{lem:Fregeextensions}
 $\forall F \forall a(a \in \fregeext{x}{F(x)} \liff Fa)$
@@ -38,7 +38,7 @@ $\forall F \forall a(a \in \fregeext{x}{F(x)} \liff Fa)$
 
 \begin{proof} 
 Fixe $F$ e $a$. Ora, $a \in \fregeext{x}{F(x)}$ sse $\exists G(\fregeext{x}{F(x)}
-= \fregeext{x}{G(x)} \land Ga)$ (pela definição de pertinência) sse
+= \fregeext{x}{G(x)} \land Ga)$ (pela definição de pertença) sse
 $\exists G(\forall x(Fx \liff Gx) \land Ga)$ (pela Lei Básica V) sse $Fa$
 (pela lógica elementar de segunda ordem).
 \end{proof}
