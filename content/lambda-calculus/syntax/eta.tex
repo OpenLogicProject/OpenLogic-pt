@@ -67,7 +67,7 @@ nada mais.
 
 \begin{proof}
   Primeiro provamos que $\equal[\eta]$ é fechada sob a regra de
-  extensionalidade. Isto é, a regra $ext$ não acrescenta nada a
+  extensionalidade. Isto é, a regra \ext{} não acrescenta nada a
   $\equal[\eta]$. Temos, então, que $\equal[\eta]$ contém $\equal[\ext]$ e,
   se $M \equal[\ext] N$, então $M \equal[\eta] N$.
 
@@ -78,7 +78,7 @@ nada mais.
   lados, obtemos $M \equal[\eta] N$.
 
   De modo análogo, provamos que a regra~$\eta$ está contida em
-  $\equal[ext]$. Para quaisquer $\lambd[x][Mx]$ e $M$ com $x \notin FV(M)$,
+  $\equal[\ext]$. Para quaisquer $\lambd[x][Mx]$ e $M$ com $x \notin FV(M)$,
   temos $(\lambd[x][Mx])x \equal[\ext] Mx$, o que nos dá
   $\lambd[x][Mx] \equal[\ext] M$ pela regra~\ext{}.
 \end{proof}

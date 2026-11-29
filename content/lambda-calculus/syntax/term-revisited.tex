@@ -22,7 +22,7 @@ serão essas classes, em vez dos termos, os nossos objetos de estudo no que
 segue. Letras como $x, y$ continuam a denotar uma variável.
 
 Também adotamos a notação $\rep{M}$ para denotar um !!{element} arbitrário da
-classe~$M$, e $\rep{M}[0], \rep{M}[1], etc. $ caso precisemos de mais de um.
+classe~$M$, e $\rep{M}[0]$, $\rep{M}[1]$, etc.\ caso precisemos de mais de um.
 
 Reutilizamos as notações dos termos para simplificar nossa formulação. Temos
 a seguinte definição sobre classes:
@@ -39,10 +39,10 @@ compatível.
 
 \begin{defn} \ollabel{def:fv}
   As \emph{variáveis livres} de uma classe de $\alpha$-equivalência~$M$, ou
-  $FV(M)$, são definidas como $FV(\rep{M})$.
+  $\FV{M}$, são definidas como $\FV{\rep{M}}$.
 \end{defn}
 
-Isso está bem definido, pois $FV(\rep{M}[0]) = FV(\rep{M}[1])$, como mostrado
+Isso está bem definido, pois $\FV{\rep{M}[0]} = \FV{\rep{M}[1]}$, como mostrado
 no \olref[alp]{thm:fv}.
 
 Também reutilizamos a notação para substituição em classes:
@@ -71,7 +71,7 @@ substituir $\lambd[x][x]$ por $\lambd[z][z]$ porque pertencem à mesma classe.
 Pela mesma razão, daqui em diante suporemos que os representantes escolhidos
 sempre satisfaçam as condições necessárias à substituição. Por exemplo, ao
 vermos $\Subst{\lambd[x][N]}{R}{y}$, suporemos que o representante
-$\lambd[x][N]$ foi escolhido de modo que $x \neq y$ e $x \notin FV(R)$.
+$\lambd[x][N]$ foi escolhido de modo que $x \neq y$ e $x \notin \FV{R}$.
 
 Como é um pouco estranho chamar $\lambd[x][x]$ de ``classe'', daqui em diante
 vamos chamá-los de $\Lambda$-termos (ou simplesmente ``termos'' no restante

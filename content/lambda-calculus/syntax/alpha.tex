@@ -73,7 +73,7 @@ Daqui em diante, usaremos a definição indutiva.
 \end{defn}
 
 Como acima, ``menor'' significa que a relação contém apenas os pares exigidos
-pela transitividade e por~$\aconvone$, o que conduz à seguinte definição
+pela reflexividade, pela transitividade e por~$\aconvone$, o que conduz à seguinte definição
 equivalente:
 
 \begin{defn}[$\alpha$-conversão, $\aconv$] \ollabel{defn:aconv}
@@ -120,7 +120,7 @@ equivalente:
     $x \neq y$, $y \notin \FV{N}$ e $\Subst{N}{y}{x}$ definida. Distinguimos
     casos conforme $x \in \FV{N}$ ou não:
     \begin{enumerate}
-    \item Se $x \in FV(N)$, então:
+    \item Se $x \in \FV{N}$, então:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]} &=
         \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -129,10 +129,10 @@ equivalente:
         & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}
       \end{align*}
-    \item Se $x \notin FV(N)$, então:
+    \item Se $x \notin \FV{N}$, então:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]}
-        & = FV{\Subst{N}{y}{x}} \setminus \{y\} \\
+        & = \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
         & = \FV{N} \setminus \{x\}
          && \text{pelo \olref[sub]{thm:notinfv}} \\
         & = \FV{\lambd[x][N]}.
@@ -241,9 +241,9 @@ teorema a seguir:
     \olref{defn:aconvone}\olref{defn:aconvone1}. Agora,
     $\lambd[x][N'] \aeq \lambd[z][\Subst{N'}{z}{x}]$ pela
     \olref{defn:aconvone}\olref{defn:aconvone4}. Podemos fazer isso porque
-    $z \ne x$, $z \notin FV(N')$ e $\Subst{N'}{z}{x}$ está definida.
+    $z \ne x$, $z \notin \FV{N'}$ e $\Subst{N'}{z}{x}$ está definida.
     Finalmente, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$ está definida,
-    porque $z \neq y$ e $z \notin FV(R)$.
+    porque $z \neq y$ e $z \notin \FV{R}$.
 
     Além disso, se houver outros $N''$ e $R''$ que satisfaçam as mesmas
     condições,
@@ -270,7 +270,7 @@ teorema a seguir:
 \begin{cor}\ollabel{cor:sub}
   Para quaisquer $M$, $R$ e~$y$, existe um par $M'$ e $R'$ tal que
   $M' \aeq M$, $R \aeq R'$ e $\Subst{M'}{R'}{y}$ está definida. Além disso,
-  se houver outro par $M'' \aeq M$ e $R''$ com $\Subst{M'}{R'}{y}$ definida,
+  se houver outro par $M'' \aeq M$ e $R''$ com $\Subst{M''}{R''}{y}$ definida,
   então $\Subst{M'}{R'}{y} \aeq \Subst{M''}{R''}{y}$.
 \end{cor}
 

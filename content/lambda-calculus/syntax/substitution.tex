@@ -73,7 +73,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
   \item $M$ é da forma $\lambd[y][P]$ e, como
     $\Subst{\lambd[y][P]}{N}{x}$ está definida, ela deve ser
     $\lambd[y][\Subst{P}{N}{x}]$. Então $\Subst{P}{N}{x}$ deve estar
-    definida; além disso, $x \neq y$ e $x \notin \FV{Q}$. Logo:
+    definida; além disso, $x \neq y$ e $y \notin \FV{N}$. Logo:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
     \begin{aligned}
@@ -93,7 +93,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
 \end{prob}
 
 \begin{thm} \ollabel{thm:infv}
-  Se $x \in \FV{M})$, então $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
+  Se $x \in \FV{M}$, então $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
   \{x\}) \cup \FV{N}$, desde que o lado esquerdo esteja definido.
 \end{thm}
 
@@ -102,24 +102,24 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
   \begin{enumerate}
   \item $M$ é uma variável: exercício.
   \item $M$ é da forma $PQ$: como
-    $\Subst{(PQ)}{N}{y}$ está definida, ela deve ser
+    $\Subst{(PQ)}{N}{x}$ está definida, ela deve ser
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$, com ambas as substituições
     definidas. Além disso, como $x \in \FV{PQ}$, temos $x \in \FV{P}$ ou
     $x \in \FV{Q}$, ou ambos. O restante é deixado como exercício.
   \item $M$ é da forma $\lambd[y][P]$. Como
     $\Subst{\lambd[y][P]}{N}{x}$ está definida, ela deve ser
     $\lambd[y][\Subst{P}{N}{x}]$, com $\Subst{P}{N}{x}$
-    definida, $x \neq y$ e $y \notin \FV{N}$; além disso, como $y \in
-    \FV{\lambd[x][P]}$, também temos $y \in \FV{P}$. Agora:
+    definida, $x \neq y$ e $y \notin \FV{N}$; além disso, como $x \in
+    \FV{\lambd[y][P]}$, também temos $x \in \FV{P}$. Agora:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
+      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
        && \text{pela hipótese indutiva} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && x \notin \FV{N} \\
+       && y \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}
