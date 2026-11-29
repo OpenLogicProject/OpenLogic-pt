@@ -8,7 +8,7 @@
 
 \olfileid[pt]{int}{int}{ntd}
 
-\olsection{Dedução natural}
+\olsection{Dedução Natural}
 
 A dedução natural sem as regras $\FalseCl$ é um sistema padrão de
 !!{derivation} para a lógica intuicionista. Repetimos aqui as regras e
@@ -17,16 +17,16 @@ podemos pensar em uma regra que nos permite concluir que, se as
 premissas possuem construções, a conclusão também possui.
 
 Como as !!{derivation}s de dedução natural têm hipóteses não
-descartadas, devemos entender tal !!a{derivation}, digamos, de $!A$ a
-partir das hipóteses~$\Gamma$ !!{undischarged}, como uma função que
-transforma construções de todos os $!B \in \Gamma$ em uma construção
-de~$!A$. Se existe !!a{derivation} de~$!A$ sem hipóteses
+descarregadas, devemos considerar uma tal !!{derivation}, digamos, de
+$!A$ a partir de hipóteses !!{undischarged}s~$\Gamma$, como uma função
+que transforma construções de todos os $!B \in \Gamma$ em uma construção
+de~$!A$. Se existe !!a{derivation} de~$!A$ a partir de nenhuma hipótese
 !!{undischarged}, então existe uma construção de~$!A$ no sentido da
-interpretação BHK. Para fins desta discussão, porém, omitiremos
-$\Gamma$ quando ela não for necessária.
+interpretação BHK. Para os fins da discussão, porém, suprimiremos
+o~$\Gamma$ quando não for necessário.
 
 Uma hipótese~$!A$, por si só, é !!a{derivation} de~$!A$ a partir da
-hipótese~$!A$ !!{undischarged}. Isso está de acordo com a interpretação
+hipótese !!{undischarged}~$!A$. Isso está de acordo com a interpretação
 BHK: a função identidade sobre construções transforma qualquer
 construção de~$!A$ em uma construção de~$!A$.
 
@@ -58,7 +58,7 @@ $!A_1 \land !A_2$, a saber, o par $\tuple{N_1, N_2}$.
 
 Uma construção de $!A_1 \land !A_1$ segundo a interpretação BHK é um
 par $\tuple{N_1, N_2}$. Suponha, portanto, que tenhamos tal par. Então
-também temos uma construção de cada membro da conjunção: $N_1$ é uma construção
+também temos uma construção de cada conjuntiva: $N_1$ é uma construção
 de~$!A_1$ e $N_2$ é uma construção de $!A_2$.
 
 \subsection{Condicional}
@@ -77,8 +77,8 @@ de~$!A_1$ e $N_2$ é uma construção de $!A_2$.
   \DisplayProof
 \end{defish}
 
-Se temos !!a{derivation} de~$!B$ a partir da hipótese~$!A$
-!!{undischarged}, então existe uma função~$f$ que transforma construções
+Se temos !!a{derivation} de~$!B$ a partir da hipótese
+!!{undischarged}~$!A$, então existe uma função~$f$ que transforma construções
 de~$!A$ em construções de~$!B$. Essa mesma função é uma construção de
 $!A \lif !B$. Assim, se a premissa de $\Intro\lif$ possui uma construção
 condicionada a uma construção de~$!A$, a conclusão $!A \lif !B$ possui
@@ -87,7 +87,7 @@ uma construção.
 Por outro lado, suponha que existam construções~$N$ de $!A$ e $f$ de
 $!A \lif !B$. Uma construção de $!A \lif !B$ é uma função que
 transforma construções de $!A$ em construções de~$!B$. Portanto,
-$f(N)$ é uma construção de~$!B$, O.s.\@, a conclusão de $\Elim\lif$
+$f(N)$ é uma construção de~$!B$, i.e., a conclusão de $\Elim\lif$
 possui uma construção.
 
 \subsection{Disjunção}
@@ -117,7 +117,7 @@ possui uma construção.
 
 Se temos uma construção~$N_i$ de~$!A_i$, podemos transformá-la em uma
 construção~$\tuple{i, N_i}$ de~$!A_1 \lor !A_2$. Por outro lado,
-suponha que tenhamos uma construção de~$!A_1 \lor !A_2$, O.s.\@, um
+suponha que tenhamos uma construção de~$!A_1 \lor !A_2$, i.e., um
 par $\tuple{i, N_i}$ em que $N_i$ é uma construção de~$!A_i$, e também
 funções $f_1$, $f_2$ que transformam, respectivamente, construções de
 $!A_1$, $!A_2$ em construções de~$!C$. Então $f_i(N_i)$ é uma
@@ -132,9 +132,9 @@ construção de~$!C$, a conclusão de~$\Elim\lor$.
   \DisplayProof
 \end{defish}
 
-Se temos !!a{derivation} de~$\lfalse$ a partir das hipóteses
-$!B_1$, \dots, $!B_n$ !!{undischarged}, então existe uma
-função $f(M_1, \dots, M_n)$ que transforma construções de $!B_1$,
+Se temos !!a{derivation} de~$\lfalse$ a partir de hipóteses
+!!{undischarged}s~$!B_1$, \dots, $!B_n$, então existe uma
+função~$f(M_1, \dots, M_n)$ que transforma construções de $!B_1$,
 \dots, $!B_n$ em uma construção de~$\lfalse$. Como $\lfalse$ não possui
 construção, também não podem existir construções de todos os $!B_1$,
 \dots, $!B_n$. Logo, $f$ também possui a propriedade de que \emph{se}
@@ -167,7 +167,7 @@ teriam a seguinte forma:
 \subsection{Exemplos de \usetoken{P}{derivation}}
 
 \begin{enumerate}
-\item $\Proves !A \lif (\lnot !A \lif \lfalse)$, O.s.\@, $\Proves !A
+\item $\Proves !A \lif (\lnot !A \lif \lfalse)$, i.e., $\Proves !A
   \lif ((!A \lif \lfalse) \lif \lfalse)$
   \begin{prooftree}
     \AxiomC{$\Discharge{!A}{2}$}
@@ -197,7 +197,7 @@ teriam a seguinte forma:
     \UnaryInfC{$((!A \land !B) \lif !C) \lif (!A \lif (!B \lif !C))$}
   \end{prooftree}
 
-\item $\Proves \lnot(!A \land \lnot !A)$, O.s.\@, $\Proves (!A \land (!A
+\item $\Proves \lnot(!A \land \lnot !A)$, i.e., $\Proves (!A \land (!A
   \lif \lfalse))\lif \lfalse$
   \begin{prooftree}
     \AxiomC{$\Discharge{!A \land (!A \lif \lfalse)}{1}$}
@@ -212,7 +212,7 @@ teriam a seguinte forma:
     \UnaryInfC{$(!A \land (!A \lif \lfalse))\lif \lfalse$}
   \end{prooftree}
 
-\item $\Proves \lnot\lnot(!A \lor \lnot !A)$, O.s.\@, $\Proves ((!A \lor
+\item $\Proves \lnot\lnot(!A \lor \lnot !A)$, i.e., $\Proves ((!A \lor
   (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$
   \begin{prooftree}\hskip-3em
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}

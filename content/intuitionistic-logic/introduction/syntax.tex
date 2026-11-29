@@ -8,11 +8,11 @@
 
 \olfileid[pt]{int}{int}{syn}
 
-\olsection{Sintaxe da lógica intuicionista}
+\olsection{Sintaxe da Lógica Intuicionista}
 
 A sintaxe da lógica intuicionista é a mesma da lógica proposicional.
 Na lógica proposicional clássica, é possível definir conectivos por
-meio de outros: p.ex., pode-se definir $!A \lif !B$ por
+meio de outros, p.ex., pode-se definir $!A \lif !B$ por
 $\lnot !A \lor !B$, ou $!A \lor !B$ por $\lnot(\lnot !A \land \lnot
 !B)$. Por isso, apresentações da lógica clássica frequentemente
 introduzem alguns conectivos como abreviações dessas definições. Isso
@@ -22,17 +22,17 @@ Nesse caso, é claro, $\lfalse$ não pode ser ela própria definida!{}
 Além disso, $!A \liff !B$ pode ser definida, como na lógica clássica,
 por $(!A \lif !B) \land (!B \lif !A)$.
 
-As !!^{formula}s da lógica proposicional intuicionista são construídas
+As !!{formula}s da lógica proposicional intuicionista são construídas
 a partir de \emph{!!{propositional variable}s} e da constante
-proposicional~$\lfalse$, mediante \emph{conectivos lógicos}. Temos:
+proposicional~$\lfalse$ usando \emph{conectivos lógicos}. Temos:
 
 \begin{enumerate}
-\item Um conjunto~$\PVar$ !!^a{denumerable} de !!{propositional variable}s $\Obj p_0$,
+\item Um conjunto !!{denumerable}~$\PVar$ de !!{propositional variable}s $\Obj p_0$,
   $\Obj p_1$, \dots
-  \item A constante proposicional de !!{falsity}~$\lfalse$.
+  \item A constante proposicional para !!{falsity}~$\lfalse$.
 \item Os conectivos lógicos: $\land$
   (conjunção), $\lor$ (disjunção), $\lif$ (condicional)
-\item Os sinais de pontuação: (, ) e a vírgula.
+\item Sinais de pontuação: (, ) e a vírgula.
 \end{enumerate}
 
 \begin{defn}[Fórmula]
@@ -42,7 +42,7 @@ lógica proposicional intuicionista é definido indutivamente da seguinte maneir
 \item $\lfalse$ é uma !!{formula} atômica.
 
 \item Toda !!{propositional variable}~$\Obj p_i$ é uma
-  !!{formula}.
+  !!{formula} atômica.
 
 \item Se $!A$ e $!B$ são !!{formula}s, então $(!A \land
   !B)$ é !!a{formula}.
@@ -69,8 +69,8 @@ devem ser entendidas da seguinte maneira:
 \end{enumerate}
 
 Embora $\lnot$ seja oficialmente tratada como abreviação, às vezes
-apresentaremos regras explícitas e cláusulas de definições para~$\lnot$
-como se fosse primitiva. Isso serve principalmente para podermos
-formular exercícios.
+daremos regras explícitas e cláusulas em definições para~$\lnot$
+como se fosse primitiva. Isso é principalmente para que possamos
+enunciar problemas de prática.
 
 \end{document}
