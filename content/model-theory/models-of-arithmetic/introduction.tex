@@ -29,8 +29,8 @@ interpretações
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(n, m) & = a^{n + m}\\
-  \Assign{\times}{M}(n, m) & = a^{nm}
+  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
+  \Assign{\times}{M}(a^n, a^m) & = a^{nm}
 \end{align*}
 Essas duas estruturas são ``essencialmente iguais'', no sentido de que
 a única diferença está nos !!{element}s dos !!{domain}s, e não na maneira
@@ -64,7 +64,7 @@ $\Sat/{N}{\lnot \OCon[\Th{PA}]}$.  Portanto, $\Struct{N}$ \emph{não} é
 um modelo de $\Th{PA} \cup \{\lnot \OCon[\Th{PA}]\}$, e todos os seus
 modelos devem ser não padrão. Modelos de $\Th{PA} \cup \{\lnot
 \OCon[\Th{PA}]\}$ devem conter algum !!{element} que sirva como a
-testemunha que torna $\lexists[x][\OPrf[\Th{PA}](\gn{\lfalse})]$
+testemunha que torna $\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]$
 verdadeira, i.e., um número de G\"odel de !!a{derivation} de uma
 contradição a partir de~$\Th{PA}$.  Um tal !!{element} não pode ser
 padrão---pois $\Th{PA} \Proves \lnot

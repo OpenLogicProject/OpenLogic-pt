@@ -53,7 +53,7 @@ Para mostrar que $\Sat{K}{\Th{Q}}$, precisamos verificar que todos os
 axiomas de~$\Th{Q}$ são verdadeiros em~$\Struct{K}$. Por conveniência,
 escrevamos $x^\nssucc$ para $\Assign{\prime}{K}(x)$ (o ``sucessor'' de
 $x$ em~$\Struct{K}$), $x \nsplus y$ para $\Assign{+}{K}(x, y)$ (a
-``soma'' de $x$ e $y$ em~$\Struct{K}$, $x \nstimes y$ para
+``soma'' de $x$ e $y$ em~$\Struct{K}$), $x \nstimes y$ para
 $\Assign{\times}{K}(x, y)$ (o ``produto'' de $x$ e~$y$
 em~$\Struct{K}$) e $x \nsless y$ para $\tuple{x,y} \in \Assign{<}{K}$.
 Com essas abreviações, podemos apresentar as operações em~$\Struct{K}$
@@ -103,7 +103,7 @@ pouco mais trabalhoso. Se $n$ e $m$ são ambos padrão, temos:
 (x \nsplus a^\nssucc) & = (x \nsplus a) = a = a^\nssucc = (x \nsplus a)^\nssucc
 \intertext{O caso restante ocorre quando $y \in \Domain{K}$, mas $x =
   a$. Aqui também devemos distinguir os casos conforme $y = n$ seja
-  padrão ou $y = b$:}
+  padrão ou $y = a$:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc = (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc = (a \nsplus a)^\nssucc
 \end{align*}
@@ -165,7 +165,7 @@ y)^\nssucc$. Se $x$ e $y$ são ambos não padrão, temos quatro casos:
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc\\
 \intertext{Se $x$ é padrão, mas $y$ é não padrão, temos}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc = (n \nsplus a)^\nssucc\\

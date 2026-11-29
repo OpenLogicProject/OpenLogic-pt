@@ -44,7 +44,7 @@ satisfaz:
 \begin{enumerate}
 \item Não vale $x \nsless x$ para nenhum~$x \in \Domain{M}$.
 \item Se $x \nsless y$ e $y \nsless z$, então $x \nsless z$.
-\item Para quaisquer $x \neq y$, vale $x \nsless y$ ou $y \nsless x$
+\item Para quaisquer $x \neq y$, vale $x \nsless y$ ou $y \nsless x$.
 \end{enumerate}
 \end{prop}
 
@@ -53,7 +53,7 @@ $\Th{PA}$ prova:
 \begin{enumerate}
 \item $\lforall[x][\lnot x < x]$
 \item $\lforall[x][\lforall[y][\lforall[z][((x < y \land y < z) \lif x < z)]]]$
-\item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y]))]]$
+\item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]$
 \end{enumerate}
 \end{proof}
 
@@ -74,7 +74,7 @@ Exercício.
 Encontre !!{sentence}s em~$\Lang{L_A}$ !!{derivable}s em~$\Th{PA}$ (e,
 portanto, verdadeiras em~$\Struct{N}$) que garantam as propriedades de
 $\nszero$, $\nssucc$ e $\nsless$ na
-\olref[mod][mar][mpa]{prop:M-discrete}
+\olref[mod][mar][mpa]{prop:M-discrete}.
 \end{prob}
 
 \begin{prop}
@@ -182,7 +182,7 @@ $x \nsplus y \notin [x]$.
 
 \begin{proof}
 Se $y$ é não padrão, então $y \neq \nszero$. $\Th{PA} \Proves
-\lforall[x][(y \neq \Obj{0} \lif x < (x+y))]$. Suponha agora que
+\lforall[x][\lforall[y][(y \neq \Obj{0} \lif x < (x+y))]]$. Suponha agora que
 $x \nsplus y \in [x]$. Como $x \nsless x \nsplus y$, teríamos
 $x \nsplus n^\nssucc = x \nsplus y$. Mas $\Th{PA} \Proves
 \lforall[x][\lforall[y][\lforall[z][(\eq[(x+y)][(x+z)] \lif y = z)]]]$
