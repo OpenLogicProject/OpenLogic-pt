@@ -84,7 +84,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$.
 
 \item A última inferência é \Elim{\land}: há duas variantes: $!A$
-  ou $!B$ pode ser inferido da premissa $!A \land !B$. Considere o
+  ou $!B$ pode ser inferida da premissa $!A \land !B$. Considere o
   primeiro caso. A !!{derivation}~$\delta$ tem este aspecto:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -104,10 +104,10 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ sse
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ e
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$.  (O caso em que $!B$ é
-  inferido de $!A \land !B$ é tratado de forma similar.)
+  inferida de $!A \land !B$ é tratado de forma similar.)
   
 \item A última inferência é \Intro{\lor}: há duas variantes: $!A
-  \lor !B$ pode ser inferido da premissa~$!A$ ou da
+  \lor !B$ pode ser inferida da premissa~$!A$ ou da
   premissa~$!B$. Considere o primeiro caso. A !!{derivation} tem a forma
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -125,9 +125,9 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, pois $\Gamma \Entails !A$ (a
   hipótese indutiva). Logo também deve ser o caso que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$.  (O caso em que $!A
-  \lor !B$ é inferido de~$!B$ é tratado de forma similar.)
+  \lor !B$ é inferida de~$!B$ é tratado de forma similar.)
   
-\item A última inferência é \Intro{\lif}: $!A \lif !B$ é inferido
+\item A última inferência é \Intro{\lif}: $!A \lif !B$ é inferida
   de uma subprova com hipótese~$!A$ e conclusão~$!B$, i.e.,
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
@@ -162,7 +162,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   \end{prooftree}
   Pela hipótese de indução, $\Gamma \Entails \lfalse$. Temos que mostrar
   que $\Gamma \Entails !A$. Suponha o contrário; então para
-  algum~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ temos
+  alguma~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ temos
     $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ e
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. Mas sempre temos
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$, de modo que isto
@@ -213,7 +213,7 @@ Agora consideremos as possíveis inferências com várias premissas:
   \Elim{\lexists}}{e \Elim{\lif}}.
 \begin{enumerate}
 
-\item A última inferência é \Intro{\land}. $!A \land !B$ é inferido
+\item A última inferência é \Intro{\land}. $!A \land !B$ é inferida
   das premissas $!A$ e $!B$ e $\delta$ tem a forma
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
@@ -241,7 +241,7 @@ Agora consideremos as possíveis inferências com várias premissas:
   
 \item A última inferência é \Elim{\lor}: Exercício.
 
-\item A última inferência é \Elim{\lif}. $!B$ é inferido das
+\item A última inferência é \Elim{\lif}. $!B$ é inferida das
   premissas $!A \lif !B$ e~$!A$. A !!{derivation}~$\delta$ tem este aspecto:
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
