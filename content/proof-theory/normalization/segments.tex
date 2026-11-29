@@ -8,15 +8,16 @@
 
 \olfileid[pt]{pt}{nor}{seg}
 
-\olsection{Segmentos e cortes}
+\olsection{Segmentos e Cortes}
 
-!!^a{introduction} seguida por !!a{elimination} constitui um desvio em
-!!a{proof}, e normalizar !!a{proof} é eliminar desvios desse tipo. No
-entanto, \Elim{\lor} e \Elim{\lexists} tornam um pouco complicada até a
-definição de ``desvio que queremos eliminar''. O problema é o seguinte.
-Por causa dessas regras, não há garantia de que, em um desvio, a
-!!{elimination} siga \emph{imediatamente} a !!{introduction}. Pode haver
-uma \Elim{\lor} ou uma \Elim{\lexists} entre elas, por exemplo:
+Uma regra de !!{introduction} seguida por uma regra de !!{elimination}
+é um desvio em !!a{proof}, e normalizar !!a{proof} é eliminar desvios
+desse tipo. No entanto, \Elim{\lor} e \Elim{\lexists} tornam um pouco
+complicada até a definição de ``desvio que queremos eliminar''. O
+problema é o seguinte. Por causa dessas regras, não há garantia de que,
+em um desvio, a regra de !!{elimination} siga \emph{imediatamente} a
+regra de !!{introduction}. Poderia haver uma \Elim{\lor} ou uma
+\Elim{\lexists} entre elas, p.ex.,
 \[
 \AxiomC{}
 \DeduceC{$\lexists[x][!C(x)]$}
@@ -32,8 +33,8 @@ uma \Elim{\lor} ou uma \Elim{\lexists} entre elas, por exemplo:
 \BinaryInfC{$!B$}
 \DisplayProof
 \]
-Na verdade, qualquer número de \Elim{\lor} ou de
-\Elim{\lexists} pode separar \Intro{\lif} de \Elim{\lif}, por exemplo:
+De fato, qualquer número de \Elim{\lor} ou de
+\Elim{\lexists} pode separar a \Intro{\lif} da \Elim{\lif}, p.ex.,
 \[
 \AxiomC{}
 \DeduceC{$\lexists[x][!C(x)]$}
@@ -57,18 +58,18 @@ Na verdade, qualquer número de \Elim{\lor} ou de
 \BinaryInfC{$!B$}
 \DisplayProof
 \]
-Esse exemplo mostra até que a mesma \Elim{\lif} pode estar envolvida em
+Esse exemplo mostra que a mesma \Elim{\lif} pode até estar envolvida em
 vários desvios, pois sucede a mais de uma~\Intro{\lif}. Para levar em
 conta todas essas possibilidades, definimos os desvios usando certos
-tipos de sequências de ocorrências de !!{formula} em uma prova de
-\Log{N1i}, chamadas \emph{segmentos}. Em nosso exemplo, trata-se de uma
+tipos de sequências de ocorrências de !!{formula} em uma
+\Log{N1i}-derivação, chamadas \emph{segmentos}. Em nosso exemplo, trata-se de uma
 sequência de ocorrências de~$!A \lif !B$ em que uma premissa menor de
 $\Elim{\lor}$ ou de $\Elim{\lexists}$ sucede à conclusão correspondente.
 No exemplo, há dois segmentos desse tipo, cada um com três ocorrências
 de~$!A \lif !B$. Eis a definição oficial.
 
 \begin{defn}
-Um \emph{segmento} em uma !!{proof} de \Log{N1i}~$\delta$ é uma sequência
+Um \emph{segmento} em uma !!{proof}~$\delta$ de \Log{N1i} é uma sequência
 de ocorrências $!A_1$, \dots, $!A_n$ da mesma !!{formula}~$!A$ em
 $\delta$, na qual
 \begin{enumerate}
@@ -82,28 +83,28 @@ $\delta$, na qual
 O \emph{comprimento} desse segmento é~$n$.
 \end{defn}
 
-Nem todo segmento é alvo de eliminação (um desvio). Os segmentos que são
+Nem todo segmento é alvo de eliminação (um desvio). Os que o são
 recebem o nome de \emph{cortes}.
 
 \begin{defn}
-Um \emph{corte} é um segmento no qual $!A_n$ é a premissa maior de
-!!a{elimination} e ocorre uma das seguintes condições: $n=1$ e
-$!A_1 = !A_n$ é a conclusão de !!a{introduction} ou de~\FalseInt;
-ou~$n>1$.
+Um \emph{corte} é um segmento no qual $!A_n$ é a premissa maior de uma
+inferência de !!{elimination}, e ou $n=1$ e $!A_1 = !A_n$ é a conclusão
+de uma inferência de !!{introduction} ou de~\FalseInt, ou~$n>1$.
 \end{defn}
 
-Observe que um segmento de corte não precisa começar com a conclusão de
-!!a{introduction}. Exige-se apenas que ele termine com a premissa maior
-de !!a{elimination}. No entanto, um segmento de comprimento~$1$ precisa
-ser a conclusão de uma regra de !!{introduction} para contar como corte.
+Note que um segmento de corte não precisa começar com a conclusão de
+uma regra de !!{introduction}. Exige-se apenas que ele termine com a
+premissa maior de uma regra de !!{elimination}. No entanto, um segmento
+de comprimento~$1$ precisa, sim, ser a conclusão de uma regra de
+!!{introduction} para contar como corte.
 
 \begin{defn}
 O \emph{posto} de um corte é~$\depth{!A}$. O \emph{posto de
-corte}~$\cutrank{\delta}$ de !!a{proof}~$\delta$ é o maior posto dos
-cortes em~$\delta$. Um corte é \emph{máximo} em~$\delta$ se seu posto é
-$\cutrank{\delta}$, isto é, se tem posto máximo. O \emph{comprimento de
+corte}~$\cutrank{\delta}$ de !!a{proof}~$\delta$ é o posto máximo dos
+cortes em~$\delta$. Um corte é \emph{maximal} em~$\delta$ se seu posto
+é~$\cutrank{\delta}$, i.e., se tem posto máximo. O \emph{comprimento de
 corte} de~$\delta$ é a soma dos comprimentos de todos os seus cortes
-máximos.
+maximais.
 \end{defn}
 
 \end{document}

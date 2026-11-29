@@ -8,21 +8,21 @@
 
 \olfileid[pt]{pt}{nor}{red}
 
-\olsection{Conversões de redução}
+\olsection{Conversões de Redução}
 
 Se um corte em !!a{proof} em \Log{N1i} tiver comprimento~$1$, ele será
 um segmento constituído por uma única ocorrência de !!{formula}, e essa
 !!{formula} será tanto a conclusão de uma inferência de
-!!a{introduction} quanto a premissa maior de uma inferência de
-!!a{elimination}. Na prova da normalização, esses cortes são
+!!{introduction} quanto a premissa maior de uma inferência de
+!!{elimination}. Na prova da normalização, esses cortes são
 ``reduzidos'' substituindo-se a sub-!!{proof} que termina nesse par
 !!{introduction}/!!{elimination} por uma nova !!{proof} na qual o par
 de inferências foi eliminado. Essa substituição pode produzir novos
 cortes. Contudo, podemos nos convencer de que os novos cortes têm posto
-menor que o corte reduzido. Assim, a nova !!{proof} ou tem comprimento
-de corte menor (porque um corte maximal de comprimento~$1$ foi removido)
-ou tem o posto de corte da !!{proof} reduzido (se o corte maximal em questão era o
-único corte maximal).
+menor que o corte que está sendo reduzido. Assim, ou a nova !!{proof}
+tem comprimento de corte menor (porque um corte maximal de
+comprimento~$1$ foi removido) ou o posto de corte da !!{proof} foi
+reduzido (se o corte maximal em questão era o único corte maximal).
 
 Por exemplo, se as inferências envolvidas forem \Intro{\lif} e
 \Elim{\lif}, $!A \ident !B \lif !C$, e houver uma
@@ -40,8 +40,8 @@ sub-!!{proof}~$\delta_1$ que termine em:
 \BinaryInfC{$!C$}
 \DisplayProof
 \]
-Para remover esse corte, substituímos a subprova~$\delta_1$ em~$\delta$
-pelo seguinte:
+Para remover esse corte, substituímos a subderivação~$\delta_1$ em~$\delta$
+pela seguinte:
 \[
 \AxiomC{}
 \RightLabel{$\delta_3$}
@@ -51,16 +51,16 @@ pelo seguinte:
 \DisplayProof
 \]
 Por $\Subst{\delta_2}{\delta_3}{!B^x}$ entendemos a !!{proof} que
-resulta de~$\delta_2$ quando substituímos cada premissa~$!B$ rotulada
-por~$x$ pela !!{proof} inteira~$\delta_3$. Essa !!{proof} já não tem
-premissas abertas da forma~$!B$ com o rótulo~$x$. Ela não tem outras
-premissas rotuladas por~$x$, pois supomos, como de costume, que duas
-!!{formula}s distintas não ocorrem como premissas com o mesmo rótulo.
-Portanto, a nova !!{proof} tem as mesmas premissas abertas
-que~$\delta_1$; cada inferência em~$\delta_2$ que descarrega premissas
-descarrega as mesmas premissas em~$\Subst{\delta_2}{\delta_3}{!B^x}$; e
-cada inferência em~$\delta_3$ que descarrega premissas dá origem a
-possivelmente várias cópias, que descarregam as premissas
+resulta de~$\delta_2$ quando substituímos cada hipótese~$!B$ rotulada
+por~$x$ pela !!{proof} inteira~$\delta_3$. Essa !!{proof} não tem mais
+hipóteses abertas da forma~$!B$ com o rótulo~$x$. Ela não tem outras
+hipóteses rotuladas por~$x$, pois supomos, como de costume, que duas
+!!{formula}s distintas não ocorrem como hipóteses com o mesmo rótulo.
+Portanto, a nova !!{proof} tem as mesmas hipóteses abertas
+que~$\delta_1$; cada inferência em~$\delta_2$ que descarrega hipóteses
+descarrega as mesmas hipóteses em~$\Subst{\delta_2}{\delta_3}{!B^x}$; e
+cada inferência em~$\delta_3$ que descarrega hipóteses dá origem a
+possivelmente várias cópias, que descarregam as hipóteses
 correspondentes em~$\Subst{\delta_2}{\delta_3}{!B^x}$.
 
 Todo corte que esteja inteiramente dentro de $\delta_2$, $\delta_3$ ou
@@ -74,7 +74,7 @@ de~$\delta$ era~$1$ e esse era o único corte maximal).
 
 Contudo, duas coisas podem acontecer:
 \begin{enumerate}
-  \item Ao substituir todas as premissas $!B^x$ por $\delta_3$,
+  \item Ao substituir todas as hipóteses $!B^x$ por $\delta_3$,
   multiplicamos todos os cortes em~$\delta_3$. Se alguns deles eram
   cortes maximais, o comprimento de corte da nova !!{proof} pode ser
   maior que o da antiga !!{proof}. Precisamos garantir que isso não
@@ -87,15 +87,17 @@ Contudo, duas coisas podem acontecer:
   direita. Ao escolher sempre os cortes mais à direita, garantimos que
   reduziremos o comprimento de corte da !!{proof} ou até mesmo seu posto
   de corte.
-  \item Se uma premissa $!B^x$ em $\delta_2$ for a premissa maior de
-  !!a{elimination}, e a última inferência de~$\delta_3$ for
-  \Elim{\lor}, \Elim{\lexists} ou !!a{introduction}, teremos produzido
-  um novo corte enxertando~$\delta_3$ em $\delta_2$ nessa premissa. O
-  que era apenas uma premissa em~$\delta_2$ agora é um corte de
-  comprimento~$1$ (a conclusão de !!a{introduction} e a premissa maior
-  de !!a{elimination}) ou a última ocorrência de !!{formula} de um
-  segmento de corte (premissa maior de !!a{elimination} e conclusão
-  de~\Elim{\lor} ou \Elim{\lexists}). Se $B^x$ era uma premissa menor
+  \item Se uma hipótese $!B^x$ em $\delta_2$ for a premissa maior de
+  uma inferência de !!{elimination}, e a última inferência
+  de~$\delta_3$ for \Elim{\lor}, \Elim{\lexists} ou uma inferência de
+  !!{introduction}, teremos gerado um novo corte ao
+  enxertar~$\delta_3$ em $\delta_2$ nessa hipótese. O que era apenas
+  uma hipótese em~$\delta_2$ agora é um corte de comprimento~$1$ (a
+  conclusão de uma inferência de !!{introduction} e premissa maior de
+  uma inferência de !!{elimination}) ou a última ocorrência de
+  !!{formula} de um segmento de corte (premissa maior de uma inferência
+  de !!{elimination} e conclusão de~\Elim{\lor} ou \Elim{\lexists}).
+  Se $B^x$ era uma premissa menor
   de \Elim{\lor} ou \Elim{\lexists}, ela já era a primeira ocorrência
   de !!{formula} de um segmento, e possivelmente de um segmento de
   corte. Na nova !!{proof}, esse segmento pode agora ser mais longo.
@@ -109,7 +111,7 @@ Contudo, duas coisas podem acontecer:
 
 O processo de reduzir um corte de comprimento~$1$ é chamado de
 \emph{conversão de redução} (ou \emph{conversão de desvio}). Os padrões
-de alguns dos pares de regras são apresentados em
+de alguns dos pares de regras são apresentados na
 \olref{tab:reduction-conversions}. (Os restantes ficam como exercícios.)
 
 \begin{table}
@@ -259,15 +261,15 @@ de alguns dos pares de regras são apresentados em
 \end{table}
 
 \begin{prob}
-Apresente a conversão de redução para \Intro{\lnot} seguida de
+Dê a conversão de redução para \Intro{\lnot} seguida de
 \Elim{\lnot}.
 \end{prob}
 
 Resta considerar um caso. A definição de corte inclui o caso em que o
 comprimento do corte é~$1$ e $!A$ é tanto a conclusão de~\FalseInt{}
-quanto a premissa maior de uma inferência de !!a{elimination}. Esse caso
+quanto a premissa maior de uma inferência de !!{elimination}. Esse caso
 é tratado de maneira semelhante ao caso em que $!A$ é a conclusão de
-uma regra de !!a{introduction}. Por exemplo, substitua
+uma regra de !!{introduction}. Por exemplo, substitua
 \[
 \bottomAlignProof
 \AxiomC{}
@@ -289,7 +291,7 @@ uma regra de !!a{introduction}. Por exemplo, substitua
 \DisplayProof
 \]
 Precisamos ter um pouco de cuidado nos casos em que $!A \ident (!B
-\lor !C)$ ou $!A \ident \lexists[x][!B(x)]$. Por exemplo, se
+\lor !C)$ ou $!A \ident \lexists[x][!B(x)]$. P.ex., se
 substituíssemos
 \[
 \bottomAlignProof
