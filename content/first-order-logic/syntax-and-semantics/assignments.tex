@@ -161,7 +161,7 @@ se aplica a~$!B$.
       um $m \in \Domain{M}$ tal que $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$.
       Sejam $s_1' = \Subst{s_1}{m}{x}$ e $s_2' =
       \Subst{s_2}{m}{x}$. As variáveis livres de~$!B$ estão entre $x_1$,
-      \dots, $x_n$, e $x$. $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e
+      \dots, $x_n$ e $x$. $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e
       $s_2'$ são $x$-variantes de $s_1$ e~$s_2$, respectivamente, e por
       hipótese $s_1(x_i) = s_2(x_i)$. $s_1'(x) = s_2'(x) = m$ pela
       forma como definimos $s_1'$ e~$s_2'$. Então a hipótese de
@@ -180,7 +180,7 @@ se aplica a~$!B$.
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$. Então seja $m \in \Domain{M}$
       arbitrário, e considere $s_1' = \Subst{s}{m}{x}$ e $s_2' =
       \Subst{s}{m}{x}$. Temos que $\Sat{M}{!B}[s_1']$. As variáveis
-      livres de~$!B$ estão entre $x_1$, \dots, $x_n$, e $x$.
+      livres de~$!B$ estão entre $x_1$, \dots, $x_n$ e $x$.
       $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e $s_2'$ são
       $x$-variantes de $s_1$ e~$s_2$, respectivamente, e por hipótese
       $s_1(x_i) = s_2(x_i)$. $s_1'(x) = s_2'(x) = m$ pela forma como
@@ -244,7 +244,7 @@ $\Sat{M}{\Gamma}$, sse $\Sat{M}{!A}$ para todo $!A \in \Gamma$.
 \end{defn}
 
 \begin{prop}\ollabel{prop:sentence-sat-true}
-  Seja $\Struct{M}$ !!a{structure}, $!A$ !!a{sentence}, e $s$ uma
+  Seja $\Struct{M}$ !!a{structure}, $!A$ !!a{sentence} e $s$ uma
   atribuição de variáveis.  $\Sat{M}{!A}$ sse $\Sat{M}{!A}[s]$.
 \end{prop}
 
@@ -253,7 +253,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][ass]{prop:sentence-sat-true}
+Prove a \olref[fol][syn][ass]{prop:sentence-sat-true}
 \end{prob}
 
 \begin{prop}\ollabel{prop:sat-quant}
@@ -272,7 +272,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][ass]{prop:sat-quant}.
+Prove a \olref[fol][syn][ass]{prop:sat-quant}.
 \end{prob}
 
 \begin{prob}
@@ -330,7 +330,7 @@ $\Struct M \VDash !A$ para !!{sentence}s~$!A$ por:
 \end{enumerate}
 Sejam $x_1$, \dots, $x_n$ todas as !!{variable}s livres em~$!A$,
 $c_1$, \dots, $c_n$ símbolos de constante não presentes em~$!A$,
-$a_1$, \dots, $a_n \in \Domain M$, e $s(x_i) = a_i$.
+$a_1$, \dots, $a_n \in \Domain M$ e $s(x_i) = a_i$.
 
 Mostre que $\Sat{M}{!A}[s]$ sse $\Struct M[a_1/c_1,\dots,a_n/c_n]
 \VDash \Subst{\Subst{!A}{c_1}{x_1}\dots}{c_n}{x_n}$.

@@ -30,9 +30,9 @@ $!A$ em si é verdadeira ou não.
   Seja $!A$ !!a{formula}, e $\Struct M_1$ e $\Struct M_2$
   !!{structure}s com $\Domain{M_1} = \Domain{M_2}$, e $s$ uma
   atribuição de variáveis sobre $\Domain{M_1} = \Domain{M_2}$. Se
-  $\Assign{c}{M_1} = \Assign{c}{M_2}$, $\Assign{R}{M_1}=\Assign{R}{M_2}$,
+  $\Assign{c}{M_1} = \Assign{c}{M_2}$, $\Assign{R}{M_1}=\Assign{R}{M_2}$
   e $\Assign{f}{M_1} = \Assign{f}{M_2}$ para todo !!{constant}~$c$,
-  símbolo de relação~$R$, e !!{function} $f$ que ocorre em~$!A$, então
+  símbolo de relação~$R$ e !!{function} $f$ que ocorre em~$!A$, então
   $\Sat{M_1}{!A}[s]$ sse $\Sat{M_2}{!A}[s]$.
 \end{prop}
 
@@ -62,7 +62,7 @@ Além disso, o valor de um termo, e se !!a{structure}
 satisfaz ou não !!a{formula}, dependem apenas dos valores de seus subtermos.
 
 \begin{prop}\ollabel{prop:ext-terms}
-Seja $\Struct M$ !!a{structure}, $t$ e $t'$ termos, e $s$ uma
+Seja $\Struct M$ !!a{structure}, $t$ e $t'$ termos e $s$ uma
 atribuição de variáveis. Então $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
@@ -103,7 +103,7 @@ Por indução sobre~$t$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:ext-formulas} Seja $\Struct M$
-!!a{structure}, $!A$ !!a{formula}, $t'$~um termo, e $s$~uma
+!!a{structure}, $!A$ !!a{formula}, $t'$~um termo e $s$~uma
 atribuição de variáveis. Então $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ sse
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
@@ -113,7 +113,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][ext]{prop:ext-formulas}
+Prove a \olref[fol][syn][ext]{prop:ext-formulas}
 \end{prob}
 
 \begin{explain}

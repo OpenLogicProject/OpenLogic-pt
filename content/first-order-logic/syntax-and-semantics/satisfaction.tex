@@ -265,7 +265,7 @@ particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
   \]
   já que $\Sat{M}{R(x,a) \lif R(a,x)}[\Subst{s}{m}{x}]$ para todo $m \in
   \Domain M$. Para $m = 1$, temos $\Sat{M}{R(a,x)}[\Subst{s}{1}{x}]$
-  então o consequente é verdadeiro; para $m = 2$, $3$, e~$4$, temos
+  então o consequente é verdadeiro; para $m = 2$, $3$ e~$4$, temos
   $\Sat/{M}{R(x,a)}[\Subst{s}{m}{x}]$, então o antecedente é falso.
   Mas,
   \[
@@ -331,14 +331,14 @@ e $m = 2$. $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{1}{x}]$
 vale? Vale se há pelo menos um $n \in \Domain M$ tal que
 $\Sat{M}{R(x,y)}[\Subst{\Subst{s}{1}{x}}{n}{y}]$. De fato, se tomarmos
 $n = 1$, temos $\Subst{\Subst{s}{1}{x}}{n}{y} = \Subst{s}{1}{y} =
-s$. Como $s(x) = 1$, $s(y) = 1$, e $\tuple{1,1} \in \Assign{R}{M}$,
+s$. Como $s(x) = 1$, $s(y) = 1$ e $\tuple{1,1} \in \Assign{R}{M}$,
 a resposta é sim.
 
 Para determinar se $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{2}{x}]$,
 temos que olhar para as atribuições de variáveis
 $\Subst{\Subst{s}{2}{x}}{n}{y}$. Aqui, para $n = 1$, essa atribuição
 é~$s_2 = \Subst{s}{2}{x}$, que não satisfaz $R(x,y)$ ($s_2(x) =
-2$, $s_2(y) = 1$, e $\tuple{2,1}\notin \Assign{R}{M}$). No entanto,
+2$, $s_2(y) = 1$ e $\tuple{2,1}\notin \Assign{R}{M}$). No entanto,
 considere $\Subst{\Subst{s}{2}{x}}{3}{y} = \Subst{s_2}{3}{y}$.
 $\Sat{M}{R(x,y)}[\Subst{s_2}{3}{y}]$ já que $\tuple{2,3} \in
 \Assign{R}{M}$, e assim $\Sat{M}{\lexists[y][R(x,y)]}[s_2]$.
@@ -375,7 +375,7 @@ $\Sat{M}{\lexists[x][!B(x)]}[s]$ sse há uma $x$-variante $s'$ de $s$
 
 \tagprob{defEx}
 \begin{prob}
-  Prove \olref[fol][syn][sat]{prop:sat-ex}
+  Prove a \olref[fol][syn][sat]{prop:sat-ex}
 \end{prob}
 \tagendprob
 
@@ -392,7 +392,7 @@ $\Sat{M}{\lforall[x][!B(x)]}[s]$ sse para toda $x$-variante~$s'$ de $s$,
 
 \tagprob{defAll}
 \begin{prob}
-  Prove \olref[fol][syn][sat]{prop:sat-all}
+  Prove a \olref[fol][syn][sat]{prop:sat-all}
 \end{prob}
 \tagendprob
 
