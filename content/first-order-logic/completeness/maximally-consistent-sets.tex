@@ -112,7 +112,7 @@ requerido.
 Para a direção reversa, sejam $!A \in \Gamma$ e $!B \in
 \Gamma$. Então $\Gamma \Proves !A$ e $\Gamma \Proves !B$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}},
-$\Gamma \Proves !A \land !B$. Pela \olref{prop:mcs-prov-in}, $(!A \land
+$\Gamma \Proves !A \land !B$. Por \olref{prop:mcs-prov-in}, $(!A \land
 !B) \in \Gamma$.}}
 
 \tagitem{defOr}{}{%
@@ -131,7 +131,7 @@ $\Gamma \cup \{(!A \lor !B)\}$ é inconsistente. Logo, $(!A \lor !B)
 Para a direção reversa, suponha que $!A \in \Gamma$ ou $!B \in
 \Gamma$. Então $\Gamma \Proves !A$ ou $\Gamma \Proves !B$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}},
-$\Gamma \Proves !A \lor !B$. Pela \olref{prop:mcs-prov-in}, $(!A \lor
+$\Gamma \Proves !A \lor !B$. Por \olref{prop:mcs-prov-in}, $(!A \lor
 !B) \in \Gamma$, como requerido.}}
 
 \tagitem{defIf}{}{%
@@ -142,20 +142,20 @@ Para a direção direta, seja $(!A \lif !B) \in \Gamma$ e suponha,
 ao contrário, que $!A \in \Gamma$ e $!B \notin \Gamma$. Sob essas
 suposições, $\Gamma \Proves !A \lif !B$ e $\Gamma \Proves !A$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}},
-$\Gamma \Proves !B$. Mas então, pela \olref{prop:mcs-prov-in}, $!B \in
+$\Gamma \Proves !B$. Mas então, por \olref{prop:mcs-prov-in}, $!B \in
 \Gamma$, contradizendo a suposição de que $!B \notin \Gamma$.
 
 Para a direção reversa, considere primeiro o caso em que $!A \notin
-\Gamma$. Pela \olref{prop:mcs-either-or}, $\lnot !A \in \Gamma$ e
+\Gamma$. Por \olref{prop:mcs-either-or}, $\lnot !A \in \Gamma$ e
 portanto $\Gamma \Proves \lnot !A$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
-$\Gamma \Proves !A \lif !B$. Novamente pela \olref{prop:mcs-prov-in}, obtemos
+$\Gamma \Proves !A \lif !B$. Novamente por \olref{prop:mcs-prov-in}, obtemos
 que $(!A \lif !B) \in \Gamma$, como requerido.
 
 Agora considere o caso em que $!B \in \Gamma$. Então $\Gamma \Proves !B$
 e por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
-$\Gamma \Proves !A \lif !B$. Pela \olref{prop:mcs-prov-in}, $(!A \lif
+$\Gamma \Proves !A \lif !B$. Por \olref{prop:mcs-prov-in}, $(!A \lif
 !B) \in \Gamma$.}}
 \end{enumerate}
 \end{proof}
