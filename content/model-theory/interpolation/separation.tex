@@ -75,7 +75,7 @@ todas as !!{formula}s em $\Gamma_0$ e $!H$ a conjunção de todas as
 Da primeira relação, por Generalização, obtemos
 $!G \Entails \lforall[x][!C]$; da segunda, por contraposição, obtemos
 $\Subst{!C}{c}{x} \Entails \lnot !H$, donde também
-$\lforall[x][!C] \Entails \lnot \delta$. Outra contraposição fornece
+$\lforall[x][!C] \Entails \lnot !H$. Outra contraposição fornece
 $!H \Entails \lnot \lforall[x][!C]$. Por monotonicidade,
 \begin{align*}
   \Gamma &\Entails \lforall[x][!C], & 
@@ -96,7 +96,7 @@ também são inseparáveis.
 \begin{proof}
 Suponha, para obter uma contradição, que $!C$ separe
 $\Gamma \cup \{ \lexists[x][!S], \Subst{!S}{c}{x}\}$ e $\Delta$,
-enquanto, ao mesmo tempo, $\Gamma \cup \{\lexists[x]{!S} \}$ e $\Delta$ são
+enquanto, ao mesmo tempo, $\Gamma \cup \{\lexists[x][!S] \}$ e $\Delta$ são
 inseparáveis. Distinguimos dois casos:
 \begin{enumerate}
 \item $c$ não ocorre em $!C$: nesse caso,

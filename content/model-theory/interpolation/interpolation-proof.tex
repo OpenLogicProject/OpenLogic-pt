@@ -103,7 +103,7 @@ $\Gamma_{n+2} = \Gamma_{n+1}$, então usamos o caso indutivo para
 \olref{part-a} e \olref{part-b}.
 
 Segue-se que $\Gamma^*$ e $\Delta^*$ são inseparáveis; caso contrário,
-por compacidade, existe $n \ge 0$ que separa $\Gamma_n$ e $\Delta_n$,
+por compacidade, existe $n \ge 0$ tal que $\Gamma_n$ e $\Delta_n$ são separáveis,
 contra \olref{part-a}. Em particular, $\Gamma^*$ e $\Delta^*$ são
 consistentes: pois, se o primeiro ou o segundo fosse inconsistente,
 eles seriam separados, respectivamente, por
@@ -157,7 +157,7 @@ $\Domain{M'_2}$ é dado pelas interpretações $\Assign{c}{M'_2}$ dos
 Seja $\Struct{M_1}$ obtido de $\Struct{M'_1}$ descartando-se as interpretações
 dos !!{constant}s, !!{function}s e !!{predicate}s em
 $\Lang{L'_1} \setminus \Lang{L'_0}$, e de modo análogo para
-$\Struct{M_2}$. Então o mapa $h \colon M_1 \to M_2$ definido por
+$\Struct{M_2}$. Então o mapa $h \colon \Domain{M_1} \to \Domain{M_2}$ definido por
 $h(\Assign{c}{M'_1}) = \Assign{c}{M'_2}$ é um isomorfismo em
 $\Lang{L}'_0$, pois, como mostramos, $\Gamma^* \cap \Delta^*$ é
 maximalmente consistente em $\Lang{L}'_0$. Isso se segue porque toda
@@ -177,7 +177,7 @@ $\Lang{L_1} \cup \Lang{L_2}$ como segue:
 \item Se !!a{predicate}~$P$ está em $\Lang{L_2} \setminus
   \Lang{L_1}$, então $\Assign{P}{M} = \Assign{P}{M'_2}$;
 \item Se um predicado $P$ está em $\Lang{L}_1\setminus \Lang{L}_2$, então
-  $\Assign{P}{M} = h(\Assign{P}{M'_2})$, i.e.,
+  $\Assign{P}{M} = h(\Assign{P}{M'_1})$, i.e.,
   $\tuple{\Assign{c_1}{M'_2}, \dots, \Assign{c_n}{M'_2}} \in
   \Assign{P}{M}$ se, e somente se, $\tuple{\Assign{c_1}{M'_1}, \dots,
   \Assign{c_n}{M'_1}} \in \Assign{P}{M'_1}$.
