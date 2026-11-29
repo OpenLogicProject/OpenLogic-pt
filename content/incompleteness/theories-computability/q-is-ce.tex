@@ -8,22 +8,22 @@
 
 \olfileid[pt]{inc}{tcp}{qce}
 
-\olsection{$\Th{Q}$ é \printtoken{S}{c.e.}-completa}
+\olsection{$\Th{Q}$ é \printtoken{S}{c.e.}-Completa}
 
 
 \begin{thm}
-$\Th{Q}$ é !!{c.e.}, mas não decidível. Na verdade, é um conjunto
+$\Th{Q}$ é !!{c.e.}, mas não decidível. De fato, é um conjunto
   !!{c.e.} completo.
 \end{thm}
 
 \begin{proof}
-Não é difícil ver que $\Th{Q}$ é !!{c.e.}, pois ela é o conjunto dos
-(códigos de) sentenças $y$ tais que existe uma prova $x$ de $y$ em
+Não é difícil ver que $\Th{Q}$ é !!{c.e.}, pois ela é o conjunto de
+(códigos para) sentenças $y$ tais que existe uma prova $x$ de $y$ em
 $\Th{Q}$:
 \[
 Q = \Setabs{y}{\lexists[x][\Prf[\Th{Q}](x,y)]}.
 \]
-Mas sabemos que $\Prf[\Th{Q}](x,y)$ é computável (na verdade, recursiva
+Mas sabemos que $\Prf[\Th{Q}](x,y)$ é computável (de fato, recursiva
 primitiva), e todo conjunto que pode ser escrito na forma acima é c.e.
 
 Dizer que ela é um conjunto c.e.\ completo equivale a dizer que
@@ -42,7 +42,7 @@ Reciprocamente, se $\Th{Q} \Proves
 número natural $n$, a fórmula $!A_T(\num x, \num x, \num n)$ deve ser
 verdadeira. Ora, se $T(x,x,n)$ fosse falsa, $\Th{Q}$ provaria
 $\lnot !A_T(\num x, \num x, \num n)$, pois $!A_T$ representa $T$.
-Mas, nesse caso, $\Th{Q}$ provaria uma fórmula falsa, o que é uma
+Mas então $\Th{Q}$ prova uma fórmula falsa, o que é uma
 contradição. Logo, $T(x,x,n)$ deve ser verdadeira, o que implica
 $!A_x(x) \downarrow$.
 
