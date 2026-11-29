@@ -1,7 +1,7 @@
 % slc-screen.tex
 
 % driver file slc-screen.tex to produce the Sets, Logic, Computation
-% textbook on with same type block as in printed version, but but with
+% textbook on with same type block as in printed version, but with
 % on-screen features (color, links, etc).
 
 \documentclass[screen]{../../../../sty/open-logic-book}
@@ -19,8 +19,8 @@
 
 % \olpath has to point to the location of the OLP main
 % directory/folder. We're compiling from subdirectory
-% locale/pt/courses/sets-logic-computation-pt/, so the main directory
-% is four levels up.
+% courses/sets-logic-computation/, so the main directory is two
+% levels up.
 
 \newcommand{\olpath}{../../../..}
 
@@ -32,18 +32,11 @@
 
 \input{\olpath/sty/open-logic.sty}
 
-% Idioma do documento no catálogo do PDF (a XMP vem de slc-screen.xmpdata)
-\hypersetup{pdflang={pt-BR}}
-
 \input{slc-metadata}
-
-\input{include/olp-frontmatter-pt}
 
 % we want all the problems deferred to the very end
 
 \input{\olpath/sty/open-logic-defer.sty}
-
-\input{include/cover-pt-fix}
 
 % load glossary entries
 
