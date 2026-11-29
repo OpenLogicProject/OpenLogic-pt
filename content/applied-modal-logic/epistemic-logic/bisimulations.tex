@@ -17,7 +17,7 @@ que a validade de certas fórmulas em um quadro também garante que esse
 quadro satisfaça determinadas propriedades. Mas nossa linguagem modal
 nos permite, por exemplo, distinguir um mundo no qual há uma seta
 reflexiva de uma cadeia infinita de mundos, cada um levando ao seguinte?
-Isto é, existe alguma fórmula $A$ que possa valer em apenas um desses
+Isto é, existe alguma fórmula $!A$ que possa valer em apenas um desses
 dois mundos?
 
 A bissimulação é uma relação que podemos definir entre modelos
@@ -26,7 +26,7 @@ estrutura. E, como veremos, ela capturará um sentido de equivalência
 entre modelos que pode ser capturado em nossa linguagem epistêmica.
 
 \begin{defn}[Bissimulação]
-Sejam $M_1 = \tuple{W_1, R_1, V_1}$ e $M_2 = \tuple{W_2, R_2, V_2}$
+Sejam $\mModel{M_1} = \tuple{W_1, R_1, V_1}$ e $\mModel{M_2} = \tuple{W_2, R_2, V_2}$
 dois modelos relacionais. Seja também
 $\mathcal{R} \subseteq W_1 \times W_2$ uma relação binária. Dizemos que
 $\mathcal{R}$ é uma \emph{bissimulação} quando, para todo
@@ -35,19 +35,19 @@ $\tuple{w_1, w_2} \in \mathcal{R}$, temos:
 \begin{enumerate}
   \item $w_1 \in V_1(p)$ sse $w_2 \in V_2(p)$ para todas as
   !!{propositional variable}s~$p$.
-  \item Para todos os agentes $a \in A$ e mundos $v_1 \in W_1$, se
+  \item Para todos os agentes $a \in G$ e mundos $v_1 \in W_1$, se
   $R_{1_a} w_1 v_1$, então existe algum $v_2 \in W_2$ tal que
   $R_{2_a} w_2 v_2$ e $\tuple{v_1, v_2} \in
   \mathcal{R}$.
-  \item Para todos os agentes $a \in A$ e mundos $v_2 \in W_2$, se
+  \item Para todos os agentes $a \in G$ e mundos $v_2 \in W_2$, se
    $R_{2_a} w_2 v_2$, então existe algum $v_1 \in W_1$ tal que
    $R_{1_a} w_1 v_1$ e $\tuple{v_1, v_2} \in
    \mathcal{R}$.
 \end{enumerate}
 
-Quando existe uma bissimulação entre $M_1$ e $M_2$ que liga os mundos
-$w_1$ e $w_2$, também podemos escrever $\tuple{M_1, w_1} \leftrightarroweq
-\tuple{M_2, w_2}$ e chamar $\tuple{M_1, w_1}$ e $\tuple{M_2, w_2}$ de
+Quando existe uma bissimulação entre $\mModel{M_1}$ e $\mModel{M_2}$ que liga os mundos
+$w_1$ e $w_2$, também podemos escrever $\tuple{\mModel{M_1}, w_1} \leftrightarroweq
+\tuple{\mModel{M_2}, w_2}$ e chamar $\tuple{\mModel{M_1}, w_1}$ e $\tuple{\mModel{M_2}, w_2}$ de
 \emph{bissimilares}.
 \end{defn}
 

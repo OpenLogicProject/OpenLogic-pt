@@ -32,6 +32,7 @@ lógica epistêmica multiagente com anúncios públicos contém
   \iftag{prvAnd}{\ycomma $\land$ (conjunção)}{}%
   \iftag{prvOr}{\ycomma $\lor$ (disjunção)}{}%
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
+  \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}.
   \item O operador de conhecimento $\Knows_a$, em que $a \in G$.
   \item O operador de anúncio público $[!B]$, em que $!B$ é !!a{formula}.
 \end{enumerate}
@@ -76,7 +77,7 @@ definição indutiva da linguagem é formulada de acordo com isso:
 \end{defn}
 
 A leitura pretendida da !!{formula} $[!A] !B$ é ``Depois que $!A$ é
-anunciada de modo verídico, $!B$~vale. Às vezes também será útil falar
+anunciada de modo verídico, $!B$~vale.'' Às vezes também será útil falar
 de conhecimento comum no contexto de anúncios públicos; por isso, a
 linguagem pode incluir ainda o operador de conhecimento comum~$\CKnows_G
 !A$.
