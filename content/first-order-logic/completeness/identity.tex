@@ -18,8 +18,8 @@ $!A \in \Gamma$).  Ele não funciona, no entanto, se $\eq$ está presente.
 A razão é que $\Gamma^*$ pode então conter
 !!a{sentence}~$\eq[t][t']$, mas no modelo de termos o valor de qualquer
 termo é esse próprio termo.  Logo, se $t$ e $t'$ são termos diferentes,
-seus valores no modelo de termos --- i.e., $t$ e $t'$,
-respectivamente --- são diferentes, e assim $\eq[t][t']$ é falsa.  Podemos
+seus valores no modelo de termos---i.e., $t$ e $t'$,
+respectivamente---são diferentes, e assim $\eq[t][t']$ é falsa.  Podemos
 corrigir isso, no entanto, usando uma construção conhecida como ``fatoração''.
 \end{explain}
 
@@ -39,13 +39,13 @@ A relação $\approx$ tem as seguintes propriedades:
 \item $\approx$ é reflexiva.
 \item $\approx$ é simétrica.
 \item  $\approx$ é transitiva.
-\item Se $t \approx t'$, $f$ é !!a{function}, e $t_1$, \dots,
+\item Se $t \approx t'$, $f$ é !!a{function} e $t_1$, \dots,
   $t_{i-1}$, $t_{i+1}$, \dots, $t_n$ são termos fechados, então
 \[
 \Atom{f}{t_1,\dots, t_{i-1}, t, t_{i+1}, \dots, t_n} \approx
 \Atom{f}{t_1,\dots, t_{i-1}, t', t_{i+1}, \dots, t_n}.
 \]
-\item Se $t \approx t'$, $R$ é !!a{predicate}, e $t_1$, \dots,
+\item Se $t \approx t'$, $R$ é !!a{predicate} e $t_1$, \dots,
   $t_{i-1}$, $t_{i+1}$, \dots, $t_n$ são termos fechados, então
 \begin{multline*}
 \Atom{R}{t_1,\dots, t_{i-1}, t, t_{i+1}, \dots, t_n} \in \Gamma^* \text{ sse } \\
@@ -128,7 +128,7 @@ $\equivrep{t'}{\approx} \notin \Assign{R}{\equivclass{M}{\approx}}$.
 Se $t \approx t'$, então $\equivrep{t}{\approx} =
 \equivrep{t'}{\approx}$, mas não podemos ter ao mesmo tempo $\equivrep{t}{\approx}
 \in \Assign{R}{\equivclass{M}{\approx}}$ e $\equivrep{t}{\approx}
-\notin \Assign{R}{\equivclass{M}{\approx}}$.  Entretanto,
+\notin \Assign{R}{\equivclass{M}{\approx}}$.  Entretanto, a
 \olref{prop:approx-equiv} garante que isso não pode acontecer.
 \end{explain}
 

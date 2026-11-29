@@ -44,13 +44,13 @@ Suponha que $\Gamma$ é !!{complete} e finitamente satisfatível. Então:
 
 \tagprob{FOL}
 \begin{prob}
-Prove \olref[fol][com][cpd]{prop:fsat-ccs}. Evite o uso de $\Proves$.
+Prove a \olref[fol][com][cpd]{prop:fsat-ccs}. Evite o uso de $\Proves$.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Prove \olref[pl][com][cpd]{prop:fsat-ccs}. Evite o uso de $\Proves$.
+Prove a \olref[pl][com][cpd]{prop:fsat-ccs}. Evite o uso de $\Proves$.
 \end{prob}
 \tagendprob
 
@@ -63,7 +63,7 @@ ser estendido a um conjunto saturado finitamente satisfatível~$\Gamma'$.
 
 \tagprob{FOL}
 \begin{prob}
-Prove \olref[fol][com][cpd]{lem:fsat-henkin}. (Dica: o passo crucial
+Prove o \olref[fol][com][cpd]{lem:fsat-henkin}. (Dica: o passo crucial
 é mostrar que se $\Gamma_n$ é finitamente satisfatível, então $\Gamma_n
 \cup \{!D_n\}$ também o é, sem qualquer apelo a !!{derivation}s ou consistência.)
 \end{prob}
@@ -83,7 +83,7 @@ Suponha que $\Gamma$ é completo, finitamente satisfatível e saturado.
 
 \tagprob{FOL}
 \begin{prob}
-Prove \olref[fol][com][cpd]{prop:fsat-instances}.
+Prove a \olref[fol][com][cpd]{prop:fsat-instances}.
 \end{prob}
 \tagendprob
 
@@ -95,7 +95,7 @@ satisfatível~$\Gamma^*$.
 
 \tagprob{FOL}
 \begin{prob}
-Prove \olref[fol][com][cpd]{lem:fsat-lindenbaum}.  (Dica: o passo crucial
+Prove o \olref[fol][com][cpd]{lem:fsat-lindenbaum}.  (Dica: o passo crucial
 é mostrar que se $\Gamma_n$ é finitamente satisfatível, então
 ou $\Gamma_n \cup \{!A_n\}$ ou $\Gamma_n \cup \{\lnot !A_n\}$ é
 finitamente satisfatível.)
@@ -104,7 +104,7 @@ finitamente satisfatível.)
 
 \tagprob{notFOL}
 \begin{prob}
-Prove \olref[pl][com][cpd]{lem:fsat-lindenbaum}.  (Dica: o passo crucial
+Prove o \olref[pl][com][cpd]{lem:fsat-lindenbaum}.  (Dica: o passo crucial
 é mostrar que se $\Gamma_n$ é finitamente satisfatível, então
 ou $\Gamma_n \cup \{!A_n\}$ ou $\Gamma_n \cup \{\lnot !A_n\}$ é
 finitamente satisfatível.)
@@ -131,13 +131,13 @@ $\iftag{FOL}{\Gamma'}{\Gamma}$ pode ser estendido a um conjunto !!{complete} e
 finitamente satisfatível~$\Gamma^*$\iftag{FOL}{, e $\Gamma^*$ ainda é
   saturado}{}. Construa \iftag{FOL}{o modelo de
   termos~$\Struct{M(\Gamma^*)}$}{a !!{valuation}~$\pAssign{v(\Gamma^*)}$}
-como na \olref[mod]{defn:termmodel}.\iftag{FOL}{ Note que
+como na \olref[mod]{defn:termmodel}.\iftag{FOL}{ Note que a
 \olref[mod]{prop:quant-termmodel} não dependeu do fato de que
 $\Gamma^*$ é consistente (ou !!{complete} ou saturado, aliás), mas apenas do fato de que $\Struct{M(\Gamma^*)}$ é coberta.}{}
 A prova do Lema da Verdade (\olref[mod]{lem:truth}) funciona se
-substituirmos referências a \olref[ccs]{prop:ccs}\iftag{FOL}{ e
-\olref[hen]{prop:saturated-instances} por referências a
-\olref{prop:fsat-ccs} e \olref{prop:fsat-instances}}.
+substituirmos referências à \olref[ccs]{prop:ccs}\iftag{FOL}{ e à
+\olref[hen]{prop:saturated-instances} por referências à
+\olref{prop:fsat-ccs} e à \olref{prop:fsat-instances}}.
 \end{proof}
 
 \tagprob{FOL}
