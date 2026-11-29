@@ -43,7 +43,7 @@ Uma sequência finita de $\Lang L$-cadeias $\tuple{t_0,\dotsc,t_n}$ é uma
 \emph{sequência de formação} para um termo $t$ se $t \ident t_n$ e para todo
 $i \leq n$, ou $t_i$ é !!a{variable} ou !!a{constant}, ou $\Lang
 L$ contém um !!{function}~$f$ $k$-ário e existem
-$m_0,\dotsc,m_k < i$ tais que $t_i \ident f(t_{m_0},\dotsc,t_{m_k})$.
+$m_1,\dotsc,m_k < i$ tais que $t_i \ident f(t_{m_1},\dotsc,t_{m_k})$.
 Quando for necessário distinguir, nos referiremos às sequências de formação
 para termos como \emph{sequências de formação de termos}.
 \end{defn}
@@ -182,7 +182,7 @@ provamos a conversa.
 Suponha que $!A$ tem uma sequência de formação $\tuple{!A_0,\dotsc,!A_n}$.
 Provamos que $!A \in \Frm[L]$ por indução forte sobre~$n$.
 Nossa hipótese de indução é que toda cadeia de símbolos com uma
-sequência de formação de comprimento $m < n$ está em $\Frm[L]$.
+sequência de formação de comprimento $m \leq n$ está em $\Frm[L]$.
 Pela definição de uma sequência de formação, ou $!A \ident !A_n$ é
 atômica ou devem existir $j,k < n$ tais que um dos
 seguintes casos vale:
@@ -196,14 +196,14 @@ seguintes casos vale:
     \tagitem{prvEx}{$!A \ident \lexists[x][!A_j]$.}{}%
 \end{enumerate}
 Agora raciocinamos por casos. Se $!A$ é atômica então
-$!A_n \in \Frm[L_0]$. Suponha, em vez disso, que
-$!A \equiv (!A_j \land !A_k)$. Pelo 
+$!A_n \in \Frm[L]$. Suponha, em vez disso, que
+$!A \ident (!A_j \land !A_k)$. Pelo 
 \olref[fol][syn][fseq]{lem:fseq-init},
 $\tuple{!A_0,\dotsc,!A_j}$ e $\tuple{!A_0,\dotsc,!A_k}$ são
 sequências de formação para $!A_j$ e~$!A_k$, respectivamente. Como
 estas são subsequências iniciais próprias da sequência de formação
-para~$!A$, ambas têm comprimento menor que~$n$. Portanto, pela
-hipótese de indução, $!A_j$ e~$!A_k$ estão em~$\Frm[L_0]$,
+para~$!A$, ambas têm comprimento no máximo~$n$. Portanto, pela
+hipótese de indução, $!A_j$ e~$!A_k$ estão em~$\Frm[L]$,
 e pela definição de !!a{formula}, $(!A_j \land !A_k)$ também
 está. Os outros casos seguem por raciocínio análogo.
 \end{proof}

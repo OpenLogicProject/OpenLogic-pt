@@ -88,7 +88,7 @@ Nos dois últimos casos, demonstramos apenas a direção direta do
     \]
     Para $i = 1$, \dots,~$k$, $\Value{t_i}{M}[s_1] =
     \Value{t_i}{M}[s_2]$ pela \olref{prop:valindep}. Então também temos
-    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$, e portanto $\Sat{M}{\indfrm}[s_2]$.}
 \item
   \indcase{!A}{\eq[t_1][t_2]}{suponha $\Sat{M}{\indfrm}[s_1]$.
@@ -178,8 +178,8 @@ se aplica a~$!B$.
       todo $m \in \Domain{M}$, $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$. Queremos
       mostrar que também, para todo $m \in \Domain{M}$,
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$. Então seja $m \in \Domain{M}$
-      arbitrário, e considere $s_1' = \Subst{s}{m}{x}$ e $s_2' =
-      \Subst{s}{m}{x}$. Temos que $\Sat{M}{!B}[s_1']$. As variáveis
+      arbitrário, e considere $s_1' = \Subst{s_1}{m}{x}$ e $s_2' =
+      \Subst{s_2}{m}{x}$. Temos que $\Sat{M}{!B}[s_1']$. As variáveis
       livres de~$!B$ estão entre $x_1$, \dots, $x_n$ e $x$.
       $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e $s_2'$ são
       $x$-variantes de $s_1$ e~$s_2$, respectivamente, e por hipótese
@@ -238,7 +238,7 @@ de !!{sentence}s individuais para conjuntos de !!{sentence}s.
 
 \begin{defn}
 \ollabel{defn:sat}
-Se $\Gamma$ é um conjunto de !!{sentence}s~$\Gamma$, dizemos que
+Se $\Gamma$ é um conjunto de !!{sentence}s, dizemos que
 !!a{structure}~$\Struct M$ \emph{satisfaz}~$\Gamma$,
 $\Sat{M}{\Gamma}$, sse $\Sat{M}{!A}$ para toda $!A \in \Gamma$.
 \end{defn}
@@ -253,7 +253,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove a \olref[fol][syn][ass]{prop:sentence-sat-true}
+Prove a \olref[fol][syn][ass]{prop:sentence-sat-true}.
 \end{prob}
 
 \begin{prop}\ollabel{prop:sat-quant}

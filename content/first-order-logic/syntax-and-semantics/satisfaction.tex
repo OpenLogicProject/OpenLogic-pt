@@ -12,7 +12,7 @@
   em \article{structure} \printtoken{S}{structure}}
 
 \begin{explain}
-A noção básica que relaciona expressões como termos e
+As noções básicas que relacionam expressões como termos e
 !!{formula}s, por um lado, e !!{structure}s, por outro, são
 as de \emph{!!{value}} de um termo e \emph{satisfação} de
 !!a{formula}.  Informalmente, o !!{value} de um termo é !!a{element} de
@@ -202,7 +202,7 @@ Então
 \intertext{já que $3+1 > 3$. Como $s(x) = 1$ e $\Value{x}{M}[s] =
   s(x)$, também temos}
 \Value{f(f(a,b),x)}{M}[s] & = \Assign{f}{M}(\Value{f(a, b)}{M}[s],
-\Value{x}{M}[s]) = \Assign{f}{M}(3, 1) = 3,
+\Value{x}{M}[s]) = \Assign{f}{M}(3, 1) = 3.
 \end{align*}
 
 Uma !!{formula} atômica~$R(t_1, t_2)$ é satisfeita se a tupla de
@@ -301,7 +301,7 @@ particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
   universalmente~$\lforall[x][!A(x)]$ é satisfeita, temos que determinar
   se $\Sat{M}{\lnot\lexists[x][\lnot !A(x)]}[s]$. Por exemplo,
   \[
-  \Sat{M}{\lforall[x][(R(x,a) \lif R(a,x))]}[s],
+  \Sat{M}{\lforall[x][(R(x,a) \lif R(a,x))]}[s].
   \]
   Primeiro, $\Sat{M}{R(x,a) \lif R(a,x)}[\Subst{s}{m}{x}]$ para todo $m \in
   \Domain M$ ($\Sat{M}{R(a,x)}[\Subst{s}{1}{x}]$ e
@@ -375,14 +375,14 @@ $\Sat{M}{\lexists[x][!B(x)]}[s]$ sse há uma $x$-variante $s'$ de $s$
 
 \tagprob{defEx}
 \begin{prob}
-  Prove a \olref[fol][syn][sat]{prop:sat-ex}
+  Prove a \olref[fol][syn][sat]{prop:sat-ex}.
 \end{prob}
 \tagendprob
 
 \iftag{defAll}{%
 \begin{prop}\ollabel{prop:sat-all}
 $\Sat{M}{\lforall[x][!B(x)]}[s]$ sse para toda $x$-variante~$s'$ de $s$,
-  $\Sat{M}{!B(x)}[s']$
+  $\Sat{M}{!B(x)}[s']$.
 \end{prop}
 
 \begin{proof}
@@ -392,7 +392,7 @@ $\Sat{M}{\lforall[x][!B(x)]}[s]$ sse para toda $x$-variante~$s'$ de $s$,
 
 \tagprob{defAll}
 \begin{prob}
-  Prove a \olref[fol][syn][sat]{prop:sat-all}
+  Prove a \olref[fol][syn][sat]{prop:sat-all}.
 \end{prob}
 \tagendprob
 

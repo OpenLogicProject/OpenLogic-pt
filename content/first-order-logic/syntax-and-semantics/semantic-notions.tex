@@ -18,7 +18,7 @@ uma sentença. Uma sentença é válida se é satisfeita em toda
 como os símbolos não lógicos nela são interpretados. Sentenças válidas
 são, portanto, também chamadas de \emph{verdades lógicas}---elas são verdadeiras, i.e.,
 satisfeitas, em qualquer !!{structure} e, portanto, sua verdade depende apenas dos
-símbolos lógicos que nelas ocorrem e de sua !!{structure} sintática, mas não
+símbolos lógicos que nelas ocorrem e de sua estrutura sintática, mas não
 dos símbolos não lógicos ou de sua interpretação.
 \end{explain}
 
@@ -81,8 +81,8 @@ $\Struct M$ com $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$, então $\Gamma \Entails
 
 \begin{prob}
 \begin{enumerate}
-\item Mostre que $\Gamma \Entails \bot$ sse $\Gamma$ é insatisfatível.
-\item Mostre que $\Gamma \cup \{!A\} \Entails \bot$ sse $\Gamma \Entails \lnot !A$.
+\item Mostre que $\Gamma \Entails \lfalse$ sse $\Gamma$ é insatisfatível.
+\item Mostre que $\Gamma \cup \{!A\} \Entails \lfalse$ sse $\Gamma \Entails \lnot !A$.
 \item Suponha que $c$ não ocorre em $!A$ nem em $\Gamma$. Mostre que
   $\Gamma \Entails \lforall[x][!A]$ sse $\Gamma \Entails
   \Subst{!A}{c}{x}$.
