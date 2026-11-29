@@ -8,19 +8,19 @@
 
 \olfileid[pt]{int}{sc}{cpl}
 
-\olsection{O teorema da completude}
+\olsection{O Teorema da Completude}
 
 \begin{thm}\ollabel{thm:completeness}
   Se $\Gamma \Entails !A$, então $\Gamma \Proves !A$.
 \end{thm}
 
 \begin{proof}
-  Provamos a contrapositiva: suponha que $\Gamma \Proves/ !A$. Então, por
+  Provamos a contrapositiva: suponha que $\Gamma \Proves/ !A$. Então, pelo
   \olref[lin]{lem:lindenbaum}, existe um conjunto primo~$\Gamma^*
   \supseteq \Gamma$ tal que $\Gamma^* \Proves/ !A$. Considere o
-  modelo canônico~$\mModel{M(\Gamma^*)}$ para $\Gamma^*$, conforme definido em
+  modelo canônico~$\mModel{M(\Gamma^*)}$ para $\Gamma^*$, conforme definido na
   \olref[mod]{defn:canonical-model}. Para todo $!B \in \Gamma$, $\Gamma^*
-  \Proves !B$. Observe que $\Gamma^*(\emptyseq) = \Gamma^*$. Pelo Lema da
+  \Proves !B$. Note que $\Gamma^*(\emptyseq) = \Gamma^*$. Pelo Lema da
   Verdade (\olref[tru]{lem:truth}), temos
   $\mSat{M(\Gamma^*)}{!B}[\emptyseq]$ para todo $!B \in \Gamma$ e
   $\mSat/{M(\Gamma^*)}{!A}[\emptyseq]$. Isso mostra que $\Gamma
@@ -35,7 +35,7 @@
   
 \begin{prob}
   Usando o teorema da completude, prove que, se $\Proves !A \lor !B$, então
-  $\Proves !A$ ou $\Proves !B$. (Sugestão: suponha $\mSat/{M_1}{!A}$ e
+  $\Proves !A$ ou $\Proves !B$. (Dica: Suponha $\mSat/{M_1}{!A}$ e
   $\mSat/{M_2}{!B}$ e construa um novo modelo $\mModel{M}$ tal que
   $\mSat/{M}{!A \lor !B}$.)
 \end{prob}

@@ -8,11 +8,12 @@
 
 \olfileid[pt]{int}{sc}{sax}
 
-\olsection{Correção das \usetoken{P}{derivation} axiomáticas}
+\olsection{Correção da Dedução Axiomática}
 
 \begin{editorial}
   A prova de correção depende do fato de que todos os axiomas são
-  intuicionisticamente válidos; isso ainda precisa ser provado, p.ex., no capítulo de semântica.
+  intuicionisticamente válidos; isso ainda precisa ser provado, p.ex.,
+  no capítulo de Semântica.
 \end{editorial}
 
 \begin{thm}[Correção]
@@ -25,12 +26,12 @@
   A prova é por indução sobre o número~$n$ de !!{formula}s na
   !!{derivation} de~$!A$ a partir de~$\Gamma$. Mostramos que, se
   $!A_1$, \dots, $!A_n = !A$ é !!a{derivation} a partir de~$\Gamma$,
-  então $\Gamma \Entails !A_n$. Observe que, se $!A_1$, \dots,
+  então $\Gamma \Entails !A_n$. Note que, se $!A_1$, \dots,
   $!A_n$ é !!a{derivation}, então $!A_1$, \dots, $!A_k$ também é, para
-  todo $k<n$.
+  qualquer $k<n$.
 
   Não há !!{derivation}s de comprimento~$0$; portanto, para $n=0$, a
-  afirmação vale vacuamente. Suponha, então, que ela valha para todas
+  afirmação vale vacuamente. Assim, a afirmação vale para todas
   as !!{derivation}s de comprimento~$<n$. Distinguimos casos conforme
   a justificativa de~$!A_n$.
   
@@ -39,7 +40,7 @@
     $\Gamma \Entails !A_n$ para todo~$\Gamma$.
   \item $!A_n \in \Gamma$. Então, para quaisquer $\mModel{M}$ e $w$,
     se $\mSat{M}{\Gamma}[w]$, evidentemente
-    $\mSat{M}{\Gamma}{!A_n}[w]$, O.s.\@, $\Gamma \Entails !A$.
+    $\mSat{M}{\Gamma}{!A_n}[w]$, i.e., $\Gamma \Entails !A$.
   \item $!A_n$ decorre por \MP{} de $!A_i$ e
     $!A_j \ident !A_i \lif !A_n$. $!A_1$, \dots, $!A_i$ e $!A_1$,
     \dots, $!A_j$ são !!{derivation}s a partir de~$\Gamma$; portanto,
@@ -51,7 +52,7 @@
       !A_n}[w]$. Por definição, isso significa que, para todo $w'$ tal
     que $Rww'$, se $\mSat{M}{!A_i}[w']$, então
     $\mSat{M}{!A_n}[w']$. Como $R$ é reflexiva, $w$ está entre os $w'$
-    tais que $Rww'$, O.s.\@, se $\mSat{M}{!A_i}[w]$, então
+    tais que $Rww'$, i.e., se $\mSat{M}{!A_i}[w]$, então
     $\mSat{M}{!A_n}[w]$. Como $\Gamma \Entails !A_i$,
     $\mSat{M}{!A_i}[w]$. Logo, $\mSat{M}{!A_n}[w]$, como queríamos
     mostrar.

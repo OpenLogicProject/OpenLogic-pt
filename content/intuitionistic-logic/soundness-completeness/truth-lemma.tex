@@ -8,13 +8,13 @@
 
 \olfileid[pt]{int}{sc}{tru}
 
-\olsection{O lema da verdade}
+\olsection{O Lema da Verdade}
 
 O lema a seguir relaciona a satisfação no modelo canônico com quais
 !!{formula}s são !!{element}s do conjunto primo $\Delta$.
 
 \begin{lem}\ollabel{lem:truth}
-  Se $\Delta$ é primo, então $\mSat{M(\Delta)}{!A}[\sigma]$ se, e somente se,
+  Se $\Delta$ é primo, então $\mSat{M(\Delta)}{!A}[\sigma]$ sse
   $\Delta(\sigma) \Proves !A$.
 \end{lem}
 
@@ -25,24 +25,24 @@ O lema a seguir relaciona a satisfação no modelo canônico com quais
       é consistente, logo $\Delta(\sigma) \Proves/ \indfrm$. Por
       definição, $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
       \item \indcase{!A}{p}{Pela definição de $\mSat{{}}{}$,
-        $\mSat{M(\Delta)}{\indfrm}[\sigma]$ se, e somente se, $\sigma \in V(p)$,
-        O.s.\@, $\Delta(\sigma) \Proves \indfrm$.}
+        $\mSat{M(\Delta)}{\indfrm}[\sigma]$ sse $\sigma \in V(p)$,
+        i.e., $\Delta(\sigma) \Proves \indfrm$.}
       \item \indcase!{!A}{\lnot !B}{}
       \item \indcase{!A}{!B \land
-        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ se, e somente se,
+        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ sse
         $\mSat{M(\Delta)}{!B}[\sigma]$ e
         $\mSat{M(\Delta)}{!C}[\sigma]$. Pela hipótese de indução,
-        $\mSat{M(\Delta)}{!B}[\sigma]$ se, e somente se, $\Delta(\sigma) \Proves
+        $\mSat{M(\Delta)}{!B}[\sigma]$ sse $\Delta(\sigma) \Proves
         !B$, e analogamente para~$!C$. Mas $\Delta(\sigma) \Proves !B$
-        e $\Delta(\sigma) \Proves !C$ se, e somente se, $\Delta(\sigma)
+        e $\Delta(\sigma) \Proves !C$ sse $\Delta(\sigma)
         \Proves \indfrm$.}
       \item \indcase{!A}{!B \lor
-        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ se, e somente se,
+        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ sse
         $\mSat{M(\Delta)}{!B}[\sigma]$ ou
         $\mSat{M(\Delta)}{!C}[\sigma]$. Pela hipótese de indução,
-        isso vale se, e somente se, $\Delta(\sigma) \Proves !B$ ou
+        isso vale sse $\Delta(\sigma) \Proves !B$ ou
         $\Delta(\sigma) \Proves !C$. Devemos mostrar que isso, por
-        sua vez, vale se, e somente se, $\Delta(\sigma) \Proves \indfrm$. A
+        sua vez, vale sse $\Delta(\sigma) \Proves \indfrm$. A
         direção da esquerda para a direita é clara. A direção da direita para a esquerda
         decorre do fato de $\Delta(\sigma)$ ser primo.}
       \item \indcase{!A}{!B \lif !C}{Primeiro, a contrapositiva da
@@ -64,7 +64,7 @@ O lema a seguir relaciona a satisfação no modelo canônico com quais
         $\Delta(\sigma') \Proves/ !B$ ou $\Delta(\sigma') \Proves
         !C$. Pela hipótese de indução, isso significa que, sempre que
         $R\sigma\sigma'$, ou $\mSat/{M(\Delta)}{!B}[\sigma']$ ou
-        $\mSat{M(\Delta)}{!C}[\sigma']$, O.s.\@,
+        $\mSat{M(\Delta)}{!C}[\sigma']$, i.e.,
         $\mSat{M(\Delta)}{\indfrm}[\sigma]$.}
   \end{enumerate}
 \end{proof}
