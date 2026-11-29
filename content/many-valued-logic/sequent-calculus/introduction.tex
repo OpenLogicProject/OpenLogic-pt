@@ -19,7 +19,7 @@ dos sequentes e da forma das regras de inferência no caso clássico.
 
 Recorde agora que um sequente
 \begin{align*}
-    !A_1, \dots, !A_n & \Sequent !B_1, \dots, !B_n
+    !A_1, \dots, !A_m & \Sequent !B_1, \dots, !B_n
 \intertext{pode ser interpretado como a !!{formula}}
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n)
@@ -30,7 +30,7 @@ $\pValue{v}(!A) = \False$ para algum $!A \in \Gamma$, ou
 $\pValue{v}(!A) = \True$ para algum $!A \in \Delta$. Nessa
 interpretação, os sequentes iniciais $!A \Sequent !A$ são sempre
 satisfeitos, pois ou $\pValue v(!A) = \True$, ou
-$\pValue(!A) = \False$.
+$\pValue v(!A) = \False$.
 
 Eis as regras de inferência para o condicional em~$\Log{LK}$, com as
 fórmulas laterais $\Gamma$, $\Delta$ omitidas:
