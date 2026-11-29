@@ -28,8 +28,8 @@ $\Pi_n \Sequent \Lambda_n$ de sequentes e conjuntos de
 !!{constant}s~$C_n$ tal que $\Pi_0 \Sequent \Lambda_0$ é o sequente
 final $\Gamma \Sequent \Delta$, e $\Pi_{n+1} \Sequent \Lambda_{n+1}$
 é uma premissa de $\Pi_n \Sequent \Lambda_n$ gerada no estágio~$n+1$
-para a qual o algoritmo não encontra !!a{proof}. É evidente que uma
-premissa desse tipo deve existir para cada~$n$, pois, do contrário, o
+para a qual o algoritmo não encontra !!a{proof}. Uma premissa desse
+tipo deve obviamente existir para cada~$n$, pois, do contrário, o
 algoritmo teria encontrado !!a{proof}. Seja $C_n$ o conjunto de
 !!{constant}s associado a~$\Pi_n \Sequent \Delta_n$.
 
@@ -109,7 +109,7 @@ Note primeiro que, quando $!A^i$ ocorre em $\Pi_n \Sequent
 \Lambda_n$, $!A^i$ também ocorre em $\Pi_{n+1} \Sequent
 \Lambda_{n+1}$, a menos que $i$ seja o menor índice em $\Pi_n \Sequent
 \Lambda_n$. Como o menor índice aumenta nos sequentes mais acima
-acrescentados em cada estágio, acabamos chegando a $\Pi_n \Sequent
+acrescentados em cada estágio, eventualmente chegamos a $\Pi_n \Sequent
 \Lambda_n$ no qual $!A^i$ ocorre e $i$ é o menor índice. No estágio
 $n+1$, o algoritmo reduz~$!A^i$. Em outras palavras, se $!A \in
 \Theta$, então, para algum $n$, $\Pi_n = \Pi_n', !A^i$ e $i$ é o
@@ -149,9 +149,9 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   que $\lexists[x][!B(x)]$ é reduzida, $\lexists[x][!B(x)]$ permanece no
   lado direito do sequente-premissa com um novo índice,
   $\lexists[x][!B(x)]$ é reduzida infinitas vezes no lado direito em
-  um ramo de falha se ocorrer ali. Todo termo $t \in \Domain{M}$ acaba
-  sendo ``o primeiro termo que contém apenas constantes de~$C_n$ ainda
-  não usado em uma redução de $\lexists[x][!B(x)]$ à direita'' em um
+  um ramo de falha se ocorrer ali. Todo termo $t \in \Domain{M}$
+  eventualmente é ``o primeiro termo que contém apenas constantes de~$C_n$
+  ainda não usado em uma redução de $\lexists[x][!B(x)]$ à direita'' em um
   ramo de falha. Portanto, para todo $t \in \Domain{M}$, $!B(t) \in
   \Lambda_n$ para algum~$n$ e, consequentemente, $!B(t) \in \Xi$.
   Pela hipótese indutiva, $\Sat/{M}{!B(t)}$ para todo $t \in

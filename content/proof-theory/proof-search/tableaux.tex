@@ -23,14 +23,14 @@ vezes são chamados de tableaux \emph{semânticos} ou também de
 Um tableau \emph{assinado} é uma árvore de !!{formula}s assinadas,
 que podem ter a forma $\sFmla{\True}{!A}$ ou $\sFmla{\False}{!A}$. As
 árvores crescem para baixo. Elas começam com !!{formula}s que especificam
-o que queremos derivar. P.ex., para derivar um sequente $!A,
-!B \Sequent !C, !D$, o tableau começaria com $\sFmla{\True}{!A},
+aquilo de que queremos !!a{proof}. P.ex., para !!a{proof} de um sequente
+$!A, !B \Sequent !C, !D$, o tableau começaria com $\sFmla{\True}{!A},
 \sFmla{\True}{!B}, \sFmla{\False}{!C}, \sFmla{\False}{!D}$.
 !!^a{structure} que torna $!A$ e~$!B$ verdadeiras e $!C$ e~$!D$ falsas
 é !!a{structure} que mostra que $!A, !B \Sequent !C, !D$ não é
 válido. 
 
-Um nó folha (o mais baixo) do tableau pode ser estendido por regras de
+Um nó folha (o mais abaixo) do tableau pode ser estendido por regras de
 extensão de ramo, que acrescentam outros nós ao mesmo ramo ou acrescentam
 dois nós irmãos abaixo dele, dividindo o ramo em dois novos ramos. As
 regras podem ser aplicadas a qualquer !!{formula} assinada que esteja

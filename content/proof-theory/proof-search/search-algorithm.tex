@@ -12,8 +12,8 @@
 
 Descrevemos um algoritmo de busca para \Log{G3c}. Ele não é o único
 possível, nem sequer o mais eficiente. Mas é correto: se um sequente
-$\Gamma \Sequent \Delta$ tiver !!a{proof}, o algoritmo acabará parando
-e encontrará !!a{proof}. Ele também é infalível: se parar sem ter
+$\Gamma \Sequent \Delta$ tiver !!a{proof}, o algoritmo eventualmente
+parará e encontrará !!a{proof}. Ele também é infalível: se parar sem ter
 encontrado !!a{proof}, ou nunca parar, então $\Gamma \Sequent \Delta$
 não era válido desde o início.
 
@@ -36,7 +36,7 @@ para a direita. Escrevemos os números como sobrescritos. P.ex.,
 se estivermos buscando !!a{proof} de $!A, !B \Sequent !C$, a saída do
 estágio~$0$ será $!A^1, !B^2 \Sequent !C^3$. O maior~$n$ que ocorre
 como sobrescrito em um sequente indexado desse tipo é seu \emph{índice
-máximo} ($3$~no exemplo).
+maximal} ($3$~no exemplo).
 
 Se o sequente contiver quantificadores, também precisaremos saber quais
 termos usar ao reduzir $\lexists[x][!A(x)]$ à direita ou
@@ -74,8 +74,8 @@ acordo com a regra de inferência determinada pelo !!{main operator}
 de~$!A$ e conforme $!A^i$ apareça à esquerda ou à direita.
 
 \begin{enumerate}
-  \item $!A \ident !B \land !C$ e ocorre à esquerda: acrescente um novo
-  sequente no topo acima de $(!B \land !C)^i, \Pi \Sequent \Lambda$:
+  \item $!A \ident !B \land !C$ e ocorre à esquerda: acrescente, acima de
+  $(!B \land !C)^i, \Pi \Sequent \Lambda$, um novo sequente mais acima:
   \[
   \Axiom$!B^{k+1}, !C^{k+2}, \Pi \fCenter \Lambda$
   \RightLabel{\LeftR{\land}}
@@ -83,9 +83,9 @@ de~$!A$ e conforme $!A^i$ apareça à esquerda ou à direita.
   \DisplayProof
   \]
   O conjunto de !!{constant}s atribuído ao novo sequente é~$C$.
-  \item $!A \ident !B \land !C$ e ocorre à direita: acrescente dois
-  novos sequentes no topo acima de $\Pi \Sequent \Lambda, (!B \land
-  !C)^i$:
+  \item $!A \ident !B \land !C$ e ocorre à direita: acrescente, acima
+  de $\Pi \Sequent \Lambda, (!B \land !C)^i$, dois novos sequentes mais
+  acima:
   \[
   \Axiom$\Pi \fCenter \Lambda, !B^{k+1}$
   \Axiom$\Pi \fCenter \Lambda, !C^{k+1}$
@@ -98,9 +98,9 @@ de~$!A$ e conforme $!A^i$ apareça à esquerda ou à direita.
   \item Os casos em que $!A \ident \lnot !B$, $!A \ident !B \lor !C$
   e $!A \ident !B \lif !C$ são semelhantes e ficam como exercícios.
 
-  \item $!A \ident \lexists[x][!B(x)]$ e ocorre à esquerda: acrescente
-  um novo sequente no topo acima de $\lexists[x][!B(x)]^i, \Pi
-  \Sequent \Lambda$:
+  \item $!A \ident \lexists[x][!B(x)]$ e ocorre à esquerda: acrescente,
+  acima de $\lexists[x][!B(x)]^i, \Pi \Sequent \Lambda$, um novo
+  sequente mais acima:
   \[
   \Axiom$!B(c)^{k+1}, \Pi \fCenter \Lambda$
   \RightLabel{\LeftR{\lexists}}
@@ -110,9 +110,9 @@ de~$!A$ e conforme $!A^i$ apareça à esquerda ou à direita.
   em que $c$ é o primeiro !!{constant} que não está em~$C$. O
   conjunto de !!{constant}s atribuído ao novo sequente é $C \cup
   \{c\}$.
-  \item $!A \ident \lexists[x][!B(x)]$ e ocorre à direita: acrescente um
-  novo sequente no topo acima de $\Pi \Sequent \Lambda,
-  \lexists[x][!B(x)]$:
+  \item $!A \ident \lexists[x][!B(x)]$ e ocorre à direita: acrescente,
+  acima de $\Pi \Sequent \Lambda, \lexists[x][!B(x)]$, um novo sequente
+  mais acima:
   \[
   \Axiom$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^{k+1}, !B(t)^{k+2}$
   \RightLabel{\RightR{\lexists}}
@@ -134,7 +134,7 @@ teremos encontrado !!a{proof} de~$\Gamma \Sequent \Delta$, obtida da
 árvore no estágio $n+1$ apagando todos os índices. Os sequentes mais
 acima são todos da forma $!A, \Pi \Sequent \Lambda, !A$ com $!A$
 atômica, ou da forma $\lfalse, \Pi \Sequent \Lambda$. Todas as
-inferências são inferências corretas de~\Log{G3c}. Isso é evidente para
+inferências são inferências corretas de~\Log{G3c}. Isso é óbvio para
 as inferências proposicionais. Observe que, em cada passo, o
 conjunto~$C$ de !!{constant}s atribuído a um sequente contém todos os
 !!{constant}s que ocorrem no sequente. Portanto, na redução que usa
