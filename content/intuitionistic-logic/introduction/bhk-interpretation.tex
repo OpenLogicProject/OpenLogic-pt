@@ -55,7 +55,7 @@ Em termos gerais, $\lnot !A$ significa ``Uma construção de $!A$ é impossível
 \begin{ex}
 Provemos $!A \lif \lnot \lnot !A$ para qualquer proposição~$!A$, que
 é $!A \lif ((!A \lif \lfalse) \lif \lfalse)$. A construção deve ser
-uma função~$f$ que, dada uma construção~$M$ de $!A$, retorna uma
+uma função~$f$ que, dada uma construção~$M$ de $!A$, devolve uma
 construção~$f(M)$ de $(!A \lif \lfalse) \lif \lfalse$. Eis como~$f$
 constrói a construção de $(!A \lif \lfalse) \lif \lfalse$: temos de
 definir uma função $g$ que, ao receber como entrada uma construção~$h$
@@ -142,7 +142,7 @@ $\lnot !A$ a uma construção de $!A \lor \lnot !A$: ela leva $M_2$ a
 $\tuple{2, M_2}$.
 
 Seja $k$ igual a $\comp{h_1}{g}$: é uma função que, se lhe é dada uma
-construção de~$!A$, retorna uma construção de~$\lfalse$, i.e., é uma
+construção de~$!A$, devolve uma construção de~$\lfalse$, i.e., é uma
 construção de~$!A \lif \lfalse$ ou $\lnot !A$. Agora, seja $l$ igual a
 $\comp{h_2}{g}$. É uma função que, dada uma construção de
 $\lnot !A$, fornece uma construção de~$\lfalse$. Como $k$ é uma

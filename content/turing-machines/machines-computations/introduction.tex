@@ -63,10 +63,10 @@ três $1$'s, um $0$ e mais quatro $1$'s. A
 cabeça está lendo o terceiro quadrado da esquerda, que contém
 um~$1$, e está no estado~$q_1$---dizemos que ``a máquina está lendo
 um $1$ no estado~$q_1$.'' Se o programa da máquina de Turing
-retornar, para a entrada $\tuple{q_1, 1}$, a tripla $\tuple{q_2,
+devolver, para a entrada $\tuple{q_1, 1}$, a tripla $\tuple{q_2,
 0, \TMstay}$, a máquina substituiria o~$1$ no
 terceiro quadrado por um~$0$, deixaria a cabeça de leitura/escrita onde está
-e passaria ao estado~$q_2$. Se então o programa retornar
+e passaria ao estado~$q_2$. Se então o programa devolver
 $\tuple{q_3, 0, \TMright}$ para a entrada $\tuple{q_2, 0}$,
 a máquina sobrescreveria o~$0$ com outro~$0$
 (efetivamente, deixando inalterado o conteúdo da fita sob a cabeça de leitura/escrita), moveria um quadrado à direita e entraria no estado~$q_3$.
