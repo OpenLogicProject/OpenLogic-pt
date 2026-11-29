@@ -10,12 +10,12 @@
 
 \olsection{Lema de Lindenbaum}
 
-O lema de Lindenbaum estabelece que todo conjunto $\Sigma$-consistente
-de !!{formula}s está contido em pelo menos um conjunto \emph{completo}
-$\Sigma$-consistente. Nossa construção do modelo canônico mostrará que,
+O Lema de Lindenbaum estabelece que todo conjunto $\Sigma$-consistente
+de !!{formula}s está contido em pelo menos um conjunto
+$\Sigma$-consistente \emph{completo}. Nossa construção do modelo canônico mostrará que,
 para cada conjunto $\Sigma$-consistente completo~$\Delta$, existe um
 mundo no modelo canônico no qual são verdadeiras todas e somente as
-!!{formula}s em~$\Delta$. Assim, o lema de Lindenbaum garante que todo
+!!{formula}s em~$\Delta$. Assim, o Lema de Lindenbaum garante que todo
 conjunto $\Sigma$-consistente é verdadeiro em algum mundo do modelo
 canônico.
 
@@ -25,12 +25,12 @@ canônico.
 \end{thm}
 
 \begin{proof}
-Seja $!A_0$, $!A_1$, \dots{} uma enumeração exaustiva de todas as
+Seja $!A_0$, $!A_1$, \dots{} uma listagem exaustiva de todas as
 fórmulas da linguagem (repetições são permitidas). Por exemplo,
-comece enumerando $\Obj p_0$ e, em cada etapa $n \ge 1$, enumere as
-finitas fórmulas de comprimento~$n$ que usam somente variáveis entre
+comece listando $\Obj p_0$ e, em cada estágio $n \ge 1$, liste o
+número finito de fórmulas de comprimento~$n$ que usam somente variáveis entre
 $\Obj p_0$, \dots,~$\Obj p_n$. Definimos conjuntos de !!{formula}s
-$\Delta_n$ por indução em~$n$ e, em seguida, fazemos
+$\Delta_n$ por indução sobre~$n$ e, em seguida, fazemos
 $\Delta = \bigcup_n \Delta_n$. Primeiro, pomos $\Delta_0 = \Gamma$.
 Supondo definido $\Delta_n$, definimos $\Delta_{n+1}$ por:
 \[
@@ -44,52 +44,52 @@ Supondo definido $\Delta_n$, definimos $\Delta_{n+1}$ por:
 Agora, seja $\Delta = \bigcup_{n=0}^\infty \Delta_n$.
 
 Devemos mostrar que essa definição realmente produz um conjunto
-$\Delta$ com as propriedades exigidas, O.s.\@,
+$\Delta$ com as propriedades exigidas, i.e.,
 $\Gamma \subseteq \Delta$ e $\Delta$ é $\Sigma$-consistente completo.
 
 É evidente que $\Gamma \subseteq \Delta$, pois $\Delta_0 \subseteq
-\Delta$ por construção, e $\Delta_0 = \Gamma$. Na verdade, $\Delta_n
+\Delta$ por construção, e $\Delta_0 = \Gamma$. De fato, $\Delta_n
 \subseteq \Delta$ para todo~$n$, pois $\Delta$ é a união de
-todos os~$\Delta_n$. (Como, em cada etapa da construção, acrescentamos
+todos os~$\Delta_n$. (Como, em cada passo da construção, acrescentamos
 !!a{formula} ao conjunto já construído, $\Delta_n \subseteq
-\Delta_{n+1}$; como $\subseteq$ é transitiva, $\Delta_n \subseteq
-\Delta_{m}$ sempre que $n \le m$.) Em cada etapa da construção,
+\Delta_{n+1}$; logo, como $\subseteq$ é transitiva, $\Delta_n \subseteq
+\Delta_{m}$ sempre que $n \le m$.) Em cada estágio da construção,
 acrescentamos ou $!A_n$, ou $\lnot !A_n$, e toda !!{formula} aparece
 (pelo menos uma vez) na lista de todos os~$!A_n$. Portanto, para todo
 $!A$, ou $!A \in \Delta$, ou $\lnot !A \in \Delta$; logo $\Delta$ é
 completo por definição.
 
 Finalmente, devemos mostrar que $\Delta$ é $\Sigma$-consistente. Para
-isso, mostramos que (a), se $\Delta$ fosse $\Sigma$-inconsistente,
-algum $\Delta_n$ seria $\Sigma$-inconsistente, e (b) todos os $\Delta_n$
+isso, mostramos que (a) se $\Delta$ fosse $\Sigma$-inconsistente,
+então algum $\Delta_n$ seria $\Sigma$-inconsistente, e (b) todos os $\Delta_n$
 são $\Sigma$-consistentes.
 
-Suponha, portanto, que $\Delta$ seja $\Sigma$-inconsistente. Então
-$\Delta \Proves[\Sigma] \lfalse$, O.s.\@, existem $!A_1$,
+Assim, suponha que $\Delta$ fosse $\Sigma$-inconsistente. Então
+$\Delta \Proves[\Sigma] \lfalse$, i.e., existem $!A_1$,
 \dots,~$!A_k \in \Delta$ tais que $\Sigma \Proves !A_1 \lif (!A_2
 \lif \cdots (!A_k \lif \lfalse)\dots)$. Como
 $\Delta = \bigcup_{n=0}^\infty \Delta_n$, cada
-$!A_i \in \Delta_{n_i}$ para algum~$n_i$. Seja $n$ o maior desses
-índices. Como $n_i \le n$, $\Delta_{n_i} \subseteq \Delta_n$.
+$!A_i \in \Delta_{n_i}$ para algum~$n_i$. Seja $n$ o maior
+destes. Como $n_i \le n$, $\Delta_{n_i} \subseteq \Delta_n$.
 Portanto, todos os $!A_i$ estão em algum~$\Delta_n$. Isso significaria
-que $\Delta_n \Proves[\Sigma] \lfalse$, O.s.\@, que $\Delta_n$ é
+que $\Delta_n \Proves[\Sigma] \lfalse$, i.e., que $\Delta_n$ é
 $\Sigma$-inconsistente.
 
 Para mostrar que cada $\Delta_n$ é $\Sigma$-consistente, usamos uma
-indução simples em~$n$. Temos $\Delta_0 = \Gamma$, e supusemos que
+indução simples sobre~$n$. Temos $\Delta_0 = \Gamma$, e supusemos que
 $\Gamma$ era $\Sigma$-consistente. Portanto, a afirmação vale para
-$n = 0$. Suponha agora que ela valha para $n$, O.s.\@, que $\Delta_n$
+$n = 0$. Suponha agora que ela valha para $n$, i.e., que $\Delta_n$
 seja $\Sigma$-consistente. $\Delta_{n+1}$ é
 $\Delta_n \cup \{!A_n\}$ se esse conjunto é $\Sigma$-consistente; caso
 contrário, é $\Delta_n \cup \{\lnot!A_n\}$. No primeiro caso,
-$\Delta_{n+1}$ é claramente $\Sigma$-consistente. Contudo, por
+$\Delta_{n+1}$ é claramente $\Sigma$-consistente. Contudo, pela
 \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-c},
 ou $\Delta_n \cup \{!A_n\}$, ou $\Delta_n \cup \{\lnot!A_n\}$ é
 consistente, de modo que $\Delta_{n+1}$ também é consistente no outro caso.
 \end{proof}
 
 \begin{cor}\ollabel{cor:provability-characterization}
-  $\Gamma \Proves[\Sigma] !A$ se e somente se $!A \in \Delta$ para
+  $\Gamma \Proves[\Sigma] !A$ se, e somente se, $!A \in \Delta$ para
   cada conjunto $\Sigma$-consistente completo $\Delta$ que estende
   $\Gamma$ (inclusive quando $\Gamma = \emptyset$, caso em que obtemos
   outra caracterização do sistema modal $\Sigma$.)
@@ -103,7 +103,7 @@ consistente, de modo que $\Delta_{n+1}$ também é consistente no outro caso.
   \Proves[\Sigma] \lnot!A$ (pela reflexividade), e portanto $\Delta$ é
   inconsistente. Reciprocamente, se $\Gamma \Proves/[\Sigma] !A$,
   então $\Gamma \cup \{ \lnot!A\}$ é $\Sigma$-consistente e, pelo
-  lema de Lindenbaum, existe um conjunto completo e consistente
+  Lema de Lindenbaum, existe um conjunto consistente completo
   $\Delta$ que estende $\Gamma \cup \{ \lnot!A \}$. Pela consistência,
   $!A \notin \Delta$.
 \end{proof}
