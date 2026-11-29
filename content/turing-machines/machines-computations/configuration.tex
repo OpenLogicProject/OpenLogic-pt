@@ -35,7 +35,7 @@ Intuitivamente, a sequência~$C$ é o conteúdo da fita (símbolos de
 todos os quadrados desde o quadrado mais à esquerda até o último que não
 está em branco ou que foi previamente visitado), $m$~é o número do quadrado que o
 cabeçote de leitura/escrita está examinando (começando com $0$ como o número do
-quadrado mais à esquerda), e $q$ é o estado atual da máquina.
+quadrado mais à esquerda) e $q$ é o estado atual da máquina.
 \end{defn}
 
 \begin{explain}
@@ -46,7 +46,7 @@ iniciamos a máquina de Turing para trabalhar sobre essa entrada: a fita contém
 marcador de fim de fita imediatamente seguido da entrada escrita nos
 quadrados à direita, o cabeçote de leitura/escrita está examinando o quadrado
 mais à esquerda da entrada (i.e., o quadrado à direita do marcador de
-fim esquerdo), e o mecanismo está no estado inicial designado~$q_0$.
+fim esquerdo) e o mecanismo está no estado inicial designado~$q_0$.
 \end{explain}
 
 \begin{defn}[Configuração inicial]
@@ -88,7 +88,7 @@ de $M$, onde $C_0$ é a configuração inicial de $M$ para a entrada~$I$,
 e cada $C_i$ produz $C_{i+1}$ em um passo.
 
 Dizemos que $M$ \emph{para na entrada $I$ após $k$ passos} se $C_k =
-\tuple{C, m, q}$, o $m$-ésimo símbolo de~$C$ é~$\sigma$, e $\delta(q,
+\tuple{C, m, q}$, o $m$-ésimo símbolo de~$C$ é~$\sigma$ e $\delta(q,
 \sigma)$ é indefinido. Nesse caso, a \emph{saída} de~$M$ para a
 entrada~$I$ é~$O$, onde $O$ é uma cadeia de símbolos que não termina
 em~$\TMblank$ tal que $C = \TMendtape \concat O \concat \TMblank^j$
