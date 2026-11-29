@@ -212,7 +212,7 @@ onde $\Delta = \Delta', !B \lif !C$. Aplicamos enfraquecimento com
 preservação de !!{height} (\olref[seq][adm]{prop:weak-G3c-adm}) a $\pi_1$
 para obter !!a{proof} $\pi_1'$ de
 $!B, \Gamma \fCenter \Delta', !B \lif !C, !C, !A$ (enfraquecemos com
-$!B$ à esquerda e $!C$ à direita). De modo semelhante, aplicamos
+$!B$ à esquerda e $!C$ à direita). De modo semelhante, aplicamos a
 \olref[seq][adm]{prop:weak-G3c-adm} a~$\pi_3$ para obter !!a{proof}
 $\pi_3'$ de $!A, !B, \Gamma \fCenter \Delta', !B \lif !C, !C$
 (enfraquecendo com $!B \lif !C$ à direita). A hipótese de indução se
@@ -242,7 +242,7 @@ e !!{height} de corte menor que~$\pi$. Isso nos dá !!a{proof}~$\pi_4$ em
 \DisplayProof
 \]
 Para obter !!a{proof}~$\pi'$ de $\Gamma \Sequent \Delta$, i.e.,
-$\Gamma \fCenter \Delta', !B \lif !C$, aplique
+$\Gamma \fCenter \Delta', !B \lif !C$, aplique a
 \olref[seq][inv]{prop:G3c-cont-adm} (a admissibilidade da contração).
 
 Suponha agora que $\pi$ termine em:
@@ -276,7 +276,7 @@ Aplicamos novamente a hipótese indutiva a
 \]
 Note que a condição de variável própria é satisfeita, pois a condição
 de variável própria de~\LeftR{\lexists} em~$\pi_2$ garante que $c$ não
-ocorre em $\lexists[x][!B(x)]$, $\Gamma'$ nem~$\Delta$. Por fim, aplique
+ocorre em $\lexists[x][!B(x)]$, $\Gamma'$ nem~$\Delta$. Por fim, aplique a
 \olref[seq][inv]{prop:G3c-cont-adm}.
 
 
@@ -353,7 +353,7 @@ regra~$\RightR{\land}$:
 \DisplayProof
 \]
 Para obter !!a{proof} de $\Gamma \Sequent \Delta$, i.e., $\Gamma
-\fCenter \Delta', !B \land !C$, aplique
+\fCenter \Delta', !B \land !C$, aplique a
 \olref[seq][inv]{prop:G3c-cont-adm} (a admissibilidade da contração).
 
 \paragraph{Caso E: Reduzindo cortes.}
@@ -623,7 +623,7 @@ não tem !!{height} de corte menor que~$\pi$. Contudo, como a !!{formula}
 de corte do \CutCS{} de baixo é $!B$, seu \emph{posto} de corte é menor
 que o posto de corte de~$\pi$.
 
-\olref{lem:cut-adm-G3c} estabelece que podemos eliminar de !!a{proof} uma
+O \olref{lem:cut-adm-G3c} estabelece que podemos eliminar de !!a{proof} uma
 única inferência \CutCS{} mais acima. Podemos mostrar que podemos
 eliminar qualquer número de inferências \CutCS{} de !!a{proof}
 aplicando-o sucessivamente às sub-!!{proof}s mais acima que terminam
@@ -638,7 +638,7 @@ $\Log{G3c} + \CutCS$ pode ser transformada em !!a{proof} em~\Log{G3c}.
   não há nada a fazer: $\pi$ já é !!a{proof} em~\Log{G3c}. Caso
   contrário, considere a sub-!!{proof}~$\pi'$ que termina em uma
   inferência \CutCS{} mais acima. Ela contém uma única regra \CutCS{} como
-  última inferência. Aplique \olref{lem:cut-adm-G3c} para transformá-la
+  última inferência. Aplique o \olref{lem:cut-adm-G3c} para transformá-la
   em uma prova~$\pi''$ sem \CutCS{} e substitua a sub-!!{proof}~$\pi'$
   por~$\pi''$. O resultado é !!a{proof} que contém $n-1$ inferências
   \CutCS{}, e a hipótese de indução se aplica.

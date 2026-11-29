@@ -125,22 +125,22 @@ Se $!A$ não é principal, alguma $!C$ atômica é !!a{element} tanto
 de~$\Gamma$ quanto de $\Delta$, e o próprio $\Gamma \Sequent \Delta$ é
 um axioma. Se $!A$ é principal, então $\Delta = \Delta, !A$. Nesse caso,
 $\pi_1$ termina em $\Gamma \Sequent \Delta', !A, !A$. Obtemos uma
-prova sem corte de $\Gamma \Sequent \Delta', !A$ aplicando
+prova sem corte de $\Gamma \Sequent \Delta', !A$ aplicando a
 \olref[seq][inv]{prop:G3c-cont-adm} (admissibilidade da contração). Se
 $\pheight{\pi_2} > 0$, ela termina em uma regra~$R$. Tome uma premissa
 dessa regra: ela tem a forma $!A, \Gamma', \Pi \Sequent \Delta',
 \Lambda$, em que $\Pi$ e $\Lambda$ são as !!{formula}s ativas de~$R$.
-Aplicar \olref[seq][adm]{prop:weak-G3c-adm} a~$\pi_1$ e $\pi_2$ fornece
+Aplicar a \olref[seq][adm]{prop:weak-G3c-adm} a~$\pi_1$ e $\pi_2$ fornece
 !!{proof}s de $\Gamma, \Gamma', \Pi \Sequent \Delta, \Delta', \Lambda,
 !A$ e $!A, \Gamma, \Gamma', \Pi \Sequent \Delta, \Delta', \Lambda$,
 às quais se aplica a hipótese de indução. Isso nos dá !!a{proof} de
 $\Gamma, \Gamma', \Pi \Sequent \Delta, \Delta', \Lambda$ para cada
 premissa de~$R$. Aplicar $R$ fornece $\Gamma, \Gamma \Sequent \Delta,
-\Delta$, e \olref[seq][inv]{prop:G3c-cont-adm} fornece a prova
+\Delta$, e a \olref[seq][inv]{prop:G3c-cont-adm} fornece a prova
 sem corte de $\Gamma \Sequent \Delta$.
 
 Se $!A$ não é atômica, distinguimos casos de acordo com o !!{main
-operator} de~$!A$. Em cada caso, aplicamos \olref{lem:inv-G3c-cut} para
+operator} de~$!A$. Em cada caso, aplicamos o \olref{lem:inv-G3c-cut} para
 obter !!{proof}s das premissas das regras à esquerda e à direita que têm
 $!A$ como fórmula principal. Procedemos então como no caso~E da prova
 do \olref[top]{lem:cut-adm-G3c}.
@@ -168,7 +168,7 @@ do \olref[top]{lem:cut-adm-G3c}.
   $\Gamma \Sequent \Delta, !B, !C$. Pelo \olref{lem:inv-G3c-cut}
   (inversão para \LeftR{\lor} aplicada a~$\pi_2$), existe !!a{proof}
   $\pi_2'$ de $!B, \Gamma \Sequent \Delta$ e !!a{proof} $\pi_2''$ de
-  $!C, \Gamma \Sequent \Delta$. Aplicando
+  $!C, \Gamma \Sequent \Delta$. Aplicando a
   \olref[seq][adm]{prop:weak-G3c-adm} a $\pi_2''$, obtemos também
   !!a{proof}~$\pi_2'''$ de $!C, \Gamma \Sequent \Delta, !B$. A
   !!{proof}~$\pi'$ é:
@@ -196,7 +196,7 @@ do \olref[top]{lem:cut-adm-G3c}.
   $!B, \Gamma \Sequent \Delta, !C$. Pelo \olref{lem:inv-G3c-cut}
   (inversão para \LeftR{\lif} aplicada a~$\pi_2$), existe
   !!a{proof} $\pi_2'$ de $\Gamma \Sequent \Delta, !B$ e !!a{proof}
-  $\pi_2''$ de $!C, \Gamma \Sequent \Delta$. Aplicando
+  $\pi_2''$ de $!C, \Gamma \Sequent \Delta$. Aplicando a
   \olref[seq][adm]{prop:weak-G3c-adm} a $\pi_2''$, obtemos também
   !!a{proof}~$\pi_2'''$ de $!C, !B, \Gamma \Sequent \Delta$. A
   !!{proof}~$\pi'$ é:
@@ -308,7 +308,7 @@ que contém apenas cortes de posto $<\depth{!B \land !C}$.
 % \end{prob}
 
 
-\olref[top]{lem:cut-adm-G3c} estabelece que podemos substituir uma
+O \olref[top]{lem:cut-adm-G3c} estabelece que podemos substituir uma
 inferência \CutCS{} de posto mais alto em !!a{proof} por inferências \CutCS{} de
 posto menor. Podemos usar novamente esse lema para mostrar que podemos eliminar
 qualquer número de inferências \CutCS{} de !!a{proof} aplicando-o
