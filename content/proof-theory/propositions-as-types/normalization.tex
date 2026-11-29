@@ -100,7 +100,7 @@ que ele contém, e é $0$ se ele é normal:
   \begin{enumerate}
   \item Se $M$ tem a forma $\ande{i}{\andi{M_1}{M_2}}$, então $M'$ é
     $M_i$; como todo subtermo de $M_i$ também é um subtermo próprio de
-    $M$, vale a alegação.
+    $M$, vale a alegação\ntrad{alegacao}.
   \item Se $M$ tem a forma
     $(\lambd[\typeof{x}{!A}][N])\typeof{Q}{!A}$, então $M'$ é
     $\Subst{N}{\typeof{Q}{!A}}{\typeof{x}{!A}}$. Considere um redex em
@@ -160,7 +160,7 @@ O fato de os $\lambd$-termos tipados se normalizarem significa que cada
 um desses termos \emph{tem uma forma normal}. Se pensarmos na
 $\beta$-redução de $\lambd$-termos à sua forma normal como a execução de uma
 computação e na forma normal como o valor da computação, isso significa
-que toda computação no $\lambd$-cálculo tipado por fim para e produz
+que toda computação no $\lambd$-cálculo tipado eventualmente\ntrad{eventualmente} para e produz
 um valor. Além disso, a preservação de tipos garante que o valor tenha
 o tipo correto. P.ex., se $N$ tem tipo $!A \lif !B$ (i.e., é uma
 função que deve operar sobre argumentos do tipo~$!A$ e produzir valores
@@ -171,10 +171,10 @@ do tipo~$!B$.
 De fato, os termos do $\lambd$-cálculo tipado não apenas se reduzem a
 formas normais segundo uma maneira de aplicar $\beta$-reduções a
 subtermos: \emph{qualquer} maneira de aplicar $\beta$-reduções a
-subtermos por fim termina em uma forma normal. Essa propriedade é
+subtermos eventualmente termina em uma forma normal. Essa propriedade é
 chamada de \emph{normalização forte}. Ela significa não apenas que há
-uma maneira de garantir que uma computação por fim pare e produza um
-valor, mas que \emph{qualquer} maneira de executar a computação por fim
+uma maneira de garantir que uma computação eventualmente pare e produza um
+valor, mas que \emph{qualquer} maneira de executar a computação eventualmente
 produz um valor.
 
 Como sabemos que diferentes maneiras de executar uma computação produzem
@@ -188,8 +188,8 @@ passos de redução~$\redone$. Se $N_1$ está em forma normal, então o único
 termo $N'$ tal que $N_1 \red N'$ é o próprio $N_1$ (por meio de zero
 passos de redução~$\redone$). Segue-se que, se $N_1$ e $N_2$ estão ambos
 em forma normal, então $N_1 = N' = N_2$. Em outras palavras, como
-$\red$ é fortemente normalizante, toda maneira de reduzir um termo por
-fim resulta em uma forma normal. Como $\red$ é Church--Rosser, quaisquer
+$\red$ é fortemente normalizante, toda maneira de reduzir um termo
+eventualmente resulta em uma forma normal. Como $\red$ é Church--Rosser, quaisquer
 duas formas normais são iguais. Portanto, a computação no
 $\lambd$-cálculo tipado sempre termina, e o valor (a forma normal) é o
 mesmo, independentemente de como a computação procede.
