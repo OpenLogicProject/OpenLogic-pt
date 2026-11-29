@@ -8,24 +8,24 @@
 
 \olfileid[pt]{nml}{frd}{es5}
 
-\olsection{Relações de equivalência e \Log{S5}}
+\olsection{Relações de Equivalência e \Log{S5}}
 
 A lógica modal \Log{S5} é caracterizada como o conjunto de !!{formula}s
-válidas em todos os frames universais, O.s.\@, todo mundo é acessível a partir
+válidas em todos os frames universais, i.e., todo mundo é acessível a partir
 de todo mundo, inclusive de si mesmo. Nesse cenário, $\Box$ corresponde à
 necessidade e $\Diamond$ à possibilidade: $\Box !A$ é verdadeira se $!A$ é
 verdadeira em \emph{todo} mundo, e $\Diamond !A$ é verdadeira se $!A$ é
 verdadeira em \emph{algum} mundo. Ocorre que \Log{S5} também pode ser
 caracterizada como as !!{formula}s válidas em todos os frames reflexivos,
-simétricos e transitivos, O.s.\@, em todas as \emph{relações de equivalência}.
+simétricos e transitivos, i.e., em todas as \emph{relações de equivalência}.
 
 \begin{defn}
-  Uma relação binária $R$ sobre $W$ é uma \emph{relação de equivalência} se e
-  somente se é reflexiva, simétrica e transitiva. Uma relação $R$ sobre $W$ é
-  \emph{universal} se e somente se $Ruv$ para todos $u,v \in W$.
+  Uma relação binária $R$ sobre $W$ é uma \emph{relação de equivalência} se, e
+  somente se, é reflexiva, simétrica e transitiva. Uma relação $R$ sobre $W$ é
+  \emph{universal} se, e somente se, $Ruv$ para todos $u,v \in W$.
 \end{defn}
 
-Como \Ax{T}, \Ax{B} e \Ax{4} caracterizam, respectivamente, os frames
+Como \Ax{T}, \Ax{B} e \Ax{4} caracterizam os frames
 reflexivos, simétricos e transitivos, os frames nos quais a relação de
 acessibilidade é uma relação de equivalência são exatamente aqueles nos quais
 as três !!{formula}s são válidas. Ocorre que as relações de equivalência
@@ -48,7 +48,7 @@ equivalentes a combinações de outras condições conhecidas sobre~$R$.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[nml][frd][es5]{prop:equivalences} mostrando:
+  Prove \olref[nml][frd][es5]{prop:equivalences} mostrando:
   \begin{enumerate}
   \item Se $R$ é simétrica e transitiva, então é euclidiana.
   \item Se $R$ é reflexiva, então é serial.
@@ -56,11 +56,11 @@ equivalentes a combinações de outras condições conhecidas sobre~$R$.
   \item Se $R$ é simétrica e euclidiana, então é transitiva.
   \item Se $R$ é serial, simétrica e transitiva, então é reflexiva.
   \end{enumerate}
-  Explique por que isso basta para demonstrar que as condições são
+  Explique por que isso basta para provar que as condições são
   equivalentes.
 \end{prob}
 
-\olref{prop:equivalences} é a contraparte semântica de
+\olref{prop:equivalences} é a contraparte semântica da
 \olref[prf][prs]{prop:S5}, pois fornece uma caracterização equivalente da
 lógica modal dos frames sobre os quais $R$ é uma relação de equivalência (a
 lógica tradicionalmente chamada de \Log{S5}).
@@ -85,8 +85,8 @@ relações de equivalência.
 
 \begin{prop}\ollabel{prop:S5=univ}
   !!^a{formula}~$!A$ é válida em todos os frames
-  $\mModel{F} =\tuple{W,R}$ nos quais $R$ é uma relação de equivalência se e
-  somente se é válida em todos os frames $\mModel{F} =\tuple{W,R}$ nos quais
+  $\mModel{F} =\tuple{W,R}$ nos quais $R$ é uma relação de equivalência se, e
+  somente se, é válida em todos os frames $\mModel{F} =\tuple{W,R}$ nos quais
   $R$ é universal. Portanto, a lógica dos frames universais é simplesmente
   \Log{S5}.
 \end{prop}
@@ -107,9 +107,9 @@ relações de equivalência.
   \item $V'(p) = V(p) \cap W'$.
   \end{enumerate}
   (Assim, o conjunto $W'$ de mundos em $\mModel{M}'$ é representado pela
-  área sombreada em \olref{fig:partition}.) É fácil ver que $R$ e $R'$
+  área sombreada na \olref{fig:partition}.) É fácil ver que $R$ e $R'$
   coincidem em $W'$. Pode-se então mostrar, por indução sobre as !!{formula}s,
-  que, para todo $w' \in W'$: $\mSat{M'}{!A}[w']$ se e somente se
+  que, para todo $w' \in W'$: $\mSat{M'}{!A}[w']$ se, e somente se,
   $\mSat{M}{!A}[w']$ para cada $!A$ (isso faz sentido, pois $W' \subseteq W$).
   Em particular, $\mSat/{M'}{!B}[w]$, e $!B$ falha em um modelo baseado em um
   frame universal.

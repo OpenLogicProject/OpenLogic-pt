@@ -8,7 +8,7 @@
 
 \olfileid[pt]{nml}{frd}{acc}
 
-\olsection{Propriedades das relações de acessibilidade}
+\olsection{Propriedades das Relações de Acessibilidade}
 
 Muitas !!{formula}s modais revelam-se características de propriedades simples
 e até familiares da relação de acessibilidade. Em uma direção, isso significa
@@ -19,7 +19,7 @@ e das fórmulas cuja verdade elas garantem.
 
 \begin{thm}\ollabel{thm:soundschemas}
   Seja $\mModel{M} = \tuple{W, R, V}$ um modelo. Se $R$ possui a propriedade
-  no lado esquerdo de \olref{tab:five}, toda instância da !!{formula} no lado
+  no lado esquerdo da \olref{tab:five}, toda instância da !!{formula} no lado
   direito é verdadeira em~$\mModel{M}$.
 \end{thm}
 
@@ -70,7 +70,7 @@ e das fórmulas cuja verdade elas garantem.
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[nml][frd][acc]{thm:soundschemas}.
+  Complete a prova do \olref[nml][frd][acc]{thm:soundschemas}.
 \end{prob}
 
 \begin{figure}
@@ -88,7 +88,7 @@ e das fórmulas cuja verdade elas garantem.
 \ollabel{fig:Bsymm}
 \end{figure}
 
-Observe que as implicações recíprocas de \olref{thm:soundschemas} não valem:
+Observe que as implicações recíprocas do \olref{thm:soundschemas} não valem:
 não é verdade que, se um modelo verifica um esquema, então a relação de
 acessibilidade desse modelo possui a propriedade correspondente. No caso de
 \Ax{T} e dos modelos reflexivos, é fácil dar um exemplo de modelo no qual a
@@ -102,43 +102,43 @@ existem tais modelos:
 
 \begin{prop}\ollabel{prop:reflexive}
   Seja $\mModel{M} = \tuple{W, R, V}$ um modelo tal que $W = \{u, v\}$, no
-  qual os mundos $u$ e $v$ estão relacionados por $R$: O.s.\@, tanto $Ruv$
+  qual os mundos $u$ e $v$ estão relacionados por $R$: i.e., tanto $Ruv$
   como $Rvu$. Suponha que, para todo $p$: $u \in V(p) \Leftrightarrow v
   \in V(p)$. Então:
   \begin{enumerate}
-  \item Para todo $!A$: $\mSat{M}{!A}[u]$ se e somente se
+  \item Para todo $!A$: $\mSat{M}{!A}[u]$ se, e somente se,
     $\mSat{M}{!A}[v]$ (use indução sobre $!A$).
   \item Toda instância de~\Ax{T} é verdadeira em $\mModel{M}$.
   \end{enumerate}
-  Como $\mModel{M}$ não é reflexivo (na verdade, ele é
-  \emph{irreflexivo}), a recíproca de \olref{thm:soundschemas} falha no caso
+  Como $\mModel{M}$ não é reflexivo (ele é, de fato,
+  \emph{irreflexivo}), a recíproca do \olref{thm:soundschemas} falha no caso
   de \Ax{T} (argumentos semelhantes podem ser apresentados para alguns---mas
-  não todos---os outros esquemas mencionados em \olref{thm:soundschemas}).
+  não todos---os outros esquemas mencionados no \olref{thm:soundschemas}).
 \end{prop}
 
 \begin{prob}
-  Demonstre as afirmações de \olref[nml][frd][acc]{prop:reflexive}.
+  Prove as afirmações da \olref[nml][frd][acc]{prop:reflexive}.
 \end{prob}
 
 Embora nos concentremos nas cinco !!{formula}s clássicas \Ax{D}, \Ax{T},
-\Ax{B}, \Ax{4} e \Ax{5}, registramos em \olref{tab:anotherfive} algumas
+\Ax{B}, \Ax{4} e \Ax{5}, registramos na \olref{tab:anotherfive} algumas
 outras propriedades de relações de acessibilidade. A relação de
 acessibilidade~$R$ é parcialmente funcional se, de cada mundo, no máximo um
 mundo é acessível. Se, de cada mundo, exatamente um mundo é acessível,
 chamamos a relação de funcional. (Assim, as relações funcionais são
 precisamente aquelas que são ao mesmo tempo seriais e parcialmente
-funcionais.) Elas são chamadas de «funcionais» porque a relação de
+funcionais.) Elas são chamadas de ``funcionais'' porque a relação de
 acessibilidade opera como uma função (parcial). Uma relação é fracamente
-densa se, sempre que $Ruv$, existe um~$w$ «entre» $u$ e~$v$. Assim, as
+densa se, sempre que $Ruv$, existe um~$w$ ``entre'' $u$ e~$v$. Assim, as
 relações fracamente densas são, em certo sentido, o oposto das relações
-transitivas: em uma relação transitiva, sempre que se pode chegar a $v$ a
-partir de~$u$ por um desvio via~$w$, pode-se chegar a $v$ a partir de $u$
-diretamente; em uma relação fracamente densa, sempre que se pode chegar a $v$
-a partir de~$u$ diretamente, também se pode chegar a ele por um desvio via
-algum~$w$. Uma relação é fracamente dirigida se, sempre que se pode chegar aos
-mundos $u$ e~$v$ a partir de algum mundo~$w$, pode-se chegar a um único
-mundo~$t$ a partir tanto de $u$ como de~$v$---isso às vezes é chamado de
-«propriedade do losango» ou «confluência».
+transitivas: em uma relação transitiva, sempre que você pode chegar a $v$ a
+partir de~$u$ por um desvio via~$w$, você pode chegar a $v$ a partir de $u$
+diretamente; em uma relação fracamente densa, sempre que você pode chegar a
+$v$ a partir de~$u$ diretamente, você também pode chegar a ele por um desvio
+via algum~$w$. Uma relação é fracamente dirigida se, sempre que você pode
+chegar aos mundos $u$ e~$v$ a partir de algum mundo~$w$, você pode chegar a um
+único mundo~$t$ a partir tanto de $u$ como de~$v$---isso às vezes é chamado de
+``propriedade do diamante'' ou ``confluência''.
 
 \begin{table}[t]
     \begin{tabular}{| p{.50\textwidth} || p{.43\textwidth} |}
@@ -179,7 +179,7 @@ mundo~$t$ a partir tanto de $u$ como de~$v$---isso às vezes é chamado de
 
 \begin{prob}
   Seja $\mModel{M} = \tuple{W, R, V}$ um modelo. Mostre que, se $R$ satisfaz
-  as propriedades do lado esquerdo de
+  as propriedades do lado esquerdo da
   \olref[nml][frd][acc]{tab:anotherfive}, toda instância da fórmula
   correspondente do lado direito é verdadeira em~$\mModel{M}$.
 \end{prob}
