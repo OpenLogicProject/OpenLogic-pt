@@ -19,7 +19,7 @@ de $\alpha$ e $\beta$.
 
 Essa é a ideia intuitiva por trás da adição ordinal. Para defini-la
 rigorosamente, começamos com a ideia de tomar \emph{cópias} de conjuntos.
-A ideia aqui é usar etiquetas arbitrárias, $0$ e $1$, para registrar
+A ideia aqui é usar tags arbitrárias, $0$ e $1$, para registrar
 qual objeto veio de onde:
 
 \begin{defn}\ollabel{defdissum}
@@ -38,7 +38,7 @@ Para quaisquer ordinais $\alpha_1, \alpha_2, \beta_1, \beta_2$, digamos que:
 \end{align*}
 \end{defn}
 
-Essa é uma ordem \emph{lexicográfica inversa}, pois você ordena pelo
+Essa é uma ordenação \emph{lexicográfica inversa}, pois você ordena pelo
 segundo elemento, depois pelo primeiro. Agora lembre-se de que queríamos
 definir $\alpha \ordplus \beta$ como o tipo de ordem de uma cópia de $\alpha$
 seguida de uma cópia de $\beta$. Para conseguir isso, dizemos:
@@ -55,7 +55,7 @@ O seguinte resultado, junto com
 definição é bem formada:
 
 \begin{lem}\ollabel{ordsumlessiswo}
-$\tuple{\alpha \disjointsum \beta, \rlexless}$ é uma boa ordenação, para
+$\tuple{\alpha \disjointsum \beta, \rlexless}$ é uma boa ordem, para
 quaisquer ordinais $\alpha$ e $\beta$.
 \end{lem}
 
@@ -148,7 +148,7 @@ Se $\alpha, \beta, \gamma$ são ordinais, então:
 
 \begin{proof}
 Provamos \olref{ordaddition3}, deixando o resto como exercício. A
-prova é por Indução Transfinita Simples em $\gamma$, usando
+prova é por Indução Transfinita Simples sobre $\gamma$, usando
 \olref{ordadditionrecursion}. Quando $\gamma = 0$:
 \[
 (\alpha \ordplus  \beta) \ordplus  0 = \alpha \ordplus  \beta  = \alpha \ordplus  (\beta \ordplus  0)
