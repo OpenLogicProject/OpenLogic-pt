@@ -15,7 +15,7 @@ propriedade ou relação~$P$. Se $P$ é decidível, podemos computar essa funç�
 simplesmente testando todos os números possíveis, $0$, $1$, $2$, \dots, até
 encontrarmos o menor que satisfaz~$P$. Esse tipo de busca ilimitada nos leva
 para fora do âmbito das funções recursivas primitivas. Contudo, se estamos
-interessados apenas no menor número \emph{menor que algum limite dado
+interessados apenas no menor número \emph{menor que alguma cota dada
 independentemente}, permanecemos no âmbito recursivo primitivo. Em outras
 palavras, e de modo um pouco mais geral, suponha que tenhamos uma relação
 recursiva primitiva~$R(x,z)$. Considere a função que mapeia $x$ e~$y$ para o
@@ -38,7 +38,7 @@ Escreveremos a função~$m_R$ como
 Note que não pode haver~$z < 0$ tal que $R(\vec{x}, z)$, pois não há
 absolutamente nenhum $z < 0$. Logo, $m_R(\vec x, 0) = 0$.
 
-Quando o limite tem a forma $y + 1$, temos três casos:
+Quando a cota tem a forma $y + 1$, temos três casos:
 \begin{enumerate}
 \item Existe $z < y$ tal que $R(\vec{x}, z)$; nesse caso,
 $m_R(\vec{x}, y+1) = m_R(\vec{x}, y)$.

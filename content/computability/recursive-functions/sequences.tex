@@ -153,11 +153,11 @@ $x+1$ na fatoração prima de~$s$. Em outras palavras, se definirmos
 então o código numérico da sequência~$s$ descrita acima é, no
 máximo,~$\fn{sequenceBound}(x,k)$.
 
-Dispor de tal limite para sequências nos oferece uma maneira de definir
+Dispor de tal cota para sequências nos oferece uma maneira de definir
 novas funções usando busca limitada. Por exemplo, podemos definir
 $\fn{concat}$ usando busca limitada. Tudo o que precisamos fazer é
 escrever uma \emph{especificação} recursiva primitiva do objeto (número
-da sequência concatenada) que procuramos e um limite de até onde
+da sequência concatenada) que procuramos e uma cota de até onde
 procurar. O seguinte funciona:
 \begin{align*}
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
