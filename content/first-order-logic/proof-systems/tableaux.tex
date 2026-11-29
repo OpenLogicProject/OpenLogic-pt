@@ -32,8 +32,8 @@ Uma regra aplicada a uma !!{signed formula} complexa resulta na adição
 de !!{signed formula}s que são sub-!!{formula}s imediatas. Elas vêm
 em pares, uma regra para cada um dos dois sinais.  Por exemplo, a
 regra $\TRule{\True}{\land}$ se aplica a $\sFmla{\True}{!A \land !B}$,
-e permite a adição tanto das duas !!{signed formula}s
-$\sFmla{\True}{!A}$ quanto de~$\sFmla{\True}{!B}$ ao final de qualquer ramo
+e permite a adição das duas !!{signed formula}s
+$\sFmla{\True}{!A}$ e~$\sFmla{\True}{!B}$ ao final de qualquer ramo
 que contém $\sFmla{\True}{!A \land !B}$, e a regra
 $\TRule{\False}{!A \land !B}$ permite que um ramo seja dividido
 adicionando $\sFmla{\False}{!A}$ e $\sFmla{\False}{!B}$ lado a lado.
@@ -81,7 +81,7 @@ também é bastante geral, e muitas lógicas diferentes têm sistemas de
 !!{structure}s que satisfazem !!{sentence}s (ou conjuntos de
 !!{sentence}s) dadas: se o conjunto é satisfatível, ele não terá um
 !!{tableau} fechado, i.e., qualquer !!{tableau} terá um ramo aberto.
-A !!{structure} satisfatória pode ser ``lida'' de um ramo aberto,
+A !!{structure} que satisfaz o conjunto pode ser ``lida'' de um ramo aberto,
 desde que toda regra que seja possível aplicar tenha sido aplicada
 naquele ramo.  Há também uma conexão muito estreita com o cálculo de
 sequentes: essencialmente, um !!{tableau} fechado é uma
