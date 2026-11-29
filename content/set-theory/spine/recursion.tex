@@ -5,7 +5,7 @@
 \olfileid[pt]{sth}{spine}{recursion}
 \olsection{O(s) Teorema(s) da Recursão Transfinita}
 
-A primeira coisa que temos que fazer, porém, é confirmar que
+A primeira coisa que temos que fazer, porém, é confirmar que a
 \olref[valpha]{defValphas} é uma definição bem-sucedida. De modo mais geral,
 precisamos provar que qualquer tentativa de oferecer uma definição por
 recursão (transfinita) será bem-sucedida. Esse é o objetivo desta seção.
@@ -74,13 +74,13 @@ Para cada $\alpha$, pelo \olref{transrecursionfun} há uma única $\alpha$-aprox
 notando que $f_{\ordsucc{\beta}}(\beta) = f_{\ordsucc{\alpha}}(\beta)$ para todo $\beta < \alpha$, como no \olref{transrecursionfun}.
 \end{proof}
 \noindent
-Note que \olref{transrecursionschema} é um \emph{esquema}. Crucialmente, não podemos
+Note que o \olref{transrecursionschema} é um \emph{esquema}. Crucialmente, não podemos
 esperar que $\sigma$ defina uma função, i.e., um certo tipo de
 \emph{conjunto}, já que então $\dom{\sigma}$ seria o conjunto de todos os
 ordinais, contradizendo o Paradoxo de Burali-Forti
 (\olref[ordinals][basic]{buraliforti}).
 
-Ainda resta mostrar, porém, que \olref{transrecursionschema}
+Ainda resta mostrar, porém, que o \olref{transrecursionschema}
 legitima nossa definição dos $V_\alpha$. Isso pode não ser
 imediatamente óbvio; mas se tornará evidente com uma última, simples,
 versão da recursão transfinita.
@@ -124,7 +124,7 @@ Em seguida, $\sigma(\ordsucc{\alpha}) = \xi(\funrestrictionto{\sigma}{\ordsucc{\
 Por último, $\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha}) = \theta(\ran{\funrestrictionto{\sigma}{\alpha}})$, quando $\alpha$ é um limite.
 \end{proof}
 \noindent
-Agora, para legitimar \olref[valpha]{defValphas}, basta tomar $A
+Agora, para legitimar a \olref[valpha]{defValphas}, basta tomar $A
 = \emptyset$ e $\tau(x) = \Pow{x}$ e $\theta(x) = \bigcup x$. Finalmente, isso legitima a definição dos $V_\alpha$!{}
 
 
