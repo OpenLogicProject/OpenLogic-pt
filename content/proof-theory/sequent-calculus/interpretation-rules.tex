@@ -8,15 +8,15 @@
 
 \olfileid[pt]{pt}{seq}{irl}
 
-\olsection{Interpretação das regras}
+\olsection{Interpretação das Regras}
 
 Recorde a interpretação de um sequente: um sequente $\Gamma \Sequent
-\Delta$ é verdadeiro em !!a{structure}~$\Struct{M}$ se pelo menos um
-$!A \in \Gamma$ for falso ou pelo menos um~$!A \in \Delta$ for
-verdadeiro. Podemos ler as regras lógicas de~\Log{G3c} como uma
+\Delta$ é verdadeiro em !!a{structure}~$\Struct{M}$ se pelo menos uma
+$!A \in \Gamma$ for falsa ou pelo menos uma~$!A \in \Delta$ for
+verdadeira. Podemos ler as regras lógicas de~\Log{G3c} como uma
 codificação das condições de verdade de suas !!{formula}s principais.
 Considere \RightR{\lif}. Sua !!{formula} principal é $!A \lif !B$. Ela
-é verdadeira se $!A$ for falso ou~$!B$ for verdadeiro. Portanto, o
+é verdadeira se $!A$ for falsa ou~$!B$ for verdadeira. Portanto, o
 sequente $\ \Sequent !A \lif !B$ é verdadeiro sse $!A \Sequent !B$ for
 verdadeiro. Se acrescentarmos as !!{formula}s de contexto $\Gamma$,
 $\Delta$ aos antecedentes e sucedentes desses sequentes, obteremos
@@ -35,7 +35,7 @@ decorre do fato de que toda função de verdade da lógica clássica pode
 ser descrita por !!a{formula} na forma normal conjuntiva: uma conjunção
 de disjunções de !!{formula}s atômicas e atômicas negadas. Por exemplo,
 considere que $!A \oplus !B$ seja verdadeira sse exatamente uma entre
-$!A$ e $!B$ for verdadeira, O.s.\@, ``ou exclusivo''. Então $!A
+$!A$ e $!B$ for verdadeira, i.e., ``ou exclusivo''. Então $!A
 \oplus !B$ é verdadeira sse $(!A \lor !B) \land (\lnot !A \lor \lnot
 !B)$ for verdadeira, e será falsa se $(\lnot !A \lor !B) \land (!A
 \lor \lnot !B)$ for verdadeira. Portanto, poderíamos introduzir regras
@@ -60,7 +60,7 @@ verdadeiras sse todas as premissas forem verdadeiras.
 
 \begin{prob}
 Suponha que $!A \downarrow !B$ seja verdadeira sse nem $!A$ nem~$!B$
-for verdadeira (``NÃO-OU'', ou ``NOR''). Quais seriam suas regras de \Log{G3c}?
+for verdadeira (``NOR''). Quais seriam suas regras em \Log{G3c}?
 (Encontre dois sequentes que sejam verdadeiros ao mesmo tempo sse $!A
 \downarrow !B$ for verdadeira. Isso fornece a regra
 \RightR{\downarrow}. Em seguida, encontre um sequente que seja
@@ -87,15 +87,15 @@ exemplo, ela também usa um par de regras \RightR{\lor}.)
 
 É fácil ver que as regras estruturais de~\Log{G1c} são corretas. Por
 exemplo, se $\Gamma \Sequent \Delta$ contiver uma !!{formula} falsa à
-direita ou uma !!{formula} verdadeira à esquerda, $\Gamma \Sequent
-\Delta, !A$ também conterá: a mesma fórmula, seja $!A$ verdadeira ou
-falsa, é irrelevante. Assim, se a premissa de~\RightR{\Weakening} for
-verdadeira, sua conclusão também será. Observe que, aqui, a recíproca
+direita ou uma !!{formula} verdadeira à esquerda, o mesmo ocorre com
+$\Gamma \Sequent \Delta, !A$: é a mesma, e é irrelevante se $!A$ é
+verdadeira ou falsa. Assim, se a premissa de~\RightR{\Weakening} for
+verdadeira, sua conclusão também será. Note que, aqui, a recíproca
 não é verdadeira. A conclusão pode ser verdadeira porque $!A$ é
 verdadeira, e então não se garante que a premissa seja verdadeira.
 
-Por que ter regras estruturais? A contração (\RightR{\Contraction},
-\LeftR{\Contraction}) é necessária, por exemplo, para !!{prove} $\ \Sequent
+Por que, afinal, ter regras estruturais? A contração (\RightR{\Contraction},
+\LeftR{\Contraction}) é necessária, por exemplo, para derivar $\ \Sequent
 !A \lor \lnot !A$. Se você começar com $!A \Sequent !A$,
 primeiro obterá $\Sequent !A, \lnot !A$ por~\RightR{\lnot}. Depois,
 poderá usar sucessivamente as duas versões de \RightR{\lor}, uma vez
@@ -116,8 +116,8 @@ ocorrências da mesma !!{formula} em !!a{proof}:
 \UnaryInf$\fCenter !A \lor \lnot !A$
 \DisplayProof
 \]
-De fato, há sequentes válidos que não poderiam ser !!{prove} em
-\Log{G1c} sem enfraquecimento ou contração. Por exemplo, !!a{proof} do
+De fato, há sequentes válidos que você não poderia derivar
+em~\Log{G1c} sem enfraquecimento ou contração. Por exemplo, !!a{proof} do
 sequente $!A \Sequent !B \lif !A$ em~\Log{G1c} precisa terminar em
 \RightR{\lif} (pois apenas $!B \lif !A$ pode ser principal), e isso
 exige $!B, !A \Sequent !A$ como premissa. Por sua vez, isso exige
@@ -132,11 +132,11 @@ exige $!B, !A \Sequent !A$ como premissa. Por sua vez, isso exige
 \]
 
 Em \Log{G3c}, as regras de contração e enfraquecimento não são
-necessárias. O enfraquecimento está incorporado aos axiomas. A contração
-pode, em geral, ser evitada fundindo em uma só as duas cópias do
+necessárias de modo algum. O enfraquecimento está incorporado aos axiomas.
+A contração pode, em geral, ser evitada fundindo em uma só as duas cópias do
 contexto $\Gamma$, $\Delta$ nas regras com duas premissas. Tanto
-\Log{G1c} quanto \Log{G3c} têm regras desse tipo, chamadas de regras de
-``compartilhamento de contexto''. Nas regras com uma premissa, a
+\Log{G1c} quanto \Log{G3c} têm tais regras ``com compartilhamento de
+contexto''. Nas regras com uma premissa, a
 contração só é necessária para \RightR{\lor}, \LeftR{\land},
 \RightR{\lexists} e~\LeftR{\lforall}. As versões dessas regras
 em~\Log{G3c} tornam a contração inteiramente supérflua. Há um sistema

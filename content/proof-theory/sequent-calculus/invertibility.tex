@@ -94,10 +94,10 @@ resultado vale nesse caso, pois $\pheight{\pi_1} < \pheight{\pi}$.
 
 Se $!A \land !B$ não for principal, alguma outra !!{formula} será, e $!A
 \land !B$ pertence ao contexto da última inferência. Então a
-hipótese indutiva se aplica às sub-!!{proof}s imediatas da
+hipótese de indução se aplica às sub-!!{proof}s imediatas da
 última regra~$R$, produzindo !!a{proof}~$\pi_1'$ ou duas
-!!{proof}s~$\pi_1'$ e~$\pi_2'$ de !!{height} não maior que a
-altura das sub-!!{proof}s imediatas de~$\pi$. Os sequentes finais
+!!{proof}s~$\pi_1'$ e~$\pi_2'$ de !!{height} não maior que a(s)
+altura(s) das sub-!!{proof}s imediatas de~$\pi$. Os sequentes finais
 de $\pi_1'$ e $\pi_2'$ contêm $!A, !B$ no contexto à esquerda
 em vez de $!A \land !B$. Aplique a regra~$R$ para obter a
 prova~$\pi'$. Por exemplo, suponha que $\pi$ termine em~\LeftR{\lif}:
@@ -113,8 +113,8 @@ prova~$\pi'$. Por exemplo, suponha que $\pi$ termine em~\LeftR{\lif}:
 \DisplayProof
 \]
 Aqui, $!C \lif !D$ à esquerda é principal, e o contexto à
-esquerda é $!A \land !B, \Gamma'$ (O.s.\@, $\Gamma = \Gamma', !C \lif !D$).
-A hipótese indutiva produz !!{proof}s $\pi_1'$ e $\pi_2'$ de
+esquerda é $!A \land !B, \Gamma'$ (i.e., $\Gamma = \Gamma', !C \lif !D$).
+A hipótese de indução produz !!{proof}s $\pi_1'$ e $\pi_2'$ de
 $!A \land !B, \Gamma' \Sequent \Delta, !C$ e $!A \land !B, \Gamma',
 !D \Sequent \Delta$, respectivamente. Esses dois sequentes podem novamente
 servir como premissas da regra \LeftR{\lif} para obter~$\pi'$:
@@ -136,13 +136,13 @@ Temos
 \intertext{por definição, e}
 \pheight{\pi_1'} & \le \pheight{\pi_1}\\
 \pheight{\pi_2'} & \le \pheight{\pi_2}
-\intertext{pela hipótese indutiva. Portanto,}
+\intertext{pela hipótese de indução. Portanto,}
 \pheight{\pi'} & \le \pheight{\pi}.
 \end{align*}
 \end{proof}
 
 \begin{prob}
-Dê a prova de \olref{lem:G3c-invert} para \RightR{\lif}.
+Dê a prova do \olref{lem:G3c-invert} para \RightR{\lif}.
 \end{prob}
 
 \begin{lem}\ollabel{lem:invert-quant}
@@ -151,7 +151,7 @@ invertíveis com preservação de !!{height} no seguinte sentido:
 \begin{enumerate}
   \item Se $\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
   \lforall[x][!A(x)]$, então $\Log{G3c} \Proves[n] \Gamma \Sequent
-  \Delta, !A(c)$; e
+  \Delta, !A(c)$, e
   \item se $\Log{G3c} \Proves[n] \lexists[x][!A(x)], \Gamma \Sequent
   \Delta$, então $\Log{G3c} \Proves[n] !A(c), \Gamma \Sequent \Delta$,
 \end{enumerate}
@@ -161,16 +161,16 @@ ou $\lexists[x][!A(x)]$, respectivamente.
 
 \begin{proof}
   Mostramos (1) e deixamos (2) como exercício. O argumento é semelhante à
-  prova de \olref{lem:G3c-invert}. No passo indutivo, há
+  prova do \olref{lem:G3c-invert}. No passo indutivo, há
   novamente dois casos. O caso em que $\lforall[x][!A(x)]$ é
-  principal é rápido: a premissa da última
+  principal é, de novo, rápido: a premissa da última
   inferência $\RightR{\lforall}$ tem a forma exigida $\Gamma
   \Sequent \Delta, !A(a)$, e a sub-!!{proof} imediata~$\pi_1$
   que termina nela tem $\pheight{\pi_1} < \pheight{\pi}$. Além disso, a
   condição de variável própria garante que $a$ não ocorre em
   $\Gamma$, $\Delta$ nem $\lforall[x][!A(x)]$. Como podemos supor que
   $\pi_1$ é regular, $\Subst{\pi_1}{c}{a}$ é !!a{proof} da mesma
-  !!{height} de $\Gamma \Sequent \Delta, !A(c)$ por
+  !!{height} de $\Gamma \Sequent \Delta, !A(c)$ pelo
   \olref[qua]{lem:subst-regular}.
 
   No segundo caso, $\lforall[x][!A(x)]$ não é principal na
@@ -191,7 +191,7 @@ ou $\lexists[x][!A(x)]$, respectivamente.
 \]
 em que $\Delta = \Delta', !B \land !C$. Seja $c$ !!a{constant} que
 não aparece em $\Delta$; então é claro que também não ocorre em
-$\Delta', !B$ nem em $\Delta', !C$. Assim, a hipótese indutiva se aplica
+$\Delta', !B$ nem em $\Delta', !C$. Assim, a hipótese de indução se aplica
 a $\pi_1$ e~$\pi_2$; temos !!{proof}s~$\pi_1'$ e $\pi_2'$ com
 $\pheight{\pi_1'} \le \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
 \pheight{\pi_2}$. A !!{proof} exigida~$\pi'$ de $\Gamma \Sequent
@@ -211,12 +211,12 @@ com $\pheight{\pi'} = \max(\pheight{\pi_1'}, \pheight{\pi_2'})+1 \le \pheight{\p
 \end{proof}
 
 \Olref{lem:G3c-invert} desempenha um papel importante na prova do
-teorema de eliminação do corte. Mas também pode ser usado para mostrar o
+teorema da eliminação do corte. Mas também pode ser usado para mostrar o
 seguinte:
 
 \begin{prop}\ollabel{prop:G3c-cont-adm}
 As regras de contração \LeftR{\Contraction} e \RightR{\Contraction}
-de~\Log{G1c} são admissíveis em~\Log{G3c} com preservação de !!{height}.
+de~\Log{G1c} são admissíveis com preservação de !!{height} em~\Log{G3c}.
 \end{prop}
 
 \begin{proof}
@@ -230,20 +230,20 @@ $\Gamma \Sequent \Delta, !A, !A$ ou de $!A, !A, \Gamma \Sequent
 
 Se $n=0$, $\pi$ é apenas um axioma. Mas, se $\Gamma \Sequent \Delta, !A,
 !A$ é um axioma de~\Log{G3c}, então $\Gamma \Sequent \Delta, !A$ também é:
-ou alguma fórmula atômica~$!C$ é !!a{element} tanto de $\Gamma$ quanto de~$\Delta$,
+ou alguma~$!C$ atômica é !!a{element} tanto de $\Gamma$ quanto de~$\Delta$,
 ou $!A$ é atômica e !!a{element} de~$\Gamma$. O mesmo raciocínio
 se aplica se o sequente final for $!A, !A, \Gamma \Sequent
 \Delta$.
 
 Se $n>0$, $\pi$ termina em alguma regra~$R$. Se $!A$ não for principal nessa
 última inferência, podemos obter !!a{proof}~$\pi'$ como na prova
-de \olref{lem:G3c-invert}, aplicando a hipótese indutiva às
-sub-!!{proof}s imediatas de~$\pi$ e aplicando a mesma regra~$R$ às
-!!{proof}(s) resultantes. A hipótese indutiva afirma que, se existe
+do \olref{lem:G3c-invert}, aplicando a hipótese de indução às
+sub-!!{proof}s imediatas de~$\pi$ e aplicando a mesma regra~$R$ à
+!!{proof} ou !!{proof}s resultantes. A hipótese de indução é que, se existe
 !!a{proof} de !!{height}~$k<n$ de $\Pi \Sequent \Lambda, !D,
 !D$ ou de $!D, !D, \Pi \Sequent \Lambda$, então existe !!a{proof} de
 !!{height}~$\le k$ de $\Pi \Sequent \Lambda, !D$ ou $!D, \Pi \Sequent
-\Lambda$, respectivamente. (Observe que a hipótese indutiva se aplica se
+\Lambda$, respectivamente. (Note que a hipótese de indução se aplica se
 os contextos ou a !!{formula} contraída forem diferentes de $\Gamma$,
 $\Delta$ ou~$!A$!)
 
@@ -260,7 +260,7 @@ e que $\pi$ termine em
 \BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !A, !A$
 \DisplayProof
 \]
-em que $\Delta = \Delta', !B \land !C$. A hipótese indutiva produz
+em que $\Delta = \Delta', !B \land !C$. A hipótese de indução produz
 !!{proof}s $\pi_1'$ e $\pi_2'$ de $\Gamma \fCenter \Delta', !B, !A$
 e $\Gamma \fCenter \Delta', !C, !A$, respectivamente, com
 $\pheight{\pi_1'} \le  \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
@@ -279,7 +279,7 @@ $\pheight{\pi_1'} \le  \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
 
 Se $!A$ for principal na última inferência, aplicamos o lema de
 inversão (\olref{lem:G3c-invert}) às sub-!!{proof}s imediatas
-de~$\pi$, depois a hipótese indutiva e, por fim, novamente a regra~$R$. Por
+de~$\pi$, depois a hipótese de indução e, por fim, novamente a regra~$R$. Por
 exemplo, suponha que $\pi$ prove $\Gamma \Sequent \Delta, !A, !A$, que $!A
 \ident (!B \land !C)$ e que seja principal na última inferência. Então $\pi$
 tem a seguinte forma:
@@ -294,15 +294,15 @@ tem a seguinte forma:
 \BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
-Aplicando \olref{lem:G3c-invert} a $\pi_1$, obtemos !!a{proof}~$\pi_1'$ de
-$\Gamma \Sequent \Delta, !B, !B$. (Também obtemos !!a{proof} de
+Aplique \olref{lem:G3c-invert} a $\pi_1$ para obter !!a{proof}~$\pi_1'$ de
+$\Gamma \Sequent \Delta, !B, !B$. (Ele também produz !!a{proof} de
 $\Gamma \Sequent \Delta, !C, !B$, mas não precisamos dela.) De modo semelhante,
 aplicando \olref{lem:G3c-invert} a~$\pi_2$, obtemos
 !!a{proof}~$\pi_2'$ de $\Gamma \Sequent \Delta, !C, !C$. Como a
 inversão de \RightR{\land} preserva a !!{height},
 $\pheight{\pi_1'} \le  \pheight{\pi_1} < \pheight{\pi}$ e
 $\pheight{\pi_2'} \le  \pheight{\pi_2} < \pheight{\pi}$. Portanto, a
-hipótese indutiva se aplica a $\pi_1'$ e $\pi_2'$: existem
+hipótese de indução se aplica a $\pi_1'$ e $\pi_2'$: existem
 !!{proof}s~$\pi_1''$ e $\pi_2''$ de $\Gamma \Sequent \Delta, !B$ e
 $\Gamma \Sequent \Delta, !C$, respectivamente, com $\pheight{\pi_1''}
 \le \pheight{\pi_1'} \le \pheight{\pi_1}$ e $\pheight{\pi_2''} \le
@@ -332,14 +332,14 @@ Suponha que $!A \ident \lforall[x][!B(x)]$ seja principal à direita. Então $\p
 \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!B(x)], \lforall[x][!B(x)]$
 \DisplayProof
 \]
-Por \olref{lem:invert-quant}, existe !!a{proof}~$\pi_1'$ de
+Pelo \olref{lem:invert-quant}, existe !!a{proof}~$\pi_1'$ com
 !!{height} $\le \pheight{\pi_1}$ de $\Gamma \fCenter \Delta, !B(c),
 !B(a)$ para qualquer~$c$ que não ocorra em $\Gamma \fCenter \Delta,
 \lforall[x][!B(x)], !B(a)$. Podemos supor que $\pi_1'$ seja regular; assim,
-por \olref[qua]{lem:subst-regular}, a !!{proof} $\Subst{\pi_1'}{a}{c}$
+pelo \olref[qua]{lem:subst-regular}, a !!{proof} $\Subst{\pi_1'}{a}{c}$
 é !!a{proof} de $\Gamma \fCenter \Delta, !B(a),
 !B(a)$ também de !!{height} $\le \pheight{\pi_1}$. Agora a hipótese
-indutiva se aplica e nos dá !!a{proof}~$\pi_1''$ de $\Gamma
+de indução se aplica e nos dá !!a{proof}~$\pi_1''$ de $\Gamma
 \fCenter \Delta, !B(a)$. Aplique a regra \RightR{\lforall} para
 obter~$\pi'$:
 \[
@@ -362,9 +362,9 @@ seja principal à direita. Então $\pi$ tem a seguinte forma:
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)]$
 \DisplayProof
 \]
-A hipótese indutiva se aplica a~$\pi_1$ e existem
-!!a{proof}s~$\pi_1'$ de $\Gamma \Sequent \Delta, \lexists[x][!B(x)],
-!B(t)$. (Observe que nenhum lema de inversão é necessário aqui!) A
+A hipótese de indução se aplica a~$\pi_1$ e existe
+!!a{proof}~$\pi_1'$ de $\Gamma \Sequent \Delta, \lexists[x][!B(x)],
+!B(t)$. (Note que nenhum lema de inversão é necessário aqui!) A
 !!{proof}~$\pi'$ é então:
 \[
 \AxiomC{}
@@ -378,14 +378,14 @@ com $\pheight{\pi'} \le \pheight{\pi}$.
 \end{proof}
 
 \begin{prob}
-Esboce a prova de \olref{prop:G3c-cont-adm} para \LeftR{\Contraction}.
+Esboce a prova da \olref{prop:G3c-cont-adm} para \LeftR{\Contraction}.
 Descreva os casos em que $!A \ident (!B \land !C)$ e $!A \ident (!B
 \lif !C)$.
 \end{prob}
 
 \begin{prob}
-Esboce a prova de \olref{prop:G3c-cont-adm} para \LeftR{\Contraction}
-nos casos restantes dos quantificadores, O.s.\@, quando $!A \ident
+Esboce a prova da \olref{prop:G3c-cont-adm} para \LeftR{\Contraction}
+nos casos restantes dos quantificadores, i.e., quando $!A \ident
 \lforall[x][!B(x)]$ e $!A \ident \lexists[x][!B(x)]$.
 \end{prob}
 

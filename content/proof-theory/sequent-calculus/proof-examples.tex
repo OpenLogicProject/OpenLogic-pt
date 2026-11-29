@@ -8,13 +8,13 @@
 
 \olfileid[pt]{pt}{seq}{ex}
 
-\olsection{Exemplos de demonstrações}
+\olsection{Exemplos de Provas}
 
 Para construir !!{proof}s de sequentes, em geral é conveniente trabalhar
 de baixo para cima a partir do sequente final, escolhendo nele !!a{formula}
 como !!{formula} ativa e escrevendo as premissas da regra correspondente
 acima do sequente; repete-se então o processo até chegar a axiomas. Por
-exemplo, suponha que queiramos demonstrar o sequente
+exemplo, suponha que queiramos provar o sequente
 \[(!C \land !D) \lif !E \Sequent !C \lif (!D \lif !E)\]
 Considere $!C \lif (!D \lif !E)$: ela tem a forma $!A \lif !B$ e
 ocorre à direita do sequente. Fazendo o sequente inteiro corresponder
@@ -25,7 +25,7 @@ ocorre à direita do sequente. Fazendo o sequente inteiro corresponder
 \DisplayProof\]
 somos levados a tomar $\Gamma = \{!C \lif (!D \lif !E)\}$, $\Delta =
 \emptyset$, $!A \ident !C$ e $!B \ident !D \lif !E$. Assim, a última
-inferência de uma demonstração poderia ser
+inferência de uma prova poderia ser
 \[\Axiom$ !C, (!C \land !D) \lif !E \fCenter !D \lif !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
@@ -54,7 +54,7 @@ Isso nos leva a
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-Usando a !!{formula} $!C \land !D$ no sequente superior esquerdo como
+Usando a !!{formula} $!C \land !D$ no sequente no topo à esquerda como
 principal e a regra $\RightR{\land}$, obtemos
 \[
 \Axiom$!D, !C \fCenter !E, !C$
@@ -70,16 +70,16 @@ principal e a regra $\RightR{\land}$, obtemos
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof
 \]
-Até aqui, tudo bem. Observe que tudo o que fizemos também funciona em \Log{G3c},
+Até aqui, tudo bem. Note que tudo o que fizemos também funciona em \Log{G3c},
 pois as regras usadas até agora são as mesmas em \Log{G1c}
-e~\Log{G3c}. Chegamos a um fragmento de !!a{proof} no qual todos os sequentes
-superiores contêm a mesma !!{formula} à esquerda e à direita. Contudo,
+e~\Log{G3c}. Chegamos a um fragmento de !!{proof} no qual todos os sequentes
+no topo contêm a mesma !!{formula} à esquerda e à direita. Contudo,
 eles ainda não são propriamente axiomas.
 
-Em \Log{G1c}, precisamos construir !!{proof}s dos sequentes superiores a partir
+Em \Log{G1c}, precisamos construir !!{proof}s dos sequentes no topo a partir
 de axiomas da forma $!A \Sequent !A$. Isso é feito facilmente com as
-regras de enfraquecimento; p.ex., o sequente superior mais à esquerda $!D, !C \Sequent
-!E, !C$ pode ser !!{prove}d
+regras de enfraquecimento, p.ex., o sequente no topo mais à esquerda $!D, !C \Sequent
+!E, !C$ pode ser derivado
 da seguinte maneira:
 \[
 \Axiom$!C \fCenter !C$
@@ -115,24 +115,24 @@ No conjunto, temos !!a{proof} em \Log{G1c} com o seguinte aspecto:
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof
 \]
-A estrutura dessa demonstração (em particular, sua altura) independe
+A estrutura dessa prova (em particular, sua altura) independe
 de quais sejam as !!{formula}s $!C$, $!D$ e~$!E$. Podemos substituir
 esses símbolos na !!{proof} acima por quaisquer !!{formula}s, e o
-  resultado ainda será !!{proof} em~\Log{G1c}. A demonstração em \Log{G1c}
+resultado ainda será uma !!{proof} em~\Log{G1c}. A prova em \Log{G1c}
 é \emph{esquemática}.
 
 Em \Log{G3c}, os axiomas são sequentes da forma $!A, \Gamma \Sequent
 \Delta, !A$, em que $!A$ deve ser atômica. Assim, embora $!D, !C \Sequent
 !E, !C$ pareça um axioma de \Log{G3c} ($\Gamma = \{!D\}$; $\Delta =
 \{!E\}$), ele só é \emph{realmente} um axioma se $!C$ for de fato atômica.
-Nosso fragmento de demonstração só é uma demonstração completa em \Log{G3c} se $!C$,
+Nosso fragmento de prova só é uma prova completa em \Log{G3c} se $!C$,
 $!D$ e $!E$ forem !!{formula}s atômicas.
 
 Embora, a rigor, não tenhamos mostrado que
 \[\Log{G1c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
 !E),\] na prática isso é tudo o que precisamos (e podemos) fazer. Isso
 ocorre porque todo sequente da forma $!A, \Gamma \Sequent \Delta, !A$ é
-demonstrável em \Log{G3c}, mesmo que $!A$ não seja atômica. Podemos mostrar
+demonstrável em \Log{G3c}, mesmo que a própria $!A$ não seja atômica. Podemos mostrar
 isso por indução sobre a profundidade~$\depth{!A}$ de~$!A$.
 
 \begin{defn}\ollabel{defn:depth}
@@ -167,7 +167,7 @@ na qual todos os axiomas são atômicos.
   Por indução sobre~$\depth{!A}$. Se $\depth{!A} = 0$, então $!A$ é
   atômica, e $!A \Sequent !A$ já é uma !!{proof} em~\Log{G1c} da
   forma exigida. Se $\depth{!A} > 0$, $!A$ é construída a partir de
-  !!{formula}s de menor profundidade, por exemplo, $!A \ident \lnot !B$, $!A \ident
+  !!{formula}s de menor profundidade, p.ex., $!A \ident \lnot !B$, $!A \ident
   (!B \land !C)$ ou $!A \ident \lforall[x][A(x)]$. A hipótese de
   indução é que, para toda $!D$ com $\depth{!D} < \depth{!A}$,
   $\Log{G1c} \Proves !D \Sequent !D$ a partir de axiomas atômicos.
@@ -242,7 +242,7 @@ na qual todos os axiomas são atômicos.
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref{prop:G1c-axioms}, tratando os
+  Complete a prova da \olref{prop:G1c-axioms}, tratando os
   casos em que $!A \ident (!B \lor !C)$, $!A \ident (!B \lif !C)$ e
   $!A \ident \lexists[x][B(x)]$.
 \end{prob}
@@ -259,14 +259,14 @@ Para nossos fins, também poderíamos ter usado a !!{proof}
 \DisplayProof
 \]
 no caso em que $!A \ident \lnot !B$. Contudo, há sistemas de sequentes
-nos quais isso não funcionaria. O cálculo de sequentes intuicionista
+nos quais isso não teria funcionado. O cálculo de sequentes intuicionista
 \Log{G1i} é semelhante a \Log{G1c}, exceto por restringir todos os
 sequentes a, no máximo, uma !!{formula} no lado direito. Se
 $\Delta = \emptyset$, então a primeira !!{proof} também seria
 !!a{proof} em~\Log{G1i}, mas a segunda não seria, pois
 um sequente contém tanto $!B$ quanto~$\lnot !B$ à direita.
 
-Observe que, mesmo em \Log{G1c}, não poderíamos ter usado uma ordem alternativa
+Note que, mesmo em \Log{G1c}, não poderíamos ter usado uma ordem alternativa
 das regras no caso em que $!A \ident \lforall[x][!B(x)]$. O que segue
 \emph{não} é !!a{proof}
   \[
@@ -279,7 +279,7 @@ das regras no caso em que $!A \ident \lforall[x][!B(x)]$. O que segue
   \UnaryInf$\lforall[x][!B(x)] \fCenter \lforall[x][!B(x)]$
   \DisplayProof
 \]
-pois a condição da variável própria em~$\RightR{\lforall}$ é violada.
+pois a condição de variável própria em~$\RightR{\lforall}$ é violada.
 
 \begin{prop}\ollabel{prop:G3c-axioms}
 Todo sequente da forma $!A, \Gamma
@@ -288,13 +288,13 @@ demonstrável em~\Log{G3c}.
 \end{prop}
 
 \begin{proof}
-A demonstração é muito semelhante à de \olref{prop:G1c-axioms}, mas
+A prova é muito semelhante à da \olref{prop:G1c-axioms}, mas
 precisamos ter cuidado com a hipótese de indução. O caso em que $n =
 \depth{!A} = 0$ é novamente fácil. Se $n=0$, $!A$ é atômica, e $!A,
 \Gamma \Sequent \Delta, !A$ é um axioma de~\Log{G3c}.
 
 Agora, suponha $n>0$. Novamente distinguimos casos. A hipótese de
-indução é: para todo $D!$ com $\depth{!D} < n$, e todos $\Pi$
+indução é: para toda $D!$ com $\depth{!D} < n$, e todos os $\Pi$
 e $\Lambda$, $\Log{G3c} \Proves !D, \Pi \Sequent \Lambda, !D$. Eis
 o caso de $!A \ident (!B \land !C)$. Usamos a hipótese de
 indução duas vezes: uma para $!D = !B$, $\Pi = !C, \Gamma$ e $\Lambda
@@ -335,12 +335,12 @@ obtemos:
 \UnaryInf$\lforall[x][!B(x)], \Gamma \fCenter \Delta, \lforall[x][!B(x)]$
 \DisplayProof
 \]
-A condição da variável própria em $\RightR{\lforall}$ é satisfeita pela
+A condição de variável própria em $\RightR{\lforall}$ é satisfeita pela
 maneira como escolhemos~$c$.
 \end{proof}
 
 \begin{prob}
-  Continue a demonstração de \olref{prop:G3c-axioms}, tratando os
+  Continue a prova da \olref{prop:G3c-axioms}, tratando os
   casos em que $!A \ident (!B \lif !C)$ e $!A \ident
   \lexists[x][B(x)]$.
 \end{prob}

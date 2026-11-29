@@ -11,11 +11,11 @@
 \olsection{Traduções entre \Log{G1c} e \Log{G3c}}
 
 Mencionamos que tanto \Log{G1c} quanto \Log{G3c} são corretos e
-completos para a lógica clássica, O.s.\@, cada um demonstra exatamente
+completos para a lógica clássica, i.e., cada um prova todos e somente
 os sequentes verdadeiros em toda !!{structure}. Em particular, eles
-demonstram os mesmos sequentes. Agora podemos demonstrar esse fato sem o
-desvio pelos teoremas da correção e da completude, recorrendo apenas a
-meios teórico-probatórios. Uma demonstração desse tipo fornece
+provam os mesmos sequentes. Agora podemos provar esse fato sem o
+desvio pelos teoremas da correção e da completude, usando apenas
+meios da teoria da prova. Uma prova desse tipo fornece
 \emph{transformações} que levam !!{proof}s em \Log{G1c} a !!{proof}s em
 \Log{G3c} e vice-versa.
 
@@ -29,15 +29,15 @@ Se $\Log{G1c} \Proves S$, então $\Log{G3c} \Proves S$.
   $n = \pheight{\pi}$.
 
   Se $n = 0$, então $\pi$ é um axioma. O axioma $\lfalse \Sequent
-  \quad$ também é um axioma em~\Log{G3c} (tome os contextos $\Gamma,
-  \Delta$ como vazios). Em \Log{G3c}, são permitidos axiomas
+  \quad$ também é um axioma em~\Log{G3c} (tome o contexto $\Gamma,
+  \Delta$ como vazio). Em \Log{G3c}, são permitidos axiomas
   $!A \Sequent !A$ com $!A$ arbitrária, não apenas atômica. Mas
-  demonstramos em \olref[ex]{prop:G3c-axioms} que todos esses sequentes
-  são !!{provable} em~\Log{G3c}.
+  provamos na \olref[ex]{prop:G3c-axioms} que todos esses sequentes
+  são !!{provable}s em~\Log{G3c}.
   
   Se $n>0$, $\pi$ termina em uma regra~$R$. A hipótese de indução
   garante que existem !!{proof}s das premissas dessa regra em~\Log{G3c},
-  O.s.\@, que as sub-!!{proof}s imediatas têm traduções em~\Log{G3c}. Se
+  i.e., que as sub-!!{proof}s imediatas têm traduções em~\Log{G3c}. Se
   a regra~$R$ também é uma regra de \Log{G3c}, nós a aplicamos às
   !!{proof}s traduzidas das premissas. Quanto às regras que não são
   também regras de~\Log{G3c}, já mostramos que ao menos são admissíveis.
@@ -53,7 +53,7 @@ Se $\Log{G3c} \Proves S$, então $\Log{G1c} \Proves S$.
 
 \begin{proof}
   Novamente, procedemos por indução sobre a !!{height} de
-  !!a{proof}~$\pi$ de $S$. Todo axioma de \Log{G3c} pode ser !!{prove}d
+  !!a{proof}~$\pi$ de $S$. Todo axioma de \Log{G3c} pode ser derivado
   em~\Log{G1c} a partir de um axioma e de várias aplicações das regras
   \LeftR{\Weakening} e \RightR{\Weakening}:
   \[

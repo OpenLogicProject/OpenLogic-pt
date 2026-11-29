@@ -8,19 +8,19 @@
 
 \olfileid[pt]{pt}{seq}{qua}
 
-\olsection{Provas regulares e substituição}
+\olsection{Provas Regulares e Substituição}
 
 As regras para os quantificadores introduzem algumas complicações por
 causa das ``condições de variável própria'' que se aplicam às regras
 \LeftR{\lexists} e~\RightR{\lforall}. Podemos tratar a maioria dessas
-complicações garantindo que a !!{constant}~$a$ usada nessas inferências
-nunca seja reutilizada. Introduzimos a seguinte definição.
+complicações garantindo que o !!{constant}~$a$ nessas inferências
+nunca seja reutilizado. Introduzamos a seguinte definição.
 
 \begin{defn}
 !!^a{proof}~$\pi$ em \Log{G1c} ou \Log{G3c} é \emph{regular} se
 \begin{enumerate}
   \item nenhuma variável própria~$a$ é usada como variável própria de
-  mais de uma inferência \LeftR{\lexists} ou~\RightR{\lforall}; e
+  mais de uma inferência \LeftR{\lexists} ou~\RightR{\lforall}, e
   \item se $a$ é a variável própria de uma inferência \LeftR{\lexists}
   ou~\RightR{\lforall}, ela ocorre apenas acima dessa inferência
   em~$\pi$.
@@ -28,7 +28,7 @@ nunca seja reutilizada. Introduzimos a seguinte definição.
 \end{defn}
 
 \begin{lem}\ollabel{lem:subst-regular} Se $\pi$ é regular, termina em
-$\Gamma \Sequent \Delta$, $c$ é !!a{constant} que não é usada como
+$\Gamma \Sequent \Delta$, $c$ é !!a{constant} que não é usado como
 variável própria em~$\pi$, e $t$~é um termo que não contém nenhuma
 variável própria de~$\pi$, então $\Subst{\pi}{t}{c}$, obtida de~$\pi$
 pela substituição de toda ocorrência de~$c$ por~$t$, é uma !!{proof}
@@ -38,8 +38,8 @@ $\Subst{\Gamma}{t}{c} = \Setabs{!A(t)}{!A(c) \in \Gamma}$.
 \end{lem}
 
 \begin{proof}
-  Procedemos por indução em $\pheight{\pi}$. Se $\pheight{\pi} = 0$,
-  a prova consiste simplesmente em um axioma. Então
+  Por indução sobre $\pheight{\pi}$. Se $\pheight{\pi} = 0$,
+  ela consiste simplesmente em um axioma. Então
   $\Subst{\pi}{t}{c}$ também é um axioma, pois toda !!{formula}~$!A(c)$
   nela se transforma em $!A(t)$.
 
@@ -101,9 +101,9 @@ $\Subst{\Gamma}{t}{c} = \Setabs{!A(t)}{!A(c) \in \Gamma}$.
   Em cada caso, acrescentamos um sequente ao final de uma !!{proof}
   regular (ou de duas !!{proof}s regulares, no caso de regras com duas
   premissas). O novo sequente difere do sequente final de $\pi$ apenas
-  porque $c$ foi substituída pelo termo~$t$. Além disso, as variáveis
-  próprias de $\pi$ e, como supusemos que $t$ não contém nenhuma
-  variável própria de~$\pi$, as de $\Subst{\pi}{t}{c}$ são as mesmas; o novo
+  pelo fato de $c$ ter sido substituído pelo termo~$t$. Além disso, as
+  variáveis próprias de $\pi$ e de $\Subst{\pi}{t}{c}$ são as mesmas. Como
+  supusemos que $t$ não contém nenhuma variável própria de~$\pi$, o novo
   sequente final não contém nenhuma variável própria de
   $\Subst{\pi}{t}{c}$. Consequentemente, $\Subst{\pi}{t}{c}$ é regular.
 \end{proof}
@@ -116,17 +116,17 @@ próprias.
 \end{prop}
 
 \begin{proof}
-Somente para os fins desta prova, chamemos uma inferência com variável
-própria em~$\pi$ de \emph{limpa} se sua variável própria não é a
-variável própria de nenhuma outra inferência nem ocorre em qualquer
-outro lugar de~$\pi$, exceto na sub-!!{proof} imediata da inferência;
-caso contrário, chamemo-la de \emph{suja}. Seja $n$ o número de
-inferências sujas com variável própria em~$\pi$. Mostramos, por indução
-em~$n$, que $\pi$~pode ser transformada na !!{proof} regular exigida
-~$\pi'$. Se $n=0$, todas as inferências com variável própria em~$\pi$
-são limpas, de modo que $\pi$ é regular e nada há a provar. Caso
-contrário, escolha uma inferência superior com variável própria, digamos
-\RightR{\lforall}. A sub-!!{proof}~$\pi_1$ de~$\pi$ que termina nela tem
+Somente para os fins da prova, chame uma inferência de variável
+própria de~$\pi$ de \emph{limpa} se sua variável própria não é a
+variável própria de outra inferência nem ocorre em qualquer
+lugar de~$\pi$, exceto na sub-!!{proof} imediata da inferência,
+e de \emph{suja} caso contrário. Seja $n$ o número de
+inferências de variável própria sujas em~$\pi$. Mostramos, por indução
+sobre~$n$, que $\pi$~pode ser transformada na !!{proof}
+regular~$\pi'$ exigida. Se $n=0$, todas as inferências de variável própria
+em~$\pi$ são limpas, de modo que $\pi$ é regular e não há nada a provar. Caso
+contrário, escolha uma inferência de variável própria mais alta,
+digamos \RightR{\lforall}. A sub-!!{proof}~$\pi_1$ de~$\pi$ que termina nela tem
 a forma
     \[
     \AxiomC{}
@@ -136,13 +136,13 @@ a forma
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
     \DisplayProof
     \]
-Observe que, como $c$ é uma variável própria, ela não ocorre
+Note que, como $c$ é uma variável própria, ela não ocorre
 em~$\Gamma$, $\Delta$ ou $\lforall[x][!A(x)]$. A prova $\pi_2$ é
-regular, pois não contém nenhuma inferência com variável própria. Seja
-$a$ !!a{constant} que não ocorre em~$\pi$. Por
+regular, pois não contém nenhuma inferência de variável própria. Seja
+$a$ !!a{constant} que não ocorre em~$\pi$. Pelo
 \olref{lem:subst-regular}, $\Subst{\pi_2}{a}{c}$ é uma prova regular de
-$\Gamma \fCenter \Delta, !A(a)$, à qual podemos aplicar
-~$\RightR{\lforall}$. Se substituirmos $\pi_1$ em~$\pi$ pela prova
+$\Gamma \fCenter \Delta, !A(a)$, à qual podemos
+aplicar~$\RightR{\lforall}$. Se substituirmos $\pi_1$ em~$\pi$ pela prova
 $\pi_1'$,
     \[
     \AxiomC{}
@@ -152,9 +152,9 @@ $\pi_1'$,
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
     \DisplayProof
     \]
-substituímos uma inferência suja com variável própria por uma limpa, e a
+teremos substituído uma inferência de variável própria suja por uma limpa, e a
 única diferença é a substituição da variável própria $c$ por~$a$. A
-prova resultante tem $n-1$ inferências sujas com variável própria, e o
+prova resultante tem $n-1$ inferências de variável própria sujas, e o
 resultado decorre da hipótese de indução.
 \end{proof}
 

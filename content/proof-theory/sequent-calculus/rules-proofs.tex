@@ -13,7 +13,7 @@
 Começamos apresentando algumas definições e fixando certa terminologia.
 
 Considere, por exemplo, as duas regras de \Log{G3c} que permitem
-!!{proving} sequentes que contêm $!A \land !B$ a partir de sequentes que
+derivar sequentes que contêm $!A \land !B$ a partir de sequentes que
 contêm $!A$ e~$!B$:
 \[
 \Axiom$ !A, !B, \Gamma \fCenter \Delta$
@@ -48,8 +48,8 @@ regras de \Log{G1c} para $\lforall$ são:
 \DisplayProof
 \]
 Na regra \LeftR{\lforall}, a !!{formula} ativa é~$!A(t)$, onde $t$ é um
-termo fechado, O.s.\@, um termo sem variáveis. Tal inferência é correta---ou
-seja, corresponde à regra esquemática \LeftR{\lforall}---se existem alguma
+termo fechado, i.e., um termo sem variáveis. Tal inferência é correta---isto
+é, corresponde à regra esquemática \LeftR{\lforall}---se existem alguma
 !!{formula}~$!A$, alguma variável~$x$ e algum termo fechado~$t$ tais que a
 !!{formula} principal na conclusão é $\lforall[x][!A]$ e a !!{formula}
 ativa na premissa é~$\Subst{!A}{t}{x}$. A regra \RightR{\lforall} funciona
@@ -58,18 +58,18 @@ ativa na premissa deve ser~$\Subst{!A}{a}{x}$, onde $a$ é !!a{constant}.
 Essa constante é chamada de \emph{variável própria} da inferência
 \RightR{\lforall}. A inferência só é correta se o sequente inferior não
 contiver~$a$, isto é, se $a$ não ocorrer em $\Gamma$, $\Delta$ ou~$!A$.
-Isso se chama \emph{condição da variável própria}.
+Isso se chama \emph{condição de variável própria}.
 
 Sistemas de sequentes como \Log{G1c} e \Log{G3c} consistem em uma coleção
 dessas regras especificadas esquematicamente, juntamente com alguns
 sequentes (também especificados esquematicamente) que contam como axiomas.
-Os !!^{proof}s em tal sistema são árvores finitas de sequentes geradas
+!!^{proof}s em tal sistema são árvores finitas de sequentes geradas
 indutivamente a partir de axiomas pelo uso das regras de inferência. Cada
-folha é um axioma, e todo outro sequente decorre dos sequentes imediatamente
-acima dele por uma das regras de inferência do sistema.
+folha é um axioma, e qualquer outro sequente decorre dos sequentes
+imediatamente acima dele por uma das regras de inferência do sistema.
 
 \begin{defn}\ollabel{defn:proof}
-Os \emph{!!^{proof}s} em um sistema de sequentes são árvores finitas de
+\emph{!!^{proof}s} em um sistema de sequentes são árvores finitas de
 sequentes definidas indutivamente da seguinte maneira:
 \begin{enumerate}
   \item\ollabel{defn:prf:axiom} Todo axioma é !!a{proof}.
@@ -86,7 +86,7 @@ sequentes definidas indutivamente da seguinte maneira:
   \]
   é !!a{proof}.
   \item\ollabel{defn:prf:two-prem} Se $\pi_1$ e $\pi_2$ são !!{proof}s que terminam nos sequentes~$S_1$ e~$S_2$, e $S$ é um
-  sequente que decorre de~$S_1$ e$S_2$ por uma regra~$R$ de duas premissas, então
+  sequente que decorre de~$S_1$ e~$S_2$ por uma regra~$R$ de duas premissas, então
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -103,23 +103,24 @@ sequentes definidas indutivamente da seguinte maneira:
 \end{defn}
 
 \Olref{defn:proof} define !!{proof}s como árvores de sequentes. Imaginamos
-que essas árvores crescem ``para cima''. Os nós superiores (folhas) dessa
+que essas árvores crescem ``para cima''. Os nós no topo (folhas) dessa
 árvore são axiomas e são chamados de \emph{sequentes iniciais}. O sequente
-inferior é chamado de \emph{sequente final}. Se $\pi$ é !!a{proof} com
+na base é chamado de \emph{sequente final}. Se $\pi$ é !!a{proof} com
 sequente final~$S$, também escrevemos $\pi \Proves S$. Se existe
 !!a{proof} de um sequente~$S$, escrevemos $\Proves S$, podendo indicar à
-esquerda do símbolo~$\Proves$ o sistema no qual a demonstração existe; p.ex., $\Log{G1c} \Proves !A, !B \Sequent !A \land !B$. Todo sequente em
+esquerda do símbolo~$\Proves$ o sistema no qual a prova existe, p.ex.,
+$\Log{G1c} \Proves !A, !B \Sequent !A \land !B$. Todo sequente em
 !!a{proof}, com exceção dos sequentes iniciais, é a \emph{conclusão} de uma
-inferência por alguma regra~$R$. O único ou os dois sequentes imediatamente
-acima de um sequente em !!a{proof} (O.s.\@, os pais do nó) são chamados de
-\emph{premissas} da inferência.
+inferência por alguma regra~$R$. O sequente ou os dois sequentes que estão
+imediatamente acima de um sequente em !!a{proof} (i.e., os pais do nó) são
+chamados de \emph{premissas} da inferência.
 
-Os !!{proof}s usados na construção indutiva de !!a{proof} são chamados de
-seus \emph{sub-!!{proof}s}. Os sub-!!{proof}s que terminam nas premissas de
-uma inferência são chamados de \emph{sub-!!{proof}s imediatos} da
+As !!{proof}s usadas na construção indutiva de !!a{proof} são chamadas de
+suas \emph{sub-!!{proof}s}. As sub-!!{proof}s que terminam nas premissas de
+uma inferência são chamadas de \emph{sub-!!{proof}s imediatas} da
 inferência.
 
-Muitas vezes é necessário medir a complexidade dos !!{proof}s por um número
+Muitas vezes é necessário medir a complexidade das !!{proof}s por um número
 natural. Poderíamos simplesmente contar o número de sequentes em !!a{proof},
 mas uma medida frequentemente mais útil é a !!{height} de !!a{proof}: ela é
 o número máximo de sequentes entre o sequente final e um sequente inicial.
@@ -130,10 +131,10 @@ A \emph{!!{height}}~$\pheight{\pi}$ de !!a{proof}~$\pi$ é definida
 indutivamente da seguinte maneira.
 \begin{enumerate}
   \item Se $\pi$ consiste em um único axioma, $\pheight{\pi} = 0$.
-  \item Se $\pi$ termina em uma inferência com uma premissa cujo
-  sub-!!{proof} imediato é~$\pi_1$, então $\pheight{\pi} = \pheight{\pi_1} + 1$.
-  \item Se $\pi$ termina em uma inferência com duas premissas cujos
-  sub-!!{proof}s imediatos são~$\pi_1$ e~$\pi_2$, então $\pheight{\pi} =
+  \item Se $\pi$ termina em uma inferência com uma premissa cuja
+  sub-!!{proof} imediata é~$\pi_1$, então $\pheight{\pi} = \pheight{\pi_1} + 1$.
+  \item Se $\pi$ termina em uma inferência com duas premissas cujas
+  sub-!!{proof}s imediatas são~$\pi_1$ e~$\pi_2$, então $\pheight{\pi} =
   \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1$.
 \end{enumerate}
 Se um sequente~$S$ tem !!a{proof} de altura $\le n$, escrevemos $\Proves[n] S$.
@@ -152,10 +153,10 @@ $!E, !D \Sequent !D$ são o mesmo sequente.)
 
 Como $!D, !E \Sequent !D$ é uma instância de um axioma de~\Log{G3c}, ele
 (por si só) conta como !!a{proof} em~\Log{G3c}; o mesmo vale para
-$!D, !E \Sequent !E$ por \olref{defn:proof}\olref{defn:prf:axiom}.
-Chamemos essas demonstrações de $\pi_1$ e~$\pi_2$. Por
-\olref{defn:prf:two-prem}, podemos tomar esses dois !!{proof}s e gerar um
-novo ($\pi_3$) usando a regra~$\RightR{\land}$ de duas premissas:
+$!D, !E \Sequent !E$ pela \olref{defn:proof}\olref{defn:prf:axiom}.
+Vamos chamá-las de $\pi_1$ e~$\pi_2$. Por
+\olref{defn:prf:two-prem}, podemos tomar essas duas !!{proof}s e gerar uma
+nova ($\pi_3$) usando a regra~$\RightR{\land}$ de duas premissas:
 \[
 \Axiom$!D, !E \fCenter !D$
 \Axiom$!D, !E \fCenter !E$
@@ -163,7 +164,7 @@ novo ($\pi_3$) usando a regra~$\RightR{\land}$ de duas premissas:
 \BinaryInf$!D, !E  \fCenter !D \land !E $
 \DisplayProof
 \]
-De $\pi_3$, por sua vez, obtemos o !!{proof}~$\pi_4$
+De $\pi_3$, por sua vez, obtemos a !!{proof}~$\pi_4$
 \[
 \Axiom$!D, !E \fCenter !D$
 \Axiom$!D, !E \fCenter !E$
@@ -176,11 +177,11 @@ De $\pi_3$, por sua vez, obtemos o !!{proof}~$\pi_4$
 \RightSubproofLabel{$\pi_4$}
 \DisplayProof
 \]
-usando a regra~$\LeftR{\land}$ de uma premissa (por
-\olref{defn:proof}\olref{defn:prf:one-prem}). O sub-!!{proof} imediato da
-última inferência em~$\pi_4$ é~$\pi_3$. Os sub-!!{proof}s imediatos da
-inferência $\RightR{\land}$ são $\pi_1$ e~$\pi_2$. Os sub-!!{proof}s de
-$\pi_4$ são $\pi_1$, $\pi_2$, $\pi_3$ e o próprio $\pi_4$. Temos
+usando a regra~$\LeftR{\land}$ de uma premissa (pela
+\olref{defn:proof}\olref{defn:prf:one-prem}). A sub-!!{proof} imediata da
+última inferência em~$\pi_4$ é~$\pi_3$. As sub-!!{proof}s imediatas da
+inferência $\RightR{\land}$ são $\pi_1$ e~$\pi_2$. As sub-!!{proof}s de
+$\pi_4$ são $\pi_1$, $\pi_2$, $\pi_3$ e a própria $\pi_4$. Temos
 $\pheight{\pi_1} = \pheight{\pi_2} = 0$, $\pheight{\pi_3} = 1$ e
 $\pheight{\pi_4} = 2$. Mostramos que
 $\Log{G3c} \Proves[4] !D \land !E  \fCenter !D \land !E$ para quaisquer
