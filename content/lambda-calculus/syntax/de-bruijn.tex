@@ -8,19 +8,19 @@
 
 \olfileid[pt]{lam}{syn}{deb}
 
-\olsection{O índice de De Bruijn}
+\olsection{O Índice de De Bruijn}
 
-A equivalência~$\alpha$ é muito natural, pois termos
-$\alpha$-equivalentes «significam a mesma coisa». De fato, é possível dar
+A $\alpha$-equivalência é muito natural, pois termos
+$\alpha$-equivalentes ``significam a mesma coisa''. De fato, é possível dar
 uma sintaxe para termos lambda que não distingue termos que podem ser
-convertidos um no outro por~$\alpha$. A mais conhecida substitui as variáveis
+$\alpha$-convertidos um no outro. A mais conhecida substitui as variáveis
 por seu \emph{índice de De Bruijn}.
 
 Quando escrevemos $\lambd[x][M]$, declaramos explicitamente que $x$ é o
 parâmetro da função, de modo que possamos usar $x$ em $M$ para nos referirmos
 a esse parâmetro. No índice de De Bruijn, contudo, os parâmetros não têm nome,
-e a referência a eles no corpo da função é denotada por um número que indica
-os níveis de abstração entre ambos. Por exemplo, considere
+e a referência a eles no corpo da função é denotada por um número que denota
+os níveis de abstração entre eles. Por exemplo, considere o exemplo de
 $\lambd[x][\lambd[y][y x]]$: a abstração externa liga a variável~$x$; a
 abstração interna liga a variável~$y$; o subtermo $y x$ está no escopo da
 abstração interna: não há abstração entre $y$ e sua abstração~$\lambd[y]$,
@@ -36,8 +36,8 @@ $0\, 1$ para $y x$, e $\lambd[][\lambd[][01]]$ para o termo inteiro.
   \end{enumerate}
 \end{defn}
 
-Uma tradução formal de termos lambda ordinários para termos indexados de De
-Bruijn é dada a seguir:
+Uma tradução formalizada de termos lambda ordinários para termos indexados de
+De Bruijn é a seguinte:
 \begin{defn}
   \begin{align*}
     F_\Gamma(x) &= \Gamma(x) \\
@@ -70,7 +70,7 @@ feita da seguinte maneira:
   $\Gamma$.
 \end{defn}
 
-Apresentamos aqui alguns resultados sem demonstrá-los:
+Apresentamos aqui alguns resultados sem prová-los:
 
 \begin{prop}
   Se $M \aconvone M'$ e $\Gamma$ é qualquer lista que contenha $\FV{M}$,

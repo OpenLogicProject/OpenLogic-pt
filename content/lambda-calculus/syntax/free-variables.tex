@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{lam}{syn}{fv}
-\olsection{Variáveis livres}
+\olsection{Variáveis Livres}
 
 O cálculo lambda trata de funções, e a abstração lambda é a maneira como as
 funções surgem. Intuitivamente, $\lambd[x][M]$ é a função cujos valores são
@@ -21,7 +21,7 @@ ocorrências \emph{livres} de~$x$ em~$M$.
 
 \begin{defn}[Escopo]
 Se $\lambd[x][M]$ ocorre dentro de um termo~$N$, então a ocorrência
-correspondente de~$N$ é o \emph{escopo} de~$\lambd[x]$.
+correspondente de~$N$ é o \emph{escopo} do~$\lambd[x]$.
 \end{defn}
 
 
@@ -76,8 +76,8 @@ Uma variável livre é como uma referência ao mundo externo (o
 \emph{ambiente}), e um termo que contém variáveis livres pode ser visto como
 um termo parcialmente especificado, pois seu comportamento depende de como
 configuramos o ambiente. Por exemplo, no termo $\lambd[x][f x]$, que aceita
-um argumento~$x$ e devolve $f$ desse argumento, a variável~$f$ é livre. O
-valor desse termo depende do ambiente em que ele se encontra, em particular
+um argumento~$x$ e devolve $f$ desse argumento, a variável~$f$ é livre. Esse
+valor do termo depende do ambiente em que ele se encontra, em particular
 do valor de $f$ nesse ambiente.
 
 Se aplicarmos abstração a esse termo, obtemos $\lambd[f][\lambd[x][f

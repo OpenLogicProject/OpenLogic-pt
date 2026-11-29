@@ -7,12 +7,12 @@
 \begin{document}
 
 \olfileid[pt]{lam}{syn}{alp}
-\olsection{Conversão~$\alpha$}
+\olsection{$\alpha$-Conversão}
 
 Qual é a relação entre $\lambd[x][x]$ e $\lambd[y][y]$? Ambos representam a
 função identidade. Naturalmente, são termos sintaticamente distintos. Eles
-diferem apenas no nome da variável ligada, e um resulta de «renomear» a
-variável ligada do outro. Isso é chamado de \emph{conversão~$\alpha$}.
+diferem apenas no nome da variável ligada, e um resulta de ``renomear'' a
+variável ligada do outro. Isso é chamado de \emph{$\alpha$-conversão}.
 
 \begin{defn}[Mudança de variável ligada, $\aconvone$]
   Se um termo $M$ contém uma ocorrência de $\lambd[x][N]$, $y \notin
@@ -46,7 +46,7 @@ Reformulemos, então, a definição:
   \end{align*}
 \end{defn}
 
-Aqui, «menor» significa que a relação contém apenas os pares exigidos pela
+Aqui, ``menor'' significa que a relação contém apenas os pares exigidos pela
 compatibilidade e pela condição adicional, e nada mais. Assim, essa relação
 também pode ser definida da seguinte maneira:
 
@@ -64,20 +64,20 @@ também pode ser definida da seguinte maneira:
   \end{enumerate}
 \end{defn}
 
-As definições são equivalentes, mas deixamos a demonstração como exercício.
+As definições são equivalentes, mas deixamos a prova como exercício.
 Daqui em diante, usaremos a definição indutiva.
 
-\begin{defn}[Conversão~$\alpha$, $\aconv$]
-  A \emph{conversão~$\alpha$} ($\aconv$) é a menor relação reflexiva e
+\begin{defn}[$\alpha$-conversão, $\aconv$]
+  A \emph{$\alpha$-conversão} ($\aconv$) é a menor relação reflexiva e
   transitiva sobre termos que contém~$\aconvone$.
 \end{defn}
 
-Como acima, «menor» significa que a relação contém apenas os pares exigidos
+Como acima, ``menor'' significa que a relação contém apenas os pares exigidos
 pela transitividade e por~$\aconvone$, o que conduz à seguinte definição
 equivalente:
 
-\begin{defn}[Conversão~$\alpha$, $\aconv$] \ollabel{defn:aconv}
-  A \emph{conversão~$\alpha$} ($\aconv$) é definida indutivamente da seguinte
+\begin{defn}[$\alpha$-conversão, $\aconv$] \ollabel{defn:aconv}
+  A \emph{$\alpha$-conversão} ($\aconv$) é definida indutivamente da seguinte
   maneira:
   \begin{enumerate}
   \item Se $P \aconv Q$ e $Q \aconv R$, então $P \aconv R$.
@@ -88,19 +88,19 @@ equivalente:
 \end{defn}
 
 \begin{ex}
-  $\lambd[x][f x]$ converte-se por~$\alpha$ em $\lambd[y][f y]$, e
-  reciprocamente. Em termos informais, ambas são funções que recebem um
-  argumento e devolvem $f$ aplicado a esse argumento, referindo-se à variável
+  $\lambd[x][f x]$ se $\alpha$-converte em $\lambd[y][f y]$, e
+  reciprocamente. Em termos informais, ambas são funções que aceitam um
+  argumento e devolvem $f$ desse argumento, referindo-se à variável
   de ambiente~$f$.
 
-  $\lambd[x][f x]$ não se converte por~$\alpha$ em $\lambd[x][g x]$. Em
+  $\lambd[x][f x]$ não se $\alpha$-converte em $\lambd[x][g x]$. Em
   termos informais, elas se referem, respectivamente, às variáveis de ambiente
   $f$ e~$g$, o que as torna funções diferentes: elas se comportam de maneira
   distinta em ambientes nos quais $f$ e $g$ são diferentes.
 \end{ex}
 
 \begin{prob}
-  Os pares de termos a seguir são conversíveis por~$\alpha$?
+  Os pares de termos a seguir são $\alpha$-conversíveis?
   \begin{enumerate}
   \item $\lambd[x][\lambd[y][x]]$ e $\lambd[y][\lambd[x][y]]$
   \item $\lambd[x][\lambd[y][x]]$ e $\lambd[c][\lambd[b][a]]$
@@ -115,8 +115,8 @@ equivalente:
 \begin{proof}
   Por indução sobre a !!{derivation} de $P \aconvone Q$.
   \begin{enumerate}
-  \item Se a última regra é \olref{defn:aconvone4}, então $P$ tem a forma
-    $\lambd[x][N]$ e $Q$ tem a forma $\lambd[y][\Subst{N}{y}{x}]$, com
+  \item Se a última regra é \olref{defn:aconvone4}, então $P$ é da forma
+    $\lambd[x][N]$ e $Q$ da forma $\lambd[y][\Subst{N}{y}{x}]$, com
     $x \neq y$, $y \notin \FV{N}$ e $\Subst{N}{y}{x}$ definida. Distinguimos
     casos conforme $x \in \FV{N}$ ou não:
     \begin{enumerate}
@@ -125,7 +125,7 @@ equivalente:
         \FV{\lambd[y][\Subst{N}{y}{x}]} &=
         \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
         & = ((\FV{N} \setminus \{x\}) \cup \{y\}) \setminus \{y\}
-         && \text{por \olref[sub]{thm:infv}} \\
+         && \text{ pelo \olref[sub]{thm:infv}} \\
         & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}
       \end{align*}
@@ -134,7 +134,7 @@ equivalente:
         \FV{\lambd[y][\Subst{N}{y}{x}]}
         & = FV{\Subst{N}{y}{x}} \setminus \{y\} \\
         & = \FV{N} \setminus \{x\}
-         && \text{por \olref[sub]{thm:notinfv}} \\
+         && \text{pelo \olref[sub]{thm:notinfv}} \\
         & = \FV{\lambd[x][N]}.
       \end{align*}
     \end{enumerate}
@@ -143,7 +143,7 @@ equivalente:
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[lam][syn][alp]{lem:fv-one}.
+  Complete a prova do \olref[lam][syn][alp]{lem:fv-one}.
 \end{prob}
 
 \begin{lem}\ollabel{lem:inv}
@@ -153,11 +153,11 @@ equivalente:
 \begin{proof}
   Indução sobre a !!{derivation} de $P \aconvone Q$.
   \begin{enumerate}
-  \item Se a última regra é \olref{defn:aconvone4}, então $P$ tem a forma
-    $\lambd[x][N]$ e $Q$ tem a forma $\lambd[y][\Subst{N}{y}{x}]$, onde
+  \item Se a última regra é \olref{defn:aconvone4}, então $P$ é da forma
+    $\lambd[x][N]$ e $Q$ da forma $\lambd[y][\Subst{N}{y}{x}]$, onde
     $x \neq y$, $y \notin \FV{N}$ e $\Subst{N}{y}{x}$ está definida.
-    Primeiro, temos $y \notin \FV{\Subst{N}{y}{x}}$ por
-    \olref[sub]{thm:clr}. Por \olref[sub]{thm:inv}, temos que
+    Primeiro, temos $y \notin \FV{\Subst{N}{y}{x}}$ pelo
+    \olref[sub]{thm:clr}. Pelo \olref[sub]{thm:inv}, temos que
     $\Subst{\Subst{N}{y}{x}}{x}{y}$ não apenas está definida, mas também é
     igual a~$N$. Então, por \olref{defn:aconvone4}, temos
     $\lambd[y][\Subst{N}{y}{x}] \aconvone
@@ -166,11 +166,11 @@ equivalente:
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[lam][syn][alp]{lem:inv}.
+  Complete a prova do \olref[lam][syn][alp]{lem:inv}.
 \end{prob}
 
 \begin{thm}
-  A conversão~$\alpha$ é uma relação de equivalência sobre termos; O.s.\@,
+  A $\alpha$-conversão é uma relação de equivalência sobre termos, i.e.,
   ela é reflexiva, simétrica e transitiva.
 \end{thm}
 
@@ -178,20 +178,20 @@ equivalente:
   \begin{enumerate}
   \item Para cada termo $M$, $M$ pode ser mudado para $M$ por
     \emph{zero} mudanças de variáveis ligadas.
-  \item Se $P$ se converte por~$\alpha$ em $Q$ mediante uma sequência de
+  \item Se $P$ se $\alpha$-converte em $Q$ por uma série de
     mudanças de variáveis ligadas, então, a partir de $Q$, podemos simplesmente
-    inverter essas mudanças (por \olref{lem:inv}) na ordem oposta para
+    inverter essas mudanças (pelo \olref{lem:inv}) na ordem oposta para
     obter~$P$.
-  \item Se $P$ se converte por~$\alpha$ em $Q$ mediante uma sequência de
-    mudanças de variáveis ligadas, e $Q$ em $R$ mediante outra sequência,
-    então podemos mudar $P$ para $R$ aplicando primeiro a primeira sequência e
-    depois a segunda.
+  \item Se $P$ se $\alpha$-converte em $Q$ por uma série de
+    mudanças de variáveis ligadas, e $Q$ em $R$ por outra série,
+    então podemos mudar $P$ para $R$ aplicando primeiro a primeira série e
+    depois a segunda série.
   \end{enumerate}
 \end{proof}
 
 Daqui em diante, dizemos que $M$ e $N$ são \emph{$\alpha$-equivalentes},
-$M \aeq N$, se e somente se $M$ se converte por~$\alpha$ em $N$ (o que, como
-acabamos de mostrar, ocorre se e somente se $N$ se converte por~$\alpha$
+$M \aeq N$, sse $M$ se $\alpha$-converte em $N$ (o que, como
+acabamos de mostrar, ocorre sse $N$ se $\alpha$-converte
 em~$M$).
 
 \begin{thm}\ollabel{thm:fv}
@@ -199,7 +199,7 @@ em~$M$).
 \end{thm}
 
 \begin{proof}
-  Imediato de \olref{lem:fv-one}.
+  Imediato do \olref{lem:fv-one}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:sub:R}
@@ -213,11 +213,11 @@ em~$M$).
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[lam][syn][alp]{lem:sub:R}.
+  Prove \olref[lam][syn][alp]{lem:sub:R}.
 \end{prob}
 
-Lembre-se de que, em \olref[sub]{sec}, a substituição não está definida em
-alguns casos; contudo, usando a conversão~$\alpha$ sobre termos, podemos fazer
+Lembre-se de que, na \olref[sub]{sec}, a substituição não está definida em
+alguns casos; contudo, usando a $\alpha$-conversão sobre termos, podemos fazer
 com que a substituição esteja sempre definida por meio da renomeação de
 variáveis ligadas. O resultado preserva a $\alpha$-equivalência, como mostra o
 teorema a seguir:
@@ -233,13 +233,13 @@ teorema a seguir:
   Por indução sobre a formação de $M$:
   \begin{enumerate}
   \item $M$ é uma variável~$z$: exercício.
-  \item Suponha que $M$ tenha a forma $\lambd[x][N]$. Escolha uma variável
+  \item Suponha que $M$ seja da forma $\lambd[x][N]$. Escolha uma variável
     $z$ distinta de $x$ e $y$ e tal que $z \notin \FV{N}$ e
     $z \notin \FV{R}$. Pela hipótese de indução, existe $N'$ tal que
     $N' \aeq N$ e $\Subst{N'}{z}{x}$ está definida. Então
-    $\lambd[x][N] \aeq \lambd[x][N']$ também, por
+    $\lambd[x][N] \aeq \lambd[x][N']$ também, pela
     \olref{defn:aconvone}\olref{defn:aconvone1}. Agora,
-    $\lambd[x][N'] \aeq \lambd[z][\Subst{N'}{z}{x}]$ por
+    $\lambd[x][N'] \aeq \lambd[z][\Subst{N'}{z}{x}]$ pela
     \olref{defn:aconvone}\olref{defn:aconvone4}. Podemos fazer isso porque
     $z \ne x$, $z \notin FV(N')$ e $\Subst{N'}{z}{x}$ está definida.
     Finalmente, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$ está definida,
@@ -251,7 +251,7 @@ teorema a seguir:
       \Subst{(\lambd[z][\Subst{N''}{z}{x}])}{R''}{y} =\\
     \begin{aligned}
       &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R''}{y}] \\
-      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R}{y}] && \text{por
+      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R}{y}] && \text{pelo
         \olref{lem:sub:R}}\\
       &=\lambd[z][\Subst{\Subst{N'}{z}{x}}{R}{y}]
       && \text{pela hipótese de
@@ -264,7 +264,7 @@ teorema a seguir:
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[lam][syn][alp]{thm:sub}.
+  Complete a prova do \olref[lam][syn][alp]{thm:sub}.
 \end{prob}
 
 \begin{cor}\ollabel{cor:sub}
@@ -275,7 +275,7 @@ teorema a seguir:
 \end{cor}
 
 \begin{proof}
-  Imediato de \olref{thm:sub}.
+  Imediato do \olref{thm:sub}.
 \end{proof}
 
 \end{document}

@@ -10,8 +10,9 @@
 \olsection{Substituição}
 
 \begin{explain}
-Variáveis livres são referências a variáveis do ambiente, portanto faz
-sentido usar um valor específico no lugar de uma variável livre. Por exemplo,
+Variáveis livres são referências a variáveis de ambiente, portanto faz
+sentido usar efetivamente um valor específico no lugar de uma variável
+livre. Por exemplo,
 podemos querer substituir $f$ em $\lambd[x][f x]$ por um termo específico,
 como a função identidade $\lambd[y][y]$. Isso resulta em
 $\lambd[x][(\lambd[y][y]) x]$. O processo de substituir variáveis livres por
@@ -19,7 +20,7 @@ termos lambda é chamado de substituição.
 \end{explain}
 
 \begin{defn}[Substituição] \ollabel{defn:substitution}
-  A \emph{substituição} de um termo $N$ no lugar de uma variável $x$ em um termo
+  A \emph{substituição} de uma variável $x$ por um termo $N$ em um termo
   $M$, $\Subst{M}{N}{x}$, é definida indutivamente por:
   \begin{enumerate}
     \item $\Subst{x}{N}{x} = N$. \ollabel{defn:substitution-1} 
@@ -33,21 +34,21 @@ termos lambda é chamado de substituição.
 \end{defn}
 
 \begin{explain}
-Em \olref{defn:substitution}\olref{defn:substitution-4}, exigimos que $x
+Na \olref{defn:substitution}\olref{defn:substitution-4}, exigimos que $x
 \neq y$ porque não queremos substituir as ocorrências \emph{ligadas} da
-variável~$x$ em~$M$ por~$N$. Por exemplo, se calcularmos a
+variável~$x$ em~$M$ por~$N$. Por exemplo, se computarmos a
 substituição $\Subst{\lambd[x][x]}{y}{x}$, o resultado não deve ser
 $\lambd[x][y]$, mas simplesmente $\lambd[x][x]$.
 
-Ao substituir $N$ no lugar de~$x$ em $\lambd[y][P]$, também exigimos que
-$y \notin \FV{N}$. Por exemplo, não podemos substituir $y$ no lugar de $x$ em
-$\lambd[y][x]$, O.s.\@, $\Subst{\lambd[y][x]}{y}{x}$, porque isso resultaria
-em $\lambd[y][y]$, termo que representa a função que recebe um argumento e o
-devolve diretamente. Entretanto, o termo $\lambd[y][x]$ representa uma
+Ao substituir~$x$ por $N$ em $\lambd[y][P]$, também exigimos que
+$y \notin \FV{N}$. Por exemplo, não podemos substituir $x$ por $y$ em
+$\lambd[y][x]$, i.e., $\Subst{\lambd[y][x]}{y}{x}$, porque isso resultaria
+em $\lambd[y][y]$, um termo que representa a função que aceita um argumento
+e o devolve diretamente. Mas o termo $\lambd[y][x]$ representa uma
 função que sempre devolve o termo~$x$ (ou aquilo a que $x$ se refere).
-Portanto, o resultado que de fato queremos é uma função que recebe um
+Portanto, o resultado que na verdade queremos é uma função que aceita um
 argumento, descarta-o e devolve a variável de ambiente~$y$. Para fazer isso
-corretamente, primeiro teríamos de «renomear» a variável ligada~$y$.
+corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
 \end{explain}
 
 \begin{prob}
@@ -79,16 +80,16 @@ corretamente, primeiro teríamos de «renomear» a variável ligada~$y$.
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{por \olref{defn:substitution-4}}\\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} &&
-      \text{por \olref[fv]{def:fv}\olref[fv]{def:fv2}}\\
+      \text{pela \olref[fv]{def:fv}\olref[fv]{def:fv2}}\\
       & = \FV{P} \setminus \{y\} && \text{pela hipótese de indução} \\
-      & = \FV{\lambd[y][P]} && \text{por \olref[fv]{def:fv}\olref[fv]{def:fv2}}
+      & = \FV{\lambd[y][P]} && \text{pela \olref[fv]{def:fv}\olref[fv]{def:fv2}}
     \end{aligned}
     \end{multline*}
   \end{enumerate}
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[lam][syn][sub]{thm:notinfv}.
+  Complete a prova do \olref[lam][syn][sub]{thm:notinfv}.
 \end{prob}
 
 \begin{thm} \ollabel{thm:infv}
@@ -126,7 +127,7 @@ corretamente, primeiro teríamos de «renomear» a variável ligada~$y$.
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[lam][syn][sub]{thm:infv}.
+  Complete a prova do \olref[lam][syn][sub]{thm:infv}.
 \end{prob}
 
 \begin{thm}\ollabel{thm:clr}
@@ -139,7 +140,7 @@ corretamente, primeiro teríamos de «renomear» a variável ligada~$y$.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[lam][syn][sub]{thm:clr}.
+  Prove \olref[lam][syn][sub]{thm:clr}.
 \end{prob}
 
 
@@ -172,7 +173,7 @@ corretamente, primeiro teríamos de «renomear» a variável ligada~$y$.
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[lam][syn][sub]{thm:inv}.
+  Complete a prova do \olref[lam][syn][sub]{thm:inv}.
 \end{prob}
 
 \end{document}
