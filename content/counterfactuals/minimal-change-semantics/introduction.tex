@@ -16,29 +16,29 @@ eram propostas de como compreender corretamente as condições de verdade de
 tais sentenças. A ideia subjacente a ambas é esta: para avaliar
 se um condicional contrafactual é verdadeiro, precisamos considerar
 os mundos possíveis que diferem minimamente do modo como o
-mundo real é, de maneira a tornar verdadeiro o antecedente. Se o consequente é
+mundo de fato é, de maneira a tornar verdadeiro o antecedente. Se o consequente é
 verdadeiro nesses mundos possíveis, então o contrafactual é verdadeiro. Por
 exemplo, suponha que eu tenha um fósforo e uma caixa de fósforos na mão. No
-mundo real, apenas olho para eles e pondero o que aconteceria se eu
-riscasse o fósforo. A mudança mínima em relação ao mundo real
+mundo atual, apenas olho para eles e pondero o que aconteceria se eu
+riscasse o fósforo. A mudança mínima em relação ao mundo atual
 na qual risco o fósforo é aquela em que decido agir e riscá-lo.
-Ela é mínima porque nada mais muda: não pulo também
+Ela é mínima no sentido de que nada mais muda: não pulo também
 no ar, riscar o fósforo não incendeia também meu cabelo, não
 perco de repente toda a força dos dedos, não sou simultaneamente
-encharcado em uma emboscada com uma Super Soaker etc. Nessa possibilidade
+encharcado de água em uma emboscada com uma SuperSoaker, etc. Nessa possibilidade
 alternativa, o fósforo acende. Portanto, é verdade que, se eu
 riscasse o fósforo, ele acenderia.
 
 Essa explicação intuitiva pode ser combinada com semânticas formais para lógicas
 de contrafactuais. Lewis introduziu o símbolo ``$\boxright$'' para
-o contrafactual, enquanto Stalnaker usou o símbolo~``$>$''. Usaremos
-~$\cif$ e o acrescentaremos como conectivo binário à lógica
+o contrafactual, enquanto Stalnaker usou o símbolo~``$>$''.
+Usaremos~$\cif$ e o acrescentaremos como conectivo binário à lógica
 proposicional. Assim, além de !!{formula}s da forma $!A \lif
 !B$, também temos !!{formula}s da forma~$!A \cif !B$. A semântica formal,
 como a semântica relacional da lógica modal, baseia-se em modelos nos
 quais as !!{formula}s são avaliadas em mundos, e a condição de satisfação
 que define $\mSat{M}{!A \cif !B}[w]$ é dada em termos de
-$\mSat{M}{!A}[w']$ e $\mSat{M}{!B}[w']$ para alguns outros
+$\mSat{M}{!A}[w']$ e $\mSat{M}{!B}[w']$ para alguns (outros)
 mundos~$w'$. Quais $w'$? Intuitivamente, aquele ou aqueles mais próximos de~$w$
 para os quais vale~$\mSat{M}{!A}[w']$. Isso exige que uma relação
 de ``proximidade'' também seja incluída no modelo.

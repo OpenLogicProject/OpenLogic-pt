@@ -23,15 +23,15 @@ segunda é claramente falsa: se Goethe não estivesse morto agora, ainda estaria
 vivo e, portanto, não poderia ter morrido em 1832.
 
 \begin{ex}\ollabel{ex:contraposition-counterex}
-  A semântica de esferas invalida a contraposição, O.s.\@, temos $p
+  A semântica de esferas invalida a contraposição, i.e., temos $p
   \cif q \Entails/ \lnot q \cif \lnot p$. Interprete $p$ como ``Goethe
   não morreu em 1832'' e $q$ como ``Goethe está morto agora''. Podemos
-  representar isso em um modelo $\mModel{M_1} = \tuple{W, O, V}$ com $W =
+  capturar isso em um modelo $\mModel{M_1} = \tuple{W, O, V}$ com $W =
   \{w, w_1, w_2\}$, $O = \{\{w\}, \{w, w_1\}, \{w, w_1, w_2\}\}$,
   $V(p) = \{w_1, w_2\}$ e $V(q) = \{w, w_1\}$. Assim, $w$ é o mundo
-  real em que Goethe morreu em 1832 e continua morto; $w_1$ é o
-  mundo próximo em que Goethe morreu, digamos, em 1833 e continua morto;
-  e $w_2$ é um mundo remoto em que Goethe ainda está vivo.
+  atual em que Goethe morreu em 1832 e continua morto; $w_1$ é o
+  mundo (próximo) em que Goethe morreu, digamos, em 1833, e continua morto;
+  e $w_2$ é um mundo (remoto) em que Goethe ainda está vivo.
 \begin{figure}
 \begin{center}
 \begin{tikzpicture}[scale=.6,layerwidth=1.5]\tiny
@@ -57,8 +57,8 @@ vivo e, portanto, não poderia ter morrido em 1832.
 Existe uma esfera que admite $p$, $S =
 \{w, w_1\}$, e $p \lif q$ é verdadeiro em todos os mundos nela, portanto $\mSat{M}{p
   \cif q}[w]$. Contudo, a esfera que admite $\lnot q$, $\{w, w_1,
-w_2\}$, contém um mundo, a saber,~$w_2$, em que $q$ é falso e $p$ é
-verdadeiro, portanto $\mSat/{M}{\lnot q \lif \lnot p}[w_2]$.
+w_2\}$, contém um mundo, a saber,~$w_2$, em que $q$ é falsa e $p$ é
+verdadeira, portanto $\mSat/{M}{\lnot q \lif \lnot p}[w_2]$.
 \end{ex}
 
 \end{document}
