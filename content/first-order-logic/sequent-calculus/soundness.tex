@@ -26,11 +26,11 @@ prova-teorética está em questão, gostaríamos de saber, por exemplo, que
 \end{enumerate}
 Essas são propriedades importantes de um sistema de !!{derivation}.  Se
 alguma delas não vale, o sistema de !!{derivation} é deficiente---ele
-!!{derive} demais.  Consequentemente, estabelecer a correção de um
+derivaria demais.  Consequentemente, estabelecer a correção de um
 sistema de !!{derivation} é da máxima importância.
 
 Como todas essas propriedades prova-teoréticas são definidas via
-!!{derivability} no cálculo de sequentes de certos sequentes, provar
+!!{derivability} de certos sequentes no cálculo de sequentes, provar
 (1)--(3) acima requer provar algo sobre as propriedades semânticas dos
 sequentes !!{derivable}s.  Primeiro definiremos o que significa um
 sequente ser \emph{válido}, e então mostraremos que todo sequente
@@ -154,7 +154,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   já que $\Xi = \Delta$. Assim, em cada caso, \iftag{FOL}{$\Struct
     M$}{$\pAssign{v}$} satisfaz $!A \land !B, \Gamma \Sequent
   \Delta$, i.e., $\Theta \Sequent \Xi$.  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era
-  arbitrário, $\Theta \Sequent \Xi$ é válido.  O caso em que $!A
+  arbitrária, $\Theta \Sequent \Xi$ é válido.  O caso em que $!A
   \land !B$ é inferido a partir de $!B$ é tratado da mesma forma,
   mudando $!A$ para~$!B$.
 \item A última inferência é \RightR{\lor}: Há duas variantes: $!A
@@ -178,7 +178,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \in \Delta$ tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Assim, em
   cada caso, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz
   $\Gamma \Sequent \Delta, !A \lor !B$, i.e., $\Theta \Sequent \Xi$.
-  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrário,
+  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrária,
   $\Theta \Sequent \Xi$ é válido.  O caso em que $!A \lor !B$ é
   inferido a partir de $!B$ é tratado da mesma forma, mudando $!A$ para~$!B$.
 \item A última inferência é \RightR{\lif}: Então $\pi$ termina em
@@ -190,7 +190,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \end{prooftree}
   Novamente, a hipótese de indução diz que a premissa é válida;
   queremos mostrar que a conclusão também é válida. Seja
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} arbitrário. Como $!A,
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} arbitrária. Como $!A,
   \Gamma \Sequent \Delta, !B$ é válido, ao menos um dos seguintes
   casos ocorre: (a)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$,
   (b)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$,
@@ -204,7 +204,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   caso, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz $\Gamma
   \Sequent \Delta, !A \lif !B$, i.e., $\Theta \Sequent
   \Xi$.  Como
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrário, $\Theta
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrária, $\Theta
   \Sequent \Xi$ é válido.  \iftag{FOL}{%
 \item A última inferência é \LeftR{\lforall}: Então há
   !!a{formula}~$!A(x)$ e um termo fechado~$t$ tais que $\pi$ termina em
@@ -223,7 +223,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   $\Sat{M}{\lforall[x][!A(x)]}$, então $\Sat{M}{!A(t)}$. Como
   $\Sat/{M}{!A(t)}$, $\Sat/{M}{\lforall[x][!A(x)]}$ . Nos casos (b)
   e~(c), $\Struct{M}$ também satisfaz $\lforall[x][!A(x)], \Gamma
-  \Sequent \Delta$.  Como $\Struct M$ era arbitrário,
+  \Sequent \Delta$.  Como $\Struct M$ era arbitrária,
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, i.e., $\Theta \Sequent
   \Xi$, é válido.
 \item A última inferência é \RightR{\lexists}: Exercício.
@@ -262,7 +262,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   exatamente desse modo. Assim a \olref[syn][ext]{prop:ext-formulas} se aplica, e
   obtemos $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, pela
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Como
-  $s$ era arbitrário, completamos a prova de que
+  $s$ era arbitrária, completamos a prova de que
   $\Sat{M}{!A(x)}[s]$ para toda atribuição de variáveis.
 \item A última inferência é \LeftR{\lexists}: Exercício.
 }{}
