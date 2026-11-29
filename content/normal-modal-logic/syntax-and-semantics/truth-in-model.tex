@@ -6,7 +6,7 @@
 
 \olfileid[pt]{nml}{syn}{tru}
 
-\olsection{Verdade em um modelo}
+\olsection{Verdade em um Modelo}
 
 Às vezes, interessa-nos saber quais !!{formula}s são verdadeiras em todos
 os mundos de um dado modelo. Introduzamos uma notação para isso.
@@ -19,10 +19,10 @@ os mundos de um dado modelo. Introduzamos uma notação para isso.
 
 \begin{prop}\ollabel{prop:truthfacts}
   \begin{enumerate}
-  \item Se $\mSat{M}{!A}$, então $\mSat/{M}{\lnot !A}$, mas o inverso
-    \emph{não} vale.
+  \item Se $\mSat{M}{!A}$, então $\mSat/{M}{\lnot !A}$, mas \emph{não}
+    vice-versa.
   \item Se $\mSat{M}{!A \lif !B}$, então $\mSat{M}{!A}$ somente se
-    $\mSat{M}{!B}$, mas o inverso \emph{não} vale.
+    $\mSat{M}{!B}$, mas \emph{não} vice-versa.
   \end{enumerate}
 \end{prop}
 
@@ -35,7 +35,7 @@ os mundos de um dado modelo. Introduzamos uma notação para isso.
 
     Por outro lado, se $\mSat/{M}{\lnot !A}$, então $!A$ é verdadeira
     em algum mundo $w \in W$. Não se segue que $\mSat{M}{!A}[w]$ para
-    \emph{todo}~$w \in W$. Por exemplo, no modelo de
+    \emph{todo}~$w \in W$. Por exemplo, no modelo da
     \olref[rel]{fig:simple}, $\mSat/{M}{\lnot p}$ e também $\mSat/{M}{p}$.
   \item Suponha $\mSat{M}{!A \lif !B}$ e $\mSat{M}{!A}$; para mostrar
     $\mSat{M}{!B}$, seja $w \in W$ um mundo arbitrário. Então
@@ -43,10 +43,10 @@ os mundos de um dado modelo. Introduzamos uma notação para isso.
     $\mSat{M}{!B}[w]$ e, como $w$ era arbitrário,
     $\mSat{M}{!B}$.
 
-    Para mostrar que o inverso falha, precisamos encontrar um modelo
+    Para mostrar que a recíproca falha, precisamos encontrar um modelo
     $\mModel{M}$ tal que $\mSat{M}{!A}$ somente se $\mSat{M}{!B}$, mas
-    $\mSat/{M}{!A \lif !B}$. Considere novamente o modelo de
-    \olref[rel]{fig:simple}: $\mSat/{M}{p}$ e, portanto, vacuamente,
+    $\mSat/{M}{!A \lif !B}$. Considere novamente o modelo da
+    \olref[rel]{fig:simple}: $\mSat/{M}{p}$ e, portanto (vacuamente),
     $\mSat{M}{p}$ somente se $\mSat{M}{q}$. Contudo, $\mSat/{M}{p \lif
       q}$, pois $p$ é verdadeira, mas $q$ é falsa em~$w_1$.
   \end{enumerate}
@@ -70,7 +70,7 @@ os mundos de um dado modelo. Introduzamos uma notação para isso.
     \end{tikzpicture}
   \end{center}
   As !!{formula}s e os esquemas a seguir são verdadeiros no modelo
-  $\mModel{M}$, O.s.\@, verdadeiros em todos os mundos de $\mModel{M}$?
+  $\mModel{M}$, i.e., verdadeiros em todos os mundos de $\mModel{M}$?
   Explique.
   \begin{enumerate}
   \item $p\lif \Diamond p$ (para $p$ atômica);

@@ -8,7 +8,7 @@
 
 \olfileid[pt]{nml}{syn}{tau}
 
-\olsection{Instâncias tautológicas}
+\olsection{Instâncias Tautológicas}
 
 \begin{explain}
 Uma fórmula livre de operadores modais é uma tautologia se é verdadeira
@@ -17,8 +17,8 @@ sob toda atribuição de valores de verdade. Evidentemente, toda tautologia
 $\Box$ e~$\Diamond$, porém, a noção de tautologia não está definida. Será,
 p.ex., que $\Box p \lor \lnot \Box p$---uma instância do princípio
 do terceiro excluído---é válida? A noção de \emph{instância tautológica}
-ajuda: trata-se de !!a{formula} que é uma instância de substituição de uma
-tautologia (não modal). Não surpreende, mas ainda requer demonstração, que
+ajuda: !!a{formula} que é uma instância de substituição de uma
+tautologia (não modal). Não surpreende, mas ainda requer prova, que
 toda instância tautológica seja válida.
 \end{explain}
 
@@ -26,7 +26,7 @@ toda instância tautológica seja válida.
   Uma !!{formula} modal~$!B$ é uma \emph{instância tautológica} se, e
   somente se, há uma tautologia livre de operadores modais~$!A$ com
   !!{propositional variable}s $p_1$, \dots,~$p_n$ e !!{formula}s $!D_1$,
-  \dots,~$!D_n$, tal que $!B \ident \SSubst{!A}{\subst{!D_1}{p_1},
+  \dots,~$!D_n$ tais que $!B \ident \SSubst{!A}{\subst{!D_1}{p_1},
     \dots, \subst{!D_n}{p_n}}$.
 \end{defn}
 
@@ -152,7 +152,7 @@ toda instância tautológica seja válida.
   \subst{!D_n}{p_n}}}[w]$, para algum modelo $\mModel{M}$ e mundo~$w$.
   Defina uma atribuição $\pAssign{v}$ tal que $\pAssign{v}(p_i) = \True$
   se, e somente se, $\mSat{M}{!D_i}[w]$ (e $\pAssign{v}$ atribui valores
-  arbitrários a $q \notin \{p_1, \dots, p_n \}$). Então, por
+  arbitrários a $q \notin \{p_1, \dots, p_n \}$). Então, pelo
   \olref{lem:valid-taut}, $\pSat/{v}{!A}$; logo, $!A$ não é uma tautologia.
 \end{proof}
 

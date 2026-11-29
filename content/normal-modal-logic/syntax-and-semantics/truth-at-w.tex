@@ -8,18 +8,18 @@
 
 \olfileid[pt]{nml}{syn}{trw}
 
-\olsection{Verdade em um mundo}
+\olsection{Verdade em um Mundo}
 
 Todo modelo modal determina quais !!{formula}s modais contam como
 verdadeiras em quais de seus mundos. A relação ``o modelo $\mModel{M}$
 torna a !!{formula}~$!A$ verdadeira no mundo~$w$'' é a noção fundamental
 da semântica relacional. Essa relação é definida indutivamente e coincide
-com a caracterização usual por tabelas de verdade para os operadores não
+com a caracterização usual por tabelas-verdade para os operadores não
 modais.
 
 \begin{defn}\ollabel{defn:mmodels}
   A \emph{verdade de !!a{formula}~$!A$ em~$w$} em um~$\mModel M$,
-  simbolicamente $\mSat{M}{!A}[w]$, é definida indutivamente como segue:
+  em símbolos: $\mSat{M}{!A}[w]$, é definida indutivamente como segue:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Nunca $\mSat{M}{\lfalse}[w]$}.}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{Sempre $\mSat{M}{\ltrue}[w]$}.}{}
@@ -33,8 +33,8 @@ modais.
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ sse
     $\mSat/{M}{!B}[w]$ ou $\mSat{M}{!C}[w]$}.}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ sse
-    ou valem ambos $\mSat{M}{!B}[w]$ e $\mSat{M}{!C}[w]$, ou não vale
-    nenhum dos dois, $\mSat{M}{!B}[w]$ e $\mSat{M}{!C}[w]$}.}{}
+    ou ambos $\mSat{M}{!B}[w]$ e $\mSat{M}{!C}[w]$ ou
+    nem $\mSat{M}{!B}[w]$ nem $\mSat{M}{!C}[w]$}.}{}
   \item\ollabel{defn:sub:mmodels-box}
     \indcase{!A}{\Box !B}{$\mSat{M}{\indfrm}[w]$ sse
     $\mSat{M}{!B}[w']$ para todo $w' \in W$ tal que $Rww'$.}
@@ -44,8 +44,9 @@ modais.
   \end{enumerate}
 \end{defn}
 
-Observe que, pela cláusula~\olref{defn:sub:mmodels-box}, !!a{formula}
-~$\Box !B$ é verdadeira em~$w$ sempre que não há~$w'$ tal que $Rww'$.
+Note que, pela cláusula~\olref{defn:sub:mmodels-box},
+!!a{formula}~$\Box !B$ é verdadeira em~$w$ sempre que não há~$w'$ tal
+que $Rww'$.
 Nesse caso, $\Box !B$ é verdadeira \emph{vacuamente} em~$w$. Além disso,
 $\Box !B$ pode ser satisfeita em~$w$ mesmo que $!B$ não o seja. A verdade
 de~$!B$ em~$w$ não garante a verdade de~$\Diamond !B$ em~$w$. Isso vale,
@@ -53,7 +54,7 @@ porém, se $Rww$, p.ex., se $R$ é reflexiva. Se não há $w'$ tal que
 $Rww'$, então $\mSat/{M}{\Diamond !A}[w]$, para qualquer~$!A$.
 
 \begin{prob}
-  Considere o modelo de \olref[nml][syn][rel]{fig:simple}. Quais das
+  Considere o modelo da \olref[nml][syn][rel]{fig:simple}. Quais das
   afirmações a seguir valem?
     \begin{enumerate}
     \item $\mSat{M}{q}[w_1]$;
@@ -72,8 +73,8 @@ $Rww'$, então $\mSat/{M}{\Diamond !A}[w]$, para qualquer~$!A$.
 \begin{tagblock}{prvDiamond}
 \begin{prop}\ollabel{prop:dual}
   \begin{enumerate}
-  \item $\mSat{M}{\Box !A}[w]$ iff $\mSat{M}{\lnot\Diamond\lnot !A}[w]$.
-  \item $\mSat{M}{\Diamond !A}[w]$ iff $\mSat{M}{\lnot\Box\lnot !A}[w]$.
+  \item $\mSat{M}{\Box !A}[w]$ sse $\mSat{M}{\lnot\Diamond\lnot !A}[w]$.
+  \item $\mSat{M}{\Diamond !A}[w]$ sse $\mSat{M}{\lnot\Box\lnot !A}[w]$.
   \end{enumerate}
 \end{prop}
 
@@ -81,20 +82,20 @@ $Rww'$, então $\mSat/{M}{\Diamond !A}[w]$, para qualquer~$!A$.
   \begin{enumerate}
     \item $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ sse $\mSat/{M}{\Diamond\lnot
       !A}[w]$, pela definição de $\mSat{M}{}[w]$. $\mSat{M}{\Diamond\lnot
-      !A}[w]$ sse, para algum $w'$ tal que $Rww'$, $\mSat{M}{\lnot
-      !A}[w']$. Logo, $\mSat/{M}{\Diamond\lnot !A}[w]$ sse, para todo
+      !A}[w]$ sse para algum $w'$ tal que $Rww'$, $\mSat{M}{\lnot
+      !A}[w']$. Logo, $\mSat/{M}{\Diamond\lnot !A}[w]$ sse para todo
     $w'$ tal que $Rww'$, $\mSat/{M}{\lnot !A}[w']$. Também temos
     $\mSat/{M}{\lnot !A}[w']$ sse $\mSat{M}{!A}[w']$. Em conjunto,
-    obtemos que $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ sse, para todo $w'$
+    obtemos que $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ sse para todo $w'$
     tal que $Rww'$, $\mSat{M}{!A}[w']$. Novamente pela definição de
     $\mSat{M}{}[w]$, isso ocorre sse $\mSat{M}{\Box !A}[w]$.
     \item \iftag{probDiamond}{Exercício.}{$\mSat{M}{\lnot\Box\lnot !A}[w]$ sse
-      $\mSat/{M}{\Box\lnot !A}$. $\mSat{M}{\Box\lnot !A}[w]$ sse, para todo
+      $\mSat/{M}{\Box\lnot !A}$. $\mSat{M}{\Box\lnot !A}[w]$ sse para todo
       $w'$ tal que $Rww'$, $\mSat{M}{\lnot !A}[w']$. Logo,
-      $\mSat/{M}{\Box\lnot !A}[w]$ sse, para algum $w'$ tal que $Rww'$,
+      $\mSat/{M}{\Box\lnot !A}[w]$ sse para algum $w'$ tal que $Rww'$,
       $\mSat/{M}{\lnot !A}[w']$. Também temos $\mSat/{M}{\lnot
         !A}[w']$ sse $\mSat{M}{!A}[w']$. Em conjunto, obtemos que
-      $\mSat{M}{\lnot\Box\lnot !A}[w]$ sse, para algum~$w'$ tal que
+      $\mSat{M}{\lnot\Box\lnot !A}[w]$ sse para algum~$w'$ tal que
       $Rww'$, $\mSat{M}{!A}[w']$. Novamente pela definição de
       $\mSat{M}{}[w]$, isso ocorre sse $\mSat{M}{\Diamond
         !A}[w]$.}
@@ -102,7 +103,7 @@ $Rww'$, então $\mSat/{M}{\Diamond !A}[w]$, para qualquer~$!A$.
 \end{proof}
 
 \begin{probtag}{probDiamond}
-  Complete a demonstração de \olref[nml][syn][trw]{prop:dual}.
+  Complete a prova da \olref[nml][syn][trw]{prop:dual}.
 \end{probtag}
 \end{tagblock}
 

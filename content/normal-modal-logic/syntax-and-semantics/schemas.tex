@@ -8,12 +8,12 @@
 
 \olfileid[pt]{nml}{syn}{sch}
 
-\olsection{Esquemas e validade}
+\olsection{Esquemas e Validade}
 
 \begin{defn}
   Um \emph{esquema} é um conjunto de !!{formula}s que contém todas,
-  e somente, as instâncias de substituição de alguma !!{formula} modal
-  ~$!C$, O.s.\@,
+  e somente, as instâncias de substituição de alguma !!{formula}
+  modal~$!C$, i.e.,
   \[
   \Setabs{!B}{\lexists[!D_1], \dots, \lexists[!D_n] \left(!B =
   \SSubst{!C}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}} \right) }.
@@ -26,8 +26,7 @@
 
 É conveniente denotar um esquema pela expressão metalinguística obtida
 substituindo `$!A$', `$!B$',~\dots, nos lugares dos componentes atômicos
-de~$!C$.
-Assim, por exemplo, as expressões a seguir denotam esquemas: `$!A$',
+de~$!C$. Assim, por exemplo, as seguintes denotam esquemas: `$!A$',
 `$!A \lif \Box!A$', `$!A \lif (!B \lif !A)$'. Elas correspondem às
 !!{formula}s características $p$, $p \lif \Box p$, $p \lif (q \lif p)$.
 O esquema `$!A$' denota o conjunto de \emph{todas} as !!{formula}s.
@@ -52,9 +51,9 @@ O esquema `$!A$' denota o conjunto de \emph{todas} as !!{formula}s.
   é verdadeiro em um mundo, supomos que o antecedente seja verdadeiro e
   mostramos que o consequente também é. Neste caso, suponha
   $\mSat{M}{\Box(!A \lif !B)}[w]$ e $\mSat{M}{\Box !A}[w]$. Precisamos
-  mostrar $\mSat{M}{\Box !B}[w]$. Seja $w'$ arbitrário tal que $Rww'$.
-  Pela primeira hipótese, $\mSat{M}{!A \lif !B}[w']$ e, pela segunda,
-  $\mSat{M}{!A}[w']$. Segue-se que $\mSat{M}{!B}[w']$. Como $w'$ era
+  mostrar $\mSat{M}{\Box !B}[w]$. Seja, portanto, $w'$ arbitrário tal que
+  $Rww'$. Então, pela primeira suposição, $\mSat{M}{!A \lif !B}[w']$ e,
+  pela segunda suposição, $\mSat{M}{!A}[w']$. Segue-se que $\mSat{M}{!B}[w']$. Como $w'$ era
   arbitrário, $\mSat{M}{\Box !B}[w]$.
 \end{proof}
 
@@ -70,7 +69,7 @@ O esquema `$!A$' denota o conjunto de \emph{todas} as !!{formula}s.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[nml][syn][sch]{prop:Dual-valid}.
+  Prove a \olref[nml][syn][sch]{prop:Dual-valid}.
 \end{prob}
 
 \begin{prop}\ollabel{prop:soundMP}
@@ -89,13 +88,13 @@ O esquema `$!A$' denota o conjunto de \emph{todas} as !!{formula}s.
   A direção ``se'' é evidente, pois $!A$ é uma instância de substituição
   de si mesma.
 
-  Para demonstrar a direção ``somente se'', mostramos o seguinte:
-  suponha que $\mModel{M} = \tuple{W, R, V}$ seja um modelo modal e que
-  $!B \ident \SSubst{!A}{\subst{!D_1}{p_1},\dots,\subst{!D_n}{p_n}}$
-  seja uma instância de substituição de~$!A$. Defina $\mModel{M'} =
-  \tuple{W, R, V'}$ por $V'(p_i) = \Setabs{w}{\mSat{M}{!D_i}[w]}$.
+  Para provar a direção ``somente se'', mostramos o seguinte: Suponha
+  que $\mModel{M} = \tuple{W, R, V}$ seja um modelo modal e que $!B \ident
+  \SSubst{!A}{\subst{!D_1}{p_1},\dots,\subst{!D_n}{p_n}}$ seja uma
+  instância de substituição de~$!A$. Defina $\mModel{M'} = \tuple{W, R,
+    V'}$ por $V'(p_i) = \Setabs{w}{\mSat{M}{!D_i}[w]}$.
   Então $\mSat{M}{!B}[w]$ sse $\mSat{M'}{!A}[w]$, para qualquer~$w \in W$.
-  (Deixamos a demonstração como exercício.) Suponha agora que $!A$ seja
+  (Deixamos a prova como exercício.) Suponha agora que $!A$ seja
   válida, mas que alguma instância de substituição $!B$ de~$!A$ não seja
   válida. Então, para algum $\mModel{M} = \tuple{W, R, V}$ e algum
   $w \in W$, $\mSat/{M}{!B}[w]$. Mas, pela afirmação, temos então
@@ -103,16 +102,16 @@ O esquema `$!A$' denota o conjunto de \emph{todas} as !!{formula}s.
 \end{proof}
 
 \begin{prob}
-  Demonstre a afirmação na parte ``somente se'' da demonstração de
-  \olref[nml][syn][sch]{prop:valid-instances}. (Sugestão: use indução
+  Prove a afirmação na parte ``somente se'' da prova da
+  \olref[nml][syn][sch]{prop:valid-instances}. (Dica: use indução
   sobre~$!A$.)
 \end{prob}
 
-Observe, porém, que não é verdade que um esquema seja verdadeiro em um
+Note, porém, que não é verdade que um esquema seja verdadeiro em um
 modelo sse sua fórmula característica é verdadeira nele. É claro que a
 direção ``somente se'' vale: se toda instância de $!A$ é verdadeira
 em~$\mModel{M}$, então a própria $!A$ é verdadeira em~$\mModel{M}$. Mas
-pode ocorrer que $!A$ seja verdadeira em~$\mModel{M}$ e que alguma
+pode ocorrer que $!A$ seja verdadeira em~$\mModel{M}$, mas alguma
 instância de~$!A$ seja falsa em algum mundo de~$\mModel{M}$. Como um
 contraexemplo muito simples, considere~$p$ em um modelo com um único
 mundo~$w$ e $V(p) = \{w\}$, de modo que $p$ é verdadeira em~$w$.
@@ -158,7 +157,7 @@ Contudo, $\lfalse$ é uma instância de~$p$ e não é verdadeira em~$w$.
 \end{table}
 
 \begin{prob}%\ollabel{ex:in/validSchemas}
-  Demonstre que os esquemas da primeira coluna de
+  Prove que os esquemas da primeira coluna da
   \olref[nml][syn][sch]{tab:valid-invalidSchemas} são válidos e que os da
   segunda coluna não são válidos.
 \end{prob}

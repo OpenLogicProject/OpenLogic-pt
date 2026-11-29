@@ -8,12 +8,12 @@
 
 \olfileid[pt]{nml}{syn}{sub}
 
-\olsection{Substituição simultânea}
+\olsection{Substituição Simultânea}
 
 Uma \emph{instância} de !!a{formula}~$!A$ é o resultado de substituir
 todas as ocorrências de !!a{propositional variable} em~$!A$ por alguma
 outra !!{formula}. Faremos referência frequente a instâncias de
-!!{formula}s, tanto ao discutir a validade quanto ao discutir
+!!{formula}s, tanto ao discutir a validade quanto ao discutir a
 !!{derivability}. Por isso, é útil definir a noção com precisão.
 
 \begin{defn}\ollabel{def:subst-inst}
@@ -82,16 +82,16 @@ outra !!{formula}. Faremos referência frequente a instâncias de
     \intertext{enquanto $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ é}
     \lnot\Box p_1 &
     \lif \Box(\lnot\Box p_1 \land \Diamond(p_2 \lif p_3))
-    \intertext{Observe que a substituição simultânea, em geral, não é
-      igual à substituição iterada. p.ex., compare
+    \intertext{Note que a substituição simultânea, em geral, não é
+      o mesmo que a substituição iterada, p.ex., compare
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ acima com
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$, que é:}
-    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ O.s.\@,}\\
+    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ i.e.,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{e com $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$:}
-    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ O.s.\@,}\\
+    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ i.e.,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).

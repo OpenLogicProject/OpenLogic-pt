@@ -22,7 +22,7 @@ modal básica que
 \begin{enumerate}
 \item contém todas as tautologias proposicionais, 
 \item é fechado sob substituição uniforme e 
-\item é fechado sob modus ponens, O.s.\@, sempre que $!A$ e $(!A \lif
+\item é fechado sob modus ponens, i.e., sempre que $!A$ e $(!A \lif
   !B) \in \Log L$, então também $!B \in \Log L$.
 \end{enumerate}
 \end{defn}
@@ -37,14 +37,14 @@ satisfazem essa definição e, portanto, contam como lógicas modais são:
 \end{ex}
 
 \begin{defn}\label{defn:normal-modal-logic}
-Uma lógica modal~$\Log L$ é \emph{normal} se, e somente se, 
+Uma lógica modal~$\Log L$ é \emph{normal} sse 
 \begin{enumerate}
 \item contém ambas as fórmulas
 \begin{align}
 \tag{K} \Box(p \lif q) & \lif (\Box p \lif \Box q) \\
 \tag{Dual} \Diamond p & \liff \lnot \Box \lnot p
 \end{align}
-\item e é fechada sob necessitação, O.s.\@, sempre que $!A \in
+\item e é fechada sob necessitação, i.e., sempre que $!A \in
   \Log L$, então também $\Box !A \in \Log L$.
 \end{enumerate}
 \end{defn}
@@ -53,11 +53,11 @@ Encontraremos duas maneiras principais de definir lógicas modais. Uma é
 em termos de teoria da prova, como o conjunto de !!{formula}s que podem ser derivadas em
 certos sistemas de !!{derivation}. A outra é em termos de teoria dos modelos, como
 conjuntos de !!{formula}s válidas em certas classes de
-modelos. Isso reflete a situação na lógica proposicional usual (ou, aliás, na
+modelos. Isso reflete a situação na lógica proposicional ordinária (ou, aliás, na
 lógica de primeira ordem). Também aqui podemos determinar um
 conjunto de !!{formula}s de duas maneiras diferentes, p.ex., como o conjunto de
-tautologias verdadeiras em todas as valorações e como o
-conjunto de todas as !!{derivable} !!{formula}s em algum sistema de !!{derivation}.
+tautologias que são verdadeiras em todas as atribuições de valores de verdade e como o
+conjunto de todas as !!{formula}s !!{derivable}s em algum sistema de !!{derivation}.
 No caso das lógicas modais normais, essa dupla maneira de especificar lógicas modais
 é possível por meio de modelos relacionais e sistemas de prova
 axiomáticos (do tipo Hilbert).

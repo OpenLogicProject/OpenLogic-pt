@@ -11,32 +11,35 @@
 \olsection{Validade}
 
 \begin{explain}
-  As !!^{formula}s que são verdadeiras em todos os modelos, O.s.\@, em
-  todos os mundos de todos os modelos, são particularmente interessantes.
+  As !!{formula}s que são verdadeiras em todos os modelos, i.e.,
+  verdadeiras em todos os mundos de todos os modelos, são particularmente
+  interessantes.
   Elas representam as proposições modais verdadeiras independentemente de
   como $\Box$ e $\Diamond$ sejam interpretados, desde que a interpretação
   seja ``normal'', no sentido de ser gerada por alguma relação de
   acessibilidade sobre mundos possíveis. Chamamos tais !!{formula}s de
   \emph{válidas}. Por exemplo, $\Box(p \land q) \lif \Box p$ é válida.
   Algumas !!{formula}s que poderíamos esperar serem válidas com base na
-  interpretação alética de $\Box$, como $\Box p \lif p$, contudo não são
-  válidas. Parte do interesse dos modelos relacionais está no fato de que
+  interpretação alética de $\Box$, como $\Box p \lif p$, não são
+  válidas, contudo. Parte do interesse dos modelos relacionais está no fato de que
   diferentes interpretações de $\Box$ e $\Diamond$ podem ser captadas por
   diferentes tipos de relações de acessibilidade. Isso sugere que devemos
   definir a validade não apenas em relação a \emph{todos} os modelos, mas
   em relação a todos os modelos \emph{de certo tipo}. Veremos, p.ex.,
   que $\Box p \lif p$ é verdadeira em todos os modelos nos quais cada mundo
-  é acessível a partir de si mesmo, O.s.\@, nos quais $R$ é reflexiva.
-  Definir a validade em relação a classes de modelos permite formulá-lo
-  sucintamente: $\Box p \lif p$ é válida na classe dos modelos reflexivos.
+  é acessível a partir de si mesmo, i.e., nos quais $R$ é reflexiva.
+  Definir a validade em relação a classes de modelos nos permite formular
+  isso sucintamente: $\Box p \lif p$ é válida na classe dos modelos
+  reflexivos.
 \end{explain}
 
 \begin{defn}
   !!^a{formula}~$!A$ é \emph{válida} em uma classe $\mClass{C}$ de
-  modelos se é verdadeira em todo modelo de~$\mClass{C}$ (O.s.\@, em
-  todo mundo de todo modelo de~$\mClass{C}$). Se $!A$ é válida
-  em~$\mClass{C}$, escrevemos $\mClass{C} \Entails !A$; escrevemos
-  $\Entails !A$ se $!A$ é válida na classe de \emph{todos} os modelos.
+  modelos se é verdadeira em todo modelo de~$\mClass{C}$ (i.e.,
+  verdadeira em todo mundo de todo modelo de~$\mClass{C}$). Se $!A$ é
+  válida em~$\mClass{C}$, escrevemos $\mClass{C} \Entails !A$, e
+  escrevemos $\Entails !A$ se $!A$ é válida na classe de \emph{todos} os
+  modelos.
 \end{defn}
 
 \begin{prop}\ollabel{prop:subset-class}
@@ -57,7 +60,7 @@
 \end{proof}
 
 \begin{prob}
-  Mostre que as fórmulas a seguir são válidas:
+  Mostre que as seguintes são válidas:
   \begin{enumerate}
   \item $\Box p \lif \Box (q \lif p)$;
   \item $\Box \lnot \lfalse$;
