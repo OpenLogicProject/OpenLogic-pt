@@ -13,7 +13,7 @@ perguntar se poderia haver uma \emph{curva} de preenchimento de espaço. Ele obt
 uma resposta positiva em 1890. Nesta seção, explicamos (de um modo pouco
 rigoroso) como construir a curva de Hilbert de preenchimento de espaço (com um
 pequeno ajuste).\footnote{Para uma explicação mais rigorosa, veja
-\cite{Rose2010}. O ajuste consiste na inclusão das partes vermelhas
+\cite{Rose2010}. O ajuste consiste na inclusão das partes em !!{colorC}
 das curvas abaixo. Isso torna ligeiramente mais fácil verificar que
 a curva é contínua.}
 
@@ -56,7 +56,7 @@ Para nos orientarmos, impusemos uma grade $2 \times 2$ ao quadrado. Podemos pens
 \end{center}
 As cores diferentes ajudarão a explicar como $h_2$ foi construída. Primeiro, colocamos cópias reduzidas do trecho não !!{colorC} de~$h_1$ nas partes inferior esquerda, superior esquerda, superior direita e inferior direita de nosso quadrado (desenhadas em preto). Depois, ligamos essas quatro figuras (com linhas em !!{colorE}). Finalmente, ligamos nossa figura ao contorno do quadrado (com linhas em !!{colorC}).
 
-Agora, $h_3$. Assim como $h_2$ foi feita de quatro cópias reduzidas e ligadas do trecho não vermelho de~$h_1$, $h_3$ é composta de quatro cópias reduzidas do trecho não vermelho de~$h_2$ (desenhadas em preto), que são então unidas (com linhas em !!{colorE}) e finalmente ligadas ao contorno do quadrado (com linhas em !!{colorC}).
+Agora, $h_3$. Assim como $h_2$ foi feita de quatro cópias reduzidas e ligadas do trecho não !!{colorC} de~$h_1$, $h_3$ é composta de quatro cópias reduzidas do trecho não !!{colorC} de~$h_2$ (desenhadas em preto), que são então unidas (com linhas em !!{colorE}) e finalmente ligadas ao contorno do quadrado (com linhas em !!{colorC}).
 \begin{center}
 	\begin{tikzpicture}
 	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
@@ -83,7 +83,7 @@ Agora, $h_3$. Assim como $h_2$ foi feita de quatro cópias reduzidas e ligadas d
 E agora vemos o padrão geral para definir $h_{n+1}$ a partir de~$h_n$.
 Por fim, definimos a \emph{própria} curva $h$ considerando o
 limite ponto a ponto dessas funções sucessivas $h_1$, $h_2$,
-\dots\@ Isto é, para cada $x \in \unitsquare$:
+\dots\@ Isto é, para cada $x \in \unitline$:
 \begin{align*}
 	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
 \end{align*}
@@ -137,7 +137,7 @@ raio $\epsilon$.
 
 Então, tome esse $n$, e seja $I$ a maior parte aberta de $\unitline$
 que $h_n$ mapeia inteiramente para a célula relevante da grade. (É claro
-que $(a,b)$ existe, pois já notamos que $h_n$ passa por
+que $I$ existe, pois já notamos que $h_n$ passa por
 todas as células da grade $2^n\times 2^n$.) Basta agora
 mostrar que, sempre que $x \in I$, o ponto $h(x)$ está nessa
 mesma célula da grade. E, para fazer \emph{isso}, basta mostrar que
