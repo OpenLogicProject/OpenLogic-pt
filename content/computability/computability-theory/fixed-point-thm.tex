@@ -117,9 +117,9 @@ $g(x,y)$, existe um índice~$e$ tal que, para todo~$y$,
 Os ingredientes já estão implícitos na discussão do problema da parada
 acima. Seja $\fn{diag}(x)$ uma função computável que, para cada $x$,
 devolve um índice da função
-$f_x(y) \simeq \cfind{x}(x,y)$, i.e.
+$f_x(y) \simeq \cfind{x}[2](x,y)$, i.e.
 \[
-\cfind{\fn{diag}(x)}(y) \simeq \cfind{x}(x,y).
+\cfind{\fn{diag}(x)}(y) \simeq \cfind{x}[2](x,y).
 \]
 Pense em $\fn{diag}$ como uma função que transforma um programa para
 uma função binária em um programa para uma função unária, obtida
@@ -138,13 +138,13 @@ encontrar uma função recursiva primitiva $\fn{diag}$ que satisfaça
 
 Agora, defina a função $l$ por
 \[
-l(x,y) \simeq g(\fn{diag}(x),y).
+l(x,y) \simeq g(\fn{diag}(x),y),
 \]
 e seja $\gn{l}$ um índice de $l$. Por fim, seja
 $e = \fn{diag}(\gn{l})$. Então, para todo $y$, temos
 \begin{align*}
 \cfind{e}(y) & \simeq \cfind{\fn{diag}(\gn{l})}(y) \\
-& \simeq \cfind{\gn{l}}(\gn{l}, y) \\
+& \simeq \cfind{\gn{l}}[2](\gn{l}, y) \\
 & \simeq l(\gn{l}, y) \\
 & \simeq g(\fn{diag}(\gn{l}),y) \\
 & \simeq g(e, y),
