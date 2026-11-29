@@ -16,7 +16,7 @@ alguma alegação~$p$ é \emph{falsa}, i.e., você quer mostrar~$\lnot p$.  A
 estratégia mais promissora é (a) supor que $p$~é verdadeira, e (b)
 mostrar que essa suposição leva a algo que você sabe ser falso.
 ``Algo que se sabe ser falso'' pode ser um resultado que entra em conflito
-com---contradiz---o próprio~$p$, ou alguma outra hipótese da
+com---contradiz---a própria~$p$, ou alguma outra hipótese da
 alegação geral que você está considerando.  Por exemplo, uma prova de ``se $q$
 então $\lnot p$'' envolve supor que $q$~é verdadeira e provar~$\lnot
 p$ a partir disso. Se você prova $\lnot p$ por contradição, isso significa
@@ -81,7 +81,7 @@ Vamos considerar um exemplo.
 Toda alegação positiva é trivialmente equivalente a uma alegação negativa: $p$
 sse $\lnot\lnot p$.  Assim, as provas por contradição também podem ser usadas para
 estabelecer alegações positivas ``indiretamente'', como segue: Para provar~$p$,
-leia-o como a alegação negativa $\lnot\lnot p$. Se conseguirmos provar uma
+leia-a como a alegação negativa $\lnot\lnot p$. Se conseguirmos provar uma
 contradição a partir de $\lnot p$, estabelecemos $\lnot\lnot p$ por
 prova por contradição, e portanto~$p$.
 
@@ -93,14 +93,14 @@ hipotético $x \in A$ sobre o qual continuamos a raciocinar até chegarmos
 a $x \in \emptyset$.
 
 Ao provar uma alegação positiva indiretamente, a suposição que você faria
-para os fins da prova por contradição seria negativa. Mas muito
-frequentemente você pode facilmente reformular uma alegação positiva como uma alegação negativa,
+para os fins da prova por contradição seria negativa. Mas com muita
+frequência você pode facilmente reformular uma alegação positiva como uma alegação negativa,
 e uma alegação negativa como uma alegação positiva.  Nossa prova anterior teria
 sido essencialmente a mesma se tivéssemos provado ``$A = \emptyset$''
 em vez do consequente negativo ``$A$ não tem !!{element}s''. (Pela
 definição de $=$, ``$A = \emptyset$'' é uma alegação geral, já que
 ela se desempacota em ``todo !!{element} de~$A$ é !!a{element} de~$\emptyset$
-e vice-versa''.) Mas é facilmente visto que ela é equivalente à
+e vice-versa''.) Mas é fácil ver que ela é equivalente à
 alegação negativa ``não: há um $x \in A$''.
 
 Então, às vezes é mais fácil trabalhar com $\lnot p$ como suposição do
@@ -132,8 +132,8 @@ $A \subseteq A \cup B$.
     significa, temos que usar alguma manipulação lógica elementar sobre a
     definição desempacotada: é falso que todo $x \in A$ esteja também $\in
     A \cup B$ sse há \emph{algum}~$x \in A$ que está $\notin A \cup B$.
-    (Este é um ponto em que você quer ser muito cuidadoso: muitas tentativas de
-    prova por contradição de estudantes falham porque eles analisam a
+    (Este é um ponto em que convém ter muito cuidado: muitas tentativas de
+    prova por contradição feitas por estudantes falham porque eles analisam a
     negação de uma alegação como ``todos os $A$ são $B$'' incorretamente.) Em
     outras palavras, $A \nsubseteq A \cup B$ sse há um $x$ tal que
     $x \in A$ e $x \notin A \cup B$. A partir daí, é fácil.
