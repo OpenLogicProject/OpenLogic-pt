@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{lam}{ldf}{tvr}
-\olsection{Valores de verdade e relações}
+\olsection{Valores de Verdade e Relações}
 
 Podemos codificar valores de verdade no cálculo lambda puro da seguinte maneira:
 \begin{align*}
@@ -15,7 +15,7 @@ Podemos codificar valores de verdade no cálculo lambda puro da seguinte maneira
   \fn{false} & \ident \lambd[x][\lambd[y][y]]
 \end{align*}
 
-Os valores de verdade são representados como \emph{seletores}, O.s.\@, funções que
+Os valores de verdade são representados como \emph{seletores}, i.e., funções que
 recebem dois argumentos e devolvem um deles. O valor de verdade
 $\fn{true}$ seleciona seu primeiro argumento, e $\fn{false}$, o
 segundo. Por exemplo, $\fn{true}\, M N$ sempre se reduz a $M$, ao passo que
@@ -43,7 +43,7 @@ fixamos o valor inicial como $\fn{true}$ e, a cada passo da
 iteração, devolvemos $\fn{false}$ independentemente do resultado da iteração
 anterior. Esse passo será aplicado ao valor inicial $n$
 vezes, e o resultado será $\fn{true}$ se, e somente se, o passo não for
-aplicado nenhuma vez, O.s.\@, quando $n = 0$.
+aplicado nenhuma vez, i.e., quando $n = 0$.
 
 Com base nessa representação dos valores de verdade, podemos ainda
 definir algumas funções de verdade. Eis duas delas, as representações da
@@ -55,7 +55,7 @@ negação e da conjunção:
 A função ``$\fn{Not}$'' recebe um argumento e devolve
 $\fn{true}$ se o argumento for $\fn{false}$, e $\fn{false}$ se o
 argumento for~$\fn{true}$. A função ``$\fn{And}$'' recebe dois
-valores de verdade como argumentos e deve devolver $\fn{true}$ se, e somente se, ambos os
+valores de verdade como argumentos e deve devolver $\fn{true}$ sse ambos os
 argumentos forem~$\fn{true}$. Os valores de verdade são representados como seletores
 (descritos acima); portanto, quando $x$ é um valor de verdade e é aplicado a dois
 argumentos, o resultado será o primeiro argumento se $x$ for $\fn{true}$,
@@ -65,14 +65,14 @@ seu primeiro argumento~$x$. Supondo que $x$ seja um valor de verdade, o resultad
 será avaliado como~$y$ se $x$ for $\fn{true}$, e como $\fn{false}$ se $x$
 for $\fn{false}$, que é precisamente o que se deseja.
 
-Observe que supomos aqui que apenas valores de verdade são usados como argumentos
-de $\fn{And}$. Se outros termos lhe forem passados, o resultado (O.s.\@, a
+Note que supomos aqui que apenas valores de verdade são usados como argumentos
+de $\fn{And}$. Se outros termos lhe forem passados, o resultado (i.e., a
 forma normal, se existir) pode muito bem não ser um valor de verdade.
 
 \begin{prob}
   Defina as funções $\fn{Or}$ e $\fn{Xor}$ que representam as funções de verdade
   da disjunção inclusiva e da disjunção exclusiva usando a codificação
-  dos valores de verdade como termos-$\lambd$.
+  dos valores de verdade como $\lambd$-termos.
 \end{prob}
 
 \end{document}

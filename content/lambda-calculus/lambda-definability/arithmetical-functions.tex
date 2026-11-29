@@ -7,15 +7,15 @@
 \begin{document}
 
 \olfileid[pt]{lam}{rep}{arf}
-\olsection{Funções aritméticas \usetoken{S}{lambda definable}}
+\olsection{Funções Aritméticas \usetoken{P}{lambda definable}}
 
 \begin{prop}
   \ollabel{prop:succ-ld}
-  A função sucessor~$\Succ$ é !!{lambda definable}.
+  A função sucessora~$\Succ$ é !!{lambda definable}.
 \end{prop}
 
 \begin{proof}
-Um termo que !!{lambda define}s a função sucessor é
+Um termo que !!{lambda define} a função sucessora é
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
   \intertext{De acordo com nossas convenções, esta é uma abreviação de}
@@ -28,18 +28,17 @@ Um termo que !!{lambda define}s a função sucessor é
    \lambd[fx][f ({\num{n}} f x)].
    \intertext{O termo interno $\num{n}fx$ é um redex, pois
      $\num{n}$ é $\lambd[fx][f^nx]$. Assim, $\num{n}fx \redone f^nx$ e,
-     para o termo inteiro, temos}
+     portanto, para o termo inteiro temos}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
-O.s.\@, $\num{n+1}$.
+i.e., $\num{n+1}$.
 \end{proof}
 
 \begin{ex}
   Vejamos o que acontece quando aplicamos $\fn{Succ}$ a~$\num{0}$,
-  O.s.\@, $\lambd[fx][x]$. Escreveremos os termos por extenso:
+  i.e., $\lambd[fx][x]$. Escreveremos os termos por extenso:
   \begin{align*}
-    \fn{Succ}\, \num{0} & \ident (\lambd[a][\lambd[f][\lambd[x][(f (({a} f) 
-x))]]])(\lambd[f][\lambd[x][x]])\\
+    \fn{Succ}\, \num{0} & \ident (\lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]])(\lambd[f][\lambd[x][x]])\\
     & \redone \lambd[f][\lambd[x][(f (({(\lambd[f][\lambd[x][x]])} f) x))]] \\
     & \redone \lambd[f][\lambd[x][(f ({(\lambd[x][x])} x))]] \\
     & \redone \lambd[f][\lambd[x][(f x)]] \ident \num{1}\\
@@ -51,7 +50,7 @@ x))]]])(\lambd[f][\lambd[x][x]])\\
   \begin{align*}
     \fn{Succ}' & \ident \lambd[{n}][\lambd[fx][{n} f (f x)]]
   \end{align*}
-  !!{lambda define}s a função sucessor. Explique por quê.
+  !!{lambda define} a função sucessora. Explique por quê.
 \end{prob}
 
 \begin{prop}
@@ -60,12 +59,12 @@ x))]]])(\lambd[f][\lambd[x][x]])\\
 \end{prop}
 
 \begin{proof}
-A adição é !!{lambda define}d pelos termos  
+A adição é $\lambda$-definida pelos termos
 \begin{align*}
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{ou, alternativamente,}
   \fn{Add}' & \ident \lambd[{a}{b}][{a}\, \fn{Succ} \, {b}].
-\intertext{A primeira representação da adição funciona da seguinte maneira: $\fn{Add}$ primeiro
+\intertext{A primeira adição funciona da seguinte maneira: $\fn{Add}$ primeiro
   recebe dois números, ${a}$ e ${b}$. O resultado é uma função que
   recebe $f$ e $x$ e devolve $af(bfx)$. Se $a$ e $b$ forem os numerais de Church
   $\num{n}$ e $\num{m}$, isso se reduz a $f^{n+m}(x)$,
@@ -82,8 +81,8 @@ A adição é !!{lambda define}d pelos termos
 \intertext{Mas $\num{n} f x$ sempre se reduz a $f^n(x)$. Portanto,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
-E, como $\fn{Succ}$ !!{lambda define}s a função sucessor, e aplicar a função
-sucessor $n$ vezes a~$m$ resulta em $n+m$, isso, por sua vez,
+E, como $\fn{Succ}$ !!{lambda define} a função sucessora, e a função
+sucessora aplicada $n$ vezes a~$m$ dá $n+m$, isso, por sua vez,
 se reduz a~$\num{n+m}$.
 \end{proof}
 
@@ -100,43 +99,49 @@ se reduz a~$\num{n+m}$.
   $\num{n}$ e $\num{m}$: $\fn{Mult} \, \num{n} \, \num{m}$ se reduz a
   $\lambd[fx][\num{n}(\num{m}\, f)x]$. O termo $\num{m} f$ define uma
   função que aplica $f$ a seu argumento $m$ vezes. Consequentemente,
-  $\num{n} (\num{m} f) x$ aplica a função ``aplicar $f$ $m$ vezes''
+  $\num{n} (\num{m} f) x$ aplica a própria função ``aplicar $f$ $m$ vezes''
   $n$ vezes a~$x$. Em outras palavras, aplicamos $f$ a $x$, $n\cdot
   m$ vezes. Mas o termo normal resultante é precisamente o numeral de Church
   $\num{nm}$.
 \end{proof}
 
 \begin{editorial}
-Na verdade, podemos simplificar ainda mais esse termo por redução~$\eta$:
+Na verdade, podemos simplificar ainda mais esse termo por $\eta$-redução:
 \[
   \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
 \]
 
-Mas então primeiro precisamos explicar a redução~$\eta$.
+Mas então primeiro precisamos explicar a $\eta$-redução.
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+A multiplicação e a exponenciação podem ser $\lambda$-definidas pelos termos
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ e}\\
+  \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+  Exercício.
+\end{proof}
+
 \begin{prob}
-A multiplicação pode ser !!{lambda define}d pelo termo
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, b) \num{0}].
-\]
-Explique por que isso funciona.
+  Explique por que as definições de multiplicação e de exponenciação
+  dadas na \olref{prop:mult-exp-ld} funcionam.
 \end{prob}
 
-A definição da exponenciação como um termo-$\lambd$ é
-surpreendentemente simples:
+\begin{editorial}
+Uma definição surpreendentemente simples da exponenciação como $\lambd$-termo é:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 O primeiro argumento $b$ é a base, e o segundo,~$e$, é o expoente.
-Intuitivamente, $e f$ é $f^e$ segundo nossa codificação dos números. Se isso
-for difícil de entender, ainda podemos definir a exponenciação por
-multiplicação iterada:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+Intuitivamente, $e b$ é $b^e$ pela nossa codificação dos números. Sem a
+$\eta$-redução, porém, isso não funciona para o expoente~$0$.
+\end{editorial}
 
-O predecessor e a subtração de numerais de Church não são tão simples quanto
-poderíamos pensar: exigem a codificação de pares.
+O predecessor e a subtração em numerais de Church não são tão fáceis de
+definir quanto poderíamos pensar: isso requer a codificação de pares.
 
 \end{document}

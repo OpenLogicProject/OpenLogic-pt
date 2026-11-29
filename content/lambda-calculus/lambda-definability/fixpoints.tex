@@ -8,7 +8,7 @@
 
 \olfileid[pt]{lam}{ldf}{fp}
 
-\olsection{Pontos fixos}
+\olsection{Pontos Fixos}
 
 Suponha que quiséssemos definir recursivamente a função fatorial como um
 termo $\fn{Fac}$ com a seguinte propriedade:
@@ -50,7 +50,7 @@ termo que representasse a função fatorial, então o termo
 \[
 \fn{Fac}' \ident \lambd[g][\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult} \, n\, (g (\fn{Pred} n)))]]
 \]
-aplicado ao termo $f$, O.s.\@, $\fn{Fac}'\,f$, também representaria a
+aplicado ao termo $f$, i.e., $\fn{Fac}'\,f$, também representaria a
 função fatorial. Isto é, se considerarmos $\fn{Fac}'$ uma função
 que recebe uma função e devolve uma função, o valor de
 $\fn{Fac'}\, f$ é simplesmente~$f$, desde que $f$ seja o fatorial. Uma
@@ -58,9 +58,9 @@ função~$f$ com a propriedade de que $\fn{Fac}' \, f \equal[\beta] f$ é chamad
 \emph{ponto fixo} de $\fn{Fac}'$. Assim, o fatorial é um ponto fixo de
 $\fn{Fac}'$.
 
-Há termos no cálculo lambda que calculam os pontos fixos de um
+Há termos no cálculo lambda que computam os pontos fixos de um
 termo dado, e esses termos podem então ser usados para transformar um termo como
-$\fn{Fac}'$ em uma definição do fatorial. 
+$\fn{Fac}'$ na definição do fatorial.
 
 \begin{defn}
   \ollabel{defn:Turing-Y}
@@ -94,20 +94,20 @@ Naturalmente, como $Yg$ é um redex, a redução pode continuar indefinidamente:
     &\ldots
 \end{align*}
 Assim, podemos pensar em $Yg$ como $g$ aplicado a si mesmo infinitas
-vezes. Se lhe aplicarmos~$g$ uma vez mais, por assim
-dizer, não faremos nada adicional; $g$~aplicado a~$g$, aplicado
-infinitas vezes a~$Yg$, ainda é $g$~aplicado a~$Yg$ infinitas
+vezes. Se lhe aplicarmos~$g$ uma vez mais, não estaremos---por assim
+dizer---fazendo nada a mais; $g$~aplicado a~$g$ aplicado
+infinitas vezes a~$Yg$ ainda é $g$~aplicado a~$Yg$ infinitas
 vezes.
 
-Observe que a sequência acima de passos de redução~$\beta$ que começa
-com~$Yg$ é infinita. Assim, se aplicarmos $Yg$ a algum termo, O.s.\@,
+Note que a sequência acima de passos de $\beta$-redução que começa
+com~$Yg$ é infinita. Assim, se aplicarmos $Yg$ a algum termo, i.e.,
 se considerarmos $(Yg)N$, esse termo também se reduzirá a infinitos
 termos diferentes, a saber, $(g(Yg))N$, $(g(g(Yg)))N$, \dots. Ainda assim,
 é possível que alguma \emph{outra} sequência de passos de redução
 termine em uma forma normal.
 
 Considere, por exemplo, o fatorial. Defina $\fn{Fac}$ como $Y\, \fn{Fac}'$
-(O.s.\@, um ponto fixo de $\fn{Fac'}$). Então:
+(i.e., um ponto fixo de $\fn{Fac'}$). Então:
 \begin{align*}
   \fn{Fac}\,\num 3
   &\red Y\, \fn{Fac}' \, \num 3 \\
@@ -141,9 +141,8 @@ tenhamos uma equação recursiva
 \begin{align*}
 g\,x_1\dots x_n & \equal[\beta] N
 \intertext{onde $N$ pode conter~$g$ e $x_1$, \dots,~$x_n$. Então sempre existe
-um termo~$G$ dado por}
-G & \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
-\intertext{tal que}
+um termo~$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$ tal
+que}
 G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
 \intertext{Pois, pelo teorema do ponto fixo,}
 G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red \lambd[g][\lambd[x_1\dots x_n][N]](Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
@@ -155,7 +154,7 @@ G\,x_1 \dots x_n
   & \red \Subst{N}{G}{g}.
 \end{align*}
 
-O combinador $Y$ de \olref{defn:Turing-Y} deve-se a Alan
+O combinador $Y$ da \olref{defn:Turing-Y} deve-se a Alan
 Turing. Alonzo Church havia proposto uma versão diferente, que chamaremos
 de~$Y_C$:
 \[

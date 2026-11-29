@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{lam}{ldf}{pai}
-\olsection{Pares e predecessor}
+\olsection{Pares e Predecessor}
 
 \begin{defn}
 O par de $M$ e $N$ (escrito $\tuple{M,N}$) é definido da seguinte maneira:
@@ -34,16 +34,16 @@ devolvem o primeiro ou o segundo elemento dele:
   Explique por que as funções de acesso $\fn{Fst}$ e $\fn{Snd}$ funcionam.
 \end{prob}
 
-Agora, com pares, podemos !!{lambda define} a função predecessor:
+Agora, com pares, podemos $\lambda$-definir a função predecessora:
 \[
   \fn{Pred} \ident \lambd[n][\fn{Fst}(n (\lambd[p][\tuple{\fn{Snd}\, {p}, \fn{Succ}(\fn{Snd}\, {p})}]) \tuple{\num 0, \num 0})]
 \]
 Lembre-se de que $\num n\, f x$ se reduz a $f^{n}(x)$; neste
 caso, $f$ é uma função que recebe um par $p$ e devolve um novo
-par contendo o segundo componente de $p$ e o sucessor do
-segundo componente; $x$ é o par $\tuple{0,0}$. Assim, o
+par contendo a segunda componente de $p$ e o sucessor da
+segunda componente; $x$ é o par $\tuple{0,0}$. Assim, o
 resultado é $\tuple{0,0}$ para $n=0$, e $\tuple{\num{n-1}, \num n}$
-nos demais casos. $\fn{Pred}$ devolve então o primeiro componente do resultado.
+caso contrário. $\fn{Pred}$ devolve então a primeira componente do resultado.
 
 A subtração pode ser definida como $\fn{Pred}$ aplicada a $a$, $b$ vezes:
 \[

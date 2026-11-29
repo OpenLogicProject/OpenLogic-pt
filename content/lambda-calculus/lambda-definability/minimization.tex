@@ -12,13 +12,13 @@
 As funções recursivas gerais são aquelas que podem ser obtidas a partir
 das funções básicas $\Zero$, $\Succ$ e $\Proj{n}{i}$ por composição,
 recursão primitiva e minimização regular. Para mostrar que todas as
-funções recursivas gerais são !!{lambda definable}, precisamos mostrar
+funções recursivas gerais são !!{lambda definable}s, precisamos mostrar
 que qualquer função definida por minimização regular a partir de uma função
-!!a{lambda definable} é, ela própria, !!{lambda definable}.
+!!{lambda definable} é, ela própria, !!{lambda definable}.
 
 \begin{lem}
   \ollabel{lem:min} Se $f(x_1, \dots, x_k, y)$ é regular e
-  !!{lambda definable}, então $h$,~definida por
+  !!{lambda definable}, então $h$~definida por
   \[
   h(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
   \]
@@ -26,8 +26,8 @@ que qualquer função definida por minimização regular a partir de uma funçã
 \end{lem}
 
 \begin{proof}
-  Suponha que o termo lambda~$F$ defina-$\lambda$ a função regular
-  $f(\vec x, y)$. Para !!{lambda define}~$h$, usamos uma função de busca
+  Suponha que o termo lambda~$F$ $\lambda$-defina a função regular
+  $f(\vec x, y)$. Para $\lambda$-definir~$h$, usamos uma função de busca
   e um combinador de ponto fixo:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
@@ -61,9 +61,9 @@ que qualquer função definida por minimização regular a partir de uma funçã
 \end{prop}
 
 \begin{proof}
- Por \olref[prf]{lem:basic}, todas as funções básicas são
- !!{lambda definable} e, por \olref[prf]{lem:comp},
- \olref[prf]{lem:prim} e \olref{lem:min}, as funções !!{lambda definable}
+ Pelo \olref[prf]{lem:basic}, todas as funções básicas são
+ !!{lambda definable}s, e, pelo \olref[prf]{lem:comp}, pelo
+ \olref[prf]{lem:prim} e pelo \olref{lem:min}, as funções !!{lambda definable}s
  são fechadas sob composição, recursão primitiva e
  minimização regular.
 \end{proof}

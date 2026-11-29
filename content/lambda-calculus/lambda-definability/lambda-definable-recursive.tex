@@ -7,10 +7,10 @@
 \begin{document}
 
 \olfileid[pt]{lam}{dfl}{ldr}
-\olsection{As funções \usetoken{S}{lambda definable} são recursivas}
+\olsection{As Funções \usetoken{P}{lambda definable} são Recursivas}
 
-Não apenas todas as funções recursivas parciais são !!{lambda definable}; a
-recíproca também é verdadeira. Isto é, todas as funções !!{lambda definable} são
+Não apenas todas as funções recursivas parciais são !!{lambda definable}s; a
+recíproca também é verdadeira. Isto é, todas as funções !!{lambda definable}s são
 recursivas parciais.
 
 \begin{thm}
@@ -19,27 +19,27 @@ recursivas parciais.
 \end{thm}
 
 \begin{proof}
-  Esboçamos apenas a prova. Primeiro, aritmetizamos os termos-$\lambd$,
-  O.s.\@, atribuímos sistematicamente números de G\"odel aos termos-$\lambd$, usando
+  Apenas esboçamos a prova. Primeiro, aritmetizamos os $\lambd$-termos,
+  i.e., atribuímos sistematicamente números de G\"odel aos $\lambd$-termos, usando
   a codificação usual de sequências por potências de primos. Em seguida, definimos uma
   função recursiva parcial $\fn{normalize}(t)$ que opera sobre o
   número de G\"odel~$t$ de um termo lambda como argumento e devolve
-  o número de G\"odel da forma normal, se ele tiver uma, ou permanece indefinida
-  caso contrário. Definimos então duas funções recursivas parciais,
+  o número de G\"odel da forma normal, se ele tiver uma, ou é indefinida
+  caso contrário. Em seguida, defina duas funções recursivas parciais,
   $\fn{toChurch}$ e $\fn{fromChurch}$, que levam números naturais aos
   números de G\"odel do numeral de Church correspondente e vice-versa.
 
   Usando essas funções recursivas, podemos definir a função~$f$ como uma
-  função recursiva parcial. Existe um termo-$\lambd$~$F$ que
-  !!{lambda define}s~$f$. Para calcular $f(n_1, \dots, n_k)$, obtemos primeiro
+  função recursiva parcial. Existe um $\lambd$-termo~$F$ que
+  !!{lambda define}~$f$. Para computar $f(n_1, \dots, n_k)$, primeiro obtenha
   os números de G\"odel dos numerais de Church correspondentes usando
-  $\fn{toChurch}(n_i)$ e os anexamos a $\Gn{F}$ para obter o número de G\"odel
-  do termo $F \num{n_1}\dots\num{n_k}$. Aplicamos então
-  $\fn{normalize}$ a esse número de G\"odel. Se $f(n_1, \dots, n_k)$ está
+  $\fn{toChurch}(n_i)$, anexe-os a $\Gn{F}$ para obter o número de G\"odel
+  do termo $F \num{n_1}\dots\num{n_k}$. Agora use
+  $\fn{normalize}$ nesse número de G\"odel. Se $f(n_1, \dots, n_k)$ está
   definida, $F \num{n_1}\dots\num{n_k}$ tem uma forma normal (que deve
-  ser um numeral de Church); caso contrário, não tem forma normal (e, portanto,
-  \[\fn{normalize}(\Gn{F\num{n_1}\dots\num{n_k}})\] fica indefinida).
-  Por fim, aplicamos $\fn{fromChurch}$ ao número de G\"odel do
+  ser um numeral de Church), e caso contrário não tem forma normal (e, portanto,
+  \[\fn{normalize}(\Gn{F\num{n_1}\dots\num{n_k}})\] é indefinida).
+  Por fim, use $\fn{fromChurch}$ no número de G\"odel do
   termo normalizado.
 \end{proof}
 
