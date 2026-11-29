@@ -36,7 +36,7 @@ do conjunto de hipóteses.
       a partir das hipóteses !!{undischarged}s~$\Delta$ mostram que
       $\Gamma \Proves !B$ e $\Delta \Proves !C$. Pela hipótese de
       indução, temos $\Gamma \Entails !B$ e $\Delta \Entails !C$.
-      Precisamos mostrar que $\Gamma \cup \Delta \Entails !A \land !B$,
+      Precisamos mostrar que $\Gamma \cup \Delta \Entails !B \land !C$,
       pois as hipóteses !!{undischarged}s de toda a !!{derivation} são
       $\Gamma$ juntamente com $\Delta$. Suponha, então,
       $\mSat{M}{\Gamma \cup \Delta}[w]$. Logo, também
@@ -84,12 +84,12 @@ do conjunto de hipóteses.
     $\Gamma \Entails !B \lor !C$, $\mSat{M}{!B \lor !C}[w]$. Pela
     definição de $\mSat{M}{}$, ou $\mSat{M}{!B}[w]$ ou
     $\mSat{M}{!C}[w]$. Distinguimos, portanto, os casos:
-    (a)~$\mSat{M}{!B}$[w]. Então
+    (a)~$\mSat{M}{!B}[w]$. Então
     $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$. Como
-    $\Delta_1 \cup !B \Entails !D$, temos $\mSat{M}{!D}[w]$.
+    $\Delta_1 \cup \{!B\} \Entails !D$, temos $\mSat{M}{!D}[w]$.
     (b)~$\mSat{M}{!C}[w]$. Então
     $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$. Como
-    $\Delta_2 \cup !C \Entails !D$, temos $\mSat{M}{!D}[w]$. Assim,
+    $\Delta_2 \cup \{!C\} \Entails !D$, temos $\mSat{M}{!D}[w]$. Assim,
     em ambos os casos, $\mSat{M}{!D}[w]$, como queríamos mostrar.}
 
   \item A !!{derivation} termina com $\Intro{\lif}$,
