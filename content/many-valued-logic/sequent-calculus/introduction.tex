@@ -11,9 +11,9 @@
 \olsection{Introdução}
 
 O cálculo de sequentes para a lógica clássica é um sistema de
-!!{derivation} simples e eficiente. Se uma lógica multivalorada é
+!!{derivation} eficiente e simples. Se uma lógica polivalente é
 definida por uma matriz com um número finito de valores de verdade,
-O.s.\@, se $V$ é finito, é possível fornecer um cálculo de sequentes
+i.e., se $V$ é finito, é possível fornecer um cálculo de sequentes
 para ela. A ideia de como fazê-lo vem da consideração dos significados
 dos sequentes e da forma das regras de inferência no caso clássico.
 
@@ -24,8 +24,8 @@ Recorde agora que um sequente
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n)
 \end{align*}
-Em outras palavras, !!^a{valuation}~$\pAssign{v}$ \emph{satisfaz} um
-sequente $\Gamma \Sequent \Delta$ se e somente se ou
+Em outras palavras, !!a{valuation}~$\pAssign{v}$ \emph{satisfaz} um
+sequente $\Gamma \Sequent \Delta$ sse ou
 $\pValue{v}(!A) = \False$ para algum $!A \in \Gamma$, ou
 $\pValue{v}(!A) = \True$ para algum $!A \in \Delta$. Nessa
 interpretação, os sequentes iniciais $!A \Sequent !A$ são sempre
@@ -48,13 +48,13 @@ fórmulas laterais $\Gamma$, $\Delta$ omitidas:
     \DisplayProof
 \end{defish}
 
-Se aplicarmos a interpretação semântica acima a um sequente, podemos
+Se aplicarmos a interpretação semântica de um sequente dada acima, podemos
 ler a regra $\LeftR{\lif}$ como dizendo que, se
 $\pValue v(!A) = \True$ e $\pValue v(!B) = \False$, então
 $\pValue v(!A \lif !B) = \False$. De modo semelhante, a regra
 $\RightR{\lif}$ diz que, se ou $\pValue v(!A) = \False$, ou
 $\pValue v(!B) = \True$, então $\pValue v(!A \lif !B) = \True$. E, de
-fato, esses condicionais são bicondicionais. No caso das regras
+fato, esses condicionais são, na verdade, bicondicionais. No caso das regras
 $\LeftR{\land}$ e $\RightR{\lor}$ em sua formulação padrão, os
 condicionais correspondentes não seriam bicondicionais. Mas há versões
 alternativas dessas regras nas quais eles o são:
@@ -71,12 +71,12 @@ alternativas dessas regras nas quais eles o são:
     \DisplayProof
 \end{defish}
 
-Essa ideia básica, aplicada a uma lógica $n$-valorada, resulta em um
+Essa ideia básica, aplicada a uma lógica $n$-valente, resulta então em um
 cálculo de sequentes com $n$ lugares em vez de dois, um para cada valor
-de verdade. Para uma lógica trivalorada com
+de verdade. Para uma lógica trivalente com
 $V = \{\False, \Undef, \True\}$, um sequente é uma expressão
-$\Gamma \mid \Pi \mid \Delta$. Ele é satisfeito em !!a{valuation}
-$\pAssign v$ se e somente se ou $\pValue{v}(!A) = \False$ para algum
+$\Gamma \mid \Pi \mid \Delta$. Ele é satisfeito em !!a{valuation}~$\pAssign v$
+sse ou $\pValue{v}(!A) = \False$ para algum
 $!A \in \Gamma$, ou $\pValue{v}(!A) = \True$ para algum
 $!A \in \Delta$, ou $\pValue{v}(!A) = \Undef$ para algum
 $!A \in \Pi$. Consequentemente, os sequentes iniciais

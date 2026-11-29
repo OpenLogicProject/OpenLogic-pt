@@ -22,28 +22,28 @@ em que cada $\Gamma_1$ é uma sequência finita (possivelmente vazia) de
 !!{sentence}s da linguagem~$\Lang L$.
 \end{defn}
 
-\begin{defn}[Sequente inicial]
+\begin{defn}[Sequente Inicial]
 Um \emph{sequente inicial de $n$ lados} é um sequente de $n$ lados da
 forma $!A \nSequent \dots \nSequent !A$ para qualquer !!{sentence} $!A$
 da linguagem.
 
-Se a linguagem contém um conectivo de aridade~$0$, $\star$, O.s.\@, uma
-constante proposicional, tomamos também o sequente $\dots \nSequent
-\star \nSequent \dots$, no qual $\star$ aparece na posição do valor de
-verdade associado a~$\tf{\star} \in V$, e as demais posições ficam vazias.
+Se a linguagem contém um conectivo de $0$ lugares~$\star$, i.e., uma
+constante proposicional, então tomamos também o sequente $\dots \nSequent
+\star \nSequent \dots$, no qual $\star$ aparece no espaço para o valor de
+verdade associado a~$\tf{\star} \in V$, e que é vazio nos demais.
 \end{defn}
 
-Para cada conectivo de uma lógica $n$-valorada~$\Log{L}$, há uma regra
+Para cada conectivo de uma lógica $n$-valente~$\Log{L}$, há uma regra
 lógica para cada valor de verdade que esse conectivo pode assumir
-em~$\Log{L}$. As !!^{derivation}s em um cálculo de sequentes de $n$
-lados para~$\Log{L}$ são árvores de sequentes, nas quais os sequentes
-superiores são sequentes iniciais e, se um sequente aparece abaixo de
-um ou mais sequentes, deve decorrer corretamente deles por uma regra
+em~$\Log{L}$. !!^{derivation}s em um cálculo de sequentes de $n$
+lados para~$\Log{L}$ são árvores de sequentes, em que os sequentes
+no topo são sequentes iniciais e, se um sequente está abaixo de
+um ou mais outros sequentes, ele deve seguir corretamente por uma regra
 de inferência para os conectivos de~$\Log{L}$.
 
 \begin{defn}[Teoremas]
 !!^a{sentence}~$!A$ é um \emph{teorema} de uma lógica
-$n$-valorada~$\Log{L}$ se há !!a{derivation} do $n$-sequente que contém
+$n$-valente~$\Log{L}$ se há !!a{derivation} do $n$-sequente que contém
 $!A$ em cada posição correspondente a um valor de verdade designado
 de~$\Log{L}$. Escrevemos $\Proves[\Log{L}] !A$ se $!A$ é um teorema e
 $\Proves/[\Log{L}] !A$ se não o é.
@@ -51,7 +51,7 @@ $\Proves/[\Log{L}] !A$ se não o é.
 
 \begin{defn}[!!^{derivability}]
 !!^a{sentence}~$!A$ é \emph{!!{derivable} a partir de} um conjunto de
-!!{sentence}s~$\Gamma$ em uma lógica $n$-valorada~$\Log{L}$, $\Gamma
+!!{sentence}s~$\Gamma$ em uma lógica $n$-valente~$\Log{L}$, $\Gamma
 \Proves[\Log{L}] !A$, sse há um subconjunto finito~$\Gamma_0 \subseteq
 \Gamma$ e uma sequência $\Gamma_0'$ das !!{sentence}s em~$\Gamma_0$
 tais que o sequente a seguir tem !!a{derivation}:
@@ -61,7 +61,7 @@ $\Gamma_0'$ caso contrário. Se $!A$ não é !!{derivable} a partir de
 $\Gamma$, escrevemos $\Gamma \Proves/ !A$.
 \end{defn}
 
-Por exemplo, a lógica $3$-valorada de \L ukasiewicz tem um cálculo de
+Por exemplo, a lógica $3$-valente de \L ukasiewicz tem um cálculo de
 sequentes de $3$ lados. Em um sequente de $3$ lados $\Gamma \nSequent
 \Pi \nSequent \Delta$, $\Gamma$ corresponde a~$\False$, $\Delta$
 a~$\True$ e $\Pi$ a~$\Undef$. Os axiomas são $!A \nSequent !A

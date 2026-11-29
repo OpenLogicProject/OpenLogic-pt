@@ -8,7 +8,7 @@
 
 \olfileid[pt]{mvl}{seq}{prf}
 
-\olsection{Noções da teoria da prova}
+\olsection{Noções da Teoria da Prova}
 
 \begin{explain}
 Assim como definimos várias noções semânticas importantes (validade,
@@ -17,8 +17,8 @@ consequência, satisfatibilidade), agora definimos as correspondentes
 satisfação de !!{sentence}s em !!{structure}s, mas recorrendo à
 !!{derivability} ou à !!{nonderivability} de certos sequentes. Foi uma
 descoberta importante que essas noções coincidem. O fato de
-coincidirem é o conteúdo da \emph{correção} e do \emph{teorema da
-completude}.
+coincidirem é o conteúdo dos teoremas da \emph{correção} e da
+\emph{completude}.
 \end{explain}
 
 \begin{defn}[Teoremas]
@@ -32,7 +32,7 @@ em~$\Log{LK}$ do sequente $\quad \Sequent !A$. Escrevemos $\Proves
 !!{sentence}s~$\Gamma$, $\Gamma \Proves !A$, sse existe um
 subconjunto finito~$\Gamma_0 \subseteq \Gamma$ e uma sequência
 $\Gamma_0'$ das !!{sentence}s em~$\Gamma_0$ tais que $\Log{LK}$
-!!{derive}s $\Gamma_0' \Sequent !A$. Se $!A$ não é !!{derivable} a
+!!{derive} $\Gamma_0' \Sequent !A$. Se $!A$ não é !!{derivable} a
 partir de $\Gamma$, escrevemos $\Gamma \Proves/ !A$.
 \end{defn}
 
@@ -64,8 +64,8 @@ necessário.
 \begin{defn}[Consistência]
 Um conjunto de sentenças~$\Gamma$ é \emph{inconsistente} sse existe um
 subconjunto finito~$\Gamma_0 \subseteq \Gamma$ tal que $\Log{LK}$
-!!{derive}s $\Gamma_0 \Sequent \quad$. Se $\Gamma$ não é inconsistente,
-O.s.\@, se, para todo $\Gamma_0 \subseteq \Gamma$ finito, $\Log{LK}$
+!!{derive} $\Gamma_0 \Sequent \quad$. Se $\Gamma$ não é inconsistente,
+i.e., se, para todo $\Gamma_0 \subseteq \Gamma$ finito, $\Log{LK}$
 não !!{derive} $\Gamma_0 \Sequent \quad$, dizemos que é
 \emph{consistente}.
 \end{defn}
@@ -87,7 +87,7 @@ Se $\Gamma \subseteq \Delta$ e $\Gamma \Proves !A$, então $\Delta
 \end{prop}
 
 \begin{proof}
-Suponha $\Gamma \Proves !A$, O.s.\@, existe um conjunto finito
+Suponha $\Gamma \Proves !A$, i.e., existe um conjunto finito
 $\Gamma_0 \subseteq \Gamma$ tal que $\Gamma_0 \Sequent !A$ é
 !!{derivable}. Como $\Gamma \subseteq \Delta$, então $\Gamma_0$ também
 é um subconjunto finito de~$\Delta$. A !!{derivation} de $\Gamma_0
@@ -120,7 +120,7 @@ Como $\Gamma_0 \cup \Delta_0 \subseteq \Gamma \cup \Delta$, isso
 mostra que $\Gamma \cup \Delta \Proves !B$.
 \end{proof}
 
-Observe que isso significa, em particular, que, se $\Gamma \Proves
+Note que isso significa, em particular, que, se $\Gamma \Proves
 !A$ e $!A \Proves !B$, então $\Gamma \Proves !B$. Também se segue
 que, se $!A_1, \dots, !A_n \Proves !B$ e $\Gamma \Proves !A_i$ para
 cada~$i$, então $\Gamma \Proves !B$.
@@ -136,7 +136,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[fol][seq][ptn]{prop:incons}
+Prove \olref[fol][seq][ptn]{prop:incons}
 \end{prob}
 
 \begin{prop}[Compacidade]
@@ -157,7 +157,7 @@ Demonstre \olref[fol][seq][ptn]{prop:incons}
       \Proves !A$.
     \item Se $\Gamma$ é inconsistente, existe um subconjunto
       finito~$\Gamma_0 \subseteq \Gamma$ tal que $\Log{LK}$
-      !!{derive}s $\Gamma_0 \Sequent \quad$. Mas então $\Gamma_0$ é um
+      !!{derive} $\Gamma_0 \Sequent \quad$. Mas então $\Gamma_0$ é um
       subconjunto finito inconsistente de~$\Gamma$.
   \end{enumerate}
 \end{proof}
