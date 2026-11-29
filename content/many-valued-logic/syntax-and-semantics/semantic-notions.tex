@@ -8,9 +8,9 @@
 
 \olfileid[pt]{mvl}{syn}{sem}
 
-\olsection{Noções semânticas}
+\olsection{Noções Semânticas}
 
-Suponha que uma lógica multivalorada $\Log L$ seja dada por uma matriz. Então
+Suponha que uma lógica polivalente $\Log L$ seja dada por uma matriz. Então
 podemos definir as noções semânticas usuais para~$\Log L$.
 
 \begin{defn} 
@@ -20,8 +20,8 @@ podemos definir as noções semânticas usuais para~$\Log L$.
   \emph{insatisfatível} se não há $\pAssign{v}$ tal que $\pSat{v}{!A}$;
 \item !!^a{formula}~$!A$ é uma \emph{tautologia} se $\pSat{v}{!A}$ para
   todas as !!{valuation}s~$v$;
-\item Se $\Gamma$ é um conjunto de !!{formula}s, $\Gamma \Entails !A$ (``$\Gamma$
-  tem $!A$ como consequência'') se, e somente se, $\pSat{v}{!A}$ para toda
+\item Se $\Gamma$ é um conjunto de !!{formula}s, $\Gamma \Entails !A$ (``$!A$
+  é consequência de $\Gamma$'') se, e somente se, $\pSat{v}{!A}$ para toda
   !!{valuation}~$\pAssign{v}$ para a qual $\pSat{v}{\Gamma}$.
 \item Se $\Gamma$ é um conjunto de !!{formula}s, $\Gamma$ é
   \emph{satisfatível} se existe !!a{valuation}~$\pAssign{v}$ para a qual
@@ -55,16 +55,16 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[mvl][syn][sem]{prop:semanticalfacts}.
+Prove \olref[mvl][syn][sem]{prop:semanticalfacts}.
 \end{prob}
 
 Na lógica clássica, podemos relacionar a consequência e o condicional. Por
 exemplo, temos a validade do \emph{modus ponens}: se $\Gamma
 \Entails !A$ e $\Gamma \Entails !A \lif !B$, então $\Gamma \Entails
 !B$. Outra relação importante entre $\Entails$ e $\lif$ na
-lógica clássica é o teorema semântico da dedução: $\Gamma \Entails !A
+lógica clássica é o teorema da dedução semântica: $\Gamma \Entails !A
 \lif !B$ se, e somente se, $\Gamma \cup \{!A\} \Entails !B$. Esses
-resultados \emph{nem sempre} valem em lógicas multivaloradas. Sua validade
+resultados \emph{nem sempre} valem em lógicas polivalentes. Se valem ou não
 depende da função de verdade~$\tf{\lif}$.
 
 \end{document}

@@ -8,14 +8,14 @@
 
 \olfileid[pt]{mvl}{syn}{con}
 
-\olsection{Linguagens e conectivos}
+\olsection{Linguagens e Conectivos}
 
 A lógica proposicional clássica, e muitas outras lógicas, usam uma coleção fixa
 de \emph{constantes proposicionais} e \emph{conectivos}. Por
 exemplo, usamos os seguintes elementos como primitivos:
 \begin{enumerate}
-\tagitem{prvFalse}{A constante proposicional para a !!{falsity}~$\lfalse$.}{}
-\tagitem{prvTrue}{A constante proposicional para a !!{truth}~$\ltrue$.}{}
+\tagitem{prvFalse}{A constante proposicional para !!{falsity}~$\lfalse$.}{}
+\tagitem{prvTrue}{A constante proposicional para !!{truth}~$\ltrue$.}{}
 \item Os conectivos lógicos:
   \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (negação)}{}%
@@ -36,17 +36,17 @@ definidos como abreviações, tais como
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
   \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}.}{}
 
-Os mesmos conectivos também são usados em lógicas multivaloradas. Contudo,
-muitas vezes é útil incluir, por exemplo, diferentes versões da conjunção
-na mesma lógica, o que exige símbolos distintos para manter as
-versões separadas. Algumas lógicas multivaloradas também incluem
+Os mesmos conectivos também são usados em lógicas polivalentes. Contudo,
+muitas vezes é útil incluir diferentes versões, digamos, da conjunção
+na mesma lógica, e isso exigiria símbolos diferentes para manter as
+versões separadas. Algumas lógicas polivalentes também incluem
 conectivos sem equivalente na lógica clássica. Portanto, seremos um
 pouco mais gerais que o habitual.
 
 \begin{defn}
   Uma \emph{linguagem proposicional} consiste em um conjunto $\Lang L$ de
   \emph{conectivos}. Cada conectivo $\star$ tem uma \emph{aridade}; um
-  conectivo de aridade~$n$ é dito \emph{$n$-ário}.
+  conectivo de aridade~$n$ é dito \emph{de $n$ lugares}.
   Conectivos de aridade~$0$ também são chamados \emph{constantes};
   conectivos de aridade~$1$ são chamados \emph{unários}, e conectivos de
   aridade~$2$, \emph{binários}.
@@ -64,7 +64,7 @@ pouco mais gerais que o habitual.
   conectivos. Por exemplo, na lógica do produto, o símbolo da conjunção
   costuma ser $\odot$ em vez de~$\land$. Às vezes é conveniente
   acrescentar um operador novo, p.ex., o operador de determinação $\triangle$
-  ($1$-ário).
+  (de $1$ lugar).
 \end{ex}
 
 \end{document}

@@ -10,7 +10,7 @@
 
 \olsection{Matrizes}
 
-Uma lógica multivalorada é definida por sua linguagem, seu conjunto de valores de
+Uma lógica polivalente é definida por sua linguagem, seu conjunto de valores de
 verdade~$V$, um subconjunto de valores de verdade designados e funções de verdade
 para seus conectivos. Em conjunto, esses elementos são chamados de \emph{matriz}.  
 
@@ -21,7 +21,7 @@ Uma \emph{matriz} para a lógica~$\Log L$ consiste em:
 \item um conjunto de conectivos que constitui uma linguagem~$\Lang L$;
 \item um conjunto $V \neq \emptyset$ de valores de verdade;
 \item um conjunto $V^+ \subseteq V$ de valores de verdade designados;
-\item para cada conectivo $n$-ário $\star$ de $\Lang L$, uma função de
+\item para cada conectivo de $n$ lugares $\star$ em $\Lang L$, uma função de
 verdade~$\tf{\star} : V^n \to V$. Se $n = 0$, então $\tf{\star}$ é
 simplesmente um elemento de~$V$.
 \end{enumerate}
@@ -33,7 +33,7 @@ A matriz da lógica clássica~\LogCL{} consiste em:
   \item A linguagem proposicional padrão $\Lang L_0$, com
   $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \False\}$.
-  \item $\True$ é o único valor designado, O.s.\@, $V^+ = \{\True\}$.
+  \item $\True$ é o único valor designado, i.e., $V^+ = \{\True\}$.
   \item Para $\lfalse$, temos $\tf{\lfalse} = \False$. As demais
   funções de verdade são dadas pelas tabelas-verdade usuais (veja
   \olref{fig:tf-CL}).
