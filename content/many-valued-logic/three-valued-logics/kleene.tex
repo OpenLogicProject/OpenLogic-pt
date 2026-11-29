@@ -10,30 +10,30 @@
 
 \olsection{Lógicas de Kleene}
 
-Stephen Kleene introduziu duas lógicas trivaloradas motivadas por uma lógica
+Stephen Kleene introduziu duas lógicas trivalentes motivadas por uma lógica
 na qual os valores de verdade são concebidos como resultados de procedimentos
 computacionais: um procedimento pode produzir $\True$ ou $\False$, mas também pode
 não terminar. Nesse caso, o valor de verdade correspondente é
 indefinido, representado pelo valor de verdade~$\Undef$.
 
-Para calcular a negação de uma proposição~$!A$, primeiro se calcularia
-o valor de~$!A$ e, em seguida, seria devolvido o oposto do resultado. Se o
-cálculo de $!A$ não termina, o procedimento inteiro também não
+Para computar a negação de uma proposição~$!A$, você primeiro computaria
+o valor de~$!A$ e, em seguida, devolveria o oposto do resultado. Se a
+computação de $!A$ não termina, então o procedimento inteiro também não
 termina: portanto, a negação de $\Undef$ é $\Undef$.
 
-Para calcular uma conjunção $!A \land !B$, há duas opções: pode-se
-calcular primeiro~$!A$, depois $!B$, e então o resultado será $\True$ se
-o resultado de ambos for~$\True$, e $\False$ caso contrário. Se qualquer um dos
-cálculos não parar, o procedimento inteiro tampouco para. Assim,
-nesse caso, se um dos membros da conjunção for indefinido, a conjunção também será.
+Para computar uma conjunção $!A \land !B$, há duas opções: pode-se
+computar primeiro~$!A$, depois $!B$, e então o resultado seria $\True$ se
+o resultado de ambos for~$\True$, e $\False$ caso contrário. Se qualquer uma das
+computações não parar, o procedimento inteiro também não para. Assim,
+nesse caso, se uma conjuntiva é indefinida, a conjunção também é.
 O mesmo vale para a disjunção.
 
 Contudo, se pudermos avaliar $!A$ e $!B$ em paralelo, poderemos fazer melhor.
 Então, se um dos dois procedimentos parar e devolver $\False$, poderemos
 parar, pois a resposta deve ser falsa. Nesse caso, portanto, uma conjunção com
-um membro falso é falsa, mesmo que o outro seja indefinido.
-De modo semelhante, ao calcular uma disjunção em paralelo, podemos parar assim que
-o procedimento de um dos dois disjuntos devolver verdadeiro: a
+uma conjuntiva falsa é falsa, mesmo que a outra conjuntiva seja indefinida.
+De modo semelhante, ao computar uma disjunção em paralelo, podemos parar assim que
+o procedimento para um dos dois disjuntos tiver devolvido verdadeiro: a
 disjunção deve então ser verdadeira. Nesse caso, podemos saber qual é o resultado
 de uma afirmação composta, mesmo que um de seus componentes seja indefinido. Sob
 essa interpretação, poderíamos ler $\Undef$ como ``desconhecido'', e não como
@@ -48,7 +48,7 @@ A \emph{lógica forte de Kleene}~$\LogKs$ é definida pela matriz:
   \item A linguagem proposicional padrão $\Lang L_0$, com
   $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-  \item $\True$ é o único valor designado, O.s.\@, $V^+ = \{\True\}$.
+  \item $\True$ é o único valor designado, i.e., $V^+ = \{\True\}$.
   \item As funções de verdade são dadas pelas seguintes tabelas:
   \begin{center}
     \begin{tabular}{c|c} 
@@ -92,7 +92,7 @@ A \emph{lógica fraca de Kleene}~$\LogKw$ é definida pela matriz:
   \item A linguagem proposicional padrão $\Lang L_0$, com
   $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-  \item $\True$ é o único valor designado, O.s.\@, $V^+ = \{\True\}$.
+  \item $\True$ é o único valor designado, i.e., $V^+ = \{\True\}$.
   \item As funções de verdade são dadas pelas seguintes tabelas:
   \begin{center}
     \begin{tabular}{c|c} 
@@ -187,10 +187,10 @@ indefinido'':
 
 \begin{prob}
   Você consegue definir $\sim$ na lógica de Bochvar em termos de $\lnot$
-  e~$+$, O.s.\@, encontrar !!a{formula} que contenha apenas a !!{propositional
-  variable}~$p$ e não envolva $\sim$, mas sempre assuma o mesmo
-  valor de verdade que~$\mathord{\sim}p$? Dê uma tabela-verdade que demonstre
-  sua resposta.
+  e~$+$, i.e., encontrar !!a{formula} que contenha apenas a !!{propositional
+  variable}~$p$ e não envolva $\sim$, e que sempre assuma o mesmo
+  valor de verdade que~$\mathord{\sim}p$? Dê uma tabela-verdade para mostrar
+  que você está certo.
 \end{prob}
 
 

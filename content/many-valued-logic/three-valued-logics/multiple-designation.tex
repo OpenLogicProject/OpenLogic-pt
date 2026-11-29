@@ -8,10 +8,10 @@
 
 \olfileid[pt]{mvl}{thr}{mul}
 
-\olsection{Designando não apenas $\True$}
+\olsection{Designando Não Apenas $\True$}
 
 Até aqui, todas as lógicas que vimos tinham como conjunto de valores de verdade
-designados $V^+ = \{\True\}$, O.s.\@, algo conta como verdadeiro se, e somente se, seu valor de
+designados $V^+ = \{\True\}$, i.e., algo conta como verdadeiro sse seu valor de
 verdade é~$\True$. Mas também se poderia contar algo como verdadeiro se simplesmente
 não fosse~$\False$. Nesse caso, obteríamos uma lógica estipulando na
 matriz, p.ex., que $V^+ = \{\True, \Undef\}$.
@@ -22,18 +22,18 @@ A \emph{lógica do paradoxo}~$\LogLP$ é definida pela matriz:
   \item A linguagem proposicional padrão $\Lang L_0$, com
   $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-  \item $\True$ e $\Undef$ são designados, O.s.\@, $V^+ = \{\True, \Undef\}$.
+  \item $\True$ e $\Undef$ são designados, i.e., $V^+ = \{\True, \Undef\}$.
   \item As funções de verdade são as mesmas da lógica forte de Kleene.
 \end{enumerate}
 \end{defn}
 
 \begin{defn}
-A lógica de Halld\'en, a \emph{lógica do absurdo}~$\LogHal$, é definida pela matriz:
+A \emph{lógica do sem-sentido}~$\LogHal$ de Halld\'en é definida pela matriz:
 \begin{enumerate}
   \item A linguagem proposicional padrão $\Lang L_0$, com
-  $\lnot$, $\land$, $\lor$, $\lif$ e um conectivo $1$-ário~$+$.
+  $\lnot$, $\land$, $\lor$, $\lif$ e um conectivo de $1$ lugar~$+$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-  \item $\True$ e $\Undef$ são designados, O.s.\@, $V^+ = \{\True, \Undef\}$.
+  \item $\True$ e $\Undef$ são designados, i.e., $V^+ = \{\True, \Undef\}$.
   \item As funções de verdade são as mesmas da lógica fraca de Kleene, acrescidas do
   operador ``é sem sentido'':
   \begin{center}
@@ -56,7 +56,7 @@ estas \emph{têm} tautologias.
 \end{prop}
 
 \begin{proof}
-  Por \olref[syn][sub]{prop:mvl-cl}, se $\Entails[\LogLP] !A$, então
+  Pela \olref[syn][sub]{prop:mvl-cl}, se $\Entails[\LogLP] !A$, então
   $\Entails[\LogCL] !A$. Para mostrar a recíproca, mostramos que, se existe
   !!a{valuation}~$\pAssign v\colon \PVar \to \{\False, \True,
   \Undef\}$ tal que $\pValue v(!A)[\LogKs] = \False$, então existe
@@ -67,8 +67,8 @@ estas \emph{têm} tautologias.
   de $\LogLP$ que não é designado (essa é a única diferença
   entre $\LogLP$ e~$\LogKs$). Assim, se $\Entails/[\LogLP] !A$, para
   alguma !!{valuation}~$\pAssign v$, $\pValue v(!A)[\LogLP] = \pValue
-  v[\LogKs](!A) = \False$. Pela afirmação que estamos demonstrando,
-  $\pValue{v'}[\LogCL](!A) = \False$, O.s.\@, $\Entails/[\LogCL] !A$.
+  v[\LogKs](!A) = \False$. Pela afirmação que estamos provando,
+  $\pValue{v'}[\LogCL](!A) = \False$, i.e., $\Entails/[\LogCL] !A$.
   
   Para estabelecer a afirmação, primeiro definimos $\pAssign {v'}$ por
   \[
@@ -81,9 +81,9 @@ estas \emph{têm} tautologias.
   Mostramos agora, por indução em $!A$, que (a)~se $\pValue v(!A)[\LogKs]
   = \False$, então $\pValue {v'}(!A)[\LogCL] = \False$, e (b)~se
   $\pValue v(!A)[\LogKs] = \True$, então $\pValue {v'}(!A)[\LogCL] =
-  \True$.
+  \True$
   \begin{enumerate}
-    \item Base da indução: $!A \ident p$. Por
+    \item Base da indução: $!A \ident p$. Pela
     \olref[syn][val]{defn:pValue}, $\pValue v(!A)[\LogKs]
     = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$, o que implica tanto (a)
     quanto~(b).
@@ -127,18 +127,18 @@ estas \emph{têm} tautologias.
 \end{proof}
 
 \begin{prob}
-  Complete a prova de \olref[mvl][thr][mul]{prop:LP-taut-CL}, O.s.\@,
+  Complete a prova da \olref[mvl][thr][mul]{prop:LP-taut-CL}, i.e.,
   estabeleça (a) e~(b) para os casos em que $!A \ident (!B \lor !C)$
   e $!A \ident (!B \lif !C)$.
 \end{prob}
 
 \begin{prob}
-Demonstre que toda tautologia clássica é uma tautologia em~$\LogHal$.
+Prove que toda tautologia clássica é uma tautologia em~$\LogHal$.
 \end{prob}
 
 Embora tenham as mesmas tautologias que a lógica clássica, suas
 relações de consequência são diferentes. $\LogLP$, por exemplo, é
-\emph{paraconsistente}, pois $\lnot p, p \Entails/ q$; assim, o
+\emph{paraconsistente} no sentido de que $\lnot p, p \Entails/ q$, e assim o
 princípio de explosão $\lnot !A, !A \Entails !B$ não vale em
 geral. (Ele vale para alguns casos de $!A$ e $!B$, p.ex., se $!B$~é uma
 tautologia.)
@@ -156,15 +156,15 @@ tautologia.)
   \end{enumerate}
 \end{prob}
 
-O que acontece se designarmos $\Undef$ em $\LogLuk[3]$?
+E se você tornar $\Undef$ designado em $\LogLuk[3]$?
 
 \begin{defn}
-  A lógica \emph{R-Mingle trivalorada}~$\LogRM[3]$ é definida pela matriz:
+  A lógica \emph{R-Mingle 3-valente}~$\LogRM[3]$ é definida pela matriz:
   \begin{enumerate}
     \item A linguagem proposicional padrão $\Lang L_0$, com
     $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
     \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-    \item $\True$ e $\Undef$ são designados, O.s.\@, $V^+ = \{\True, \Undef\}$.
+    \item $\True$ e $\Undef$ são designados, i.e., $V^+ = \{\True, \Undef\}$.
     \item As funções de verdade são as mesmas da lógica de \L ukasiewicz~$\LogLuk[3]$.
   \end{enumerate}
 \end{defn}
@@ -186,7 +186,7 @@ P.ex., isso ocorre se, na lógica de G\"odel, tomarmos $V^+ = \{\True,
 
 \begin{prop}\ollabel{prop:gl-udes}
   A matriz com $V = \{\False, \Undef,\True\}$, $V^+=\{\True,
-  \Undef\}$ e as funções de verdade da lógica $3$-valorada de G\"odel
+  \Undef\}$ e as funções de verdade da lógica $3$-valente de G\"odel
   define a lógica clássica.
 \end{prop}
 
@@ -195,14 +195,14 @@ P.ex., isso ocorre se, na lógica de G\"odel, tomarmos $V^+ = \{\True,
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[mvl][thr][mul]{prop:gl-udes} mostrando que, para a
+Prove \olref[mvl][thr][mul]{prop:gl-udes} mostrando que, para a
   lógica~$\Log L$ definida como a lógica de G\"odel, mas com
   $V^+=\{\True,\Undef\}$, se $\Gamma \Entails/[\Log L] !B$, então
-  $\Gamma \Entails/[\LogCL] !B$. Use as ideias de
+  $\Gamma \Entails/[\LogCL] !B$. Use as ideias da
   \olref[mvl][thr][mul]{prop:LP-taut-CL}, mas, em vez de provar
   as propriedades (a) e~(b), mostre que $\pValue v(!A)[\LogGod] = \False$
-  se, e somente se, $\pValue {v'}(!A)[\LogCL] = \False$ (e, portanto, que $\pValue
-  v(!A)[\LogGod] \in \{\True,\Undef\}$ se, e somente se, $\pValue {v'}(!A)[\LogCL] =
+  sse $\pValue {v'}(!A)[\LogCL] = \False$ (e, portanto, que $\pValue
+  v(!A)[\LogGod] \in \{\True,\Undef\}$ sse $\pValue {v'}(!A)[\LogCL] =
   \True$). Explique por que isso estabelece a proposição.
 \end{prob}
 

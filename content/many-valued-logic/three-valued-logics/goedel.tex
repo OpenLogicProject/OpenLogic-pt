@@ -10,17 +10,17 @@
 
 \olsection{Lógicas de G\"odel}
 
-Kurt G\"odel introduziu uma sequência de lógicas $n$-valoradas, cada uma das quais
+Kurt G\"odel introduziu uma sequência de lógicas $n$-valentes, cada uma das quais
 contém todas as !!{formula}s válidas na lógica intuicionista e está
 contida na lógica clássica. Eis a primeira que apresenta interesse:
 
 \begin{defn}\ollabel{defn:goedel}
-A \emph{lógica $3$-valorada de G\"odel}~$\LogGod$ é definida pela matriz:
+A \emph{lógica $3$-valente de G\"odel}~$\LogGod$ é definida pela matriz:
 \begin{enumerate}
   \item A linguagem proposicional padrão $\Lang L_0$, com
   $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-  \item $\True$ é o único valor designado, O.s.\@, $V^+ = \{\True\}$.
+  \item $\True$ é o único valor designado, i.e., $V^+ = \{\True\}$.
   \item Para $\lfalse$, temos $\tf{\lfalse} = \False$. As funções de
   verdade dos demais conectivos são dadas pelas seguintes
   tabelas:
@@ -64,7 +64,7 @@ Você observará que as tabelas-verdade de $\land$ e~$\lor$ são as
 mesmas das lógicas de \L ukasiewicz e forte de Kleene, mas as tabelas-verdade
 de $\lnot$ e~$\lif$ diferem em cada uma. Na lógica de G\"odel,
 $\tf{\lnot}(\Undef) = \False$. Em contraste com as lógicas de \L ukasiewicz e
-Kleene, $\tf{\lif}(\Undef, \False) = \False$; em contraste com a
+de Kleene, $\tf{\lif}(\Undef, \False) = \False$; em contraste com a
 lógica de Kleene (mas como na de \L ukasiewicz), $\tf{\lif}(\Undef,
 \Undef) = \True$.
 

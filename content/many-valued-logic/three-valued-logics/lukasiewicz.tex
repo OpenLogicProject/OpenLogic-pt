@@ -11,11 +11,11 @@
 \olsection{Lógica de \L ukasiewicz}
 
 Uma das primeiras propostas publicadas e desenvolvidas de uma lógica
-multivalorada deve-se ao filósofo polonês Jan \L ukasiewicz, em 1921. \L
+polivalente deve-se ao filósofo polonês Jan \L ukasiewicz, em 1921. \L
 ukasiewicz foi motivado pelo problema aristotélico da batalha naval: parece
 que, \emph{hoje}, a sentença ``Haverá uma batalha naval
 amanhã'' não é verdadeira nem falsa: seu valor de verdade ainda não está
-determinado. \L ukasiewicz propôs introduzir um terceiro valor de verdade
+estabelecido. \L ukasiewicz propôs introduzir um terceiro valor de verdade
 para tais sentenças ``contingentes futuras''.
 \begin{quote}
 Posso supor, sem contradição, que minha presença em Varsóvia em um
@@ -41,24 +41,24 @@ incomum hoje, a saber, no sentido de possível, mas não necessário.}
 As funções de verdade dos conectivos $\lnot$, $\land$ e $\lor$
 são fáceis de determinar segundo essa interpretação: a negação de uma sentença
 contingente futura também é uma sentença contingente futura; portanto,
-$\tf{\lnot}(\Undef) = \Undef$. Se um dos membros de uma
-conjunção é indeterminado e o outro é verdadeiro, a conjunção também é
-indeterminada---afinal, conforme o resultado futuro do membro
-contingente, a conjunção pode acabar sendo verdadeira ou
-falsa. Portanto, 
+$\tf{\lnot}(\Undef) = \Undef$. Se uma conjuntiva de uma
+conjunção é indeterminada e a outra é verdadeira, a conjunção também é
+indeterminada---afinal, dependendo do que a conjuntiva contingente
+futura acabar sendo, a conjunção pode acabar sendo verdadeira, e pode
+acabar sendo falsa. Portanto,
 \[
     \tf{\land}(\True, \Undef) =
 \tf{\land}(\Undef, \True) =
 \Undef.
 \]
-Se o outro membro for falso, contudo, a conjunção não poderá
-vir a ser verdadeira; portanto, \[\tf{\land}(\False, \Undef) =
+Se a outra conjuntiva for falsa, contudo, a conjunção não poderá
+acabar sendo verdadeira; portanto, \[\tf{\land}(\False, \Undef) =
 \tf{\land}(\False, \Undef) = \False.\]
-Os demais valores (quando os argumentos são valores de verdade determinados, $\True$
-ou $\False$, são os mesmos da lógica clássica.
+Os demais valores (se os argumentos são valores de verdade estabelecidos, $\True$
+ou $\False$, são como na lógica clássica.
 
 Para o condicional, a situação é um pouco mais delicada. Suponha que $q$
-seja uma sentença contingente futura. Se $p$ for falsa, então $p \lif q$
+seja uma afirmação contingente futura. Se $p$ for falsa, então $p \lif q$
 será verdadeira, seja qual for o resultado de $q$; portanto, devemos definir
 $\tf{\lif}(\False, \Undef) = \True$. E, se $p$ for verdadeira, então
 $q \lif p$ será verdadeira, seja qual for o resultado de $q$; portanto,
@@ -76,12 +76,12 @@ estipulou $\tf{\lif}(\Undef, \Undef) =
 \True$.
 
 \begin{defn}\ollabel{def:lukasiewicz}
-A lógica trivalorada de \L ukasiewicz é definida pela matriz:
+A lógica trivalente de \L ukasiewicz é definida pela matriz:
 \begin{enumerate}
   \item A linguagem proposicional padrão $\Lang L_0$, com
   $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
-  \item $\True$ é o único valor designado, O.s.\@, $V^+ = \{\True\}$.
+  \item $\True$ é o único valor designado, i.e., $V^+ = \{\True\}$.
   \item As funções de verdade são dadas pelas seguintes tabelas:
   \begin{center}
     \begin{tabular}{c|c} 
@@ -140,7 +140,7 @@ v(!A)$ coincidirá com seu valor de verdade clássico.
 \end{prob}
 
 Muitas tautologias clássicas \emph{são} também tautologias em \LogLuk[3],
-por exemplo, $\lnot p \lif (p \lif q)$. Assim como na lógica clássica, podemos
+p.ex., $\lnot p \lif (p \lif q)$. Assim como na lógica clássica, podemos
 usar tabelas-verdade para verificar isso:
 \begin{center}
 \begin{tabular}{cc|cccccc}
@@ -167,7 +167,7 @@ usar tabelas-verdade para verificar isso:
   (Em \olref[mvl][thr][luk]{prob:luk-taut-2} e
   \olref[mvl][thr][luk]{prob:luk-taut-3}, tome $!A \liff !B$ como uma
   abreviação de $(!A \lif !B) \land (!B \lif !A)$, ou consulte sua
-  solução de \olref[mvl][thr][luk]{prob:luk-iff}.)
+  solução do \olref[mvl][thr][luk]{prob:luk-iff}.)
 \end{prob}
 
 \begin{prob}
@@ -179,7 +179,7 @@ usar tabelas-verdade para verificar isso:
   \end{enumerate}
 \end{prob}
 
-Poder-se-ia então pensar que, embora nem todas as tautologias clássicas
+Poder-se-ia talvez pensar, portanto, que, embora nem todas as tautologias clássicas
 sejam tautologias em~$\LogLuk[3]$, elas deveriam ao menos assumir
 o valor~$\True$ ou o valor~$\Undef$ em toda
 !!{valuation}. Não é assim. Um contraexemplo é dado por
@@ -200,7 +200,7 @@ que é $\False$ se $p$ for~$\Undef$.
 \end{prob}
 
 \L ukasiewicz esperava construir uma lógica da possibilidade com base em seu
-sistema trivalorado, introduzindo um conectivo unário $\Diamond
+sistema trivalente, introduzindo um conectivo de um lugar $\Diamond
 !A$ (para ``$!A$ é possível'') e um $\Box !A$ correspondente (para ``$!A$
 é necessário''):
 \begin{center}
@@ -220,8 +220,8 @@ sistema trivalorado, introduzindo um conectivo unário $\Diamond
     $\False$ & $\False$ 
   \end{tabular}
 \end{center}
-Em outras palavras, $p$ é possível se, e somente se, ainda não estiver determinado como falso;
-e $p$ é necessário se, e somente se, já estiver determinado como verdadeiro.
+Em outras palavras, $p$ é possível sse ainda não estiver estabelecido como falso;
+e $p$ é necessário sse já estiver estabelecido como verdadeiro.
 
 \begin{prob}
   Mostre que $\Box p \liff \lnot\Diamond \lnot p$ e $\Diamond p \liff
@@ -230,9 +230,9 @@ e $p$ é necessário se, e somente se, já estiver determinado como verdadeiro.
 \end{prob}
 
 Contudo, as deficiências dessa lógica modal proposta logo se tornaram
-evidentes: qualquer que seja o resultado, $p \land \lnot p$ nunca poderá
-ser verdadeira. Portanto, mesmo que isso não esteja agora determinado (e seja, por isso,
-indeterminado), deve contar como impossível, O.s.\@, $\lnot \Diamond(p
+evidentes: aconteça o que acontecer, $p \land \lnot p$ nunca poderá
+acabar sendo verdadeira. Portanto, mesmo que não esteja estabelecida agora (e seja, portanto,
+indeterminada), ela deveria contar como impossível, i.e., $\lnot \Diamond(p
 \land \lnot p)$ deveria ser uma tautologia. No entanto, se $\pAssign v(p) =
 \Undef$, então $\pValue v(\lnot \Diamond(p \land \lnot p)) =
 \Undef$. Embora \L ukasiewicz estivesse certo ao afirmar que dois valores de
