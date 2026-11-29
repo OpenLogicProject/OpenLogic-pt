@@ -4,7 +4,7 @@
 % É carregado por open-logic.sty depois do open-logic-config.sty inglês e
 % antes do ficheiro de configuração de cada livro (\oljobname-config.sty).
 %
-% O vocabulário é o do livro Conjuntos, Lógica, Computação (SLC). Os
+% Traduz os tokens e as macros do open-logic-config.sty inglês. Os
 % ficheiros de configuração de cada livro guardam apenas as substituições
 % que o livro inglês correspondente faz (p.ex., o SLC inglês troca
 % «enumerable» por «countable»; o SLC português troca «enumerável» por
@@ -247,6 +247,67 @@
 \fi
 
 % ----------------------------------------------------------------------
+% Notas do tradutor
+% ----------------------------------------------------------------------
+%
+% \definentrad{chave}{texto} guarda o texto de uma nota (acrescenta
+% «(N. do T.)»); \ntrad{chave} imprime-a em rodapé no máximo uma vez por
+% parte do livro (e uma vez antes do corpo principal, se o termo aparecer
+% no prefácio). O contador de cada nota volta a zero no início de cada
+% \part (com ou sem asterisco; \olpart usa \part) e em \mainmatter.
+
+\newcommand{\olntchaves}{}
+\newcommand{\olntrepor}[1]{\expandafter\gdef\csname olnt:feita:#1\endcsname{0}}
+\newcommand{\definentrad}[2]{%
+  \expandafter\gdef\csname olnt:texto:#1\endcsname{#2 (N.~do~T.)}%
+  \olntrepor{#1}%
+  \expandafter\gdef\expandafter\olntchaves\expandafter{\olntchaves\olntrepor{#1}}}
+\newcommand{\ntrad}[1]{%
+  \ifcsname olnt:texto:#1\endcsname
+    \ifnum\csname olnt:feita:#1\endcsname=0
+      \expandafter\gdef\csname olnt:feita:#1\endcsname{1}%
+      \footnote{\csname olnt:texto:#1\endcsname}%
+    \fi
+  \fi}
+\AddToHook{cmd/part/before}{\olntchaves}
+\AddToHook{cmd/mainmatter/before}{\olntchaves}
+
+\definentrad{eventualmente}{Neste texto, ``eventualmente'' traduz o inglês
+  \emph{eventually}: em algum momento, mais cedo ou mais tarde. Não
+  significa ``possivelmente'' nem ``ocasionalmente''.}
+\definentrad{conjuntando}{``Conjuntando'' e ``disjuntando'' traduzem os
+  ingleses \emph{conjunct} e \emph{disjunct}: cada uma das fórmulas
+  ligadas por uma conjunção ou por uma disjunção. ``Disjunto'' fica
+  reservado para \emph{disjoint}.}
+\definentrad{ool}{``OOL'' abrevia ``lógica de ordem 0'': a lógica
+  proposicional (verofuncional), vista como o fragmento da lógica de
+  predicados em que todos os predicados têm aridade 0. O original usa PL
+  (\emph{propositional logic}). Segue o padrão de FOL, SOL e HOL.}
+\definentrad{teoretico}{Os adjetivos em ``-teorético'' traduzem os
+  ingleses em \emph{-theoretic}: ``prova-teorético'' quer dizer ``da
+  teoria da prova'', ``conjunto-teorético'' quer dizer ``da teoria dos
+  conjuntos'', e assim por diante.}
+\definentrad{quadro}{``Quadro'' traduz o inglês \emph{frame}. Na
+  literatura em português encontra-se também o termo inglês sem
+  tradução.}
+\definentrad{conversa}{``Conversa'' traduz o inglês \emph{converse}: a
+  conversa de ``se $A$, então $B$'' é ``se $B$, então $A$''; a conversa de
+  uma relação $R$ relaciona $y$ com $x$ quando $R$ relaciona $x$ com $y$.
+  Também se diz ``recíproca''.}
+\definentrad{potencia}{``Conjunto potência'' traduz o inglês \emph{power
+  set}. Também se chama ``conjunto das partes''.}
+\definentrad{mundoatual}{``Mundo atual'' traduz o inglês \emph{actual
+  world}: o mundo que efetivamente se dá, por oposição aos meramente
+  possíveis. Não significa ``o mundo de hoje''.}
+\definentrad{temposverbais}{``Lógica dos tempos verbais'' traduz o inglês
+  \emph{tense logic}. ``Lógica temporal'' fica para \emph{temporal
+  logic}.}
+\definentrad{alegacao}{``Alegação'' traduz o inglês \emph{claim}: o que se
+  afirma e se vai provar. Também se diz ``afirmação''.}
+\definentrad{sorte}{``Sorte'' traduz o inglês \emph{sort}: um tipo de
+  objetos de um domínio. Não significa ``acaso''.}
+
+% ----------------------------------------------------------------------
 % Montagem
 % ----------------------------------------------------------------------
 
@@ -274,14 +335,11 @@
   \fi
 }
 
-% - Figuras com \olasset: [H] mantém os diagramas na ordem do texto (evita
-%   saltarem para o topo da página seguinte).
-\RequirePackage{float}
 \RequirePackage{needspace}
 
-% - open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Com [H], isso
-%   cola o diagrama ao parágrafo anterior; igualamos ao espaço
-%   diagrama→legenda.
+% - open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Nas figuras
+%   colocadas no meio do texto, isso cola o diagrama ao parágrafo anterior;
+%   igualamos ao espaço diagrama→legenda.
 \AtBeginDocument{%
   \setlength{\intextsep}{\abovecaptionskip}%
   \makeatletter
