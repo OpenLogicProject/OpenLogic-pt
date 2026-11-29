@@ -18,7 +18,7 @@ com a caracterização usual por tabelas de verdade para os operadores não
 modais.
 
 \begin{defn}\ollabel{defn:mmodels}
-  A \emph{verdade de !!a{formula}~$!A$ em~$w$} em um~$\mModel M$,
+  A \emph{verdade de !!a{formula}~$!A$ em~$w$} em um modelo~$\mModel M$,
   em símbolos: $\mSat{M}{!A}[w]$, é definida indutivamente como segue:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Nunca $\mSat{M}{\lfalse}[w]$}.}{}
@@ -90,7 +90,7 @@ $Rww'$, então $\mSat/{M}{\Diamond !A}[w]$, para qualquer~$!A$.
     tal que $Rww'$, $\mSat{M}{!A}[w']$. Novamente pela definição de
     $\mSat{M}{}[w]$, isso ocorre sse $\mSat{M}{\Box !A}[w]$.
     \item \iftag{probDiamond}{Exercício.}{$\mSat{M}{\lnot\Box\lnot !A}[w]$ sse
-      $\mSat/{M}{\Box\lnot !A}$. $\mSat{M}{\Box\lnot !A}[w]$ sse para todo
+      $\mSat/{M}{\Box\lnot !A}[w]$.$\mSat{M}{\Box\lnot !A}[w]$ sse para todo
       $w'$ tal que $Rww'$, $\mSat{M}{\lnot !A}[w']$. Logo,
       $\mSat/{M}{\Box\lnot !A}[w]$ sse para algum $w'$ tal que $Rww'$,
       $\mSat/{M}{\lnot !A}[w']$. Também temos $\mSat/{M}{\lnot

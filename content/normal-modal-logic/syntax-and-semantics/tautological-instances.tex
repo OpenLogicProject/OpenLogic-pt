@@ -59,7 +59,7 @@ toda instância tautológica seja válida.
       &\qquad \text{pois $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}} \ident !D_i$}.
       \end{align*}}
-  \tagitem{prvFalse}{\indcase{!A}{\lnot !B}{%
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
         \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
         &\qquad \text{pela definição de $\pSat{v}{}$};\\
@@ -69,7 +69,7 @@ toda instância tautológica seja válida.
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{pela definição de $\pSat{v}{}$}.
+        &\qquad \text{pela definição de $\mSat{M}{}[w]$}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -120,7 +120,7 @@ toda instância tautológica seja válida.
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{ou } \pSat{v}{!B} \text{ e } \pSat{v}{!C}\\
         & \text{ou } \pSat/{v}{!B} \text{ e } \pSat/{v}{!C}\\
         &\qquad \text{pela definição de $\pSat{v}{}$}\\
