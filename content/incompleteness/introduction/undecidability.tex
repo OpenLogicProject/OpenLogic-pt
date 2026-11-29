@@ -8,12 +8,12 @@
 
 \olfileid[pt]{inc}{int}{dec}
 
-\olsection{Indecidibilidade e incompletude}
+\olsection{Indecidibilidade e Incompletude}
 
-A prova dos teoremas da incompletude de G\"odel exige a aritmetização
+A prova de G\"odel dos teoremas da incompletude exige a aritmetização
 da sintaxe. Mas, mesmo sem ela, podemos obter alguns resultados
-interessantes apenas com a hipótese de que uma teoria !!{represents}
-todas as relações !!{decidable}. A prova é um argumento diagonal
+interessantes apenas sob a suposição de que uma teoria !!{represents}
+todas as relações !!{decidable}s. A prova é um argumento diagonal
 semelhante à prova da indecidibilidade do problema da parada.
 
 \begin{thm}
@@ -22,11 +22,11 @@ Se $\Gamma$ é uma teoria consistente que !!{represents} toda relação
 \end{thm}
 
 \begin{proof}
-Suponha que $\Gamma$ fosse !!{decidable}. Mostraremos que, se $\Gamma$
+Suponha que $\Gamma$ fosse !!{decidable}. Mostramos que, se $\Gamma$
 !!{represents} toda relação !!{decidable}, então ela deve ser
 inconsistente.
 
-Propriedades !!^{decidable} (relações de um lugar) são representadas
+Propriedades !!{decidable}s (relações de um lugar) são representadas
 por !!{formula}s com uma variável livre. Seja $!A_0(x)$, $!A_1(x)$,
 \dots, uma enumeração computável de todas essas !!{formula}s. Considere
 agora o seguinte conjunto $D \subseteq \Nat$:
@@ -35,15 +35,15 @@ D = \Setabs{n}{\Gamma \Proves \lnot !A_n(\num{n})}
 \]
 O conjunto $D$ é !!{decidable}, pois podemos testar se $n \in D$
 computando primeiro $!A_n(x)$ e, a partir dela,
-$\lnot !A_n(\num{n})$. Evidentemente, substituir o termo $\num{n}$ por
+$\lnot !A_n(\num{n})$. Evidentemente, substituir pelo termo $\num{n}$
 toda ocorrência livre de $x$ em $!A_n(x)$ e prefixar
-$!A(\num{n})$ por $\lnot$ é uma operação mecânica. Por hipótese,
+$!A(\num{n})$ com $\lnot$ é uma questão mecânica. Por hipótese,
 $\Gamma$ é !!{decidable}, de modo que podemos testar se
 $\lnot !A(\num{n}) \in \Gamma$. Se pertencer, $n \in D$; se não
 pertencer, $n \notin D$. Logo, $D$ também é !!{decidable}.
 
-Como $\Gamma$ !!{represents} todas as propriedades !!{decidable}, ela
-!!{represents}~$D$. E as !!{formula}s que !!{represents} $D$
+Como $\Gamma$ !!{represents} todas as propriedades !!{decidable}s, ela
+!!{represents}~$D$. E as !!{formula}s que !!{represents}s $D$
 em~$\Gamma$ estão todas entre $!A_0(x)$, $!A_1(x)$, \dots. Seja, então,
 $d$ um número tal que $!A_d(x)$ !!{represents} $D$ em~$\Gamma$. Se
 $d \notin D$, então, como $!A_d(x)$ !!{represents}~$D$,
@@ -59,53 +59,54 @@ inconsistente.
 
 \begin{explain}
 O teorema anterior mostra que nenhuma teoria consistente que
-!!{represents} todas as relações !!{decidable} pode ser !!{decidable}.
+!!{represents} todas as relações !!{decidable}s pode ser !!{decidable}.
 Mostraremos que $\Th{Q}$ de fato !!{represents} todas as relações
-!!{decidable}; isso significa que todas as teorias que incluem
+!!{decidable}s; isso significa que todas as teorias que incluem
 $\Th{Q}$, como $\Th{PA}$ e $\Th{TA}$, também as representam e, por
-conseguinte, tampouco são !!{decidable}. (Como todas essas teorias são
-verdadeiras no modelo padrão, todas são consistentes.)
+conseguinte, também não são !!{decidable}s. (Como todas essas teorias
+são verdadeiras no modelo padrão, todas são consistentes.)
 
 Também podemos usar esse resultado para obter uma versão fraca do
-primeiro teorema da incompletude. Toda teoria !!{axiomatizable} e
-!!{complete} é !!{decidable}. Assim, teorias consistentes que são
-!!{axiomatizable} e !!{represents} todas as propriedades !!{decidable}
-não podem ser !!{complete}.
+primeiro teorema da incompletude. Toda teoria que é !!{axiomatizable} e
+completa é !!{decidable}. Teorias consistentes que são
+!!{axiomatizable}s e !!{represents}s todas as propriedades
+!!{decidable}s não podem, então, ser completas.
 \end{explain}
 
 \begin{thm}
-Se $\Gamma$ é !!{axiomatizable} e !!{complete}, então é !!{decidable}.
+Se $\Gamma$ é !!{axiomatizable} e completa, ela é !!{decidable}.
 \end{thm}
 
 \begin{proof}
 Toda teoria inconsistente é !!{decidable}, pois teorias inconsistentes
 contêm todas as !!{sentence}s; assim, a resposta à pergunta ``$!A \in
-\Gamma$?'' é sempre ``sim'', O.s.\@, pode ser decidida.
+\Gamma$?'' é sempre ``sim'', i.e., pode ser decidida.
 
 Suponha, então, que $\Gamma$ seja consistente e, além disso,
-!!{axiomatizable} e !!{complete}. Como $\Gamma$ é !!{axiomatizable},
-ela é !!{computably enumerable}. Com efeito, podemos enumerar por uma
+!!{axiomatizable} e completa. Como $\Gamma$ é !!{axiomatizable},
+ela é !!{computably enumerable}. Pois podemos enumerar por uma
 função computável todas as !!{derivation}s corretas a partir dos
 axiomas de~$\Gamma$. De uma !!{derivation} correta podemos computar a
 !!{sentence} que ela !!{derive}; conjuntamente, portanto, há uma função
 computável que enumera todos os teoremas de~$\Gamma$. Uma !!{sentence}
 é teorema de~$\Gamma$ sse $\lnot !A$ não é teorema, pois $\Gamma$
-é consistente e !!{complete}. Podemos, então, decidir se
-$!A \in \Gamma$ da seguinte maneira. Enumeramos todos os teoremas de
+é consistente e completa. Podemos, portanto, decidir se
+$!A \in \Gamma$ da seguinte maneira. Enumere todos os teoremas de
 $\Gamma$. Quando $!A$ aparece nessa lista, sabemos que
-$\Gamma \Proves !A$. Quando $\lnot !A$ aparece nela, sabemos que
-$\Gamma \Proves/ !A$. Como $\Gamma$ é !!{complete}, um desses casos
-acabará ocorrendo e o procedimento acabará produzindo uma resposta.
+$\Gamma \Proves !A$. Quando $\lnot !A$ aparece nessa lista, sabemos que
+$\Gamma \Proves/ !A$. Como $\Gamma$ é completa, um desses casos
+ocorre em algum momento, de modo que o procedimento produz uma resposta
+em algum momento.
 \end{proof}
 
 \begin{cor}
 \ollabel{cor:incompleteness}
 Se $\Gamma$ é consistente, !!{axiomatizable} e !!{represents} toda
-propriedade !!{decidable}, então não é !!{complete}.
+propriedade !!{decidable}, ela não é completa.
 \end{cor}
 
 \begin{proof}
-Se $\Gamma$ fosse !!{complete}, seria !!{decidable} pelo teorema
+Se $\Gamma$ fosse completa, seria !!{decidable} pelo teorema
 anterior (pois é !!{axiomatizable} e consistente). Mas, como $\Gamma$
 !!{represents} toda propriedade !!{decidable}, ela não é !!{decidable},
 pelo primeiro teorema.
@@ -118,13 +119,13 @@ propriedades decidíveis.
 \end{prob}
 
 Uma vez estabelecido que, p.ex., $\Th{Q}$ !!{represents} todas
-as propriedades !!{decidable}, o corolário nos diz que $\Th{Q}$ deve
+as propriedades !!{decidable}s, o corolário nos diz que $\Th{Q}$ deve
 ser incompleta. Contudo, sua prova não fornece um exemplo de
-!!{sentence} independente; apenas mostra que tal !!a{sentence} deve
-existir. Para obtê-lo, precisamos aritmetizar a sintaxe e seguir a ideia
-original da prova de G\"odel. E, naturalmente, ainda precisamos mostrar
-a primeira afirmação: que $\Th{Q}$ de fato !!{represents} todas as
-propriedades !!{decidable}.
+!!{sentence} independente; apenas mostra que tal !!{sentence} deve
+existir. Para isso, temos de aritmetizar a sintaxe e seguir a ideia
+original da prova de G\"odel. E, naturalmente, ainda temos de mostrar
+a primeira afirmação, a saber, que $\Th{Q}$ de fato !!{represents} todas
+as propriedades !!{decidable}s.
 
 Convém observar que nem toda teoria \emph{interessante} é incompleta ou
 indecidível. Há muitas teorias suficientemente fortes para descrever
@@ -132,7 +133,7 @@ fatos matemáticos interessantes que não satisfazem as condições do
 resultado de G\"odel. Por exemplo,
 $\Th{Pres} = \Setabs{!A \in \Lang{L_{A^+}}}{\Sat{N}{!A}}$, o conjunto
 das !!{sentence}s da linguagem da aritmética sem~$\times$ que são
-verdadeiras no modelo padrão, é completo e decidível. Essa teoria é
+verdadeiras no modelo padrão, é tanto completo quanto decidível. Essa teoria é
 chamada aritmética de Presburger e prova todas as verdades sobre os
 números naturais que podem ser formuladas apenas com $\Obj{0}$,
 $\prime$ e~$+$.
