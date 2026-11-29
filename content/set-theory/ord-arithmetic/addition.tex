@@ -50,7 +50,7 @@ Para quaisquer ordinais $\alpha$, $\beta$, sua soma é $\alpha \ordplus
 \noindent
 Note que abusamos ligeiramente da notação aqui; estritamente deveríamos escrever ``$\Setabs{\tuple{x,y}\in (\alpha\disjointsum\beta)^2}{x \rlexless y}$'' no lugar de ``$\rlexless$''. Por brevidade, porém, continuaremos a abusar da notação dessa maneira no que segue.
 
-O seguinte resultado, junto com
+O seguinte resultado, junto com o
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}, confirma que nossa
 definição é bem formada:
 
@@ -124,7 +124,7 @@ em vez de ``$\beta \ordplus 1$'').
 Há, então, duas maneiras diferentes de definir operações nos
 ordinais. Podemos defini-las \emph{sinteticamente}, construindo explicitamente um conjunto bem ordenado e considerando seu tipo de ordem. Ou
 podemos defini-las \emph{recursivamente}, apenas estabelecendo as equações
-de recursão. Feito corretamente, porém, o resultado é idêntico. Pois
+de recursão. Feito corretamente, porém, o resultado é idêntico. Pois o
 \olref[ordinals][ordtype]{thmOrdinalRepresentation} garante
 que essas equações de recursão determinam ordinais \emph{únicos}.
 
@@ -148,14 +148,14 @@ Se $\alpha, \beta, \gamma$ são ordinais, então:
 
 \begin{proof}
 Provamos \olref{ordaddition3}, deixando o resto como exercício. A
-prova é por Indução Transfinita Simples sobre $\gamma$, usando
+prova é por Indução Transfinita Simples sobre $\gamma$, usando o
 \olref{ordadditionrecursion}. Quando $\gamma = 0$:
 \[
 (\alpha \ordplus  \beta) \ordplus  0 = \alpha \ordplus  \beta  = \alpha \ordplus  (\beta \ordplus  0)
 \]
 Quando $\gamma = \delta\ordplus 1$, suponha por indução que $(\alpha
 \ordplus  \beta) \ordplus  \delta = \alpha \ordplus  (\beta \ordplus
-\delta)$; agora, usando \olref{ordadditionrecursion} três vezes:
+\delta)$; agora, usando o \olref{ordadditionrecursion} três vezes:
 \begin{align*}
 	(\alpha \ordplus  \beta) \ordplus  (\delta \ordplus  1) & = ((\alpha \ordplus  \beta) \ordplus  \delta)\ordplus 1\\
 	& = (\alpha \ordplus  (\beta \ordplus  \delta)) \ordplus  1\\
