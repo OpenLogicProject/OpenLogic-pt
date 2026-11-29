@@ -143,7 +143,7 @@ O truque é manter a generalidade ao longo da prova. Você começa
 supondo que um objeto arbitrário (``$x$'') tem a propriedade~$P$, e
 mostra (com base apenas em definições ou no que lhe é permitido supor)
 que $x$ tem a propriedade~$Q$. Como você não estipulou o que
-$x$ é especificamente, a não ser que ele tem a propriedade $P$, então você pode
+$x$ é especificamente, exceto que ele tem a propriedade $P$, então você pode
 afirmar que tudo que tem $P$ tem a propriedade~$Q$. Em suma, $x$ é um
 substituto para \emph{todas} as coisas com a propriedade~$P$.
 
@@ -204,7 +204,7 @@ D \cup E$.
 
   \begin{quote}
   Até aqui só desempacotamos definições!{} Reformulamos nossa
-  proposição sem $\subseteq$ e $\cup$ e ficamos tentando
+  proposição sem $\subseteq$ e $\cup$ e nos resta tentar
   provar uma alegação condicional universal. Pelo que discutimos
   acima, isso é feito supondo que $x$ é algo a respeito do qual
   supomos que a parte do ``se'' é verdadeira, e passaremos a mostrar que a
@@ -238,7 +238,7 @@ prova desse tipo pode ser complicada. Tipicamente, ela envolve
 objeto assim definido tem a propriedade exigida. Encontrar o objeto certo
 pode ser difícil, provar que ele tem a propriedade exigida pode ser difícil,
 e às vezes é até complicado mostrar que você teve sucesso em
-definir um objeto!{}
+definir algum objeto!{}
 
 Em geral, você escreveria isso especificando o objeto, p.ex., ``seja
 $x$ \dots'' (em que \dots{} especifica qual objeto você tem em
@@ -279,7 +279,7 @@ ou ela é uma hipótese que você pode usar), digamos, ``para algum~$x$, $x \in 
 pode simplesmente fingir que tem um nome para uma das coisas que sua
 hipótese diz existir. Como $A$ contém pelo menos uma coisa, há
 coisas a que esse nome poderia se referir. É claro que você pode não ser
-capaz de escolher uma ou de descrevê-la mais (a não ser que ela é
+capaz de escolher uma ou de descrevê-la mais (exceto que ela está
 $\in A$). Mas, para os fins da prova, você pode fingir que
 a escolheu e dar-lhe um nome. É importante escolher um
 nome que você ainda não tenha usado (ou que apareça nas suas
@@ -297,7 +297,7 @@ Se $A \neq \emptyset$, então $A \cup B \neq \emptyset$.
 \begin{proof}
   Suponha $A \neq \emptyset$. Então, para algum $x$, $x \in A$. 
   \begin{quote}
-    Aqui apenas reenunciamos a hipótese da
+    Aqui, primeiro, apenas reenunciamos a hipótese da
     proposição. Essa hipótese, i.e., $A \neq \emptyset$, esconde uma
     alegação existencial, à qual você só chega desempacotando algumas
     definições. A definição de $=$ nos diz que $A = \emptyset$
