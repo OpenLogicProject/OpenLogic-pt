@@ -77,11 +77,11 @@ são semelhantes.
 \begin{proof}
   Provamos a contrapositiva. Suponha $\Gamma \Entails/[\LogCL] !B$.
   Então existe alguma !!{valuation}~$\pAssign v\colon \PVar \to
-  \{\True, \False\}$ tal que $\pValue v[\LogCL](!A) = \True$ para todo
+  \{\True, \False\}$ tal que $\pValue v[\LogCL](!A) = \True$ para toda
   $!A \in \Gamma$ e $\pValue v[\LogCL](!B) = \False$. Como $\True,
   \False \in V$, a !!{valuation}~$\pAssign v$ também é !!a{valuation}
   para~$\Log L$. Pela \olref{prop:mvl-cl}, $\pValue v[\Log L](!A) =
-  \True$ para todo $!A \in \Gamma$ e $\pValue v[\Log L](!B) = \False$.
+  \True$ para toda $!A \in \Gamma$ e $\pValue v[\Log L](!B) = \False$.
   Como $\True \in V^+$ e $\False \notin V^+$, isso significa que $\pAssign v
   \Entails[\Log L] \Gamma$ e $\pAssign v \Entails/[\Log L] !B$,
   i.e., $\Gamma \Entails/[\Log L] !B$.
