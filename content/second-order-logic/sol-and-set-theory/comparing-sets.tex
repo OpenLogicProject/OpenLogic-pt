@@ -8,48 +8,49 @@
 
 \olfileid[pt]{sol}{set}{cmp}
 
-\olsection{Comparação de conjuntos}
+\olsection{Comparando Conjuntos}
 
 \begin{prop}
-A !!{formula} $\lforall[x][(X(x) \lif Y(x))]$ define a relação de inclusão,
-O.s.\@, $\Sat{M}{\lforall[x][(X(x) \lif Y(x))]}[s]$ sse
+A !!{formula} $\lforall[x][(X(x) \lif Y(x))]$ define a relação de subconjunto,
+i.e., $\Sat{M}{\lforall[x][(X(x) \lif Y(x))]}[s]$ sse
 $s(X) \subseteq s(Y)$.
 \end{prop}
 
 \begin{prop}
 A !!{formula} $\lforall[x][(X(x) \liff Y(x))]$ define a relação de
-identidade em conjuntos, O.s.\@,
+identidade sobre conjuntos, i.e.,
 $\Sat{M}{\lforall[x][(X(x) \liff Y(x))]}[s]$ sse $s(X) = s(Y)$.
 \end{prop}
 
 \begin{prop}
 A !!{formula} $\lexists[x][X(x)]$ define a propriedade de não ser vazio,
-O.s.\@, $\Sat{M}{\lexists[x][X(x)]}[s]$ sse $s(X) \neq \emptyset$.
+i.e., $\Sat{M}{\lexists[x][X(x)]}[s]$ sse $s(X) \neq \emptyset$.
 \end{prop}
 
-Um conjunto~$X$ não é maior que um conjunto~$Y$, $\cardle{X}{Y}$, sse
-existe !!a{injective} função $f\colon X \to Y$. Como podemos expressar que
-uma função é injetiva e também que seus valores para argumentos em~$X$
-pertencem a~$Y$, podemos ainda definir a relação de não ser maior que entre
+Um conjunto~$X$ não é maior do que um conjunto~$Y$, $\cardle{X}{Y}$, sse
+existe uma função !!{injective} $f\colon X \to Y$. Como podemos expressar que
+(para argumentos em~$X$) uma função tem valores em~$Y$ e é injetora,
+também podemos definir a relação de não ser maior do que sobre
 subconjuntos do domínio.
 
 \begin{prop}
 A fórmula
-\[
-\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land \lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
+\begin{multline*}
+\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
+\lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif
       \eq[x][y])]])]
-\]
-define a relação de não ser maior que.
+\end{multline*}
+define a relação de não ser maior do que.
 \end{prop}
 
 Dois conjuntos têm o mesmo tamanho, ou são ``equinumerosos'',
-$\cardeq{X}{Y}$, sse existe !!a{bijective} função~$f\colon X \to Y$.
+$\cardeq{X}{Y}$, sse existe uma função !!{bijective}~$f\colon X \to Y$.
 
 \begin{prop}
 A fórmula
 \begin{multline*}
   \lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
-    \lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]]
+    \lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif \eq[x][y])]]
   \land {} \\\lforall[y][(Y(y) \lif \lexists[x][(X(x)
       \land \eq[y][u(x)])])])]
 \end{multline*}
@@ -59,9 +60,9 @@ define a relação de ser equinumeroso a.
 Abreviaremos essas !!{formula}s, respectivamente, por $X \subseteq Y$,
 $X = Y$, $X \neq \emptyset$, $\cardle{X}{Y}$ e $\cardeq{X}{Y}$. (Isso pode
 ser um pouco confuso, pois usamos a mesma notação quando falamos
-informalmente dos conjuntos $X$ e $Y$---mas aqui a notação é uma abreviação
-de !!{formula}s da lógica de segunda ordem que envolvem as variáveis de
-relação unária $X$ e~$Y$.)
+informalmente de conjuntos $X$ e $Y$---mas aqui a notação é uma abreviação
+de !!{formula}s da lógica de segunda ordem que envolvem variáveis de
+relação de um lugar $X$ e~$Y$.)
 
 \begin{prop}
 A !!{sentence} $\lforall[X][\lforall[Y][((\cardle{X}{Y} \land
@@ -71,9 +72,9 @@ A !!{sentence} $\lforall[X][\lforall[Y][((\cardle{X}{Y} \land
 \begin{proof}
 A !!{sentence} é satisfeita em !!a{structure}~$\Struct{M}$ se, para
 quaisquer subconjuntos $X \subseteq \Domain{M}$ e
-$Y \subseteq \Domain{M}$, de $\cardle{X}{Y}$ e $\cardle{Y}{X}$ segue-se
+$Y \subseteq \Domain{M}$, se $\cardle{X}{Y}$ e $\cardle{Y}{X}$ então
 $\cardeq{X}{Y}$. Mas isso vale para \emph{quaisquer} conjuntos $X$ e
-$Y$---é o teorema de Schr\"oder--Bernstein.
+$Y$---é o Teorema de Schr\"oder-Bernstein.
 \end{proof}
 
 
