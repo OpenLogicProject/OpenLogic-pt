@@ -31,7 +31,7 @@ Composições de isomorfismos são isomorfismos, i.e.: se $f \colon A
 	Prove \olref[sth][ordinals][iso]{isoscompose}.
 \end{prob}
 \begin{proof}
-Fica como exercício.
+Deixado como exercício.
 \end{proof}
 \begin{cor}\ollabel{ordisoisequiv}
 	$\ordeq{X}{Y}$ é uma relação de equivalência.
@@ -77,7 +77,7 @@ $\ordneq{\tuple{A, <}}{\tuple{A_a, <_a}}$
 \begin{proof}
 Por redução ao absurdo, suponha que $f \colon A \to A_a$ é um isomorfismo. Como
 $f$ é uma bijeção e $A_a \subsetneq A$, usando \olref[wo]{wo:strictorder} seja $b \in A$ o
-!!{element} $<$-mínimo de $A$ tal que $b \neq f(b)$. Mostraremos que
+$<$-menor !!{element} de $A$ tal que $b \neq f(b)$. Mostraremos que
 $(\forall x \in A)(x<b \liff x < f(b))$, do que se seguirá, pela
 \olref[sfr][rel][ord]{prop:extensionality-strictlinearorders}, que $b =
 f(b)$, completando a redução ao absurdo.
@@ -155,8 +155,8 @@ Se $a_2 \in \dom{f}$ e $a_1 < a_2$, então $a_1 \in \dom{f}$ pelo
 \olref{wellordinitialsegment}; logo $\dom{f}$ é um segmento inicial de
 $A$. Analogamente, $\ran{f}$ é um segmento inicial de $B$. Por redução ao absurdo,
 suponha que ambos são segmentos iniciais \emph{próprios}. Então seja $a$ o
-!!{element} $<$-mínimo de $A \setminus \dom{f}$, de modo que $\dom{f} =
-A_a$, e seja $b$ o !!{element} $\lessdot$-mínimo de $B \setminus
+$<$-menor !!{element} de $A \setminus \dom{f}$, de modo que $\dom{f} =
+A_a$, e seja $b$ o $\lessdot$-menor !!{element} de $B \setminus
 \ran{f}$, de modo que $\ran{f} = B_b$. Logo $f \colon A_a \to B_b$ é um
 isomorfismo, e portanto $\tuple{a, b} \in f$, uma contradição.
 \end{proof}
