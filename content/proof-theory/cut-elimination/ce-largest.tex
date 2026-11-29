@@ -242,7 +242,7 @@ do \olref[top]{lem:cut-adm-G3c}.
   Se o resultado for uma !!{proof} correta, as ocorrências marcadas de
   $\lforall[x][!B(x)]$ nunca foram ativas; todas vieram diretamente de
   axiomas. A !!{proof} termina em~$\Gamma \Sequent \Delta$, e podemos
-  substituir $\pi$ por ela. Removemos um corte de posto máximo.
+  substituir $\pi$ por ela. Removemos um corte de posto maximal.
 
   Caso contrário, o que temos não é uma prova correta, pois apagamos
   !!{formula}s $\lforall[x][!B(x)]$ que eram ativas em algumas inferências
@@ -312,15 +312,15 @@ que contém apenas cortes de posto $<\depth{!B \land !C}$.
 inferência \CutCS{} de posto mais alto em !!a{proof} por inferências \CutCS{} de
 posto menor. Podemos usar novamente esse lema para mostrar que podemos eliminar
 qualquer número de inferências \CutCS{} de !!a{proof} aplicando-o
-sucessivamente às sub-!!{proof}s mais acima que terminam em~\CutCS{} máximo.
+sucessivamente às sub-!!{proof}s mais acima que terminam em~\CutCS{} maximal.
 
 \begin{thm}\ollabel{thm:cut-elim-G3c-largest}
 Toda !!{proof} $\pi$ em $\Log{G3c} + \CutCS$ pode ser transformada em uma prova em~\Log{G3c}.
 \end{thm}
 
 \begin{proof}
-  Primeiro, provamos que todos os cortes de posto máximo em~$\pi$ podem ser
-  removidos. Seja $d$ o posto máximo dos cortes que ocorrem em~$\pi$, e
+  Primeiro, provamos que todos os cortes de posto maximal em~$\pi$ podem ser
+  removidos. Seja $d$ o posto maximal dos cortes que ocorrem em~$\pi$, e
   seja $n$ o número de cortes de posto~$d$. A prova é por indução
   sobre~$n$. Se $n=0$, não há nada a provar. Se $n>0$, escolha um corte
   de posto~$d$ mais acima, e seja $\pi_1$ a sub-!!{proof} que termina
@@ -334,7 +334,7 @@ Toda !!{proof} $\pi$ em $\Log{G3c} + \CutCS$ pode ser transformada em uma prova 
   $d>0$, o resultado anterior fornece uma prova na qual todos os
   cortes de posto $d$ foram substituídos por cortes de posto~$<d$. Como $d$
   era o posto máximo dos cortes em~$\pi$, temos uma prova na qual o
-  posto máximo dos cortes é $<d$, e a hipótese de indução se aplica.
+  posto maximal dos cortes é $<d$, e a hipótese de indução se aplica.
 \end{proof}
 
 \end{document}

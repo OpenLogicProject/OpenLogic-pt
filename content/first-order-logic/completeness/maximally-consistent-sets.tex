@@ -11,11 +11,11 @@
 \begin{document}
 
 \olfileid[pt]{fol}{com}{mcs}
-\olsection{Conjuntos Maximamente Consistentes de \usetoken{P}{sentence}}
+\olsection{Conjuntos Maximalmente Consistentes de \usetoken{P}{sentence}}
 
-\begin{defn}[Conjunto maximamente consistente]
+\begin{defn}[Conjunto maximalmente consistente]
 \ollabel{mcs}
-Um conjunto~$\Gamma$ de !!{sentence}s é \emph{maximamente consistente} sse
+Um conjunto~$\Gamma$ de !!{sentence}s é \emph{maximalmente consistente} sse
 \begin{enumerate}
 \item $\Gamma$ é consistente, e
 \item se $\Gamma \subsetneq \Gamma'$, então $\Gamma'$ é inconsistente.
@@ -35,12 +35,12 @@ conjunto maior resultante.
 \end{explain}
 
 \begin{explain}
-Conjuntos maximamente consistentes são importantes na prova de completude
+Conjuntos maximalmente consistentes são importantes na prova de completude
 já que podemos garantir que todo conjunto consistente de !!{sentence}s~$\Gamma$
-está contido em um conjunto maximamente consistente~$\Gamma^*$, e um conjunto maximamente
+está contido em um conjunto maximalmente consistente~$\Gamma^*$, e um conjunto maximalmente
 consistente contém, para cada !!{sentence}~$!A$, ou $!A$ ou sua
 negação $\lnot !A$. Isso é verdade em particular para !!{sentence}s atômicas,
-de modo que, a partir de um conjunto maximamente consistente em uma linguagem adequadamente expandida por
+de modo que, a partir de um conjunto maximalmente consistente em uma linguagem adequadamente expandida por
 !!{constant}s, podemos construir !!a{structure} onde a
 interpretação dos !!{predicate}s é definida de acordo com quais !!{sentence}s
 atômicas estão em~$\Gamma^*$. Pode-se então mostrar que esta !!{structure}
@@ -52,7 +52,7 @@ A prova deste último fato requer que $\lnot !A \in
 
 \begin{prop}
 \ollabel{prop:mcs}
-Suponha que $\Gamma$ seja maximamente consistente. Então:
+Suponha que $\Gamma$ seja maximalmente consistente. Então:
 \begin{enumerate}
 \item \ollabel{prop:mcs-prov-in} Se $\Gamma \Proves !A$, então $!A \in
   \Gamma$.
@@ -72,13 +72,13 @@ Suponha que $\Gamma$ seja maximamente consistente. Então:
 \end{prop}
 
 \begin{proof}
-Suponhamos, para tudo o que se segue, que $\Gamma$ seja maximamente
+Suponhamos, para tudo o que se segue, que $\Gamma$ seja maximalmente
 consistente.
 \begin{enumerate}
 \item Se $\Gamma \Proves !A$, então $!A \in \Gamma$.
 
 Suponha que $\Gamma \Proves !A$. Suponha, ao contrário, que $!A
-\notin \Gamma$: então, como $\Gamma$ é maximamente consistente, $\Gamma
+\notin \Gamma$: então, como $\Gamma$ é maximalmente consistente, $\Gamma
 \cup \{!A\}$ é inconsistente, logo $\Gamma \cup \{!A\} \Proves
 \lfalse$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr}},
@@ -89,7 +89,7 @@ $\Gamma$ é consistente. Logo, não pode ser o caso que $!A \notin
 \item Para qualquer $!A$, ou $!A \in \Gamma$ ou $\lnot !A \in \Gamma$.
 
 Suponha, ao contrário, que para algum~$!A$ tanto $!A \notin \Gamma$ quanto
-$\lnot !A \notin \Gamma$. Como $\Gamma$ é maximamente consistente,
+$\lnot !A \notin \Gamma$. Como $\Gamma$ é maximalmente consistente,
 $\Gamma \cup \{!A\}$ e $\Gamma \cup \{\lnot !A\}$ são ambos
 inconsistentes, logo $\Gamma \cup \{!A\} \Proves \lfalse$ e $\Gamma \cup
 \{\lnot !A\} \Proves \lfalse$. Por
@@ -121,7 +121,7 @@ $(!A \lor !B) \in \Gamma$ sse $!A \in \Gamma$ ou $!B \in \Gamma$.
 
 Para a contrapositiva da direção direta, suponha que $!A
 \notin \Gamma$ e $!B \notin \Gamma$. Queremos mostrar que $(!A \lor
-!B) \notin \Gamma$. Como $\Gamma$ é maximamente consistente, $\Gamma
+!B) \notin \Gamma$. Como $\Gamma$ é maximalmente consistente, $\Gamma
 \cup \{!A\} \Proves \lfalse$ e $\Gamma \cup \{!B\} \Proves \lfalse$.
 Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
