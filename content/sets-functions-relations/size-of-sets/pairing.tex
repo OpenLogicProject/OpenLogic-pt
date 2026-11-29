@@ -14,7 +14,7 @@ O método do zigue-zague de Cantor torna visualmente evidente a
 enumerabilidade de~$\Nat^n$. Mas vamos concentrar-nos na nossa matriz que
 representa~$\Nat^2$. Seguindo a linha em zigue-zague na matriz e contando as
 posições, podemos verificar que $\tuple{1,2}$ fica associado ao
-número~$7$. Seria útil, contudo, poder calcular isto de modo mais direto.
+número~$7$. Seria útil, contudo, poder computar isto de modo mais direto.
 Isto é, seria útil dispor da \emph{inversa} da enumeração em zigue-zague,
 $g\colon \Nat^2 \to \Nat$, tal que
 \[
@@ -31,7 +31,7 @@ Primeiro: se a $n$-ésima linha e a $m$-ésima coluna contêm o valor~$v$, entã
 $(n+1)$-ésima linha e a $(m-1)$-ésima coluna contêm o valor $v + 1$. Segundo: a
 primeira linha da nossa enumeração consiste nos números triangulares, começando
 por $0$, $1$, $3$, $6$, etc. O $k$-ésimo número triangular é a soma dos números
-naturais $< k$, que se pode calcular como $k(k+1)/2$. Juntando estas duas
+naturais $< k$, que se pode computar como $k(k+1)/2$. Juntando estas duas
 observações, consideremos a função:
 \[
   g(n,m) = \frac{(n+m+1)(n+m)}{2} + n
