@@ -105,7 +105,7 @@ então ou (se a premissa esquerda é um axioma) $!A \in \Gamma$ e $\Gamma
 e $\Delta = \Delta', !A$. No primeiro caso, $\pi_2$ é !!a{proof} de $!A,
 !A, \Gamma' \Sequent \Delta$ e, pela admissibilidade de
 \LeftR{\Contraction} (\olref[seq][inv]{prop:G3c-cont-adm}), existe
-!!a{proof} de $\Gamma \Sequent \Delta$. No segundo caso, $\pi_2$ é
+!!a{proof} de $\Gamma \Sequent \Delta$. No segundo caso, $\pi_1$ é
 !!a{proof} de $\Gamma \Sequent \Delta', !A, !A$ e, pela admissibilidade
 de \RightR{\Contraction}, obtemos !!a{proof} de $\Gamma \Sequent
 \Delta$.
@@ -146,7 +146,7 @@ vem depois da regra~$R$ e, esquematicamente, tem a seguinte forma:
 \DisplayProof
 \]
 Isso cobre apenas o caso em que $R$~é uma regra à direita com uma premissa,
-$A$~não é a !!{formula} principal de~$R$, e a !!{formula}~$!D$ que
+$!A$~não é a !!{formula} principal de~$R$, e a !!{formula}~$!D$ que
 \emph{é} principal ocorre no sucedente da premissa direita de~\CutCS.
 Se $!D$~ocorre no antecedente (i.e., $R$ é uma regra à esquerda) ou
 na premissa esquerda de~\CutCS, a forma seria diferente, é claro. As
@@ -165,7 +165,7 @@ de~\CutCS{}:
 \RightLabel{\CutCS}
 \BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
 \RightLabel{$R$}
-\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
+\UnaryInf$\Gamma \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
 Usamos enfraquecimento com preservação de !!{height} para obter $\pi_1'$ e
@@ -257,7 +257,7 @@ Suponha agora que $\pi$ termine em:
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma' \fCenter \Delta$
+\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 Aplicamos novamente a hipótese indutiva a
@@ -320,7 +320,7 @@ e
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C, !A$
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
@@ -349,7 +349,7 @@ regra~$\RightR{\land}$:
 \RightLabel{$\pi_6$}
 \Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
 \RightLabel{\RightR{\land}}
-\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
 \DisplayProof
 \]
 Para obter !!a{proof} de $\Gamma \Sequent \Delta$, i.e., $\Gamma
@@ -613,7 +613,7 @@ duas inferências \CutCS{},
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$!B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
 O \CutCS{} de cima, entre $\pi_1'$ e $\pi_2''$, tem tanto posto de corte

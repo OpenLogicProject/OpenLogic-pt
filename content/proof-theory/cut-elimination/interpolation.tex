@@ -158,11 +158,11 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
 
     No segundo cenário, a situação é um pouco diferente, pois $\lnot
     !A$ pertence à segunda parte. Também atribuímos à segunda parte a
-    !!{formula} ativa da premissa e aplicamos a hipótese indutiva a
+    !!{formula} ativa da premissa e aplicamos a hipótese indutiva para obter !!a{formula}~$!C_1$ tal que
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{e} &
     !C_1, !A, \Gamma_2 & \Sequent \Delta_2
-    \intertext{que são demonstráveis. Se aplicarmos novamente a regra \RightR{\lnot} ao segundo deles, obteremos !!{proof}s de}
+    \intertext{são demonstráveis. Se aplicarmos novamente a regra \RightR{\lnot} ao segundo deles, obteremos !!{proof}s de}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{e} &
     !C_1, \Gamma_2 & \Sequent \Delta_2, \lnot !A
     \end{align*}
@@ -218,6 +218,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \RightLabel{$\pi_2$}
     \Deduce$\maeh{!B, \Gamma_1}{\Gamma_2} \fCenter
       \maeh{\Delta_1}{\Delta_2}$
+    \RightLabel{\LeftR{\lif}}
     \BinaryInf$\maeh{!A \lif !B, \Gamma_1}{\Gamma_2} \fCenter
       \maeh{\Delta_1}{\Delta_2}$
     \DisplayProof
@@ -487,7 +488,7 @@ Teorema da Interpolação de Craig.
 \end{proof}
 
 Suponha que $\Gamma$ seja uma teoria (conjunto de !!{sentence}s) em
-!!a{language}~$\Lang L$ que contenha um predicado de $n$ lugares~$R$.
+!!a{language}~$\Lang L$ que contenha um !!{predicate} de $n$ lugares~$R$.
 Dizemos que $\Gamma$ \emph{define implicitamente}~$R$, sse
 \begin{align*}
 \Gamma, \Gamma'
@@ -535,7 +536,7 @@ implicitamente~$R$. A conversa não é óbvia, mas ainda assim vale:
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
   \]
-  Isso mostra que $!A(x_1, \dots, x_n)$ define explicitamente $!R$
+  Isso mostra que $!A(x_1, \dots, x_n)$ define explicitamente $R$
   em~$\Gamma$.
 \end{proof}
 

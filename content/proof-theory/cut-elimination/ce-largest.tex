@@ -33,8 +33,8 @@ que em~$\pi$.
 
 \begin{proof}
 Por inspeção das provas dos
-\cref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}. Essa
-prova foi feita por indução sobre~$\pheight{\pi}$. No caso base,
+\cref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}. Essas
+provas foram feitas por indução sobre~$\pheight{\pi}$. No caso base,
 substituímos um axioma por outro axioma. Portanto, as condições (a) e~(b) são
 trivialmente satisfeitas. Se a última regra de~$\pi$ era~$R$, suas
 sub-!!{proof}s imediatas são as !!{proof}s~$\pi_i$ que queremos, e (a) e~(b)
@@ -123,7 +123,7 @@ sem corte por indução sobre $\pheight{\pi_2}$. Se
 $\pheight{\pi_2} = 0$, então $!A, \Gamma \Sequent \Delta$ é um axioma.
 Se $!A$ não é principal, alguma $!C$ atômica é !!a{element} tanto
 de~$\Gamma$ quanto de $\Delta$, e o próprio $\Gamma \Sequent \Delta$ é
-um axioma. Se $!A$ é principal, então $\Delta = \Delta, !A$. Nesse caso,
+um axioma. Se $!A$ é principal, então $\Delta = \Delta', !A$. Nesse caso,
 $\pi_1$ termina em $\Gamma \Sequent \Delta', !A, !A$. Obtemos uma
 prova sem corte de $\Gamma \Sequent \Delta', !A$ aplicando a
 \olref[seq][inv]{prop:G3c-cont-adm} (admissibilidade da contração). Se
@@ -284,7 +284,7 @@ do \olref[top]{lem:cut-adm-G3c}.
 
 \begin{prob}
 Verifique o caso em que $!A \ident (!B \land !C)$ na prova do
-\olref{lem:inv-G3c-cut}. Isto é, mostre que, se existe
+\olref{lem:max-cut-red-G3c}. Isto é, mostre que, se existe
 !!a{proof}~$\pi$ que termina em 
 \[
 \AxiomC{}
@@ -308,7 +308,7 @@ que contém apenas cortes de posto $<\depth{!B \land !C}$.
 % \end{prob}
 
 
-O \olref[top]{lem:cut-adm-G3c} estabelece que podemos substituir uma
+O \olref{lem:max-cut-red-G3c} estabelece que podemos substituir uma
 inferência \CutCS{} de posto mais alto em !!a{proof} por inferências \CutCS{} de
 posto menor. Podemos usar novamente esse lema para mostrar que podemos eliminar
 qualquer número de inferências \CutCS{} de !!a{proof} aplicando-o
