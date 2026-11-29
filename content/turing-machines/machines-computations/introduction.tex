@@ -35,7 +35,7 @@ nossa versão das máquinas de Turing, a fita é infinita em uma direção
 pode conter um símbolo de um \emph{alfabeto} finito. Esses alfabetos podem
 conter qualquer número de símbolos diferentes, mas nos contentaremos em geral
 com três: $\TMendtape$, $\TMblank$ e $\TMstroke$. Quando o
-mecanismo é iniciado, a fita está vazia (ou seja, cada quadrado contém
+mecanismo é iniciado, a fita está vazia (i.e., cada quadrado contém
 o símbolo $\TMblank$), exceto o quadrado mais à esquerda, que contém
 $\TMendtape$, e um número finito de quadrados que contêm a
 \emph{entrada}. A qualquer momento, o mecanismo está em um de um número finito de
@@ -51,7 +51,7 @@ $\sigma$, substitui o símbolo no quadrado atual por $\sigma'$, a cabeça move-s
 $\TMleft$, $\TMright$ ou $\TMstay$, e o mecanismo passa ao
 estado~$q'$.
 
-Por exemplo, considere a situação em \olref{fig:tm}.
+Por exemplo, considere a situação na \olref{fig:tm}.
 \begin{figure}
   \olasset{\olpath/assets/diagrams/turing-machine.tikz}
   \caption{Uma máquina de Turing executando seu programa.}
@@ -74,7 +74,7 @@ E assim por diante.
 
 Dizemos que a máquina \emph{para} quando encontra algum estado,
 $q_n$, e símbolo, $\sigma$, tais que não há instrução para
-$\tuple{q_n, \sigma}$, ou seja, a função de transição para a entrada
+$\tuple{q_n, \sigma}$, i.e., a função de transição para a entrada
 $\tuple{q_n,\sigma}$ é indefinida. Em outras palavras, a máquina não tem
 instrução a executar e, nesse ponto, cessa a
 operação. A parada às vezes é representada por um estado de parada
@@ -87,7 +87,7 @@ apresenta não só uma definição formal, mas também um argumento de que a
 definição captura a noção intuitiva de computabilidade.
 Pela definição, deve ficar claro que toda função computável
 por uma máquina de Turing é computável no sentido intuitivo. Turing
-oferece três tipos de argumento de que o inverso é verdadeiro, ou seja, que
+oferece três tipos de argumento de que o inverso é verdadeiro, i.e., que
 toda função que naturalmente consideraríamos computável é
 computável por tal máquina. São eles (nas palavras de Turing):
 \begin{enumerate}
@@ -98,7 +98,7 @@ computável por tal máquina. São eles (nas palavras de Turing):
   computáveis.
 \end{enumerate}
 Nosso objetivo é tentar definir a noção de computabilidade ``em
-princípio,'' ou seja, sem levar em conta limitações práticas
+princípio,'' i.e., sem levar em conta limitações práticas
 de tempo e espaço. Claro, com a definição mais ampla de
 computabilidade em vigor, pode-se então considerar computação
 com recursos limitados; isso forma o cerne do assunto conhecido como
@@ -109,7 +109,7 @@ com recursos limitados; isso forma o cerne do assunto conhecido como
 Alan Turing inventou as máquinas de Turing em 1936. Embora seu interesse na
 época fosse a decidibilidade da lógica de primeira ordem, o artigo tem sido
 descrito como um trabalho definitivo sobre os fundamentos do projeto de
-computadores. No artigo, Turing concentra-se em números reais computáveis, ou seja,
+computadores. No artigo, Turing concentra-se em números reais computáveis, i.e.,
 números reais cujas expansões decimais são computáveis; mas observa
 que não é difícil adaptar suas noções a funções computáveis sobre
 os números naturais, e assim por diante. Note que isso foi cinco
@@ -117,11 +117,11 @@ anos inteiros antes de o primeiro computador de propósito geral em funcionament
 1941 (pelo alemão Konrad Zuse na sala de estar dos pais), sete
 anos antes de Turing e seus colegas em Bletchley Park construírem o
 Colossus que quebrava códigos (1943), nove anos antes do ENIAC americano
-(1945), doze anos antes do primeiro computador britânico de propósito geral---a Manchester Small-Scale Experimental Machine---ser construída em
+(1945), doze anos antes do primeiro computador britânico de propósito geral---a Manchester Small-Scale Experimental Machine---ser construído em
 Manchester (1948), e treze anos antes dos americanos testarem o
 BINAC (1949). A Manchester SSEM tem a distinção de
 ser o primeiro computador com programa armazenado---as máquinas anteriores tinham de ser
-recabeada manualmente para cada nova tarefa.
+recabeadas manualmente para cada nova tarefa.
 \end{history}
 
 \end{document}

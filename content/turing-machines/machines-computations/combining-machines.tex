@@ -45,7 +45,7 @@ $M \frown M'$ que faz isso, faça o seguinte:
 A máquina resultante usa as instruções de~$M$ quando está em um
 estado $q \in Q$, e as instruções de~$M'$ quando está em um estado~$q \in
 Q'$. Quando está em um estado $q \in Q$ e examina um símbolo~$\sigma$
-para o qual $M$ não tem transição (isto é, $M$ teria parado), ela
+para o qual $M$ não tem transição (i.e., $M$ teria parado), ela
 entra no estado inicial de~$M'$ (e deixa o conteúdo da fita e a posição
 da cabeça como estão).
 
@@ -159,13 +159,13 @@ diagrama final deve ter a aparência da \olref{fig:combined}.
     Como $M$ é disciplinada, quando para com
     saída~$f(n_1,\dots,n_k) = m$, a cabeça está examinando o quadrado~$1$. Se
     agora entrarmos no estado inicial de~$M'$, a máquina parará com
-    saída $f'(m)$, novamente examinando o quadrado~$1$. As demais condições de
+    saída $f'(m)$, novamente examinando o quadrado~$1$. As demais condições da
     \olref[dis]{defn:disciplined} também são satisfeitas.
 \end{proof}
 
 \begin{prob}
     Dê uma máquina de Turing disciplinada que computa $f(x) = x+2$ tomando
-    a máquina~$M$ de \cref{tur:mac:dis:prob:disc-succ} e
+    a máquina~$M$ do \cref{tur:mac:dis:prob:disc-succ} e
     construindo $M \frown M$.
 \end{prob}
 \end{document}
