@@ -7,12 +7,12 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{fix}
-\olsection{O teorema do ponto fixo}
+\olsection{O Teorema do Ponto Fixo}
 
 Consideremos novamente o problema da parada. Como notação temporária,
 escrevamos $\gn{\cfind{x}(y)}$ para $\tuple{x, y}$; pense nisso como
-uma representação de um ``nome'' para o valor $\cfind{x}(y)$. Com
-essa notação, podemos reformular uma de nossas demonstrações de que o
+algo que representa um ``nome'' para o valor $\cfind{x}(y)$. Com
+essa notação, podemos reformular uma de nossas provas de que o
 problema da parada é indecidível.
 
 Pergunta: existe uma função computável $h$ com a
@@ -33,7 +33,7 @@ g(x) \simeq
 \text{indefinida} & \text{caso contrário}
 \end{cases}
 \]
-seria computável e, portanto, teria algum índice~$e$. Mas então teríamos
+seria computável e, portanto, teria algum índice~$e$. Mas então temos
 \[
 \cfind{e}(e) \simeq
 \begin{cases}
@@ -41,16 +41,16 @@ seria computável e, portanto, teria algum índice~$e$. Mas então teríamos
 \text{indefinida} & \text{caso contrário,}
 \end{cases}
 \]
-e, nesse caso, $\cfind{e}(e)$ estaria definida se, e somente se, não
-estivesse, uma contradição.
+caso em que $\cfind{e}(e)$ está definida se, e somente se, não está,
+uma contradição.
 
 Agora examine a equação com $\cfind{e}$. Em certo sentido, há nela um
 caso de autorreferência: fizemos com que o valor de $\cfind{e}(e)$
 dependesse de $\gn{\cfind{e}(e)}$ de determinada maneira. O teorema do
 ponto fixo diz que, em geral, {\em podemos} fazer isso---e não apenas
-para demonstrar contradições.
+para provar contradições.
 
-A \olref{lem:fixed-equiv} apresenta duas maneiras equivalentes de
+O \olref{lem:fixed-equiv} apresenta duas maneiras equivalentes de
 enunciar o teorema do ponto fixo. Do ponto de vista lógico, a
 equivalência dos enunciados decorre do fato de ambos serem verdadeiros;
 mas o que realmente queremos dizer é que cada um decorre diretamente
@@ -61,7 +61,7 @@ do mesmo teorema.
 \ollabel{lem:fixed-equiv}
 Os seguintes enunciados são equivalentes:
 \begin{enumerate}
-\item Para toda função parcialmente computável $g(x,y)$, existe um
+\item Para toda função parcial computável $g(x,y)$, existe um
   índice~$e$ tal que, para todo~$y$,
 \[
 \cfind{e}(y) \simeq g(e,y).
@@ -91,22 +91,22 @@ que
 \cfind{e}(y) & = \cfind{f(e)}(y) \\
 & = g(e,y).
 \end{align*}
-Isso conclui a demonstração.
+Isso conclui a prova.
 \end{proof}
 
 \begin{explain}
 Antes de mostrar que o enunciado (1) é verdadeiro (e, portanto, (2)
-também), considere como ele é estranho. Pense em $e$ como um programa
-de computador; o enunciado (1) diz que, dada qualquer função
-parcialmente computável $g(x,y)$, você pode encontrar um programa de
-computador $e$ que calcula $g_e(y) \simeq g(e,y)$. Em outras palavras,
-você pode encontrar um programa de computador que calcula uma função
+também), considere como ele é bizarro. Pense em $e$ como um programa
+de computador; o enunciado (1) diz que, dada qualquer $g(x,y)$
+parcial computável, você pode encontrar um programa de
+computador $e$ que computa $g_e(y) \simeq g(e,y)$. Em outras palavras,
+você pode encontrar um programa de computador que computa uma função
 que faz referência ao próprio programa.
 \end{explain}
 
 \begin{thm}
-Os dois enunciados da \olref{lem:fixed-equiv} são
-verdadeiros. Especificamente, para toda função parcialmente computável
+Os dois enunciados do \olref{lem:fixed-equiv} são
+verdadeiros. Especificamente, para toda função parcial computável
 $g(x,y)$, existe um índice~$e$ tal que, para todo~$y$,
 \[
 \cfind{e}(y) \simeq g(e,y).
@@ -117,7 +117,7 @@ $g(x,y)$, existe um índice~$e$ tal que, para todo~$y$,
 Os ingredientes já estão implícitos na discussão do problema da parada
 acima. Seja $\fn{diag}(x)$ uma função computável que, para cada $x$,
 devolve um índice da função
-$f_x(y) \simeq \cfind{x}(x,y)$, O.s.\@,
+$f_x(y) \simeq \cfind{x}(x,y)$, i.e.
 \[
 \cfind{\fn{diag}(x)}(y) \simeq \cfind{x}(x,y).
 \]
@@ -129,8 +129,8 @@ primeiro, defina $s$ por
 \[
 s(x,y) \simeq \fn{Un}^2(x,x,y),
 \]
-em que $\fn{Un}^2$ é uma função ternária universal para funções binárias
-parcialmente computáveis. Então, pelo teorema $s$-$m$-$n$, podemos
+em que $\fn{Un}^2$ é uma função ternária que é universal para funções
+parciais computáveis binárias. Então, pelo teorema $s$-$m$-$n$, podemos
 encontrar uma função recursiva primitiva $\fn{diag}$ que satisfaça
 \[
 \cfind{\fn{diag}(x)}(y) \simeq s(x,y).
@@ -154,23 +154,23 @@ como queríamos.
 
 \begin{explain}
 O que está acontecendo? Suponha que você receba a tarefa de escrever
-um programa de computador que imprima a si próprio. Suponha, ainda,
-que esteja trabalhando com uma linguagem de programação dotada de uma
-biblioteca rica e estranha de funções sobre cadeias. Em particular,
-suponha que sua linguagem de programação tenha uma função $\fn{diag}$
-que opere da seguinte maneira: dada uma cadeia de entrada~$s$,
+um programa de computador que imprima a si próprio. Suponha ainda,
+porém, que você esteja trabalhando com uma linguagem de programação
+dotada de uma biblioteca rica e bizarra de funções sobre cadeias. Em
+particular, suponha que sua linguagem de programação tenha uma função
+$\fn{diag}$ que opere da seguinte maneira: dada uma cadeia de entrada~$s$,
 $\fn{diag}$ localiza cada ocorrência do símbolo `x' em~$s$ e a substitui
 por uma versão entre aspas da cadeia original. Por exemplo, dada a
 cadeia
 \begin{quote}
 \begin{verbatim}
-olá x mundo
+hello x world
 \end{verbatim}
 \end{quote}
 como entrada, a função devolve
 \begin{quote}
 \begin{verbatim}
-olá 'olá x mundo' mundo
+hello 'hello x world' world
 \end{verbatim}
 \end{quote}
 como saída. Nesse caso, é fácil escrever o programa desejado; você
@@ -184,7 +184,7 @@ resolve o problema. Para linguagens de programação mais comuns, como
 C++ e Java, a mesma ideia (com uma implementação mais complexa) ainda
 funciona.
 
-Estamos a apenas alguns passos da demonstração do teorema do ponto
+Estamos a apenas alguns passos da prova do teorema do ponto
 fixo. Suponha que uma variante da função de impressão
 $\fn{print}(x,y)$ aceite uma cadeia $x$ e outro argumento numérico $y$,
 e imprima repetidamente a cadeia $x$, $y$ vezes. Então o ``programa''
@@ -204,12 +204,12 @@ g(diag('g(diag(x), y)'), y)
 \end{quote}
 que é um programa que, na entrada $y$, executa $g$ sobre o próprio
 programa e sobre $y$. Entendendo ``colocar entre aspas'' como ``usar
-um índice para'', obtemos a demonstração acima.
+um índice para'', obtemos a prova acima.
 
-Por enquanto, não há problema.\ Se você quiser considerar a demonstração
-um artifício formal ou magia negra. Mas você deve ser capaz de
+Por enquanto, está o.k.\ se você quiser pensar na prova como um
+truque formal, ou magia negra. Mas você deve ser capaz de
 reconstruir os detalhes do argumento apresentado acima. Quando
-demonstrarmos os teoremas da incompletude (e o ``teorema do ponto
+provarmos os teoremas da incompletude (e o ``teorema do ponto
 fixo'' relacionado), discutiremos outras maneiras de entender por que
 ele funciona.
 \end{explain}

@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{ppr}
-\olsection{Propriedades da redutibilidade}
+\olsection{Propriedades da Redutibilidade}
 
 Escrevemos $A \leq_m B$ se $A$ se reduz a~$B$, e essa notação sugere
 que, se $A \leq_m B$, então $A$ não é ``mais difícil que''~$B$, e
@@ -28,7 +28,7 @@ uma redução de $A$ a~$C$.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref{prop:trans-red} mostrando que, se $f$ e~$g$ são,
+Prove a \olref{prop:trans-red} mostrando que, se $f$ e~$g$ são,
 respectivamente, reduções muitos-para-um de $A$ a~$B$ e de $B$ a~$C$,
 então $\comp{f}{g}$ é uma redução muitos-para-um de $A$ a~$C$.
 \end{prob}
@@ -47,18 +47,17 @@ Seja $f$ uma redução muitos-para-um de $A$ a~$B$. Para a primeira
 afirmação, basta verificar que, se $B$ é o domínio de uma função
 parcial~$g$, então $A$ é o domínio de~$\comp{f}{g}$:
 \begin{align*}
-x \in A & \text{ se, e somente se, } f(x) \in B \\
-& \text{ se, e somente se, }  g(f(x)) \fdefined.
+x \in A & \text{ sse } f(x) \in B \\
+& \text{ sse }  g(f(x)) \fdefined.
 \end{align*}
 
 Para a segunda afirmação, lembre-se de que, se $B$~é computável, então
 $B$ e~$\Complement{B}$ são computavelmente enumeráveis
 (\olref[cmp]{thm:ce-comp}). Não é difícil verificar que $f$~também é
 uma redução muitos-para-um de $\Complement{A}$ a $\Complement{B}$;
-portanto, pela primeira parte desta demonstração, $A$
-e~$\Complement{A}$ são !!{computably
-enumerable}. Assim, $A$ também é
-computável por \olref[cmp]{thm:ce-comp}. (Como alternativa, você pode
+portanto, pela primeira parte desta prova, $A$
+e~$\Complement{A}$ são !!{computably enumerable}s. Assim, $A$ também é
+computável pelo \olref[cmp]{thm:ce-comp}. (Como alternativa, você pode
 verificar que $\Char{A} = \comp{f}{\Char{B}}$; portanto, se
 $\Char{B}$ é computável, $\Char{A}$ também é.)
 \end{proof}
@@ -76,19 +75,19 @@ $\Char{A} = \comp{f}{\Char{B}}$.
 
 \begin{digress}
 Uma noção mais geral de redutibilidade, chamada \emph{redutibilidade
-de Turing}, é útil em outros contextos, sobretudo para demonstrar
-resultados de indecidibilidade. Observe que, por
+de Turing}, é útil em outros contextos, sobretudo para provar
+resultados de indecidibilidade. Note que, pelo
 \olref[cmp]{cor:comp-k}, o complemento de~$K_0$ não é redutível a~$K_0$,
 pois não é computavelmente enumerável. Intuitivamente, porém, se você
 soubesse as respostas a perguntas sobre $K_0$, também saberia as
 respostas a perguntas sobre seu complemento. Diz-se que um conjunto
-$A$ é redutível por Turing a~$B$ se for possível determinar respostas
+$A$ é Turing-redutível a~$B$ se for possível determinar respostas
 a perguntas sobre~$A$ usando um procedimento computável que possa
 fazer perguntas sobre~$B$. Essa noção é mais liberal do que a
-redutibilidade muitos-para-um, na qual (1)~só se permite fazer uma
+redutibilidade muitos-para-um, na qual (1)~você só pode fazer uma
 pergunta sobre $B$, e (2)~uma resposta ``sim'' precisa se traduzir em uma
 resposta ``sim'' à pergunta sobre $A$, e de modo semelhante para
-``não''. Ainda é verdade que, se $A$~é redutível por Turing a~$B$ e
+``não''. Ainda é verdade que, se $A$~é Turing-redutível a~$B$ e
 $B$~é computável, então $A$~também é computável (embora, como vimos,
 o enunciado análogo não valha para a enumerabilidade computável).
 

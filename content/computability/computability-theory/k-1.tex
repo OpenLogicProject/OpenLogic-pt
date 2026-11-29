@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{k1}
-\olsection{Um exemplo de redutibilidade}
+\olsection{Um Exemplo de Redutibilidade}
 
 Consideremos uma aplicação da \olref[ppr]{prop:reduce}.
 
@@ -22,9 +22,9 @@ Então $K_1$ é computavelmente enumerável, mas não é computável.
 
 \begin{proof}
 Como $K_1 = \Setabs{e}{\lexists[s][T(e,0,s)]}$, $K_1$ é computavelmente
-enumerável por \olref[eqc]{thm:exists-char}.
+enumerável pelo \olref[eqc]{thm:exists-char}.
 
-Para mostrar que $K_1$ não é computável, mostraremos que $K_0$ é
+Para mostrar que $K_1$ não é computável, mostremos que $K_0$ é
 redutível a ele.
 
 \begin{explain}
@@ -45,12 +45,12 @@ modificada fornece a resposta à pergunta original. Isso fornece a
 redução desejada de $K_0$ a~$K_1$.
 \end{explain}
 
-Usando a função parcialmente computável universal, seja $f$
+Usando a função parcial computável universal, seja $f$
 a função ternária definida por
 \[
 f(x,y,z) \simeq \cfind{x}(y).
 \]
-Observe que $f$ ignora completamente sua terceira entrada. Escolha um
+Note que $f$ ignora completamente sua terceira entrada. Escolha um
 índice $e$ tal que $f = \cfind{e}[3]$; assim, temos
 \[
 \cfind{e}[3](x,y,z) \simeq \cfind{x}(y).
@@ -64,7 +64,7 @@ todo $z$,
 
 \begin{explain}
 Em termos do argumento informal acima, $s(e,x,y)$ é um índice da
-máquina que, para qualquer entrada $z$, ignora essa entrada e calcula
+máquina que, para qualquer entrada $z$, ignora essa entrada e computa
 $\cfind{x}(y)$.
 \end{explain}
 

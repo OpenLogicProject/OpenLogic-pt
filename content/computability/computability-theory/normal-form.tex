@@ -7,11 +7,11 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{nfm}
-\olsection{O teorema da forma normal}
+\olsection{O Teorema da Forma Normal}
 
 Suponha que possamos descrever definições de funções computáveis e
-testar se uma suposta descrição do registro completo da computação de
-uma dessas funções em certa entrada está correta. Então é razoável
+testar se alguma suposta descrição do registro completo da computação
+dessa função em alguma entrada está correta. Então é razoável
 concluir que, independentemente do modelo de computação, podemos
 determinar o valor de qualquer função computável~$f$ em qualquer
 entrada~$x$ da seguinte maneira:
@@ -23,13 +23,14 @@ entrada~$x$ da seguinte maneira:
   \item Extraia do registro correto o valor de~$f(x)$, caso o tenhamos
   encontrado.
 \end{enumerate}
-O teorema da forma normal de Kleene afirma que isso de fato é verdade.
+Que isso de fato é verdade é o conteúdo do teorema da forma normal de
+Kleene.
 
-\begin{thm}[Teorema da forma normal de Kleene]
+\begin{thm}[Teorema da Forma Normal de Kleene]
 \ollabel{thm:normal-form}
 Existe uma relação recursiva primitiva~$T(e, x, s)$ e uma função
 recursiva primitiva~$U(s)$ com a seguinte propriedade: se $f$ é uma
-função parcialmente computável qualquer, então, para algum~$e$,
+função parcial computável qualquer, então, para algum~$e$,
 \[
 f(x) \simeq U(\umin{s}{T(e, x, s)})
 \]
@@ -40,38 +41,38 @@ para todo~$x$.
 Para qualquer modelo de computação, pode-se definir rigorosamente uma
 descrição da função computável~$f$ e codificar tal descrição por meio
 de um número natural~$e$. Também se pode definir rigorosamente uma noção
-de ``sequência de computação'' que registre o processo de calcular a
+de ``sequência de computação'' que registre o processo de computar a
 função de índice~$e$ na entrada~$x$. Essa sequência de computação pode
 igualmente ser codificada por um número~$s$. Isso pode ser feito de tal
 modo que
 \begin{enumerate}
-  \item a relação $T(e, x, s)$, que vale se, e somente se, um número~$s$
+  \item a relação $T(e, x, s)$, que vale sse um número~$s$
   codifica a sequência de computação da função de índice~$e$ na
   entrada~$x$, e
   \item a função $U(s)$, que associa uma sequência de computação
   codificada por~$s$ ao resultado final dessa computação,
 \end{enumerate}
-sejam ambas computáveis. Na verdade, a relação~$T$ e a função~$U$
+sejam ambas computáveis. De fato, a relação~$T$ e a função~$U$
 são recursivas primitivas.
 \end{proof}
 
 \begin{explain}
-Para dar uma demonstração rigorosa do Teorema da Forma Normal, teríamos
+Para dar uma prova rigorosa do Teorema da Forma Normal, teríamos
 de fixar um modelo de computação, realizar em detalhe a codificação das
 descrições das funções computáveis e das sequências de computação, e
 verificar que a relação~$T$ e a função~$U$ são recursivas primitivas.
 Para a maioria das aplicações, basta que $T$ e~$U$ sejam computáveis
 e que $U$~seja total.
 
-Talvez a melhor maneira de lembrar a demonstração do teorema da forma
-normal seja como um lema: $\umin{s}{T(e, x, s)}$ procura uma sequência
+Provavelmente o melhor é lembrar a prova do teorema da forma normal
+em forma de slogan: $\umin{s}{T(e, x, s)}$ procura uma sequência
 de computação da função de índice~$e$ na entrada~$x$, e $U$ devolve a
 saída da sequência de computação, caso seja possível encontrar uma.
 \end{explain}
 
 Se o modelo de computação for o das funções recursivas parciais (que é
 o que Kleene usou originalmente), o teorema mostra que apenas um único
-uso da busca ilimitada, O.s.\@, um único operador
+uso da busca ilimitada, i.e., um único operador
 $\umin{y}{f(\vec x, y)}$, é necessário para definir qualquer função.
 Nesse sentido, ele mostra que toda função recursiva parcial tem uma
 forma normal.
@@ -87,16 +88,17 @@ como a \emph{definição} de $\cfind{e}$.
 Eis outro fato útil:
 
 \begin{thm}
-Toda função parcialmente computável tem infinitos índices.
+Toda função parcial computável tem infinitos índices.
 \end{thm}
 
-Isso também é intuitivamente claro. Dada qualquer (descrição de uma)
-função computável, pode-se produzir uma descrição diferente que calcule
-a mesma função (o mesmo par de entrada e saída), mas o faça, p.ex., realizando primeiro algo que não tenha efeito sobre a
-computação (digamos, testar se $0 = 0$, contar até $5$ etc.). O índice
-da descrição alterada será sempre diferente do índice original. Ambos
-são índices da mesma função, apenas calculada de maneiras ligeiramente
-diferentes.
+Novamente, isso é intuitivamente claro. Dada qualquer (descrição de
+uma) função computável, pode-se produzir uma descrição diferente que
+compute a mesma função (par entrada-saída), mas o faça, p.ex.,
+realizando primeiro algo que não tenha efeito sobre a computação
+(digamos, testar se $0 = 0$, ou contar até $5$, etc.). O índice da
+descrição alterada será sempre diferente do índice original. Ambos são
+índices da mesma função, apenas computada de maneira ligeiramente
+diferente.
 
 \end{document}
 

@@ -7,15 +7,15 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{uni}
-\olsection{A função parcialmente computável universal}
+\olsection{A Função Parcial Computável Universal}
 
 \begin{thm}
 \ollabel{thm:univ-comp}
-Existe uma função parcialmente computável universal~$\fn{Un}(e,x)$. Em
+Existe uma função parcial computável universal~$\fn{Un}(e,x)$. Em
 outras palavras, existe uma função $\fn{Un}(e,x)$ tal que:
 \begin{enumerate}
-\item $\fn{Un}(e,x)$ é parcialmente computável.
-\item Se $f(x)$ é uma função parcialmente computável qualquer, então
+\item $\fn{Un}(e,x)$ é parcial computável.
+\item Se $f(x)$ é uma função parcial computável qualquer, então
 existe um número natural $e$ tal que
 $f(x) \simeq \fn{Un}(e,x)$ para todo~$x$.
 \end{enumerate}
@@ -29,15 +29,15 @@ como no teorema da forma normal de Kleene
 
 \begin{explain}
 Essa é apenas uma maneira precisa de dizer que temos uma enumeração
-efetiva das funções parcialmente computáveis; a ideia é que, se
+efetiva das funções parciais computáveis; a ideia é que, se
 escrevermos $f_e$ para a função definida por
 $f_e(x) = \fn{Un}(e,x)$, então a sequência $f_0$, $f_1$, $f_2$, \dots
-inclui todas as funções parcialmente computáveis, com a propriedade de
-que $f_e(x)$ pode ser calculada ``uniformemente'' em $e$ e~$x$. Para
+inclui todas as funções parciais computáveis, com a propriedade de
+que $f_e(x)$ pode ser computada ``uniformemente'' em $e$ e~$x$. Para
 simplificar, estamos usando uma função binária que é universal para
 funções unárias, mas, codificando sequências de números, podemos
-generalizar isso facilmente para mais argumentos. Por exemplo, observe
-que, se $f(x,y,z)$ é uma função recursiva parcial de $3$ argumentos,
+generalizar isso facilmente para mais argumentos. Por exemplo, note
+que, se $f(x,y,z)$ é uma função recursiva parcial de $3$ lugares,
 então a função $g(x) \simeq f((x)_0, (x)_1, (x)_2)$ é uma função
 recursiva unária.
 \end{explain}

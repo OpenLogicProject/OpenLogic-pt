@@ -7,11 +7,11 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{tot}
-\olsection{A totalidade é indecidível}
+\olsection{A Totalidade é Indecidível}
 
 Consideremos mais um exemplo do uso do teorema $s$-$m$-$n$ para
 mostrar que algo não é computável. Seja $\fn{Tot}$ o conjunto dos
-índices das funções computáveis totais, O.s.\@,
+índices das funções totais computáveis, i.e.
 \[
 \fn{Tot} = \Setabs{x}{\text{para todo $y$, $\cfind{x}(y)\fdefined$}}.
 \]
@@ -31,9 +31,9 @@ h(x,y) \simeq
 \fundefined & \text{caso contrário}
 \end{cases}
 \]
-Observe que $h(x,y)$ não depende de modo algum de $y$. Não deve ser
-difícil ver que $h$~é parcialmente computável: nas entradas $x, y$,
-calculamos~$h$ simulando primeiro a função~$\cfind{x}$ na entrada~$x$;
+Note que $h(x,y)$ não depende de modo algum de $y$. Não deve ser
+difícil ver que $h$~é parcial computável: nas entradas $x, y$,
+computamos~$h$ simulando primeiro a função~$\cfind{x}$ na entrada~$x$;
 se essa computação parar, $h(x,y)$ produzirá $0$ como saída e parará.
 Assim, $h(x,y)$ é simplesmente $\Zero(\umin{s}{T(x,x,s)})$, em que
 $\Zero$ é a função constante zero.

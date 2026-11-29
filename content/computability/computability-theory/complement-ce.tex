@@ -7,8 +7,8 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{cmp}
-\olsection{Conjuntos computavelmente enumeráveis não são fechados sob
-complementação}
+\olsection{Conjuntos Computavelmente Enumeráveis Não são Fechados sob
+Complementação}
 
 Suponha que $A$ seja computavelmente enumerável. O complemento de~$A$,
 $\Complement{A} = \Nat \setminus A$, também é sempre computavelmente
@@ -34,20 +34,20 @@ $\Complement{A}$ o domínio de~$\cfind{e}$. Defina $h$ por
 \[
 h(x) = \umin{s}{(T(d,x,s) \lor T(e,x,s))}.
 \]
-Em outras palavras, na entrada~$x$, $h$~procura uma computação que pare
-de~$\cfind{d}$ ou uma computação que pare de~$\cfind{e}$. Se
-$x \in A$, ela terá êxito no primeiro caso; se
-$x \in \Complement{A}$, terá êxito no segundo. Logo, $h$~é uma função
-computável total. Mas agora temos que, para todo~$x$, $x \in A$ se, e
-somente se, $T(e, x, h(x))$, O.s.\@, se $\cfind{e}$ é a função que
+Em outras palavras, na entrada~$x$, $h$~procura uma computação
+de~$\cfind{d}$ que pare ou uma computação de~$\cfind{e}$ que pare. Ora,
+se $x \in A$, ela terá êxito no primeiro caso, e se
+$x \in \Complement{A}$, terá êxito no segundo caso. Logo, $h$~é uma
+função total computável. Mas agora temos que, para todo~$x$, $x \in A$
+se, e somente se, $T(e, x, h(x))$, i.e., se $\cfind{e}$ é a função que
 está definida. Como $T(e, x, h(x))$ é uma relação computável,
 $A$~é computável.
 \end{proof}
 
 \begin{explain}
 É mais fácil entender o que ocorre em termos computacionais informais:
-para decidir $A$, na entrada $x$, procure computações que parem de
-$\cfind{e}$ e $\cfind{f}$. Uma delas necessariamente parará; se for
+para decidir $A$, na entrada $x$, procure computações de $\cfind{e}$
+e $\cfind{f}$ que parem. Uma delas necessariamente parará; se for
 $\cfind{e}$, então $x$ pertence a~$A$; caso contrário, $x$ pertence
 a~$\Complement{A}$.
 \end{explain}
@@ -60,7 +60,7 @@ $\Complement{K_0}$ não é computavelmente enumerável.
 \begin{proof}
 Sabemos que $K_0$ é computavelmente enumerável, mas não é computável.
 Se $\Complement{K_0}$ fosse computavelmente enumerável, então $K_0$
-seria computável por \olref{thm:ce-comp}, contradizendo
+seria computável pelo \olref{thm:ce-comp}, contradizendo o
 \olref[ncp]{thm:K-0}.
 \end{proof}
 

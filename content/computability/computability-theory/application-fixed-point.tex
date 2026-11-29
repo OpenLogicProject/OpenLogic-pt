@@ -7,27 +7,27 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{thy}{apf}
-\olsection{Aplicação do teorema do ponto fixo}
+\olsection{Aplicando o Teorema do Ponto Fixo}
 
 O teorema do ponto fixo essencialmente nos permite definir funções
-parcialmente computáveis em termos de seus índices. Por exemplo,
+parciais computáveis em termos de seus índices. Por exemplo,
 podemos encontrar um índice $e$ tal que, para todo $y$,
 \[
 \cfind{e}(y) = e + y.
 \]
-Como outro exemplo, pode-se usar a demonstração do teorema do ponto
+Como outro exemplo, pode-se usar a prova do teorema do ponto
 fixo para projetar um programa em Java ou C++ que imprima a si próprio.
 
 Lembre-se de que, se, para cada $e$, tomarmos $W_e$ como o domínio de
 $\cfind{e}$, então a sequência $W_0$, $W_1$, $W_2$,~\dots enumera os
 conjuntos computavelmente enumeráveis. Alguns desses conjuntos são
 computáveis. Pode-se perguntar se existe um algoritmo que receba como
-entrada um valor $x$ e, se $W_x$ for computável, devolva um índice de
-sua função característica. A resposta é ``não'': não existe tal
-algoritmo.
+entrada um valor $x$ e, se $W_x$ por acaso for computável, devolva um
+índice de sua função característica. A resposta é ``não'', não existe
+tal algoritmo:
 
 \begin{thm}
-Não existe função parcialmente computável $f$ com a seguinte
+Não existe função parcial computável $f$ com a seguinte
 propriedade: sempre que $W_e$ é computável, $f(e)$ está definida e
 $\cfind{f(e)}$ é sua função característica.
 \end{thm}
@@ -53,14 +53,14 @@ g(x,y) \simeq
 \text{indefinida} & \text{caso contrário.}
 \end{cases}
 \]
-Informalmente, podemos ver que $g$ é parcialmente computável da
+Informalmente, podemos ver que $g$ é parcial computável da
 seguinte maneira: nas entradas $x$ e $y$, o algoritmo verifica primeiro
-se $y$ é igual a~$0$. Se for, o algoritmo calcula $f(x)$ e então usa
-a máquina universal para calcular $\cfind{f(x)}(0)$. Se esta última
+se $y$ é igual a~$0$. Se for, o algoritmo computa $f(x)$ e então usa
+a máquina universal para computar $\cfind{f(x)}(0)$. Se esta última
 computação parar e devolver~$0$, o algoritmo devolverá~$0$; caso
 contrário, o algoritmo não parará.
 
-Observe agora que, se $\cfind{f(e)}(0)$ está definida e é igual a $0$,
+Mas observe agora que, se $\cfind{f(e)}(0)$ está definida e é igual a $0$,
 então $\cfind{e}(y)$ está definida exatamente quando $y$ é igual a $0$,
 de modo que $W_e = \{ 0 \}$. Se $\cfind{f(e)}(0)$ não estiver definida,
 ou estiver definida mas não for igual a $0$, então

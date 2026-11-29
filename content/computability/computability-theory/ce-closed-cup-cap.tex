@@ -8,8 +8,8 @@
 
 \olfileid[pt]{cmp}{thy}{clo}
 
-\olsection[União e interseção de conjuntos c.e.]{Conjuntos
-  computavelmente enumeráveis são fechados sob união e interseção}
+\olsection[União e Interseção de Conjuntos c.e.]{Conjuntos
+  Computavelmente Enumeráveis são Fechados sob União e Interseção}
 
 O teorema a seguir apresenta algumas propriedades de fechamento do
 conjunto dos conjuntos computavelmente enumeráveis.
@@ -20,13 +20,13 @@ $A \cap B$ e $A \cup B$ também o são.
 \end{thm}
 
 \begin{proof}
-A \olref[eqc]{thm:ce-equiv} nos permite usar várias caracterizações
+O \olref[eqc]{thm:ce-equiv} nos permite usar várias caracterizações
 dos conjuntos computavelmente enumeráveis. Para ilustrar, apresentaremos
-algumas demonstrações diferentes.
+algumas provas diferentes.
 
-Para a primeira demonstração, suponha que $A$ seja enumerado por uma
+Para a primeira prova, suponha que $A$ seja enumerado por uma
 função computável~$f$ e que $B$ seja enumerado por uma função
-computável~$g$. Seja
+computável~$g$. Sejam
 \begin{align*}
 h(x) & = \umin{y}{(f(y) = x \lor g(y) = x)} \text{ e}\\
 j(x) & = \umin{y}{(f((y)_0) = x \land g((y)_1) = x)}.
@@ -41,7 +41,7 @@ semidecidir se um elemento $x$ pertence a $A \cap B$ procurando $x$
 nas duas enumerações ao mesmo tempo.
 \end{explain}
 
-Para a segunda demonstração, suponha novamente que $A$ seja enumerado
+Para a segunda prova, suponha novamente que $A$ seja enumerado
 por~$f$ e $B$ por~$g$. Seja
 \[
 k(x) = \begin{cases}
@@ -51,7 +51,7 @@ g((x-1)/2) & \text{se $x$ é ímpar.}
 \]
 Então $k$ enumera $A \cup B$; a ideia é que $k$ simplesmente alterna
 entre as enumerações fornecidas por $f$ e~$g$. Enumerar $A \cap B$ é
-mais trabalhoso. Se $A \cap B$ for vazio, será trivialmente
+mais complicado. Se $A \cap B$ for vazio, será trivialmente
 computavelmente enumerável. Caso contrário, seja $c$ um elemento
 qualquer de $A \cap B$ e defina $l$ por
 \[
@@ -62,10 +62,10 @@ c & \text{caso contrário.}
 \]
 Em termos computacionais, $l$ percorre pares de elementos nas
 enumerações de $f$ e $g$ e produz como saída cada coincidência que
-encontra; caso contrário, apenas fica inativa, produzindo $c$ como
+encontra; caso contrário, apenas ganha tempo, produzindo $c$ como
 saída.
 
-Para a última demonstração, suponha que $A$ seja o \emph{domínio} da
+Para a última prova, suponha que $A$ seja o \emph{domínio} da
 função parcial $m(x)$ e que $B$ seja o domínio da função parcial
 $n(x)$. Então $A \cap B$ é o domínio da função parcial $m(x) + n(x)$.
 
@@ -86,8 +86,8 @@ p(x) = \umin{y}{(T(d,x,y) \lor T(e,x,y))}.
 \]
 \begin{explain}
 Em termos computacionais, na entrada $x$, $p$ procura uma computação
-que pare de $m$ ou uma computação que pare de $n$, e para se encontrar
-qualquer uma delas.
+de $m$ que pare ou uma computação de $n$ que pare, e para se
+encontrar qualquer uma delas.
 \end{explain}
 \end{proof}
 

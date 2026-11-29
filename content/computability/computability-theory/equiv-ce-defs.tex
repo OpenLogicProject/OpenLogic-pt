@@ -8,8 +8,8 @@
 
 \olfileid[pt]{cmp}{thy}{eqc}
 
-\olsection[Definições de conjuntos c.e.]{Definições equivalentes de
-  conjuntos computavelmente enumeráveis}
+\olsection[Definições de Conjuntos c.e.]{Definições Equivalentes de
+  Conjuntos Computavelmente Enumeráveis}
 
 
 O resultado a seguir apresenta vários enunciados equivalentes
@@ -21,16 +21,16 @@ Seja $S$ um conjunto de números naturais. Então as seguintes afirmações
 são equivalentes:
 \begin{enumerate}
 \item\ollabel{case:ce} $S$ é computavelmente enumerável.
-\item\ollabel{case:ran-pc} $S$ é a imagem de uma função computável \emph{parcial}.
+\item\ollabel{case:ran-pc} $S$ é a imagem de uma função \emph{parcial} computável.
 \item\ollabel{case:ran-prim} $S$ é vazio ou é a imagem de uma função recursiva primitiva.
-\item\ollabel{case:ce-domain} $S$ é o \emph{domínio} de uma função parcialmente computável.
+\item\ollabel{case:ce-domain} $S$ é o \emph{domínio} de uma função parcial computável.
 \end{enumerate}
 \end{thm}
 
 \begin{explain}
 As três primeiras cláusulas dizem que podemos, de modo equivalente,
 tomar qualquer conjunto computavelmente enumerável não vazio como
-enumerado por uma função computável, por uma função parcialmente
+enumerado por uma função computável, por uma função parcial
 computável ou por uma função recursiva primitiva. A quarta cláusula nos
 diz que, se $S$ é computavelmente enumerável, então, para algum
 índice~$e$,
@@ -46,15 +46,15 @@ recebendo um ``sim'', mas, se ele não está, nunca recebe um ``não''!{}
 
 \begin{proof}
 Como toda função recursiva primitiva é computável e toda função
-computável é parcialmente computável, \olref{case:ran-prim}
+computável é parcial computável, \olref{case:ran-prim}
 implica \olref{case:ce}, e \olref{case:ce}
-implica~\olref{case:ran-pc}. (Observe que, se $S$ for vazio, $S$~será
-a imagem da função parcialmente computável que não está definida em
+implica~\olref{case:ran-pc}. (Note que, se $S$ for vazio, $S$~será
+a imagem da função parcial computável que não está definida em
 ponto algum.) Se mostrarmos que \olref{case:ran-pc} implica
 \olref{case:ran-prim}, teremos mostrado que as três primeiras cláusulas
 são equivalentes.
 
-Suponha, então, que $S$ seja a imagem da função parcialmente computável
+Suponha, então, que $S$ seja a imagem da função parcial computável
 $\cfind{e}$. Se $S$ for vazio, terminamos. Caso contrário, seja $a$ um
 elemento qualquer de~$S$. Pelo teorema da forma normal de Kleene,
 podemos escrever
@@ -71,11 +71,11 @@ f(z) = \begin{cases}
 \]
 Então $f$ é recursiva primitiva, pois $T$ e $U$
 o são. \iftag{TMs}{Em termos de máquinas de Turing, se $z$ codifica
-  um par $\tuple{(z)_0, (z)_1}$ tal que $(z)_1$ é uma computação que
-  para da máquina~$M_e$ na entrada $(z)_0$, então $f$ devolve a saída
+  um par $\tuple{(z)_0, (z)_1}$ tal que $(z)_1$ é uma computação da
+  máquina~$M_e$ que para na entrada $(z)_0$, então $f$ devolve a saída
   da computação; caso contrário, devolve~$a$.}
 
-Precisamos mostrar que $S$ é a imagem de~$f$, O.s.\@, que, para todo
+Precisamos mostrar que $S$ é a imagem de~$f$, i.e., que, para todo
 número natural~$y$, $y \in S$ se, e somente se, esse número pertence
 à imagem de~$f$. No sentido direto, suponha que $y \in S$. Então $y$ pertence
 à imagem de $\cfind{e}$, de modo que, para algum $x$ e algum~$s$,
@@ -87,14 +87,14 @@ $\cfind{e}(x) \fdefined = y$, em qualquer dos casos $y$ pertence
 a~$S$.
 
 (A notação $\cfind{e}(x) \fdefined = y$ significa
-``$\cfind{e}(x)$ está definida e é igual a $y$.'' Poderíamos
-simplesmente usar $\cfind{e}(x) = y$, mas a seta adicional às vezes
+``$\cfind{e}(x)$ está definida e é igual a $y$''. Poderíamos
+igualmente usar $\cfind{e}(x) = y$, mas a seta adicional às vezes
 ajuda a nos lembrar de que estamos tratando de uma função parcial.)
 
-Para concluir a demonstração de \olref{thm:ce-equiv}, basta mostrar que
+Para concluir a prova do \olref{thm:ce-equiv}, basta mostrar que
 \olref{case:ce} e~\olref{case:ce-domain} são equivalentes. Primeiro,
 mostremos que \olref{case:ce} implica~\olref{case:ce-domain}.
-Suponha que $S$ seja a imagem de uma função computável~$f$, O.s.\@,
+Suponha que $S$ seja a imagem de uma função computável~$f$, i.e.,
 \[
 S = \Setabs{y}{\text{para algum $x$, } f(x) = y}.
 \]
@@ -102,7 +102,7 @@ Seja
 \[
 g(y) = \umin{x}{(f(x) = y)}.
 \]
-Então $g$ é uma função parcialmente computável, e $g(y)$ está definida
+Então $g$ é uma função parcial computável, e $g(y)$ está definida
 se, e somente se, para algum~$x$, $f(x) = y$. Em outras palavras, o
 domínio de $g$~é a imagem de~$f$. \iftag{TMs}{Em termos de máquinas de
 Turing: dada uma máquina de Turing~$F$ que enumera os elementos de~$S$,
@@ -112,8 +112,8 @@ para se ele pertencer e continua procurando para sempre se ele não
 pertencer.}{}
 
 Por fim, para mostrar que \olref{case:ce-domain} implica~\olref{case:ce},
-suponha que $S$~seja o domínio da função parcialmente computável
-$\cfind{e}$, O.s.\@,
+suponha que $S$~seja o domínio da função parcial computável
+$\cfind{e}$, i.e.,
 \[
 S = \Setabs{x}{\cfind{e}(x) \fdefined}.
 \]
@@ -125,17 +125,17 @@ f(z) = \begin{cases}
 a & \text{caso contrário.}
 \end{cases}
 \]
-Então, como acima, um número $x$ pertence à imagem de~$f$ se, e
-somente se, $\cfind{e}(x) \fdefined$, O.s.\@, se, e somente se,
+Então, como acima, um número $x$ pertence à imagem de~$f$
+se, e somente se, $\cfind{e}(x) \fdefined$, i.e., se, e somente se,
 $x \in S$. \iftag{TMs}{Em termos de máquinas de Turing: dada uma
 máquina $M_e$ que semidecide $S$, enumere os elementos de $S$
 percorrendo todas as computações possíveis de máquinas de Turing e
 devolvendo as entradas que correspondem a computações que param.}{}
 \end{proof}
 
-A cláusula~\olref{case:ce-domain} de \olref{thm:ce-equiv} nos fornece
+A cláusula~\olref{case:ce-domain} do \olref{thm:ce-equiv} nos fornece
 uma maneira conveniente de enumerar os conjuntos computavelmente
-enumeráveis: para cada~$e$, seja $W_e$ o domínio de $\cfind{e}$, O.s.\@,
+enumeráveis: para cada~$e$, seja $W_e$ o domínio de $\cfind{e}$, i.e.,
 \[
 W_e = \Setabs{x}{\cfind{e}(x) \fdefined}.
 \] 
@@ -166,7 +166,7 @@ No sentido inverso, suponha que $S = \Setabs{ x }{
 \[
 f(x) \simeq \umin{y}{R(x, y)}.
 \]
-Então $f$ é parcialmente computável, e $S$ é o domínio de~$f$.
+Então $f$ é parcial computável, e $S$ é o domínio de~$f$.
 \end{proof}
 
 
