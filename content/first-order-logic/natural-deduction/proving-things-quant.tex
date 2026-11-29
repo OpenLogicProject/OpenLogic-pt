@@ -17,7 +17,7 @@ com a ordem de execução de certas inferências. Em geral, ajuda tentar
 cuidar primeiro das regras sujeitas à condição de variável própria
 (elas ficarão mais abaixo na prova finalizada).
 
-Vamos ver como daríamos !!a{derivation} de !!{formula}
+Vamos ver como daríamos !!a{derivation} da !!{formula}
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$.
 Começando como de costume, escrevemos
 \begin{prooftree}
@@ -36,7 +36,7 @@ Como não há uma regra óbvia para aplicar a $\lnot \lforall[x][!A(x)]$,
 prosseguiremos montando a !!{derivation} de modo que possamos usar a
 regra \Elim{\lexists}. Aqui devemos prestar atenção à condição de
 variável própria e escolher uma constante que não apareça em
-$\lexists[x][!A(x)]$ nem em quaisquer hipóteses das quais ela
+$\lexists[x][!A(x)]$ nem em quaisquer hipóteses das quais esta
 dependa. (Como, no entanto, nenhum !!{constant} aparece, qualquer
 escolha servirá.)
 \begin{prooftree}
@@ -99,7 +99,7 @@ ocorre em nenhuma hipótese da qual dependa, esta é uma
 Nesses casos, podemos ter hipóteses não descarregadas. É
 importante acompanhar nossas hipóteses, bem como o objetivo final.
 
-Vamos ver como daríamos !!a{derivation} de !!{formula}
+Vamos ver como daríamos !!a{derivation} da !!{formula}
 $\lexists[x][!C(x,b)]$ a partir das hipóteses $\lexists[x][(!A(x) 
 \land !B(x))]$ e $\lforall[x][(!B(x) \lif !C(x,b))]$.
 Começando como de costume, escrevemos a conclusão na parte
@@ -181,7 +181,7 @@ não foram violadas, podemos estar confiantes de que esta é uma
 \end{ex}
 
 \begin{ex}
-Dê !!a{derivation} de !!{formula}
+Dê !!a{derivation} da !!{formula}
 $\lnot\lforall[x][!A(x)]$ a partir das hipóteses $\lforall[x][!A(x)] 
 \lif \lexists[y][!B(y)]$ e $\lnot\lexists[y][!B(y)]$.
 Começando como de costume, escrevemos a !!{formula} alvo na parte

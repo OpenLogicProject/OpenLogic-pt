@@ -27,7 +27,7 @@ Em seguida, precisamos descobrir que tipo de inferência poderia resultar em
 conclusão é $\lif$, então tentaremos chegar à
 conclusão usando a regra \Intro{\lif}. O melhor é anotar
 as hipóteses envolvidas e rotular as regras de inferência conforme
-avançamos, para que seja fácil ver se todas as hipóteses foram
+você avança, para que seja fácil ver se todas as hipóteses foram
 !!{discharged}s ao final da prova.
 \begin{prooftree}
 \AxiomC{$\Discharge{!A \land !B}{1}$}
@@ -150,7 +150,7 @@ Vejamos agora o ramo mais à direita.  Aqui é importante
 perceber que a definição de !!{derivation} \emph{permite que hipóteses
   sejam descarregadas} mas \emph{não exige} que o sejam.  Em outras
 palavras, se pudermos derivar $!B$ a partir de uma das hipóteses $!A$ e $!B$
-sem usar a outra, tudo bem.  E para derivar $!B$ a partir de~$!B$
+sem usar a outra, tudo bem.  E derivar $!B$ a partir de~$!B$
 é trivial: $!B$ por si só é uma tal !!{derivation}, e nenhuma inferência
 é necessária.  Portanto, podemos simplesmente eliminar a hipótese~$!A$.
 \begin{prooftree}
