@@ -1,15 +1,15 @@
 \newglossaryentry{dtheorem}{
   name = {teorema da dedução},
   description = {Relaciona a consequência e a derivabilidade de uma
-    sentença a partir de uma hipótese com os de um condicional
+    sentença a partir de uma hipótese com as de um condicional
     correspondente. Na forma semântica (\olref[fol][syn][sem]{thm:sem-deduction}),
-    afirma que $\Gamma \cup \{!A\} \Entails !B$ se e somente se $\Gamma \Entails !A \lif
+    afirma que $\Gamma \cup \{!A\} \Entails !B$ sse $\Gamma \Entails !A \lif
     !B$. Na forma teórico-demonstrativa, afirma que $\Gamma \cup
-   \{!A\} \Proves !B$ se e somente se $\Gamma \Proves !A \lif !B$}}
+   \{!A\} \Proves !B$ sse $\Gamma \Proves !A \lif !B$}}
 
 \newglossaryentry{set-extensionality} {
   name={extensionalidade (de conjuntos)},  
-  description={Os conjuntos $A$ e~$B$ são idênticos, $A = B$, se e somente se
+  description={Os conjuntos $A$ e~$B$ são idênticos, $A = B$, sse
     todo elemento de~$A$ também é um elemento de~$B$, e vice-versa
     (veja \olref[sfr][set][bas]{sec})}}
 
@@ -27,7 +27,7 @@
 
 \newglossaryentry{symmetric} {
   name=simétrica,  
-  description={$R$ é simétrica se e somente se, sempre que $Rxy$, então também $Ryx$
+  description={$R$ é simétrica sse, sempre que $Rxy$, então também $Ryx$
     (veja \olref[sfr][rel][prp]{sec})} }
 
 \newglossaryentry{cp} {
@@ -195,17 +195,17 @@
 
 \newglossaryentry{reflexive} {
   name=reflexiva,
-  description={$R$ é reflexiva se e somente se, para todo $x \in A$, $Rxx$ (veja
+  description={$R$ é reflexiva sse, para todo $x \in A$, $Rxx$ (veja
     \olref[sfr][rel][prp]{sec})} }
 
 \newglossaryentry{transitive} {
   name=transitiva,
-  description={$R$ é transitiva se e somente se, sempre que $Rxy$ e $Ryz$, então
+  description={$R$ é transitiva sse, sempre que $Rxy$ e $Ryz$, então
     também $Rxz$ (veja \olref[sfr][rel][prp]{sec})} }
 
 \newglossaryentry{anti-symmetric} {
   name=anti-simétrica,
-  description={$R$ é anti-simétrica se e somente se, sempre que valem ambos $Rxy$ e
+  description={$R$ é anti-simétrica sse, sempre que valem ambos $Rxy$ e
     $Ryx$, então $x=y$; em outras palavras: se $x\neq y$, então não $Rxy$ ou
     não $Ryx$ (veja \olref[sfr][rel][prp]{sec})} }
 
@@ -222,14 +222,14 @@
 
 \newglossaryentry{sf} {
   name={sobrejetora},
-  description={$f \colon A \to B$ é {sobrejetora} se e somente se a
-    imagem de~$f$ é todo o~$B$, isto é, para todo $y \in B$ há pelo
+  description={$f \colon A \to B$ é {sobrejetora} sse a
+    imagem de~$f$ é todo o~$B$, i.e., para todo $y \in B$ há pelo
     menos um $x \in A$ tal que~$f(x) = y$ (veja
     \olref[sfr][fun][kin]{sec})} }
 
 \newglossaryentry{if} {
   name={injetora}, 
-  description={$f \colon A \to B$ é {injetora} se e somente se, para
+  description={$f \colon A \to B$ é {injetora} sse para
     cada $y \in B$, há no máximo um $x \in A$ tal que~$f(x) =
     y$; equivalentemente, se, sempre que $x \neq x'$, então $f(x) \neq f(x')$
     (veja \olref[sfr][fun][kin]{sec})} }
@@ -247,18 +247,18 @@
 
 \newglossaryentry{equinumerous} {
   name=equinumeroso,
-  description={$A$ e $B$ são equinumerosos se e somente se há uma bijeção
+  description={$A$ e $B$ são equinumerosos sse há uma bijeção
     total de $A$ para $B$ (veja \olref[sfr][siz][equ]{sec})} }
 
 \newglossaryentry{finitely satisfiable} {
   name={finitamente satisfatível},  
-  description={$\Gamma$ é finitamente satisfatível se e somente se todo
+  description={$\Gamma$ é finitamente satisfatível sse todo
     $\Gamma_0 \subseteq \Gamma$ finito é satisfatível (veja
     \olref[fol][com][com]{sec})} }
 
 \newglossaryentry{mcs} {
   name=conjunto consistente completo,
-  description={Um conjunto de {sentenças} é completo e consistente se e somente se
+  description={Um conjunto de {sentenças} é completo e consistente sse
     é consistente e, para toda {sentença}~$!A$, ou $!A$ ou
     $\lnot !A$ está no conjunto (veja \olref[fol][com][ccs]{sec})} }
 
@@ -270,7 +270,7 @@
 
 \newglossaryentry{closed} {
   name=fechado, 
-  description={Um conjunto de {sentenças}~$\Gamma$ é fechado se e somente se, sempre que
+  description={Um conjunto de {sentenças}~$\Gamma$ é fechado sse, sempre que
     $\Gamma \Entails !A$, então $!A \in \Gamma$. O conjunto
     $\Setabs{!A}{\Gamma \Entails !A}$ é o fecho de~$\Gamma$ (veja
     \olref[fol][mat][int]{sec})} }
@@ -300,12 +300,12 @@
 \newglossaryentry{consistent} {
   name=consistente,
   description={No cálculo de sequentes, um conjunto de sentenças~$\Gamma$ é
-    consistente se e somente se não há \gls{derivation} de um \gls{sequent}
+    consistente sse não há \gls{derivation} de um \gls{sequent}
     $\Gamma_0 \Sequent \quad$ com $\Gamma_0 \subseteq \Gamma$
     (veja \olref[fol][seq][ptn]{sec}). Na dedução natural, $\Gamma$
-    é consistente se e somente se $\Gamma \Proves/ \lfalse$
+    é consistente sse $\Gamma \Proves/ \lfalse$
     (veja \olref[fol][ntd][ptn]{sec}). Se $\Gamma$ não é consistente,
-    é inconsistente.} }
+    é inconsistente} }
 
 \newglossaryentry{inconsistent} {
   name=inconsistente,
@@ -332,7 +332,7 @@
   name = {descarregada},
   description = {Uma \gls{assumption} em uma derivação pode ser descarregada
     por uma regra de inferência abaixo dela (a regra e a hipótese recebem
-    então um rótulo correspondente, por exemplo, $[!A]^2$). Se não é
+    então um rótulo correspondente, p.ex., $[!A]^2$). Se não é
     descarregada, é chamada de não descarregada (veja \olref[fol][ntd][rul]{sec})}}
 
 \newglossaryentry{undischarged}{
@@ -358,7 +358,7 @@
 
 \newglossaryentry{sentence} {
   name=sentença,  
-  description={Uma {fórmula} sem nenhuma variável \gls{free}. (veja
+  description={Uma {fórmula} sem nenhuma variável \gls{free} (veja
     \olref[fol][syn][fvs]{sec})} }
 
 \newglossaryentry{variable assignment} {
@@ -377,7 +377,7 @@
 \newglossaryentry{valid} {
   name=válida,
   symbol = {\ensuremath{\Entails !A}},
-  description={Uma sentença $!A$ é \emph{válida} se e somente se
+  description={Uma sentença $!A$ é \emph{válida} sse
     $\Sat{M}{!A}$ para toda \gls{structure}~$\Struct M$ (veja
     \olref[fol][syn][sem]{sec})} }
 
@@ -385,7 +385,7 @@
   name=consequência,
   symbol = {\ensuremath{\Gamma \Entails !A}},
   description={Uma sentença~$!A$ é consequência de um conjunto de
-    sentenças~$\Gamma$ se e somente se, para toda
+    sentenças~$\Gamma$ sse para toda
     \gls{structure}~$\Struct M$ com $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$
     (veja \olref[fol][syn][sem]{sec})} }
 
@@ -409,7 +409,7 @@
 \newglossaryentry{free for} {
   name=livre para,
   description={Um termo~$t$ é {livre para} $x$ em $!A$ se nenhuma
-    das ocorrências \gls{free} de~$x$ em $!A$ ocorre no escopo de um
+    das ocorrências \glspl{free} de~$x$ em $!A$ ocorre no escopo de um
     quantificador que liga uma variável em~$t$ (veja
     \olref[fol][syn][sub]{sec})} }
 
@@ -422,7 +422,7 @@
   name=completude, 
   description={Propriedade de um sistema de !!{derivation}; é completo se, sempre que
     $!A$ é consequência de $\Gamma$, então há também uma {derivação} que
-    estabelece $\Gamma \Proves !A$; equivalentemente, se e somente se
+    estabelece $\Gamma \Proves !A$; equivalentemente, sse
     todo conjunto \gls{consistent} de sentenças é \gls{satisfiable}
     (veja \olref[fol][com][int]{sec})} }
 
