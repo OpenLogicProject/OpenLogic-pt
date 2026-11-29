@@ -5,18 +5,18 @@
 \olfileid[pt]{sth}{card-arithmetic}{fix}
 \olsection{Pontos Fixos de $\aleph$}
 
-No \olref[spine][]{chap}, sugerimos que o Esquema de Substituição carece de
-justificação, pois força a hierarquia a ser bastante alta.
+No \olref[spine][]{chap}, sugerimos que a Substituição carece de
+justificativa, pois força a hierarquia a ser bastante alta.
 Tendo feito alguma aritmética cardinal, podemos dar uma pequena
-ilustração da altura da hierarquia. 
+ilustração da altura da hierarquia.
 
 Evidentemente $0 < \aleph_0$, e $1 < \aleph_1$, e $2 < \aleph_2$\ldots
 e, de fato, a diferença de tamanho só fica \emph{maior} a cada
 passo. Assim, é tentador conjecturar que $\kappa< \aleph_\kappa$
-para todo o ordinal $\kappa$. 
+para todo ordinal $\kappa$.
 
-Mas esta conjectura é \emph{falsa}, em $\ZFC$. De fato, podemos
-provar que existem \emph{pontos fixos de $\aleph$}, isto é,
+Mas esta conjectura é \emph{falsa}, dada $\ZFC$. De fato, podemos
+provar que existem \emph{pontos fixos de $\aleph$}, i.e.,
 cardinais $\kappa$ tais que $\kappa=\aleph_\kappa$. 
 
 \begin{prop}\ollabel{alephfixed}
@@ -24,14 +24,14 @@ Existe um ponto fixo de $\aleph$.
 \end{prop}
 
 \begin{proof}
-Por recursão, defina-se:
+Usando recursão, defina:
 \begin{align*}
 	\kappa_0 &= 0\\
 	\kappa_{n+1} &= \aleph_{\kappa_n}\\
 	\kappa&= \bigcup_{n < \omega}\kappa_n
 \end{align*}
-Ora, $\kappa$ é um cardinal por
-\olref[cardinals][classing]{unioncardinalscardinal}. Mas então:
+Agora, $\kappa$ é um cardinal pela
+\olref[cardinals][classing]{unioncardinalscardinal}. Mas agora:
 \[
 	\kappa= \bigcup_{n < \omega} \kappa_{n+1} = 
 	\bigcup_{n < \omega}\aleph_{\kappa_n} = 
@@ -45,53 +45,56 @@ Ora, $\kappa$ é um cardinal por
 %	\aleph_\kappa$.
 \end{proof}
 
-Boolos escreveu um artigo sobre precisamente o ponto fixo de $\aleph$ que
+Boolos certa vez escreveu um artigo sobre exatamente o ponto fixo de $\aleph$ que
 acabamos de construir. Depois de notar a existência de $\kappa$, no início
-do artigo, disse:
+de seu artigo, ele disse:
 \begin{quote}
 	[$\kappa$ é] um número \emph{bastante grande}, aos olhos de quem
 	não teve contato prévio com a teoria dos conjuntos, tão grande, me parece,
-	que põe em causa a verdade de qualquer teoria que, entre as suas
-	afirmações, inclua a de que existem pelo menos $\kappa$ objetos.
+	que põe em questão a verdade de qualquer teoria que tenha, entre suas
+	asserções, a afirmação de que há pelo menos $\kappa$ objetos.
 	\citep[p.~257]{Boolos2000}
 \end{quote}
-E concluiu o artigo perguntando:
+E, por fim, ele concluiu seu artigo perguntando:
 \begin{quote}
-	[será que] suspeitamos que, seja qual for o começo da história,
-	quando chegamos tão longe as rodas giram no vazio e já não estamos a ouvir
-	uma descrição de coisa alguma que seja o caso?
+	[será que] suspeitamos que, como quer que tenha sido no
+	começo da história, quando chegamos tão longe
+	as rodas estão girando em falso e não estamos mais ouvindo
+	uma descrição de qualquer coisa que seja o caso?
 	\citep[p.~268]{Boolos2000}
 \end{quote}
 Se, de fato, ultrapassamos ``qualquer coisa que seja o caso'', então devemos
-apontar o dedo da culpa diretamente ao Esquema de Substituição. Pois é este
-axioma que permite a nossa prova funcionar. Nesse caso, supõe-se,
-Boolos teria de rever a afirmação que fizera, décadas antes,
+apontar o dedo da culpa diretamente para a Substituição. Pois é este
+axioma que permite que nossa prova funcione. Nesse caso, supõe-se,
+Boolos precisaria rever a afirmação que fez, algumas décadas antes,
 de que a Substituição não tem consequências ``indesejáveis'' (ver
 \olref[replacement][extrinsic]{sec}).
 
-Mas será a existência de $\kappa$ assim tão má? Pode ajudar, aqui,
+Mas a existência de $\kappa$ é tão ruim assim? Pode ajudar, aqui,
 considerar o \emph{paradoxo de Tristram Shandy} de Russell. Tristram Shandy
-documenta a sua vida no diário, mas demora um ano a registrar um
+documenta sua vida em seu diário, mas leva um ano para registrar um
 único dia. A cada ano que passa, Tristram fica cada vez mais
-atrasado: passado um ano, só registrou um dia, e viveu 364 dias por registrar; passados dois anos, só registrou
-dois dias, e viveu 728 dias por registrar; passados três anos, só
-registrou três dias, e viveu 1092 dias por registrar
-\dots\footnote{Ignorando anos bissextos.} Ainda assim, se Tristram
-é \emph{imortal}, conseguirá registrar todos os dias, pois
-registrará o $n$-ésimo dia no $n$-ésimo ano da sua vida. E assim, ``no
-fim dos tempos'', Tristram terá um diário completo. 
+atrasado: depois de um ano, ele registrou apenas um dia, e viveu 364
+dias não registrados; depois de dois anos, ele registrou apenas
+dois dias, e viveu 728 dias não registrados; depois de três anos, ele
+registrou apenas três dias, e viveu 1092 dias não registrados
+\dots\footnote{Esquecendo os anos bissextos.} Ainda assim, se Tristram
+é \emph{imortal}, Tristram conseguirá registrar todos os dias, pois
+registrará o $n$-ésimo dia no $n$-ésimo ano de sua vida. E assim, ``no
+fim dos tempos'', Tristram terá um diário completo.
 
-Porque é que isto difere tanto da ideia de que $\alpha$ é
+Agora: por que isto é tão diferente do pensamento de que $\alpha$ é
 menor do que $\aleph_\alpha$---e, de fato, cada vez mais, desesperadamente
-menor---até $\kappa$, onde nos ``apanhamos'' e $\kappa
+menor---até $\kappa$, ponto em que recuperamos o atraso, e $\kappa
 = \aleph_\kappa$?
 
 Deixando isto de lado, e supondo que aceitamos $\ZFC$, fechemos com um
-pouco mais de diversão sobre construções de pontos fixos. Os três resultados seguintes estabelecem, intuitivamente, que existe um ponto (não trivial) em
-que a hierarquia é tão larga como alta:
+pouco mais de diversão a respeito de construções de pontos fixos. Os próximos três
+resultados estabelecem, intuitivamente, que existe um ponto (não trivial) em
+que a hierarquia é tão larga quanto alta:
 
 \begin{prop}\ollabel{bethfixed}
-Existe um ponto fixo de $\beth$, isto é, um $\kappa$ tal que $\kappa=
+Existe um ponto fixo de $\beth$, i.e., um $\kappa$ tal que $\kappa=
 \beth_\kappa$.
 \end{prop}
 
@@ -106,13 +109,13 @@ $\card{V_{\omega+\alpha}} = \beth_{\alpha}$. Se $\omega \ordtimes
 
 \begin{proof}
 A primeira afirmação vale por uma indução transfinita simples. A segunda
-segue-se, pois se $\omega \ordtimes \omega \leq \alpha$ então
-$\omega + \alpha = \alpha$. Para o estabelecer, usamos fatos sobre
-aritmética ordinal de \olref[ord-arithmetic][]{chap}. Note-se primeiro
+afirmação segue, pois, se $\omega \ordtimes \omega \leq \alpha$, então
+$\omega + \alpha = \alpha$. Para estabelecer isto, usamos fatos sobre
+aritmética ordinal do \olref[ord-arithmetic][]{chap}. Primeiro, note
 que $\omega \ordtimes \omega = \omega \ordtimes (1 \ordplus \omega) =
 (\omega  \ordtimes 1) \ordplus (\omega\ordtimes\omega) = \omega
-\ordplus (\omega \ordtimes \omega)$. Ora, se $\omega \ordtimes \omega
-\leq \alpha$, isto é, $\alpha = (\omega\ordtimes\omega) \ordplus \beta$
+\ordplus (\omega \ordtimes \omega)$. Agora, se $\omega \ordtimes \omega
+\leq \alpha$, i.e., $\alpha = (\omega\ordtimes\omega) \ordplus \beta$
 para algum $\beta$, então $\omega \ordplus \alpha = \omega \ordplus
 ((\omega \ordtimes \omega) \ordplus \beta) = (\omega \ordplus (\omega
 \ordtimes \omega)) \ordplus \beta = (\omega \ordtimes \omega) \ordplus
@@ -124,21 +127,21 @@ Existe um $\kappa$ tal que $\card{V_\kappa} = \kappa$.
 \end{cor}
 
 \begin{proof}
-Seja $\kappa$ um ponto fixo de $\beth$, dado por \olref{bethfixed}.
+Seja $\kappa$ um ponto fixo de $\beth$, como dado pela \olref{bethfixed}.
 Claramente $\omega \ordtimes \omega < \kappa$. Logo $\card{V_\kappa} =
-\beth_\kappa= \kappa$ por \olref{stagesize}.
+\beth_\kappa= \kappa$ pela \olref{stagesize}.
 \end{proof}
 
 Há tantos estágios abaixo de $V_\kappa$ quantos !!{element}s
-de $V_\kappa$. Intuitivamente, então, $V_\kappa$ é tão largo como alto.
+de $V_\kappa$. Intuitivamente, então, $V_\kappa$ é tão largo quanto alto.
 Isto é muito à maneira de Tristram Shandy: passamos de um estágio ao seguinte
-tomando \emph{conjuntos potência}, tornando a hierarquia \emph{muito}
-maior a cada passo. Mas ``no fim'', isto é, no estágio $\kappa$,
-a largura da hierarquia alcança a altura. 
+tomando \emph{conjuntos potência}, tornando assim nossa hierarquia \emph{muito}
+maior a cada passo. Mas, ``no fim'', i.e., no estágio $\kappa$,
+a largura da hierarquia alcança sua altura.
 
-Alguém pode perguntar: \emph{Com que frequência a largura da hierarquia coincide com a
-altura?} A resposta é: \emph{Tantas vezes quantos os ordinais.} Mas
-isto precisa de uma pequena explicação. 
+Pode-se perguntar: \emph{Com que frequência a largura da hierarquia coincide com sua
+altura?} A resposta é: \emph{Tantas vezes quantos são os ordinais.} Mas
+isto precisa de uma pequena explicação.
 
 Definimos um termo $\tau$ do seguinte modo. Para qualquer $A$, seja:
 \begin{align*}
@@ -147,15 +150,15 @@ Definimos um termo $\tau$ do seguinte modo. Para qualquer $A$, seja:
 	\tau(A) & \defis \bigcup_{n < \omega}\tau_n(A)
 \intertext{Como na \olref{bethfixed}, $\tau(A)$ é um
 ponto fixo de $\beth$ para qualquer $A$, e trivialmente $\card{A} < \tau(A)$.
-Considere-se então esta definição recursiva:}
+Assim, considere agora esta definição recursiva:}
 	W_0 &\defis 0\\
 	W_{\alpha + 1} & \defis \tau(W_\alpha)\\
 	W_\alpha & \defis \bigcup_{\beta < \alpha} W_\beta
-	\text{, quando $\alpha$ é limite}
+	\text{, quando $\alpha$ é um limite}
 \end{align*}
 A construção está definida para todos os ordinais. Intuitivamente, então,
 $W$ é ``!!a{injection}'' dos ordinais nos pontos fixos de $\beth$.
-E, exatamente como antes, 
-$V_{W_\alpha}$ é tão largo como alto, para qualquer $\alpha$.
+E, exatamente como antes,
+$V_{W_\alpha}$ é tão largo quanto alto, para qualquer $\alpha$.
 
 \end{document}
