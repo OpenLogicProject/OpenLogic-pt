@@ -14,7 +14,7 @@ veja \cite{Weston2003} ou \cite{Wagon2016}.} concentrando-nos no
 seguinte resultado:
 
 \begin{thm}[Paradoxo de Vitali (em $\ZFC$)]\ollabel{vitaliparadox}
-Qualquer círculo pode ser decomposto em uma quantidade enumerável de peças, que podem ser
+Qualquer círculo pode ser decomposto em uma quantidade contável de peças, que podem ser
 remontadas (por rotação e transporte) para formar duas cópias desse
 círculo.
 \end{thm}
@@ -26,7 +26,7 @@ aspectos teórico-conjuntistas da prova do Paradoxo de Vitali e do
 Paradoxo de Banach--Tarski são muito semelhantes. A diferença essencial
 entre os resultados é apenas que Banach--Tarski considera uma
 decomposição \emph{finita}, ao passo que o Paradoxo de Vitali considera uma
-decomposição \emph{infinita enumerável}. Como diz \citet{Weston2003},
+decomposição \emph{infinita contável}. Como diz \citet{Weston2003},
 o Paradoxo de Vitali ``certamente não é nem de longe tão impressionante quanto o
 paradoxo de Banach--Tarski, mas ilustra que paradoxos geométricos podem
 acontecer mesmo em situações `simples'.''
@@ -142,7 +142,7 @@ Agora aplicamos nossos fatos algébricos anteriores ao nosso círculo:
 
 \begin{lem}\ollabel{pseudobanachtarski}
 Existe uma partição de $\onesphere$ em dois conjuntos disjuntos, $D_{1}$
-e $D_{2}$, tal que $D_{1}$ pode ser particionado em uma quantidade enumerável de
+e $D_{2}$, tal que $D_{1}$ pode ser particionado em uma quantidade contável de
 conjuntos que podem ser rotacionados para formar uma cópia de $\onesphere$ (e
 analogamente para $D_{2}$).
 \end{lem}
@@ -155,7 +155,7 @@ Usando $\rotationsgroup_{1}$ e $\rotationsgroup_{2}$ do \olref{disjointgroup}, s
 \end{align*}
 Essa é uma partição de $\onesphere$, pelo \olref{vitalicover}, e $D_1$
 e $D_2$ são disjuntos pelo \olref{vitalinooverlap}. Por construção,
-$D_1$ pode ser particionado em uma quantidade enumerável de conjuntos,
+$D_1$ pode ser particionado em uma quantidade contável de conjuntos,
 $\funimage{\rho}{C}$ para cada $\rho \in R_1$. E esses podem ser rotacionados
 para formar uma cópia de $\onesphere$, pois $\onesphere = \bigcup_{\rho \in
 \rotationsgroup}\funimage{\rho}{C} = \bigcup_{\rho \in
@@ -163,7 +163,7 @@ para formar uma cópia de $\onesphere$, pois $\onesphere = \bigcup_{\rho \in
 \olref{disjointgroup} e pelo \olref{vitalicover}. O mesmo raciocínio
 se aplica a $D_2$. \end{proof}\noindent O Paradoxo de Vitali é
 consequência imediata disso. Pois podemos gerar \emph{duas} cópias de
-$\onesphere$ a partir de $\onesphere$, apenas dividindo-o em uma quantidade enumerável de
+$\onesphere$ a partir de $\onesphere$, apenas dividindo-o em uma quantidade contável de
 peças (os vários $\funimage{\rho}{C}$) e depois movendo-as rigidamente
 (simplesmente rotacione cada peça de $D_1$, e primeiro transporte
 e depois rotacione cada peça de $D_2$).
@@ -215,7 +215,7 @@ bolo algébrico. Por isso Weston escreve:
   e rotações em $\Real^3$]. \cite[p.~16]{Weston2003}
 \end{quote}
 Isto é: se podemos oferecer uma decomposição \emph{finita} (como em
-Banach--Tarski) ou uma decomposição \emph{infinita enumerável} (como no
+Banach--Tarski) ou uma decomposição \emph{infinita contável} (como no
 Paradoxo de Vitali) se resume a certos fatos da teoria dos grupos sobre
 trabalhar em duas dimensões ou em três dimensões.
 
@@ -237,7 +237,7 @@ esboço; talvez você queira consultar um verbete de livro-texto sobre \emph{med
 Definir uma medida para um conjunto $X$ é atribuir um valor $\mu(E) \in
 \Real$ para cada $E$ em alguma ``$\sigma$-álgebra'' sobre $X$. Os detalhes aqui
 não são essenciais, exceto que a função $\mu$ deve obedecer ao
-princípio da aditividade enumerável: a medida de uma união enumerável de
+princípio da aditividade contável: a medida de uma união contável de
 conjuntos disjuntos é a soma de suas medidas individuais, i.e.,
 $\mu(\bigcup_{n < \omega} X_n) = \sum_{n < \omega}\mu(X_n)$ sempre que
 os $X_n$ são disjuntos. Dizer que um conjunto é ``não mensurável'' é
@@ -257,8 +257,8 @@ r$ para algum $\sigma \in \rotationsgroup$ e algum $r \in \Real$. Para
 qualquer $\rho \in C$, $\funimage{\rho}{C}$ e $\funimage{\sigma}{C}$ são
 congruentes, e portanto  $\mu(\funimage{\rho}{C}) = r$ para qualquer $\rho \in
 C$. Pelo \olref{vitalicover} e pelo \olref{vitalinooverlap}, $\onesphere =
-\bigcup_{\rho \in \rotationsgroup}\funimage{\rho}{C}$ é uma união enumerável
-de conjuntos dois a dois disjuntos. Logo, a aditividade enumerável dita que
+\bigcup_{\rho \in \rotationsgroup}\funimage{\rho}{C}$ é uma união contável
+de conjuntos dois a dois disjuntos. Logo, a aditividade contável dita que
 $\mu(\onesphere) = 1$ é a soma das medidas de cada
 $\funimage{\rho}{C}$, i.e.,
 \[

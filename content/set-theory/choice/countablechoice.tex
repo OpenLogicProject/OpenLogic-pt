@@ -3,7 +3,7 @@
 \begin{document}
 
 \olfileid[pt]{sth}{choice}{countablechoice}
-\olsection{Escolha Enumerável}
+\olsection{Escolha Contável}
 
 É fácil provar, sem qualquer uso de Escolha/Boa Ordenação, que:
 
@@ -72,10 +72,10 @@ dois a dois disjuntos; assim, se $c_n = c_m$ então $n = m$. Mas todo $c_n
 \in A$. Logo, a função $f(n) = c_n$ é uma injeção $\omega \to A$.
 \end{proof}
 \noindent
-Dedekind não sinalizou que havia usado a Escolha Enumerável. Mas
+Dedekind não sinalizou que havia usado a Escolha Contável. Mas
 \emph{você} notou seu uso? Olhe de novo. (Sério: \emph{olhe de novo}.)
 
-A prova usou a Escolha Enumerável duas vezes. Nós a usamos uma vez, para obter
+A prova usou a Escolha Contável duas vezes. Nós a usamos uma vez, para obter
 nossa sequência de conjuntos $A_0$, $A_1$, $A_2$, \dots\@ Depois a usamos
 de novo para selecionar nossos elementos $c_n$ de cada~$B_n$. Além disso, esse uso
 da Escolha é ineliminável. \citet[p.~138]{Cohen1966} provou que o
@@ -85,17 +85,17 @@ consistente com $\ZF$ que existam conjuntos que são
 \end{ex}
 
 \begin{ex}
-Em \citeyear{Cantor1878}, Cantor afirmou que uma união enumerável de
-conjuntos enumeráveis é enumerável. Ele não apresentou uma prova, talvez
+Em \citeyear{Cantor1878}, Cantor afirmou que uma união contável de
+conjuntos contáveis é contável. Ele não apresentou uma prova, talvez
 indicando que considerava a prova óbvia. Agora, cautelosos como
 somos, provamos uma versão mais geral desse resultado na
 \olref[card-arithmetic][simp]{kappaunionkappasize}. Mas nossa prova
 assumiu explicitamente a Escolha. E mesmo a prova do resultado menos geral
-requer a Escolha Enumerável.
+requer a Escolha Contável.
 
 \begin{thm}[em $\Zminus + \text{Escolha Enumerável}$]
-Se $A_n$ é enumerável para cada $n \in \omega$, então $\bigcup_{n <
-\omega} A_n$ é enumerável.
+Se $A_n$ é contável para cada $n \in \omega$, então $\bigcup_{n <
+\omega} A_n$ é contável.
 \end{thm}
 
 \begin{proof}
@@ -137,9 +137,9 @@ meias. E, de fato, sem a Escolha Enumerável (ou algo equivalente), uma união e
 enumerável.
 \end{ex}
 
-A moral é que a Escolha Enumerável foi usada repetidamente, sem muita
+A moral é que a Escolha Contável foi usada repetidamente, sem muita
 consciência por parte de seus usuários. A questão filosófica é: Como poderíamos
-\emph{justificar} a Escolha Enumerável?
+\emph{justificar} a Escolha Contável?
 
 Uma tentativa de justificação intuitiva poderia invocar um apelo a uma
 supertarefa. Suponha que fazemos a primeira escolha em $\nicefrac{1}{2}$ minuto, nossa segunda escolha em $\nicefrac{1}{4}$ de minuto, \dots, nossa
@@ -151,7 +151,7 @@ começar, ele depende de tomar essa ideia de ``escolher'' de modo bastante
 literal. Além disso, ele parece atrelar a matemática à possibilidade metafísica.
 
 Mais importante: ele não vai nos dar justificação alguma para a
-Escolha \emph{tout court}, em vez da \emph{mera} Escolha Enumerável.
+Escolha \emph{tout court}, em vez da \emph{mera} Escolha Contável.
 Pois, se precisamos que \emph{todo} conjunto tenha uma função de escolha, então
 precisaremos ser capazes de realizar uma ``supertarefa de comprimento ordinal
 arbitrário.'' Sem rodeios, essa ideia é risível.
