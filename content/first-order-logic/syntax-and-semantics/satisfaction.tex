@@ -35,7 +35,7 @@ O caso dos quantificadores aqui é um pouco delicado, pois a
 !!{variable}s.  Para lidar com essa dificuldade, também
 introduzimos \emph{atribuições de variáveis} e definimos a satisfação não em
 relação a !!a{structure} sozinha, mas em relação a !!a{structure}
-mais uma atribuição de variáveis.
+mais uma atribuição de !!{variable}s.
 \end{explain}
 
 \begin{defn}[Atribuição de Variáveis]
@@ -56,8 +56,8 @@ recursivamente usando as funções que a !!{structure} atribui aos
 \end{explain}
 
 \begin{defn}[!!^{value} de Termos]
-Se $t$ é um termo da linguagem~$\Lang L$, $\Struct M$ é
-!!a{structure} para~$\Lang L$ e $s$ é uma atribuição de variáveis
+Se $t$ é um termo da linguagem~$\Lang L$, $\Struct M$ é uma
+!!{structure} para~$\Lang L$ e $s$ é uma atribuição de !!{variable}s
 para~$\Struct M$, o \emph{!!{value}}~$\Value{t}{M}[s]$ é definido como
 segue:
 \begin{enumerate}
@@ -72,8 +72,8 @@ segue:
 \end{defn}
 
 \begin{defn}[$x$-Variante]
-Se $s$ é uma atribuição de variáveis para !!a{structure}~$\Struct M$, então qualquer
-atribuição de variáveis~$s'$ para~$\Struct M$ que difere de~$s$ no máximo
+Se $s$ é uma atribuição de !!{variable}s para !!a{structure}~$\Struct M$, então qualquer
+atribuição de !!{variable}s~$s'$ para~$\Struct M$ que difere de~$s$ no máximo
 no que atribui a~$x$ é chamada de \emph{$x$-variante} de~$s$.  Se
 $s'$ é uma $x$-variante de~$s$ escrevemos $\varAssign{s'}{s}{x}$.
 \end{defn}
@@ -85,7 +85,7 @@ como uma $x$-variante de si mesma.
 \end{explain}
 
 \begin{defn}
-  Se $s$ é uma atribuição de variáveis para !!a{structure}~$\Struct M$
+  Se $s$ é uma atribuição de !!{variable}s para !!a{structure}~$\Struct M$
   e $m \in \Domain{M}$, então a atribuição~$\Subst{s}{m}{x}$ é a
   atribuição de variáveis definida por
   \[\Subst{s}{m}{x}(y) = \begin{cases}
@@ -101,7 +101,7 @@ coisas às !!{variable}s diferentes de~$x$ que $s$ atribui.
 \begin{defn}[Satisfação]
 \ollabel{defn:satisfaction}
 A satisfação de !!a{formula}~$!A$ em !!a{structure}~$\Struct M$
-relativamente a uma atribuição de variáveis~$s$, em símbolos:
+relativamente a uma atribuição de !!{variable}s~$s$, em símbolos:
 $\Sat{M}{!A}[s]$, é definida recursivamente como segue. (Escrevemos
 $\Sat/{M}{!A}[s]$ para significar ``não $\Sat{M}{!A}[s]$''.)
 \begin{enumerate}
@@ -165,7 +165,7 @@ o conjunto de !!{constant}s é !!{denumerable}, então se
 $\Domain{M}$ não é !!{enumerable} não há sequer !!{constant}s
 suficientes para nomear cada objeto.
 
-Resolvemos esse problema introduzindo atribuições de variáveis, que
+Resolvemos esse problema introduzindo atribuições de !!{variable}s, que
 nos permitem ligar variáveis diretamente a !!{element}s do domínio.
 Então, em vez de dizer que, p.ex.,
 \iftag{prvEx}{$\lexists[x][!B(x)]$}{$\lforall[x][!B(x)]$} é satisfeita
@@ -335,7 +335,7 @@ s$. Como $s(x) = 1$, $s(y) = 1$ e $\tuple{1,1} \in \Assign{R}{M}$,
 a resposta é sim.
 
 Para determinar se $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{2}{x}]$,
-temos que olhar para as atribuições de variáveis
+temos que olhar para as atribuições de !!{variable}s
 $\Subst{\Subst{s}{2}{x}}{n}{y}$. Aqui, para $n = 1$, essa atribuição
 é~$s_2 = \Subst{s}{2}{x}$, que não satisfaz $R(x,y)$ ($s_2(x) =
 2$, $s_2(y) = 1$ e $\tuple{2,1}\notin \Assign{R}{M}$). No entanto,
@@ -413,7 +413,7 @@ de um lugar e um !!{predicate} de dois lugares, e seja a
 \]
 Explique por que sim ou por que não.
 
-(b) Dê uma estrutura e uma atribuição de variáveis diferentes nas quais a
+(b) Dê uma estrutura e uma atribuição de !!{variable}s diferentes nas quais a
 !!{formula} não seja satisfeita.
 \end{prob}
 
