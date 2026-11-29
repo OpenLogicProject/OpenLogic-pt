@@ -62,7 +62,7 @@ definida como segue:
 }{%
 \begin{defn}
 \ollabel{defn:termmodel}
-Suponha que $\Gamma^*$ seja um conjunto consistente completo de !!{formula}s. Então deixamos
+Suponha que $\Gamma^*$ seja um conjunto consistente completo de !!{formula}s. Então definimos
 \[
 \pAssign v(\Gamma^*)(p) = \begin{cases}
   \True & \text{se $p \in \Gamma^*$}\\
@@ -84,7 +84,7 @@ da \olref{defn:termmodel}; então $\Value{t}{M(\Gamma^*)} = t$.
  é !!a{constant}, segue diretamente da definição do modelo de
  termos. Para o passo de indução, suponha que $t_1, \ldots, t_n$ são termos fechados
  tais que $\Value{t_i}{M(\Gamma^*)} = t_i$ e que $f$ é !!a{function}
- $n$-ária. Então 
+ $n$-ário. Então
 \begin{align*}
 \Value{f(t_1,\ldots,t_n)}{M(\Gamma^*)} &= \Assign{f}{M(\Gamma^*)}(\Value{t_1}
  {M(\Gamma^*)}, 
@@ -109,7 +109,7 @@ e, assim, por indução, isto vale para todo termo fechado~$t$.
   ($\Struct{M}$ pode não ser coberta).  Esta é a razão pela qual a
   relação de satisfação é definida por meio de atribuições de variáveis. Entretanto,
   para o nosso modelo de termos~$\Struct{M(\Gamma^*)}$ isso não seria
-  necessário---porque ela é coberta. Este é o conteúdo do próximo
+  necessário---porque ele é coberto. Este é o conteúdo do próximo
   resultado.
 \end{explain}
 
