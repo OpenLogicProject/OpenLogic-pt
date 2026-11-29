@@ -14,7 +14,7 @@ quais a nossa é apenas uma.  De certas formas, nossa definição é mais libera
 do que outras. Permitimos alfabetos finitos arbitrários; uma definição mais
 restrita poderia permitir apenas dois símbolos de fita, $\TMstroke$
 e~$\TMblank$.  Permitimos que a máquina escreva um símbolo na fita
-e se mova ao mesmo tempo; outras definições permitem escrever ou
+e se mova ao mesmo tempo; outras definições permitem ou escrever ou
 mover.  Permitimos a possibilidade de escrever sem mover o cabeçote da fita;
 outras definições omitem a ``instrução'' $\TMstay$.  Em outros aspectos,
 nossa definição é mais restritiva. Supusemos que a fita é infinita em apenas
@@ -32,7 +32,7 @@ novo estado e a nova posição do cabeçote da fita.  Mas se permitirmos que o
 conjunto de instruções seja uma relação entre pares estado-símbolo atuais
 $\tuple{q, \sigma}$ e novas triplas estado-símbolo-direção
 $\tuple{q', \sigma', D}$, a ação da máquina de Turing pode não ser
-exclusivamente determinada---a relação de instrução pode conter tanto
+determinada de forma única---a relação de instrução pode conter tanto
 $\tuple{q, \sigma, q', \sigma', D}$ quanto
 $\tuple{q, \sigma, q'', \sigma'', D'}$.
 Nesse caso, temos uma máquina de Turing \emph{não determinística}.  Estas
@@ -53,7 +53,7 @@ definição também é equivalente: poderíamos simular o comportamento de uma
 máquina de Turing que para quando tenta se mover para a esquerda do
 quadrado~$0$ excluindo cada transição $\delta(q,\TMendtape) =
 \tuple{q',\sigma,\TMleft}$---então, em vez de tentar mover para a esquerda
-em~$\TMendtape$, a máquina para.\footnote{Isso não funciona \emph{muito bem},
+em~$\TMendtape$, a máquina para.\footnote{Isso não funciona \emph{totalmente},
 pois nada nos impede de escrever e ler $\TMendtape$
 em quadrados que não sejam o quadrado~$0$ (veja o \olref[una]{ex:mover}).
 Podemos contornar isso adicionando um segundo símbolo~$\TMendtape'$ para
@@ -64,7 +64,7 @@ função de entrada-saída computada por uma máquina de Turing): usamos
 representação unária, mas você também pode usar representação binária. Isso
 requer dois símbolos além de $\TMblank$ e~$\TMendtape$.
 
-Agora, aqui está um fato interessante: nenhuma dessas variações importa para
+Agora, aqui está um fato interessante: nenhuma dessas variações importa quanto a
 quais funções são Turing-computáveis. \emph{Se uma função é
 Turing-computável segundo uma definição, ela é Turing-computável
 segundo todas elas.}

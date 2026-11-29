@@ -30,7 +30,7 @@ apenas dois estados internos, $q_0$ e $q_1$, e uma instrução:
 \]
 Lembre-se de que a máquina de Turing tem um cabeçote de leitura/escrita e uma fita com
 a entrada escrita nela. A instrução pode ser lida como \emph{se
-lendo um~$\TMblank$ no estado $q_0$, escreva um~$\TMstroke$, mova-se à direita
+estiver lendo um~$\TMblank$ no estado $q_0$, escreva um~$\TMstroke$, mova-se à direita
 e vá para o estado $q_1$}. Isto é equivalente à função de
 transição que mapeia $\tuple{q_0, \TMblank}$ em $\tuple{q_1, \TMstroke,
 \TMright}$.
@@ -261,9 +261,9 @@ máquina duplicadora no \olref[tur][mac][rep]{ex:doubler}.
 
 \begin{prob}
 Projete uma máquina de Turing com alfabeto $\{\TMendtape,\TMblank, A, B\}$
-que aceite, i.e., pare, qualquer cadeia de $A$ e $B$ na qual o
+que aceite, i.e., pare em, qualquer cadeia de $A$ e $B$ na qual o
 número de $A$ seja igual ao número de $B$ \emph{e} todos os
-$A$ precedam todos os $B$, e que rejeite, i.e., não pare, qualquer
+$A$ precedam todos os $B$, e que rejeite, i.e., não pare em, qualquer
 cadeia em que o número de $A$ não seja igual ao número de~$B$, ou
 os $A$ não precedam todos os~$B$. (P.ex., a máquina deve aceitar
 $AABB$, e $AAABBB$, mas rejeitar tanto $AAB$ quanto $AABBAABB$.)
