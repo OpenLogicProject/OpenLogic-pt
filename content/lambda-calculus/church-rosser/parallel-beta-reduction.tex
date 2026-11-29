@@ -32,7 +32,7 @@ em um termo em um único passo. Ela difere da $\beta$-redução no sentido de
 que só podemos contrair redexes que ocorrem no termo original, mas não
 redexes que surjam da $\beta$-redução paralela. Por exemplo, o termo
 $(\lambd[f][fx])(\lambd[y][y])$ só pode ser $\beta$-reduzido paralelamente
-a si próprio ou a $(\lambd[y][y])x$, mas não mais adiante até~$x$, embora
+a si próprio ou a $(\lambd[y][y])x$, mas não mais adiante, até~$x$, embora
 ele se $\beta$-reduza a~$x$, pois esse redex só surge depois de um passo de
 $\beta$-redução paralela. Um segundo passo de $\beta$-redução paralela,
 contudo, produz~$x$.
@@ -68,9 +68,9 @@ obrigados a contrair todos eles. Assim, o desenvolvimento completo de
 $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
 
 \begin{editorial}
-  Esta definição tem o problema de que ainda não introduzimos como definir
-  recursivamente funções sobre ($\lambd$-)termos. Isso será corrigido no
-  futuro.
+  Esta definição tem o problema de que ainda não introduzimos a maneira de
+  definir recursivamente funções sobre ($\lambd$-)termos. Isso será corrigido
+  no futuro.
 \end{editorial}
 
 \begin{lem}\ollabel{lem:comp}
