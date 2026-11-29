@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{mod}{lin}{alg}
-\olsection{Lógicas abstratas}
+\olsection{Lógicas Abstratas}
 
 \begin{defn}
 Uma \emph{lógica abstrata} é um par $\tuple{L, \models_L}$, onde $L$ é
@@ -15,25 +15,26 @@ uma função que atribui a cada !!{language}~$\Lang{L}$ um conjunto
 $L(\Lang{L})$ de !!{sentence}s, e $\models_L$ é uma relação entre
 !!{structure}s para a !!{language}~$\Lang{L}$ e !!{element}s de
 $L(\Lang{L})$. Em particular, $\tuple{F, \models}$ é a lógica usual de
-primeira ordem, O.s.\@, $F$ é a função que atribui à
+primeira ordem, i.e., $F$ é a função que atribui à
 !!{language}~$\Lang{L}$ o conjunto das !!{sentence}s de primeira ordem
 construídas a partir das constantes em $\Lang{L}$, e $\models$ é a
 relação de satisfação da lógica de primeira ordem.
 \end{defn}
 
-Observe que ainda empregamos a mesma noção de !!{structure} para uma
-!!{language} dada que na lógica de primeira ordem, mas não pressupomos
+Note que ainda empregamos a mesma noção de !!{structure} para uma
+!!{language} dada que para a lógica de primeira ordem, mas não pressupomos
 que as !!{sentence}s sejam construídas da maneira usual a partir dos
 símbolos básicos em $\Lang{L}$, nem que a relação $\models_L$ seja
-definida recursivamente como na lógica de primeira ordem. Assim, por
-exemplo, por ser inteiramente geral, a definição pretende abranger o
-caso em que as !!{sentence}s em $\tuple{L,\models_L}$ contêm conjunções
-ou disjunções infinitamente longas, quantificadores diferentes de
+definida recursivamente da mesma maneira que para a lógica de primeira
+ordem. Assim, por exemplo, por ser inteiramente geral, a definição
+pretende abranger o caso em que as !!{sentence}s em
+$\tuple{L,\models_L}$ contêm conjunções ou disjunções infinitamente
+longas, ou quantificadores diferentes de
 $\lexists$ e $\lforall$ (p.ex., ``existem infinitos~$x$ tais
 que \dots''), ou talvez prefixos de quantificadores infinitamente
 longos. Para enfatizar que as ``!!{sentence}s'' em $L(\Lang{L})$ não
 precisam ser !!{sentence}s usuais da lógica de primeira ordem, neste
-capítulo usamos as !!{variable}s $!E$, $!F$,~\dots para percorrê-las e
+capítulo usamos !!{variable}s $!E$, $!F$,~\dots para variar sobre elas, e
 reservamos $!A$, $!B$,~\dots para !!{formula}s usuais de primeira ordem.
 
 \begin{defn}
@@ -50,20 +51,20 @@ $L(\Lang{L})$ são verdadeiras em ambas.
 Uma lógica abstrata $\tuple{L,\models_L}$ para a !!{language}
 $\Lang{L}$ é \emph{normal} se satisfaz as seguintes propriedades:
 \begin{enumerate}
-\item (\emph{Monotonicidade de $L$}) Para as !!{language}s $\Lang{L}$
+\item (\emph{$L$-Monotonicidade}) Para !!{language}s $\Lang{L}$
   e $\Lang{L'}$, se $\Lang{L} \subseteq \Lang{L'}$, então
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
-\item (\emph{Propriedade da expansão}) Para cada $!E \in L(\Lang{L})$,
+\item (\emph{Propriedade da Expansão}) Para cada $!E \in L(\Lang{L})$,
   existe um subconjunto \emph{finito} $\Lang{L'}$ de $\Lang{L}$ tal
   que a relação $\Struct{M} \models_L !E$ depende apenas do reduto de
-  $\Struct{M}$ a $\Lang{L'}$; O.s.\@, se $\Struct{M}$ e $\Struct{N}$
+  $\Struct{M}$ a $\Lang{L'}$; i.e., se $\Struct{M}$ e $\Struct{N}$
   têm o mesmo reduto a $\Lang{L'}$, então
   $\Struct{M} \models_L !E$ se, e somente se,
   $\Struct{N} \models_L !E$.
-\item (\emph{Propriedade do isomorfismo}) Se
+\item (\emph{Propriedade do Isomorfismo}) Se
   $\Struct{M} \models_L !E$ e $\Struct{M} \simeq \Struct{N}$, então
   também $\Struct{N} \models_L !E$.
-\item (\emph{Propriedade da renomeação}) A relação $\models_L$ é
+\item (\emph{Propriedade da Renomeação}) A relação $\models_L$ é
   preservada sob renomeação: se a !!{language} $\Lang{L}'$ é obtida de
   $\Lang{L}$ substituindo cada símbolo $P$ por um símbolo $P'$ da mesma
   aridade e cada constante $c$ por uma constante distinta $c'$, então,
@@ -72,14 +73,14 @@ $\Lang{L}$ é \emph{normal} se satisfaz as seguintes propriedades:
   $\Struct{M}' \models_L !E'$, onde $\Struct{M}'$ é a
   $\Lang{L}'$-!!{structure} correspondente a $\Lang{L}$ e
   $!E' \in L(\Lang{L}')$.
-\item (\emph{Propriedade booleana}) A lógica abstrata
+\item (\emph{Propriedade Booleana}) A lógica abstrata
   $\tuple{L, \models_L}$ é fechada sob os conectivos booleanos no
-  seguinte sentido: para cada $!E \in L(\Lang{L})$ existe
-  $!F \in L(\Lang{L})$ tal que $\Struct{M} \models_L !F$ se, e somente
-  se, $\Struct{M} \not\models_L !E$; e, para cada $!E$ e $!F$, existe
-  $!G$ tal que $\Mod(L){!G} = \Mod(L){!E} \cap \Mod(L){!F}$. O mesmo
-  vale para !!{formula}s atômicas e para os demais conectivos.
-\item (\emph{Propriedade dos quantificadores}) Para cada constante $c$
+  sentido de que, para cada $!E \in L(\Lang{L})$, existe um~$!F \in
+  L(\Lang{L})$ tal que $\Struct{M} \models_L !F$ se, e somente
+  se, $\Struct{M} \not\models_L !E$, e, para cada $!E$ e $!F$, existe
+  um $!G$ tal que $\Mod(L){!G} = \Mod(L){!E} \cap \Mod(L){!F}$. Analogamente
+  para !!{formula}s atômicas e os outros conectivos.
+\item (\emph{Propriedade dos Quantificadores}) Para cada constante $c$
   em $\Lang{L}$ e cada $!E \in L(\Lang{L})$, existe
   $!F \in L(\Lang{L})$ tal que
   \[
@@ -88,9 +89,9 @@ $\Lang{L}$ é \emph{normal} se satisfaz as seguintes propriedades:
   \]
   onde $\Lang{L'} = \Lang{L} \setminus \{c\}$ e $\Expan{M}{a}$ é a
   expansão de $\Struct{M}$ a $\Lang{L}$ que atribui $a$ a~$c$.
-\item (\emph{Propriedade da relativização}) Dada !!a{sentence}
+\item (\emph{Propriedade da Relativização}) Dados !!a{sentence}
   $!E \in L(\Lang{L})$ e símbolos $R$, $c_1$, \dots, $c_n$ que não
-  pertencem a $\Lang{L}$, existe !!a{sentence}
+  estão em $\Lang{L}$, existe !!a{sentence}
   $!F \in L(\Lang{L} \cup \{R,c_1,\ldots,c_n\})$, chamada
   \emph{relativização} de $!E$ a $\Atom{R}{x, c_1, \dots c_n}$, tal
   que, para cada !!{structure}~$\Struct{M}$:
@@ -123,7 +124,7 @@ $\tuple{L_2, \models_{L_2}} \leq \tuple{L_1, \models_{L_1}}$.
 \end{defn}
 
 \begin{rem}
-  A lógica de primeira ordem, O.s.\@, a lógica abstrata
+  A lógica de primeira ordem, i.e., a lógica abstrata
   $\tuple{F, \models}$, é normal. De fato, as propriedades acima são,
   em sua maioria, imediatas para a lógica de primeira ordem. Observamos
   apenas que a propriedade da expansão se reduz à extensionalidade e
@@ -133,7 +134,7 @@ $\tuple{L_2, \models_{L_2}} \leq \tuple{L_1, \models_{L_1}}$.
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$. Além disso,
   se $\tuple{L, \models_L}$ é normal, então
   $\tuple{F, \models} \leq \tuple{L, \models_{L}}$, como se pode
-  demonstrar por indução nas !!{formula}s de primeira ordem. Assim, sem
+  mostrar por indução sobre as !!{formula}s de primeira ordem. Assim, sem
   perda de generalidade, podemos supor que toda !!{sentence} de
   primeira ordem pertence a toda lógica normal.
 \end{rem}

@@ -8,33 +8,34 @@
 
 \olfileid[pt]{mod}{lin}{lsp}
 
-\olsection{Propriedades da compacidade e de L\"owenheim--Skolem}
+\olsection{Propriedades da Compacidade e de L\"owenheim--Skolem}
 
-Apresentamos agora as extensões naturais da compacidade e de
+Apresentamos agora as extensões óbvias da compacidade e de
 L\"owenheim--Skolem ao caso das lógicas abstratas.
 
 \begin{defn}
-Uma lógica abstrata $\tuple{L, \models_L}$ tem a \emph{propriedade da
-  compacidade} se todo conjunto $\Gamma$ de
+Uma lógica abstrata $\tuple{L, \models_L}$ tem a \emph{Propriedade da
+  Compacidade} se todo conjunto $\Gamma$ de
 $L(\Lang{L})$-!!{sentence}s é satisfatível sempre que todo
 $\Gamma_0 \subseteq \Gamma$ finito é satisfatível.
 \end{defn}
 
 \begin{defn}
-$\tuple{L, \models_L}$ tem a \emph{propriedade descendente de
-  L\"owenheim--Skolem} se todo $\Gamma$ satisfatível tem um modelo
+$\tuple{L, \models_L}$ tem a \emph{propriedade de L\"owenheim--Skolem
+  Descendente} se todo $\Gamma$ satisfatível tem um modelo
 !!{enumerable}.
 \end{defn}
 
 
-A noção de isomorfismo parcial de
-\olref[bas][pis]{defn:partialisom} é puramente ``algébrica'' (O.s.\@, formulada sem referência às !!{sentence}s da linguagem, apenas às
+A noção de isomorfismo parcial da
+\olref[bas][pis]{defn:partialisom} é puramente ``algébrica'' (i.e.,
+dada sem referência às !!{sentence}s da linguagem, mas apenas às
 constantes fornecidas pela !!{language}~$\Lang{L}$ das
 !!{structure}s) e, portanto, aplica-se ao caso das lógicas abstratas.
-No caso da lógica de primeira ordem, sabemos por
+No caso da lógica de primeira ordem, sabemos pelo
 \olref[bas][pis]{thm:p-isom2} que, se duas !!{structure}s são
 parcialmente isomorfas, então são elementarmente equivalentes. Essa
-demonstração não se estende às lógicas abstratas, pois a indução em
+prova não se estende às lógicas abstratas, pois a indução sobre
 !!{formula}s pode não estar disponível para um
 $!E \in L(\Lang{L})$ arbitrário; ainda assim, o teorema é verdadeiro,
 desde que valha a propriedade de L\"owenheim--Skolem.
@@ -56,20 +57,20 @@ supor que $!E \in L(\Lang{L})$ para uma !!{language} finita
 $\Lang{L}$. Seja $\mathcal{I}$ um conjunto de isomorfismos parciais
 entre $\Struct{M}$ e $\Struct{N}$ e, sem perda de generalidade, suponha
 também que, se $p \in \mathcal{I}$ e $q \subseteq p$, então
-$q \in \mathcal{I}$.
+também $q \in \mathcal{I}$.
 
 $\Domain{M}^{<\omega}$ é o conjunto das sequências finitas de
 !!{element}s de~$\Domain{M}$. Seja $S$ a relação ternária sobre
-$\Domain{M}^{<\omega}$ que representa a concatenação, O.s.\@, se
+$\Domain{M}^{<\omega}$ que representa a concatenação, i.e., se
 $\mathbf{a}, \mathbf{b}, \mathbf{c} \in \Domain{M}^{<\omega}$, então
 $S(\mathbf{a}, \mathbf{b}, \mathbf{c})$ vale se, e somente se,
-$\mathbf{c}$ é a concatenação de $\mathbf{a}$ e $\mathbf{b}$; seja $T$
+$\mathbf{c}$ é a concatenação de $\mathbf{a}$ e $\mathbf{b}$; e seja $T$
 a relação ternária tal que $T(\mathbf{a}, b, \mathbf{c})$ vale para
 $b \in M$ e $\mathbf{a}, \mathbf{c} \in \Domain{M}^{<\omega}$ se, e
 somente se, $\mathbf{a} = a_1, \dots a_n$ e
 $\mathbf{c} = a_1, \dots a_n, b$. Escolha novos !!{predicate}s
-ternários $P$ e $Q$ e forme a !!{structure} $\Struct{M}^*$ com
-universo $\Domain{M} \cup \Domain{M}^{<\omega}$, tendo $\Struct{M}$
+de 3 lugares $P$ e $Q$ e forme a !!{structure} $\Struct{M}^*$ com
+o universo $\Domain{M} \cup \Domain{M}^{<\omega}$, tendo $\Struct{M}$
 como subestrutura e interpretando $P$ e $Q$ pelas relações de
 concatenação $S$ e $T$ (assim, $\Struct{M}^*$ está na !!{language}
 $\Lang{L} \cup \{ P, Q\}$).
@@ -79,7 +80,7 @@ $\Struct{N}^*$ de modo análogo. Como, por hipótese,
 $\Struct{M} \simeq_p \Struct{N}$, existe uma relação $I$ entre
 $\Domain{M}^{<\omega}$ e $\Domain{N}^{<\omega}$ tal que
 $I(\mathbf{a}, \mathbf{b})$ vale se, e somente se, $\mathbf{a}$ e
-$\mathbf{b}$ são isomorfas e satisfazem a condição de vaivém de
+$\mathbf{b}$ são isomorfas e satisfazem a condição de vai-e-vem da
 \olref[bas][pis]{defn:partialisom}. Agora, seja $\Struct{M}$ a
 !!{structure} cujo !!{domain} é a união dos !!{domain}s de
 $\Struct{M}^*$ e $\Struct{N}^*$, tendo $\Struct{M}^*$ e $\Struct{N}^*$
@@ -110,18 +111,18 @@ denotam os !!{domain}s $\Domain{M}^*$ e~$\Domain{N}*$.
 
 A observação crucial é que, na !!{language} da
 !!{structure}~$\Struct{M}$, existe uma !!{sentence} \emph{de primeira
-  ordem} $!D_1$, verdadeira em $\Struct{M}$, que afirma
+  ordem} $!D_1$, verdadeira em $\Struct{M}$, que diz que
 $\Struct{M} \models_L !E$ e $\Struct{N} \not\models_L !E$ (isso exige
 a Propriedade da Relativização), bem como uma !!{sentence}
 \emph{de primeira ordem} $!D_2$, verdadeira em $\Struct{M}$, que
-afirma que $\Struct{M} \simeq_p \Struct{N}$ por meio do isomorfismo
+diz que $\Struct{M} \simeq_p \Struct{N}$ por meio do isomorfismo
 parcial~$I$. Pela Propriedade de L\"owenheim--Skolem, $!D_1$ e $!D_2$
 são conjuntamente verdadeiras em um modelo !!{enumerable}
 $\Struct{M}_0$ que contém subestruturas parcialmente isomorfas
 $\Struct{M}_0$ e $\Struct{N}_0$, tais que
 $\Struct{M}_0 \models_L !E$ e $\Struct{N}_0 \not\models_L !E$. Mas
-no caso !!{enumerable}, !!{structure}s parcialmente isomorfas são, de fato,
-isomorfas por \olref[bas][pis]{thm:p-isom1}, o que contradiz a
+!!{structure}s !!{enumerable}s parcialmente isomorfas são, de fato,
+isomorfas pelo \olref[bas][pis]{thm:p-isom1}, contradizendo a
 Propriedade do Isomorfismo das lógicas abstratas normais.
 \end{proof}
 

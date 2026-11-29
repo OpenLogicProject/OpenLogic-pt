@@ -16,24 +16,23 @@ Suponha que $!E \in L(\Lang{L})$, com $\Lang{L}$ finita, e suponha
 também que exista $n \in \Nat$ tal que, para quaisquer duas
 !!{structure}s $\Struct{M}$ e~$\Struct{N}$, se
 $\Struct{M} \equiv_n \Struct{N}$ e $\Struct{M} \models_L !E$, então
-também $\Struct{N} \models_L !E$. Nesse caso, $!E$ é equivalente a uma
-!!{sentence} de primeira ordem, O.s.\@, existe um $!D$ de primeira
+também $\Struct{N} \models_L !E$. Então $!E$ é equivalente a uma
+!!{sentence} de primeira ordem, i.e., existe um $!D$ de primeira
 ordem tal que $\Mod(L){!E} = \Mod(L){!D}$.
 \end{lem}
 
 \begin{proof} 
 Seja $n$ tal que quaisquer duas !!{structure}s $n$-equivalentes
-$\Struct{M}$ e $\Struct{N}$ concordem quanto ao valor atribuído
-a~$!E$. Lembre \olref[bas][pis]{prop:qr-finite}: a menos de
-equivalência lógica, há apenas um número finito de !!{sentence}s de
-primeira ordem, em uma !!{language} finita, com posto de quantificadores
-não maior que~$n$. Agora, para cada !!{structure}~$\Struct{M}$ fixa,
+$\Struct{M}$ e $\Struct{N}$ concordem no valor atribuído
+a~$!E$. Lembre-se da \olref[bas][pis]{prop:qr-finite}: há apenas um
+número finito de !!{sentence}s de primeira ordem em uma !!{language}
+finita que têm posto de quantificadores não maior que~$n$, a menos de
+equivalência lógica. Agora, para cada !!{structure}~$\Struct{M}$ fixa,
 seja $!D_{\Struct{M}}$ a conjunção de todas as !!{sentence}s de
 primeira ordem~$!E$ verdadeiras em~$\Struct{M}$ com
 $\QuantRank{!E} \le n$ (essa conjunção é finita), de modo que
 $\Struct{N} \models !D_{\Struct{M}}$ se, e somente se,
-$\Struct{N} \equiv_n \Struct{M}$. Tome então
-$!D = \textstyle\bigvee
+$\Struct{N} \equiv_n \Struct{M}$. Então ponha $!D = \textstyle\bigvee
 \Setabs{!D_{\Struct{M}}}{\Struct{M} \models_L !E}$; essa disjunção
 também é finita (a menos de equivalência lógica).
 
@@ -55,14 +54,14 @@ $\Struct{N} \models_L !D$.
 \end{thm}
 
 \begin{proof}
-Por \olref{lem:lindstrom}, basta mostrar que, para todo
+Pelo \olref{lem:lindstrom}, basta mostrar que, para todo
 $!E \in L(\Lang{L})$, com $\Lang{L}$ finita, existe $n \in \Nat$ tal
 que, para quaisquer duas !!{structure}s $\Struct{M}$ e~$\Struct{N}$:
 se $\Struct{M} \equiv_n \Struct{N}$, então $\Struct{M}$ e $\Struct{N}$
-concordam quanto a~$!E$. Com efeito, nesse caso $!E$ é equivalente a
-uma !!{sentence} de primeira ordem, donde
-$\tuple{L, \models_L} \le \tuple{F, \models}$. Como trabalhamos em uma
-!!{language} finita e puramente relacional, por
+concordam em~$!E$. Pois, nesse caso, $!E$ é equivalente a
+uma !!{sentence} de primeira ordem, donde se segue
+$\tuple{L, \models_L} \le \tuple{F, \models}$. Como estamos trabalhando em uma
+!!{language} finita e puramente relacional, pelo
 \olref[bas][pis]{thm:b-n-f} podemos substituir a afirmação
 $\Struct{M} \equiv_n \Struct{N}$ pela afirmação algébrica
 correspondente $I_n(\emptyset,\emptyset)$.
@@ -77,8 +76,8 @@ linguagem pelos mesmos objetos; além disso, como há apenas um número
 finito de !!{sentence}s atômicas na linguagem, podemos supor também
 que elas satisfazem as mesmas !!{sentence}s atômicas (caso contrário,
 podemos tomar uma subsequência das $\Struct{M}_n$). Seja $\Struct{M}$ a
-união de todas as $\Struct{M}_n$, O.s.\@, a única !!{structure} mínima
-que tem cada $\Struct{M}_n$ como subestrutura. Como na demonstração de
+união de todas as $\Struct{M}_n$, i.e., a única !!{structure} mínima
+que tem cada $\Struct{M}_n$ como subestrutura. Como na prova do
 \olref[lsp]{thm:abstract-p-isom}, seja $\Struct{M}^*$ a extensão de
 $\Struct{M}$ com !!{domain}
 $\Domain{M} \cup \Domain{M}^{<\omega}$, na !!{language} expandida que
@@ -87,7 +86,7 @@ compreende os predicados de concatenação $P$ e~$Q$.
 De modo semelhante, defina $\Struct{N}_n$, $\Struct{N}$ e
 $\Struct{N}^*$. Agora, seja $\Struct{M}$ a !!{structure} cujo
 !!{domain} compreende os !!{domain}s de $\Struct{M}^*$ e
-$\Struct{N}^*$, bem como os números naturais~$\Nat$ com sua ordenação
+$\Struct{N}^*$, bem como os números naturais~$\Nat$ com sua ordem
 natural~$\le$, na !!{language} com predicados adicionais que
 representam os !!{domain}s $\Domain{M}$, $\Domain{N}$,
 $\Domain{M}^{<\omega}$ e $\Domain{N}^{<\omega}$, além de predicados que
@@ -103,26 +102,26 @@ A !!{structure}~$\Struct{M}$ também tem uma relação ternária $J$ tal
 que $J(n, \mathbf{a}, \mathbf{b})$ vale se, e somente se,
 $I_n(\mathbf{a}, \mathbf{b})$.
 
-Existe agora !!a{sentence}~$!D$ na !!{language}~$\Lang{L}$ ampliada
-com $R$, $S$, $J$ etc., que afirma que $\le$ é uma ordenação linear
-discreta com primeiro elemento, mas sem último elemento, e que
+Ora, existe !!a{sentence}~$!D$ na !!{language}~$\Lang{L}$ ampliada
+com $R$, $S$, $J$, etc., que diz que $\le$ é uma ordem linear
+discreta com primeiro elemento, mas sem último elemento, e tal que
 $\Struct{M}_n \models !E$, $\Struct{N}_n \not\models !E$ e, para cada
-$n$ na ordenação, $J(n, \mathbf{a}, \mathbf{b})$ vale se, e somente
+$n$ na ordem, $J(n, \mathbf{a}, \mathbf{b})$ vale se, e somente
 se, $I_n(\mathbf{a}, \mathbf{b})$.
 
 Usando a Propriedade da Compacidade, podemos encontrar um modelo
-$\Struct{M}^*$ de $!D$ no qual a ordenação contém um elemento não
+$\Struct{M}^*$ de $!D$ no qual a ordem contém um elemento não
 padrão~$n^*$. Em particular, $\Struct{M^*}$ conterá então
 sub!!{structure}s $\Struct{M_{n^*}}$ e $\Struct{N_{n^*}}$ tais que
 $\Struct{M_{n^*}} \models_L !E$ e
 $\Struct{N_{n^*}} \not\models_L !E$. Mas agora podemos definir um
-conjunto $\mathcal{I}$ de pares de $k$-uplas de $\Domain{M_{n^*}}$ e
-$\Domain{N_{n^*}}$, tomando
+conjunto $\mathcal{I}$ de pares de $k$-tuplas de $\Domain{M_{n^*}}$ e
+$\Domain{N_{n^*}}$, pondo
 $\tuple{\mathbf{a}, \mathbf{b}} \in \mathcal{I}$ se, e somente se,
 $J(n^*-k, \mathbf{a}, \mathbf{b})$, onde $k$ é o comprimento de
 $\mathbf{a}$ e $\mathbf{b}$. Como $n^*$ é não padrão, para todo $k$
-padrão temos $n^* - k >0$, e o conjunto $\mathcal{I}$ testemunha que
-$\Struct{M_{n^*}} \simeq_p \Struct{N_{n^*}}$. Mas, por
+padrão temos que $n^* - k >0$, e o conjunto $\mathcal{I}$ testemunha o fato de que
+$\Struct{M_{n^*}} \simeq_p \Struct{N_{n^*}}$. Mas, pelo
 \olref[lsp]{thm:abstract-p-isom}, $\Struct{M_{n^*}}$ é $L$-equivalente
 a $\Struct{N_{n^*}}$, uma contradição.
 \end{proof}
