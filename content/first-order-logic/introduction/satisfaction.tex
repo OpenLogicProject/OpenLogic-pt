@@ -15,7 +15,7 @@ que sabemos o que são !!{formula}s: aqui, a definição básica é a de
 !!a{structure}. Para nossa linguagem simples, uma
 !!{structure}~$\Struct M$ tem apenas três componentes: um conjunto não vazio
 $\Domain{M}$ chamado de \emph{!!{domain}}, o que $\Obj a$ designa
-em~$\Struct M$, e do que $\Obj P$ é verdadeiro em~$\Struct M$.  O
+em~$\Struct M$, e aquilo de que $\Obj P$ é verdadeiro em~$\Struct M$.  O
 objeto designado por~$\Obj a$ é denotado por~$\Assign{\Obj a}{M}$ e o
 conjunto de coisas das quais $\Obj P$ é verdadeiro
 por~$\Assign{\Obj P}{M}$. !!^a{structure}~$\Struct{M}$ consiste
@@ -50,13 +50,13 @@ por sua vez, $\lnot\lnot \Atom{\Obj P}{\Obj a}$ é, e que $(\lnot
 assim por diante.
 
 A dificuldade surge quando queremos dar uma definição para os
-quantificadores: gostaríamos de dizer algo como: ``$\lexists[\Obj
+quantificadores: gostaríamos de dizer algo como ``$\lexists[\Obj
 v_0][\Atom{\Obj P}{\Obj v_0}]$ é satisfeita sse
 $\Atom{\Obj P}{\Obj v_0}$ é satisfeita.'' Mas a
 !!{structure}~$\Struct{M}$ não nos diz o que fazer com !!{variable}s. O que
 na verdade queremos dizer é que $\Atom{\Obj P}{\Obj v_0}$ é satisfeita
 \emph{para algum valor de~$\Obj v_0$}.  Para tornar isso preciso,
-precisamos de uma maneira de atribuir !!{element}s de~$\Domain{M}$ não
+necessitamos de uma maneira de atribuir !!{element}s de~$\Domain{M}$ não
 apenas a $\Obj a$, mas também a~$\Obj v_0$. Para isso, introduzimos
 \emph{atribuições} de !!{variable}s. Uma atribuição de !!{variable}s é
 simplesmente uma função~$s$ que mapeia !!{variable}s para
