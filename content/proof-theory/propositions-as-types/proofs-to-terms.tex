@@ -8,10 +8,10 @@
 
 \olfileid[pt]{int}{pty}{pt}
 
-\olsection{Conversão de \usetoken{P}{derivation} em termos de prova}
+\olsection{Conversão de \usetoken{P}{derivation} em Termos de Prova}
 
 O processo de converter !!{proof}s de dedução natural em termos de prova,
-isto é, de traduzir !!{proof}s em~\Log{N2i} para !!{proof}s em~\Log{tN2i},
+i.e., de traduzir !!{proof}s em~\Log{N2i} para !!{proof}s em~\Log{tN2i},
 é extremamente direto. Basta escrever um termo de prova à esquerda de
 cada !!{formula} que aparece à direita de um sequente na !!{derivation},
 obtendo sequentes da forma $\Gamma \Sequent M : !A$. Diremos, então, que
@@ -27,7 +27,7 @@ corresponde a !!a{proof}~$\delta'$ de $\Gamma \Sequent N : !A$ em
 \begin{proof}
 Procedemos por indução sobre a altura de~$\delta$. Se $\delta$ é o axioma
 $x:!A \Sequent !A$, então $\delta'$ é o axioma~$x:!A \Sequent x:!A$. Se
-$\delta$ termina em uma regra de inferência, a hipótese indutiva fornece
+$\delta$ termina em uma regra de inferência, a hipótese de indução fornece
 termos de prova para cada premissa e \Log{tN2i}-!!{proof}s de sequentes
 que incluem esses termos de prova correspondentes a cada premissa.
 Aplicamos a regra correspondente de \Log{tN2i}; o termo de prova
@@ -35,7 +35,7 @@ correspondente é determinado pela regra de inferência de \Log{tN2i}.
 \end{proof}
 
 \begin{ex}
-  Considere a seguinte !!{proof} muito simples, em \Log{N1i}, de $(!A \land !B)
+  Considere a !!{proof} muito simples, em \Log{N1i}, de $(!A \land !B)
   \lif (!B \land !A)$:
   \[
   \AxiomC{$\Discharge{!A\land !B}{x}$}
@@ -69,11 +69,11 @@ correspondente é determinado pela regra de inferência de \Log{tN2i}.
   termos de prova associados a $\Elim\land[i]$ ficam, então, determinados
   como $\proj{2}{x}$ e~$\proj{1}{x}$. Ao aplicarmos \Intro{\land},
   combinamos esses dois termos de prova: $\pair{\proj{2}{x}}{\proj{1}{x}}$.
-  Por fim, a regra \Intro{\lif} aplica uma abstração~$\lambd$, ligando~$x$
-  e registrando que $x$ rotulava a hipótese~$!A \land !B$:
-  $\lambd[\typeof{x}{!A \land
+  Por fim, a regra \Intro{\lif} aplica uma $\lambd$-abstração, ligando~$x$
+  e registrando que $x$ rotulava a hipótese~$!A \land
+  !B$: $\lambd[\typeof{x}{!A \land
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]$.
-  A !!{proof} em \Log{tN2i} é, portanto:
+  A !!{proof} em \Log{tN2i} é, então:
   \[
   \Axiom$x : !A\land !B \fCenter x: !A\land !B$
   \RightLabel{\Elim\land[2]}

@@ -10,13 +10,14 @@
 
 \olsection{Redução}
 
-Em !!{derivation}s de dedução natural, !!a{introduction} seguida por
-!!a{elimination} constitui um desvio que pode ser ``reduzido''. Por
+Em !!{derivation}s de dedução natural, uma regra de !!{introduction}
+seguida por uma regra de !!{elimination} é um desvio que pode ser
+``reduzido''. Por
 exemplo, uma $\Intro{\land}$ seguida por uma $\Elim{\land}$ se
-``cancelam'', pois a conclusão da $\Elim{\land}$ é sempre um dos
-conjuntos da conjunção produzida por \Intro{\land}, e as premissas da
-$\Intro{\land}$ são ambos os conjuntos. Assim, se precisamos de
-!!a{derivation} de qualquer um dos conjuntos, podemos simplesmente usar
+``cancelam'', pois a conclusão da $\Elim{\land}$ é sempre uma das
+conjuntivas da conjunção produzida por \Intro{\land}, e as premissas da
+$\Intro{\land}$ são ambas as conjuntivas. Assim, se precisamos de
+!!a{derivation} de qualquer uma das conjuntivas, podemos simplesmente usar
 essa !!{derivation}, sem introduzir a conjunção para depois eliminá-la.
 Temos
 \begin{gather*}
@@ -41,22 +42,23 @@ Temos
   \DisplayProof
 \end{gather*}
 
-Essa simplificação sugere uma relação de redução semelhante nos termos
-de prova associados. Se $N_1$ é o termo de prova de~$\delta_1$ e $N_2$
-o termo de prova de~$\delta_2$, podemos dizer que o termo de prova da
+Podemos considerar uma relação de redução semelhante sobre os termos
+de prova associados, sugerida por essa simplificação. Se $N_1$ é o
+termo de prova de~$\delta_1$ e $N_2$
+o de~$\delta_2$, então podemos dizer que o termo de prova da
 prova à esquerda se reduz (em um passo) ao termo de prova da prova à
 direita:
 \[
   \proj{i}{\pair{N_1, N_2}} \redone N_i
 \]
-No cálculo lambda tipado, essa é a regra de \emph{redução beta} para o
+No cálculo lambda tipado, essa é a regra de \emph{beta-redução} para o
 tipo produto.
 
 Na dedução natural, um par de inferências como uma \Intro{\land}
-seguida por uma \Elim{\land}, isto é, um par sujeito a redução, é
+seguida por uma \Elim{\land}, i.e., um par sujeito a redução, é
 chamado de \emph{corte}. No cálculo lambda tipado, o termo à esquerda de
 $\redone$ é chamado de \emph{redex}, e o termo à direita, de
-\emph{reduto}. Ao contrário do cálculo lambda não tipado, no qual apenas
+\emph{reductum}. Ao contrário do cálculo lambda não tipado, no qual apenas
 $(\lambd[x][N])Q$ é considerado um redex, no cálculo lambda tipado a
 sintaxe é estendida aos termos que envolvem $\pair{N}{M}$,
 $\proj{i}{N}$, $\inj{i}{!A}{N}$, $\dcase{N}{x_1}{M_1}{x_2}{M_2}$ e
@@ -94,7 +96,7 @@ Isso corresponde a uma redução nos termos de prova:
   \dcase{\inj[!A_i]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone \Subst{N_i}{M}{x_i}
 \end{gather*}
 onde $M$ é o termo de prova de~$\delta$ e $N_i$ é o termo de prova
-de~$\delta_i$. Essa é a regra de redução beta para os tipos soma.
+de~$\delta_i$. Essa é a regra de beta-redução para os tipos soma.
 Aqui, $\Subst{M}{N_i}{x}$ significa substituir todas as ocorrências
 livres da variável~$x$ em $M$ por~$N_i$.
 
@@ -123,7 +125,7 @@ uma $\Intro\lif$ seguida por uma $\Elim\lif$.
   \DeduceC{$!B$}
   \DisplayProof
 \end{gather*}
-Para termos de prova, isso equivale à redução beta usual:
+Para termos de prova, isso equivale à beta-redução usual:
 \begin{gather*}
   (\lambd[\typeof{x}{!A}][N]M)
   \redone \Subst{N}{M}{x}
@@ -131,7 +133,7 @@ Para termos de prova, isso equivale à redução beta usual:
 
 Além das conversões de redução em !!{proof}s, podemos considerar as
 conversões de permutação. Elas se aplicam a (sub)!!{proof}s que terminam
-em uma \Elim{\lor} seguida por outra !!{elimination}, por exemplo:
+em uma \Elim{\lor} seguida por outra regra de !!{elimination}, p.ex.:
 \begin{multline*}
   \bottomAlignProof
   \AxiomC{}
@@ -174,7 +176,7 @@ em uma \Elim{\lor} seguida por outra !!{elimination}, por exemplo:
 \end{multline*}
 Se os termos de prova de $\delta$, $\delta_1$ e $\delta_2$ são $M$,
 $N_1$ e $N_2$, respectivamente, a regra de redução correspondente para
-os termos de prova, isto é, os termos~$\lambd$, é:
+os termos de prova, i.e., os $\lambd$-termos, é:
 \[
   \proj{i}{\dcase{M}{x_1}{N_1}{x_2}{N_2}} \redone 
 \dcase{M}{x_1}{\proj{i}{N_1}}{x_2}{\proj{i}{N_2}}
@@ -183,17 +185,17 @@ os termos de prova, isto é, os termos~$\lambd$, é:
 Naturalmente, podemos eliminar desvios não apenas no final de
 !!{proof}s, mas também no interior de !!{proof}s, aplicando a conversão
 de redução a uma sub-!!{proof} que termina em um desvio. De modo
-semelhante, a redução~$\beta$ aplica-se aos subtermos dos termos~$\lambd$.
+semelhante, a $\beta$-redução aplica-se a subtermos de $\lambd$-termos.
 Se $N$ é um subtermo de $M$, $N \redone N'$, podemos substituir o
 subtermo $N$ em~$M$ por $N'$ para obter $M'$. Nesse caso, também
 escrevemos $M \redone M'$. Se existe uma sequência $M = M_1 \redone M_2
 \redone M_2 \redone \dots \redone M_k = M'$ (incluindo o caso em que
-$k=1$, isto é, $M = M'$), escrevemos $M \red M'$.
+$k=1$, i.e., $M = M'$), escrevemos $M \red M'$.
 
 Uma !!{proof} à qual nenhuma conversão pode ser aplicada em nenhuma
 sub-!!{proof} é chamada de \emph{normal}. De modo semelhante, um
-termo~$\lambd$ ao qual nenhuma conversão pode ser aplicada (a nenhum
-subtermo) é chamado de \emph{normal}. Um termo~$\lambd$ normal também é
+$\lambd$-termo ao qual nenhuma conversão pode ser aplicada (a nenhum
+subtermo) é chamado de \emph{normal}. Um $\lambd$-termo normal também é
 chamado de \emph{forma normal}.
 
 \end{document}

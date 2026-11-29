@@ -8,20 +8,20 @@
 
 \olfileid[pt]{int}{pty}{snd}
 
-\olsection{Dedução natural em sequentes}
+\olsection{Dedução Natural com Sequentes}
 
-Escrevemos $\Gamma \Sequent !A$ quando existe uma !!{derivation} de
-dedução natural com $\Gamma$ como hipóteses !!{undischarged} e $!A$
-como conclusão; ou $\Sequent !A$ quando $\Gamma$ é vazio.
+Escrevamos $\Gamma \Sequent !A$ se existe uma !!{derivation} de
+dedução natural com $\Gamma$ como hipóteses !!{undischarged}s e $!A$
+como conclusão; ou $\Sequent !A$ se $\Gamma$ é vazio.
 
 Escrevemos $\Gamma, !A_1, \dots, !A_n$ para $\Gamma \cup \{!A_1, \dots,
 !A_n\}$ e $\Gamma, \Delta$ para $\Gamma \cup \Delta$.
 
-Observe que, quando temos $\Gamma \Sequent !A \land !A$, isso significa
-que temos !!a{derivation} com $\Gamma$ como hipóteses !!{undischarged} e
-$!A \land !A$ como !!{formula} final. Aplicando $\Elim{\land}$ na parte
-inferior, podemos obter !!a{derivation} com as mesmas hipóteses
-!!{undischarged} e $!A$ como conclusão. Em outras palavras, se $\Gamma
+Observe que, quando temos $\Gamma \Sequent !A \land !A$, o que significa
+que temos !!a{derivation} com $\Gamma$ como hipóteses !!{undischarged}s e
+$!A \land !A$ como !!{formula} final, então, aplicando $\Elim{\land}$
+embaixo, podemos obter !!a{derivation} com as mesmas hipóteses
+!!{undischarged}s e $!A$ como conclusão. Em outras palavras, se $\Gamma
 \Sequent !A \land !B$, então $\Gamma \Sequent !A$.
 \begin{prooftree}
   \Axiom$\Gamma \fCenter !A \land !B$
@@ -35,19 +35,20 @@ inferior, podemos obter !!a{derivation} com as mesmas hipóteses
 O rótulo $\Elim{\land}$ sugere a relação com a regra de mesmo nome na
 dedução natural.
 
-De modo semelhante, suponha que temos $\Gamma, !A \Sequent !B$, isto é,
-!!a{derivation} com as hipóteses !!{undischarged} $\Gamma, !A$ e a
+De modo semelhante, suponha que temos $\Gamma, !A \Sequent !B$, o que
+significa que temos
+!!a{derivation} com hipóteses !!{undischarged}s $\Gamma, !A$ e
 !!{formula} final~$!B$. Se aplicarmos a regra $\Intro{\lif}$, teremos
-!!a{derivation} com $\Gamma$ como hipóteses !!{undischarged} e $!A \lif
-!B$ como !!{formula} final, isto é, $\Gamma \Sequent !A \lif !B$.
-Observe como isso torna mais explícita a !!{discharge} de hipóteses.
+!!a{derivation} com $\Gamma$ como hipóteses !!{undischarged}s e $!A \lif
+!B$ como !!{formula} final, i.e., $\Gamma \Sequent !A \lif !B$.
+Note como isso tornou mais explícita a descarga de hipóteses.
 \begin{prooftree}
   \Axiom $\Gamma, !A \fCenter !B$
   \RightLabel{$\Intro{\lif}$}
   \UnaryInf $\Gamma \fCenter !A \lif !B$
 \end{prooftree}
 
-Podemos extrair conclusões das outras regras da mesma maneira, conforme
+Podemos extrair conclusões de outras regras da mesma maneira, conforme
 detalhado a seguir:
 \begin{gather*}
   \Axiom $\Gamma \fCenter !A$
@@ -97,8 +98,8 @@ detalhado a seguir:
   \DisplayProof
 \end{gather*}
 
-Toda hipótese, por si só, é !!a{derivation} de $!A$ a partir de~$!A$,
-isto é, sempre temos $!A \Sequent !A$.
+Qualquer hipótese, por si só, é !!a{derivation} de $!A$ a partir de~$!A$,
+i.e., sempre temos $!A \Sequent !A$.
 
 \begin{prooftree}
   \AxiomC{$ $}
@@ -108,8 +109,8 @@ isto é, sempre temos $!A \Sequent !A$.
 Em conjunto, essas regras podem ser tomadas como um cálculo sobre quais
 !!{derivation}s de dedução natural existem. Também podem ser tomadas
 como uma variante notacional da dedução natural, na qual cada passo
-registra não apenas a !!{formula} !!{derive}d, mas também as hipóteses
-!!{undischarged} a partir das quais ela foi !!{derive}d.
+registra não apenas a !!{formula} derivada, mas também as hipóteses
+!!{undischarged}s a partir das quais ela foi derivada.
 
 \begin{prooftree}
   \Axiom$!A \fCenter !A$

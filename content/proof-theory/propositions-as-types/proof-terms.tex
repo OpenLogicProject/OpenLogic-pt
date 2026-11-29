@@ -8,24 +8,24 @@
 
 \olfileid[pt]{int}{pty}{ter}
 
-\olsection{Termos de prova}
+\olsection{Termos de Prova}
 
-Rotulamos as hipóteses em \Log{N1i} com variáveis (por exemplo, $!A^x$),
-usadas como rótulos de descarga. Em \Log{N2i}, todo sequente $\Gamma
+Rotulamos as hipóteses em \Log{N1i} com variáveis (p.ex., $!A^x$)
+como rótulos de descarga. Em \Log{N2i}, todo sequente $\Gamma
 \Sequent !A$ tem, no contexto~$\Gamma$ à esquerda, uma lista de pares
 variável--!!{formula}. Assim, em \Log{N2i}, todo sequente em !!a{proof}
 contém não apenas a informação sobre o que a !!{proof} até esse ponto
-!!{prove}d (isto é, $!A$), mas também sobre quais hipóteses estão abertas
-em cada ponto (isto é, $\Gamma$). E se incluíssemos ainda, em cada
-sequente, a informação de \emph{como} $!A$ foi !!{prove}d? Para isso,
+derivou (i.e., $!A$), mas também sobre quais hipóteses estão abertas
+em cada ponto (i.e., $\Gamma$). E se incluíssemos ainda, em cada
+sequente, a informação de \emph{como} $!A$ foi derivada? Para isso,
 podemos definir um sistema \emph{rotulado por termos} \Log{tN2i}, no qual
 os sequentes têm a forma $\Gamma \Sequent N : !A$. $\Gamma$~e $!A$ são
 como antes: um conjunto de pares da forma $x: !B$ e a !!{formula} que a
 sub-!!{proof} terminada no sequente mostrou decorrer das hipóteses
-em~$\Gamma$. $N$~será um termo que codifica a !!{proof} terminada no
+em~$\Gamma$. $N$~será um certo termo que codifica a !!{proof} terminada no
 sequente.
 
-Os termos que atribuímos a cada sequente são construídos a partir das
+Os termos que atribuímos a cada sequente são construídos a partir de
 variáveis $x$, $y$, \dots, usando símbolos de função que codificam as
 inferências realizadas até o momento. Precisamos de um símbolo de função
 distinto para cada regra de inferência. Os símbolos de função
@@ -33,8 +33,8 @@ correspondentes às regras de !!{introduction} são chamados de
 ``construtores'', e os correspondentes às regras de !!{elimination}, de
 ``destrutores''. Cada símbolo de função recebe tantos argumentos quantas
 forem as premissas da regra. Por exemplo, os símbolos de função para
-\Intro{\land} e \Elim{\land}[1] poderiam ser $c^\land$ (binário) e
-$d^\land_1$ (unário). Em \Log{tN2i}, essas regras tornam-se
+\Intro{\land} e \Elim{\land}[1] poderiam ser $c^\land$ (de 2 lugares) e
+$d^\land_1$ (de 1 lugar). Em \Log{tN2i}, essas regras tornam-se então
 \[
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
@@ -47,7 +47,7 @@ $d^\land_1$ (unário). Em \Log{tN2i}, essas regras tornam-se
 \UnaryInf$\Gamma \fCenter d^\land_1(N) : !A$
 \DisplayProof
 \]
-Se uma regra de inferência descarrega uma hipótese, isto é, se a regra
+Se uma regra de inferência descarrega uma hipótese, i.e., se a regra
 tem uma premissa que indica uma !!{formula} rotulada~$x:!A$ que não está
 no contexto da conclusão, também precisamos indicar isso no termo de
 prova. Os símbolos de função associados a essas regras \emph{ligam} as
@@ -71,7 +71,7 @@ não determinam completamente qual é a !!{formula} da conclusão,
 precisamos acrescentar essa informação ao termo. Esse é o caso em
 \Intro{\lif}, por isso escreveremos $c^{\lif}([x:!A]N)$. Também é o caso
 em \Intro{\lor} e~\FalseInt, de modo que usamos símbolos de função que
-carregam essa informação, por exemplo,
+carregam essa informação, p.ex.,
 \[
 \Axiom$\Gamma \fCenter N:!A$
 \RightLabel{\Intro{\lor}[1]}
@@ -88,11 +88,11 @@ Com essas ideias, é possível construir um sistema de dedução natural em
 estilo de sequentes no qual todo sequente tem a forma $\Gamma \Sequent N
 : !A$, onde $N$~é um \emph{termo de prova}.
 
-Há uma conexão estreita entre esses termos de prova e os termos do
-chamado \emph{cálculo lambda tipado}. Para respeitar essa conexão,
-usaremos os símbolos empregados na literatura sobre o cálculo lambda,
-em vez dos símbolos genéricos de construtor e destrutor acima. Por
-exemplo, em vez de escrever $c^{\lif}([x:!A]N)$, escrevemos
+Acontece que há uma conexão estreita entre esses termos de prova e os
+termos do chamado \emph{cálculo lambda tipado}. Para respeitar essa conexão,
+usaremos símbolos empregados na literatura sobre o cálculo lambda,
+em vez dos símbolos genéricos de construtor e destrutor acima.
+P.ex., em vez de escrever $c^{\lif}([x:!A]N)$, escrevemos
 $\lambd[\typeof{x}{!A}][N]$; em vez de $d^{\lif}(N,M)$, escrevemos
 $(NM)$; escrevemos $\pair{N}{M}$ em vez de $c^\land(N,M)$ e
 $\proj{i}{N}$ em vez de~$d^\land_i(N)$.
@@ -125,7 +125,7 @@ um termo $\pair{N}{M}$ codifica uma prova que termina em uma inferência
 !B$. Essa não pode ser a premissa maior de uma regra~\Elim{\lif}; logo,
 $(\pair{N}{M}P)$ não pode ser o termo de prova de uma prova correta.
 Somente os termos de prova que seguem as regras de \Log{tN2ip} são
-termos de prova \emph{corretos}. Essas regras são apresentadas em
+termos de prova \emph{corretos}. Essas regras são apresentadas na
 \olref{tab:tN2ip}.
 
 \subfile{rules-tN2}
