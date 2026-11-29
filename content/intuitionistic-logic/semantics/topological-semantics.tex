@@ -23,7 +23,7 @@ usar o conceito matemático de topologia.
   \item O conjunto vazio e o espaço inteiro são abertos: $\emptyset$, $X \in
     \Top{O}$.
   \item Os conjuntos abertos são fechados sob interseções finitas: se
-    $U$, $V \in \Top{O}$, então $U \cap V \in \Top{O}$
+    $U$, $V \in \Top{O}$, então $U \cap V \in \Top{O}$.
   \item Os conjuntos abertos são fechados sob uniões arbitrárias: se
     $U_i \in \Top{O}$ para todo $i \in I$, então $\bigcup \Setabs{U_i}{i \in
       I} \in \Top{O}$.
@@ -77,7 +77,7 @@ $\Prop{X}{\lfalse} = \emptyset$.
 Como devem as proposições expressas por $!B \land !C$, $!B \lor !C$
 e $!B \lif !C$ relacionar-se com as expressas por $!B$ e~$!C$ para que
 valham as leis intuicionisticamente válidas, i.e., para que
-$!A \Proves !B$ sse $\Prop{X}{!A} \subset \Prop{X}{!B}$? Exigimos
+$!A \Proves !B$ sse $\Prop{X}{!A} \subseteq \Prop{X}{!B}$? Exigimos
 $\lfalse \Proves !A$ para todo $!A$, o que é satisfeito porque
 $\emptyset \subseteq U$ para todo $U$. Como $!B \land !C \Proves !B$,
 exigimos $\Prop{X}{!B \land !C} \subseteq \Prop{X}{!B}$ e, de modo
@@ -94,7 +94,7 @@ mais fraca da qual, combinada com $!A$, $!B$ é consequência. Que~$!B$
 por
 $(!A \lif !B) \land !A \Proves !B $. Assim, $\Prop{X}{!A \lif !B}$
 deve ser o maior conjunto aberto tal que
-$\Prop{X}{!A \lif !B} \cap \Prop{X}{!A} \subset \Prop{X}{!B}$, o que
+$\Prop{X}{!A \lif !B} \cap \Prop{X}{!A} \subseteq \Prop{X}{!B}$, o que
 leva à nossa definição.
 
 \end{document}
