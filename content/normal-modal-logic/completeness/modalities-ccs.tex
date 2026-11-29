@@ -15,7 +15,7 @@ Quando construirmos um modelo~$\mModel{M^\Sigma}$ cujo conjunto de
 mundos é dado pelos conjuntos $\Sigma$-consistentes completos~$\Delta$
 em alguma lógica modal normal~$\Sigma$, também precisaremos definir uma
 relação de acessibilidade~$R^\Sigma$ entre esses ``mundos''. Queremos
-que a relação de acessibilidade (e a atribuição $V^\Sigma)$ sejam
+que a relação de acessibilidade (e a atribuição $V^\Sigma$) sejam
 definidas de modo que $\mSat{M^\Sigma}{!A}[\Delta]$ sse
 $!A \in \Delta$. Como devemos fazer isso?
 
@@ -94,8 +94,8 @@ de~$\Gamma$ que começam com~$\Box$.
 \begin{proof}
   Se $\Gamma \Proves[\Sigma] !A$, então existem $!B_1$, \dots, $!B_k
   \in \Gamma$ tais que $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_n \lif !A)\cdots)$. Como $\Sigma$ é normal, pela regra \RK{},
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
+  (!B_k \lif !A)\cdots)$. Como $\Sigma$ é normal, pela regra \RK{},
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
   \Box!A)\cdots)$, onde, obviamente, $\Box!B_1$, \dots,
   $\Box!B_k \in \Box\Gamma$. Logo, por definição, $\Box\Gamma
   \Proves[\Sigma] \Box !A$.
@@ -108,7 +108,7 @@ de~$\Gamma$ que começam com~$\Box$.
 
 \begin{proof}
   Suponha que $\Box^{-1}\Gamma \Proves[\Sigma] !A$; então, pelo
-  \olref{lem:box1}, $\Box\Box^{-1}\Gamma \Proves \Box!A$. Mas, como
+  \olref{lem:box1}, $\Box\Box^{-1}\Gamma \Proves[\Sigma] \Box!A$. Mas, como
   $\Box\Box^{-1}\Gamma \subseteq \Gamma$, também
   $\Gamma \Proves[\Sigma] \Box!A$ por monotonicidade.
 \end{proof}
