@@ -120,14 +120,14 @@ se aplica a~$!B$.
   \iftag{probNot}{%
     \indcase!{!A}{\lnot !B}{}}{%
     \indcase{!A}{\lnot !B}{se $\Sat{M}{\indfrm}[s_1]$, então
-      $\Sat/{M}{!B}[s_1]$, então pela hipótese de indução,
+      $\Sat/{M}{!B}[s_1]$, logo, pela hipótese de indução,
       $\Sat/{M}{!B}[s_2]$, portanto $\Sat{M}{\indfrm}[s_2]$.}}}
 
 \tagitem{defAnd}{}{%
   \iftag{probAnd}{%
     \indcase!{!A}{!B \land !C}{}}{%
     \indcase{!A}{!B \land !C}{se $\Sat{M}{\indfrm}[s_1]$, então
-      $\Sat{M}{!B}[s_1]$ e $\Sat{M}{!C}[s_1]$, então pela hipótese de
+      $\Sat{M}{!B}[s_1]$ e $\Sat{M}{!C}[s_1]$, logo, pela hipótese de
       indução, $\Sat{M}{!B}[s_2]$ e $\Sat{M}{!C}[s_2]$. Portanto,
       $\Sat{M}{\indfrm}[s_2]$.}}}
 
@@ -165,7 +165,7 @@ se aplica a~$!B$.
       $s_2'$ são $x$-variantes de $s_1$ e~$s_2$, respectivamente, e por
       hipótese $s_1(x_i) = s_2(x_i)$. $s_1'(x) = s_2'(x) = m$ pela
       forma como definimos $s_1'$ e~$s_2'$. Então a hipótese de
-      indução se aplica a $!B$ e $s_1'$, $s_2'$, então
+      indução se aplica a $!B$ e $s_1'$, $s_2'$, logo
       $\Sat{M}{!B}[s_2']$. Portanto, já que $s_2' = \Subst{s_2}{m}{x}$,
       há um $m \in \Domain{M}$ tal que
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$, e assim

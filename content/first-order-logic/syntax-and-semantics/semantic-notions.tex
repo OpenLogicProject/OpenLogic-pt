@@ -17,7 +17,7 @@ uma sentença. Uma sentença é válida se é satisfeita em toda
 !!{structure}. Sentenças válidas são aquelas que são satisfeitas independentemente de
 como os símbolos não lógicos nela são interpretados. Sentenças válidas
 são, portanto, também chamadas de \emph{verdades lógicas}---elas são verdadeiras, i.e.,
-satisfeitas, em qualquer !!{structure} e, portanto, sua verdade depende apenas dos
+satisfeitas, em qualquer !!{structure} e, assim, sua verdade depende apenas dos
 símbolos lógicos que nelas ocorrem e de sua estrutura sintática, mas não
 dos símbolos não lógicos ou de sua interpretação.
 \end{explain}
@@ -110,13 +110,13 @@ $\Gamma \cup \{!A\} \Entails !B$ sse $\Gamma \Entails !A \lif !B$.
 \begin{proof}
 Para a direção direta, seja $\Gamma \cup \{ !A \} \Entails !B$ e
 seja $\Struct M$ !!a{structure} tal que $\Sat{M}{\Gamma}$. Se
-$\Sat{M}{!A}$, então $\Sat{M}{\Gamma \cup \{ !A \} }$, então, como $!B$ é consequência de $\Gamma
+$\Sat{M}{!A}$, então $\Sat{M}{\Gamma \cup \{ !A \} }$, logo, como $!B$ é consequência de $\Gamma
 \cup \{ !A \}$, obtemos $\Sat{M}{!B}$. Portanto,
 $\Sat{M}{!A \lif !B}$, então $\Gamma \Entails !A \lif !B$.
 
 Para a direção reversa, seja $\Gamma \Entails !A \lif !B$ e
 $\Struct M$ !!a{structure} tal que $\Sat{M}{\Gamma \cup \{ !A
-  \}}$. Então $\Sat{M}{\Gamma}$, então $\Sat{M}{!A \lif !B}$, e como
+  \}}$. Então $\Sat{M}{\Gamma}$, logo $\Sat{M}{!A \lif !B}$, e como
 $\Sat{M}{!A}$, $\Sat{M}{!B}$. Portanto, sempre que $\Sat{M}{\Gamma \cup \{
   !A \} }$, $\Sat{M}{!B}$, então $\Gamma \cup \{ !A \} \Entails !B$.
 \end{proof}

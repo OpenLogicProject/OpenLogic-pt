@@ -109,14 +109,14 @@ $\lforall[x][\lexists[y][x < y]]$ (aqui $!B$ é $\lexists[y][x <
 para todo número~$x$ há um número~$y$ maior que ele. Se
 permitíssemos $y$ como uma possível substituição para~$x$, terminaríamos com
 $\Subst{!B}{y}{x} \ident \lexists[y][y < y]$, que é falsa. 
-Prevenimos isso exigindo que nenhuma das variáveis livres em~$t$
+Impedimos isso exigindo que nenhuma das variáveis livres em~$t$
 acabe sendo ligada por um quantificador em~$!A$.
 \end{explain}
 
 Frequentemente usamos a seguinte convenção para evitar notação incômoda: Se
 $!A$ é !!a{formula} que pode conter a !!{variable}~$x$ livre, também
 escrevemos~$!A(x)$ para indicar isso. Quando está claro qual $!A$
-e~$x$ temos em mente, e $t$ é um termo (suposto estar livre para $x$
+e~$x$ temos em mente, e $t$ é um termo (que se supõe estar livre para $x$
 em $!A(x)$), então escrevemos $!A(t)$ como abreviação de $\Subst{!A}{t}{x}$. Assim,
 por exemplo, poderíamos dizer, ``chamamos $!A(t)$ de uma instância
 de~$\lforall[x][!A(x)]$.'' Com isso queremos dizer que se $!A$~é qualquer

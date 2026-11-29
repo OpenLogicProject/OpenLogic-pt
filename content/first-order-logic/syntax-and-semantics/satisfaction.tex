@@ -212,7 +212,7 @@ temos $\Sat{M}{R(b,f(a,b))}[s]$ já que $\tuple{\Value{b}{M},
   \Value{f(a,b)}{M}} = \tuple{2, 3} \in \Assign{R}{M}$, mas
 $\Sat/{M}{R(x, f(a,b))}[s]$ já que $\tuple{1, 3} \notin \Assign{R}{M}$.
 
-Para determinar se uma fórmula não atômica~$!A$ é satisfeita, aplicam-se as
+Para determinar se uma fórmula não atômica~$!A$ é satisfeita, você aplica as
 cláusulas da definição indutiva que se aplicam ao conectivo
 principal. Por exemplo, o conectivo principal em $R(a, a) \lif (R(b,
 x) \lor R(x, b))$ é o~$\lif$, e
@@ -308,15 +308,15 @@ particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
   $\Sat/{M}{R(x,a)}[\Subst{s}{m}{x}]$ para $m = 2$, $3$, ou~$4$).
   Assim, não há $m \in \Domain M$ tal que
   $\Sat{M}{\lnot(R(x,a) \lif R(a,x))}[\Subst{s}{m}{x}]$ e portanto
-  $\Sat/{M}{\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Portanto,
+  $\Sat/{M}{\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Logo,
   $\Sat{M}{\lnot\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Por outro
   lado,
   \[
   \Sat/{M}{\lforall[x][(R(a,x) \lif R(x,a))]}[s],
   \]
   já que $\Sat/{M}{R(a,x) \lif R(x,a)}[\Subst{s}{2}{x}]$, e assim
-  $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$. Como você pode
-  provavelmente adivinhar a partir destes exemplos, $\Sat{M}{\lforall[x][!A(x)]}[s]$
+  $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$. Como você provavelmente
+  pode adivinhar a partir destes exemplos, $\Sat{M}{\lforall[x][!A(x)]}[s]$
   sse $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ para todo $m \in \Domain
   M$.}{}
 
