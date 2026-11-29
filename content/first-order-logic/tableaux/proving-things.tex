@@ -13,16 +13,16 @@
 \olsection{Exemplos de \usetoken{P}{tableau}}
 
 \begin{ex}
-Encontremos um !!{tableau} fechado para a !!{sentence} $(!A \land !B) \lif !A$.
+Vamos encontrar um !!{tableau} fechado para a !!{sentence} $(!A \land !B) \lif !A$.
 
-Começamos escrevendo a suposição correspondente no topo do
+Começamos escrevendo a hipótese correspondente no topo do
 !!{tableau}.
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
     just = \TAss]
 \end{oltableau}
 
-Há apenas uma suposição e, portanto, apenas uma !!{signed formula} à qual
+Há apenas uma hipótese e, portanto, apenas uma !!{signed formula} à qual
 podemos aplicar uma regra. (Para toda !!{signed formula}, há sempre no
 máximo uma regra que pode ser aplicada: é a regra para o sinal e o
 !!{main operator} correspondentes da !!{sentence}.) Neste caso, isso
@@ -39,10 +39,10 @@ significa que devemos aplicar $\TRule{\False}{\lif}$.
 Para acompanhar a quais !!{signed formula}s já aplicamos suas regras
 correspondentes, escrevemos uma marca de verificação ao lado da
 sentença. Contudo, escreva uma marca de verificação \emph{somente} se a
-regra tiver sido aplicada a todos os ramos abertos. Depois que !!a{signed formula}
-tiver recebido a aplicação da regra correspondente em cada ramo aberto,
+regra tiver sido aplicada a todos os ramos abertos. Uma vez que !!a{signed formula}
+tenha tido a regra correspondente aplicada em todos os ramos abertos,
 não teremos de voltar a ela e aplicar a regra novamente. Neste caso, há
-apenas um ramo, portanto a regra só precisa ser aplicada uma vez. (Observe
+apenas um ramo, portanto a regra só precisa ser aplicada uma vez. (Note
 que as marcas de verificação são apenas uma conveniência para construir
 tableaux e não fazem parte oficialmente da sintaxe dos tableaux.)
 
@@ -70,10 +70,10 @@ um !!{tableau} fechado para~$(!A \land !B) \lif !A$.
 \end{ex}
 
 \begin{ex}
-Agora encontremos um !!{tableau} fechado para $(\lnot !A \lor !B) \lif (!A
+Agora vamos encontrar um !!{tableau} fechado para $(\lnot !A \lor !B) \lif (!A
 \lif !B)$.
 
-Começamos com a suposição correspondente:
+Começamos com a hipótese correspondente:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss]
@@ -92,13 +92,13 @@ para obter:
     ]
   ]
 \end{oltableau}
-Agora podemos escolher entre aplicar~$\TRule{\True}{\lor}$ à
-linha~$2$ ou $\TRule{\False}{\lif}$ à linha~$3$. Na verdade, a ordem
-escolhida não importa, desde que a regra correspondente a cada
-!!{signed formula} seja aplicada em todos os ramos. Escolhamos, então,
-a primeira opção. A regra $\TRule{\True}{\lor}$ permite que o
+Agora temos a escolha entre aplicar~$\TRule{\True}{\lor}$ à
+linha~$2$ ou $\TRule{\False}{\lif}$ à linha~$3$. Na verdade, não
+importa a ordem que escolhemos, desde que cada !!{signed formula} tenha
+sua regra correspondente aplicada em todos os ramos. Então vamos
+escolher a primeira. A regra $\TRule{\True}{\lor}$ permite que o
 !!{tableau} se ramifique, e as duas conclusões da regra serão as novas
-!!{signed formula}s acrescentadas aos dois novos ramos. O resultado é:
+!!{signed formula}s acrescentadas aos dois novos ramos. Isso resulta em:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -112,14 +112,14 @@ a primeira opção. A regra $\TRule{\True}{\lor}$ permite que o
     ]
   ]
 \end{oltableau}
-Ainda não aplicamos a regra $\TRule{\False}{\lif}$ à linha~$3$;
-façamos isso agora. Para poupar tempo, aplicamo-la aos dois ramos.
+Ainda não aplicamos a regra $\TRule{\False}{\lif}$ à linha~$3$:
+vamos fazer isso agora. Para poupar tempo, nós a aplicamos aos dois ramos.
 Lembre-se de que escrevemos uma marca de verificação ao lado de
-!!a{signed formula} somente quando aplicamos a regra correspondente em
-todos os ramos abertos. Assim, convém aplicar uma regra no fim de cada
-ramo que contenha a !!{signed formula} à qual ela se aplica. Desse modo,
-não precisaremos voltar a essa !!{signed formula} mais abaixo nos vários
-ramos.
+!!a{signed formula} somente se aplicamos a regra correspondente em
+todos os ramos abertos. Então é uma boa ideia aplicar uma regra no final
+de todo ramo que contenha a !!{signed formula} à qual a regra se aplica.
+Desse modo, não teremos de voltar a essa !!{signed formula} mais abaixo
+nos vários ramos.
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -141,9 +141,9 @@ ramos.
     ]
   ]
 \end{oltableau}
-O ramo da direita agora está fechado. No ramo da esquerda, ainda podemos
+O ramo direito agora está fechado. No ramo esquerdo, ainda podemos
 aplicar a regra $\TRule{\True}{\lnot}$ à linha~$4$. Isso resulta
-em~$\sFmla{\False}{!A}$ e fecha o ramo da esquerda:
+em~$\sFmla{\False}{!A}$ e fecha o ramo esquerdo:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -172,13 +172,13 @@ em~$\sFmla{\False}{!A}$ e fecha o ramo da esquerda:
 \end{ex}
 
 \begin{ex}
-Podemos fornecer !!{tableau}s para qualquer número de !!{signed formula}s
-tomadas como suposições. Muitas vezes também é necessário aplicar mais
-de uma regra que permita ramificação; em geral, !!a{tableau} pode ter
+Podemos dar !!{tableau}s para qualquer número de !!{signed formula}s
+como hipóteses. Muitas vezes também é necessário aplicar mais
+de uma regra que permite ramificação; e, em geral, !!a{tableau} pode ter
 qualquer número de ramos. Por exemplo, considere !!a{tableau} para
 $\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A
   \lor !C)}\}$. Começamos aplicando $\TRule{\True}{\lor}$ à primeira
-suposição:
+hipótese:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
@@ -247,7 +247,7 @@ $!A \lor !B$:
     ]
   ]
 \end{oltableau}
-O ramo mais à esquerda agora está fechado. Apliquemos em seguida
+O ramo mais à esquerda agora está fechado. Vamos agora aplicar
 $\TRule{\False}{\lor}$ a $!A \lor !C$:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
@@ -295,13 +295,13 @@ $\TRule{\False}{\lor}$ a $!A \lor !C$:
     ]
   ]
 \end{oltableau}
-Observe que, para maior clareza, deslocamos para baixo o resultado da
+Note que, para maior clareza, deslocamos para baixo o resultado da
 segunda aplicação de $\TRule{\False}{\lor}$. Neste caso isso não teria
 sido necessário, pois as justificações seriam as mesmas.
 
 Dois ramos permanecem abertos, e $\sFmla{\True}{!B \land !C}$ na
-linha~$3$ permanece sem marca de verificação. Aplicamos a essa fórmula
-$\TRule{\True}{\land}$ para obter um !!{tableau} fechado:
+linha~$3$ permanece sem marca de verificação. Aplicamos
+$\TRule{\True}{\land}$ a ela para obter um !!{tableau} fechado:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
@@ -363,7 +363,7 @@ $\TRule{\True}{\land}$ para obter um !!{tableau} fechado:
 \end{oltableau}
 
 Para comparação, eis um !!{tableau} fechado para o mesmo conjunto de
-suposições, no qual as regras são aplicadas em outra ordem:
+hipóteses no qual as regras são aplicadas em uma ordem diferente:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
@@ -417,7 +417,7 @@ suposições, no qual as regras são aplicadas em outra ordem:
 \end{ex}
 
 \begin{prob}
-Forneça !!{tableau}s fechados para os seguintes itens:
+Dê !!{tableau}s fechados para o seguinte:
 \begin{enumerate}
 \item $\sFmla{\True}{!A \land (!B \land !C)}, \sFmla{\False}{(!A \land !B) \land !C}$.
 \item $\sFmla{\True}{!A \lor (!B \lor !C)}, \sFmla{\False}{(!A \lor !B) \lor !C}$.
@@ -427,7 +427,7 @@ Forneça !!{tableau}s fechados para os seguintes itens:
 \end{prob}
 
 \begin{prob}
-Forneça !!{tableau}s fechados para os seguintes itens:
+Dê !!{tableau}s fechados para o seguinte:
 \begin{enumerate}
 \item $\sFmla{\True}{(!A \lor !B) \lif !C}, \sFmla{\False}{!A \lif !C}$.
 \item $\sFmla{\True}{(!A \lif !C) \land (!B \lif !C)}, \sFmla{\False}{(!A \lor !B) \lif !C}$.
@@ -445,7 +445,7 @@ Forneça !!{tableau}s fechados para os seguintes itens:
 \end{prob}
 
 \begin{prob}
-Forneça !!{tableau}s fechados para os seguintes itens:
+Dê !!{tableau}s fechados para o seguinte:
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot(!A \lif !B)}, \sFmla{\False}{!A}$.
 \item $\sFmla{\True}{\lnot(!A \land !B)}, \sFmla{\False}{\lnot !A \lor \lnot !B}$.

@@ -16,28 +16,28 @@
 \end{prop}
 
 \begin{proof}
-Como antes, basta mostrar que, se !!a{tableau} tem um ramo
-satisfatível, então o ramo resultante da aplicação de uma das regras
-para~$\eq$ também é satisfatível. Seja $\Gamma$ o conjunto de
-!!{formula}s com sinal no ramo, e seja $\Struct{M}$ !!a{structure} que
+Só temos de mostrar, como antes, que, se !!a{tableau} tem um ramo
+satisfatível, o ramo resultante da aplicação de uma das regras
+para~$\eq$ a ele também é satisfatível. Seja $\Gamma$ o conjunto de
+!!{formula}s assinadas no ramo, e seja $\Struct{M}$ !!a{structure} que
 satisfaz~$\Gamma$.
 
-Suponha que o ramo seja expandido usando~$\eq$, O.s.\@, acrescentando
-a !!{formula} com sinal~$\sFmla{\True}{\eq[t][t]}$. Trivialmente,
+Suponha que o ramo seja expandido usando~$\eq$, i.e., acrescentando
+a !!{formula} assinada~$\sFmla{\True}{\eq[t][t]}$. Trivialmente,
 $\Sat{M}{\eq[t][t]}$, portanto $\Struct{M}$ também satisfaz $\Gamma \cup
 \{\sFmla{\True}{\eq[t][t]}\}$.
 
-Se o ramo for expandido usando $\TRule{\True}{\eq}$, acrescentamos uma
-!!{formula} com sinal~$\sFmla{S}{!A(t_2)}$, mas $\Gamma$ contém tanto
-$\sFmla{\True}{\eq[t_1][t_2]}$ quanto $\sFmla{\True}{!A(t_1)}$. Assim,
+Se o ramo é expandido usando $\TRule{\True}{\eq}$, acrescentamos uma
+!!{formula} assinada~$\sFmla{S}{!A(t_2)}$, mas $\Gamma$ contém
+tanto~$\sFmla{\True}{\eq[t_1][t_2]}$ quanto $\sFmla{\True}{!A(t_1)}$. Assim,
 temos $\Sat{M}{\eq[t_1][t_2]}$ e $\Sat{M}{!A(t_1)}$. Seja $s$ uma
-atribuição de variáveis tal que $s(x) = \Value{t_1}{M}$.  Por
+atribuição de variáveis com $s(x) = \Value{t_1}{M}$.  Pela
 \olref[syn][ass]{prop:sentence-sat-true}, $\Sat{M}{!A(t_1)}[s]$. Como
-$\varAssign{s}{s}{x}$, por \olref[syn][ext]{prop:ext-formulas},
+$\varAssign{s}{s}{x}$, pela \olref[syn][ext]{prop:ext-formulas},
 $\Sat{M}{!A(x)}[s]$. Como $\Sat{M}{\eq[t_1][t_2]}$, temos
-$\Value{t_1}{M} = \Value{t_2}{M}$ e, portanto, $s(x) = \Value{t_2}{M}$.
-Aplicando novamente \olref[syn][ext]{prop:ext-formulas}, também temos
-$\Sat{M}{!A(t_2)}[s]$.  Por \olref[syn][ass]{prop:sentence-sat-true},
+$\Value{t_1}{M} = \Value{t_2}{M}$, e portanto $s(x) = \Value{t_2}{M}$.
+Aplicando \olref[syn][ext]{prop:ext-formulas} novamente, temos também
+$\Sat{M}{!A(t_2)}[s]$.  Pela \olref[syn][ass]{prop:sentence-sat-true},
 $\Sat{M}{!A(t_2)}$. O caso de $\TRule{\False}{\eq}$ é tratado de modo
 semelhante.
 \end{proof}

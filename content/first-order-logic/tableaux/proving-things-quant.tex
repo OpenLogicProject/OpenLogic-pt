@@ -8,18 +8,18 @@
 
 \olfileid[pt]{fol}{tab}{prq}
 
-\olsection{\usetoken{P}{tableau} com quantificadores}
+\olsection{\usetoken{P}{tableau} com Quantificadores}
 
 \begin{ex}
-Ao lidar com quantificadores, precisamos garantir que não violemos a
-condição da variável própria, e isso às vezes exige alterar a ordem em
-que certas inferências são realizadas. Em geral, é útil aplicar primeiro
-as regras sujeitas à condição da variável própria (elas ficarão mais acima
-no !!{tableau} concluído).
+Ao lidar com quantificadores, temos de cuidar para não violar a
+condição de variável própria, e às vezes isso exige que brinquemos
+com a ordem de execução de certas inferências. Em geral, ajuda tentar
+cuidar primeiro das regras sujeitas à condição de variável própria
+(elas ficarão mais acima no !!{tableau} finalizado).
 
-Vejamos como construir !!a{tableau} para a !!{sentence}
+Vamos ver como daríamos !!a{tableau} para a !!{sentence}
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$.
-Como de costume, começamos registrando a suposição,
+Começando como de costume, começamos registrando a hipótese,
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss]
@@ -37,8 +37,8 @@ $\TRule{\False}{\lif}$:
 ]
 \end{oltableau}
 A próxima linha a tratar é~$2$. Usamos
-$\TRule{\True}{\lexists}$. Isso exige uma nova !!{constant}; como ainda não
-ocorrem !!{constant}s, podemos escolher qualquer uma, digamos~$a$.
+$\TRule{\True}{\lexists}$. Isso exige um novo !!{constant}; como ainda não
+ocorrem !!{constant}s, podemos escolher qualquer um, digamos,~$a$.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -94,13 +94,13 @@ linha~$4$, seguida de $\TRule{\True}{\lforall}$ à linha~$5$.
 \end{ex}
 
 \begin{ex}
-Vejamos como construir !!a{tableau} para o conjunto
+Vamos ver como daríamos !!a{tableau} para o conjunto
 \[
 \sFmla{\False}{\lexists[x][!C(x,b)]},
 \sFmla{\True}{\lexists[x][(!A(x) \land !B(x))]},
 \sFmla{\True}{\lforall[x][(!B(x) \lif !C(x,b))]}.
 \]
-Como de costume, começamos com as suposições:
+Começando como de costume, começamos com as hipóteses:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -110,10 +110,10 @@ Como de costume, começamos com as suposições:
     ]
   ]
 \end{oltableau}
-Devemos sempre aplicar primeiro uma regra com a condição da variável própria;
+Devemos sempre aplicar primeiro uma regra com a condição de variável própria;
 neste caso, seria $\TRule{\True}{\lexists}$ à
-linha~$2$. Como as suposições contêm a !!{constant}~$b$, precisamos
-usar outra; escolhamos novamente~$a$.
+linha~$2$. Como as hipóteses contêm o !!{constant}~$b$, temos de
+usar um diferente; vamos escolher~$a$ novamente.
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -127,13 +127,13 @@ usar outra; escolhamos novamente~$a$.
   ]
 \end{oltableau}
 Se agora aplicarmos $\TRule{\False}{\lexists}$ à linha~$1$ ou
-$\TRule{\True}{\lforall}$ à linha~$3$, teremos de decidir qual termo~$t$
-substituir por~$x$. Como essas regras não têm condição da variável própria,
-podemos escolher qualquer termo. Em alguns casos, talvez seja necessário
-aplicar a regra várias vezes com diferentes~$t$s. Contudo, como regra
-geral, convém escolher um dos termos que já ocorrem no
-!!{tableau}---neste caso, $a$ e~$b$---e aqui podemos
-prever que $a$ terá maior probabilidade de produzir um ramo fechado.
+$\TRule{\True}{\lforall}$ à linha~$3$, temos de decidir por qual termo~$t$
+substituir~$x$. Como não há condição de variável própria para essas regras,
+podemos escolher qualquer termo que quisermos. Em alguns casos, podemos até
+ter de aplicar a regra várias vezes com diferentes~$t$s. Mas, como regra
+geral, compensa escolher um dos termos que já ocorrem no
+!!{tableau}---neste caso, $a$ e~$b$---e neste caso podemos
+adivinhar que é mais provável que $a$ resulte em um ramo fechado.
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -151,7 +151,7 @@ prever que $a$ terá maior probabilidade de produzir um ramo fechado.
   ]
 \end{oltableau}
 Não marcamos como verificadas as !!{signed formula}s das linhas $1$ e $3$, pois talvez
-precisemos usá-las novamente. Agora aplicamos $\TRule{\True}{\land}$ à linha~$4$:
+tenhamos de usá-las novamente. Agora aplique $\TRule{\True}{\land}$ à linha~$4$:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -215,7 +215,7 @@ Construímos !!a{tableau} para o conjunto
 \sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)] 
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
-Como de costume, anotamos as suposições:
+Começando como de costume, escrevemos as hipóteses:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -227,9 +227,9 @@ Como de costume, anotamos as suposições:
 \end{oltableau}
 Começamos aplicando a regra $\TRule{\True}{\lnot}$ à linha~$3$. Um
 corolário da regra ``sempre aplique primeiro as regras com condições de
-variável própria'' é ``adie a aplicação de regras de quantificadores sem
-condições de variável própria até que sejam necessárias''. Adie também as
-regras que produzem uma bifurcação.
+variável própria'' é ``adie a aplicação de regras de quantificador sem
+condições de variável própria até que seja necessário''. Além disso, adie
+as regras que resultam em uma divisão.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -241,8 +241,8 @@ regras que produzem uma bifurcação.
   ]
 \end{oltableau}
 A nova linha~$4$ exige $\TRule{\False}{\lexists}$, uma regra de
-quantificador sem a condição da variável própria. Por isso, adiamos essa
-aplicação e usamos $\TRule{\True}{\lif}$ na linha~$2$.
+quantificador sem a condição de variável própria. Então adiamos isso em
+favor de usar $\TRule{\True}{\lif}$ na linha~$2$.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -257,8 +257,8 @@ aplicação e usamos $\TRule{\True}{\lif}$ na linha~$2$.
     ]
   ]
 \end{oltableau}
-As duas novas !!{signed formula}s exigem regras com condições de variável própria;
-portanto, devem ser tratadas em seguida:
+As duas novas !!{signed formula}s exigem regras com condições de variável própria,
+então estas devem vir em seguida:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -277,11 +277,11 @@ portanto, devem ser tratadas em seguida:
     ]
   ]
 \end{oltableau}
-Para fechar os ramos, precisamos usar as !!{signed formula}s das linhas $1$
+Para fechar os ramos, temos de usar as !!{signed formula}s das linhas $1$
 e~$3$. As regras correspondentes (\TRule{\True}{\lforall} e
-\TRule{\False}{\lexists}) não têm condições de variável própria; portanto,
-podemos escolher quaisquer termos adequados. Neste caso, são
-$b$ e~$c$, respectivamente.
+\TRule{\False}{\lexists}) não têm condições de variável própria, então
+estamos livres para escolher quaisquer termos que sejam adequados. Neste
+caso, são $b$ e~$c$, respectivamente.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -315,7 +315,7 @@ $b$ e~$c$, respectivamente.
 \end{ex}
 
 \begin{prob}
-Construa !!{tableau}s fechados para os seguintes casos:
+Dê !!{tableau}s fechados para o seguinte:
 \begin{enumerate}
 \item $\sFmla{\False}{(\lforall[x][!A(x)] \land \lforall[y][!B(y)])
 \lif \lforall[z][(!A(z) \land !B(z))]}$.
@@ -333,7 +333,7 @@ Construa !!{tableau}s fechados para os seguintes casos:
 \end{prob}
 
 \begin{prob}
-Construa !!{tableau}s fechados para os seguintes casos:
+Dê !!{tableau}s fechados para o seguinte:
 \begin{enumerate}
 \item $\sFmla{\False}{\lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]}$.
 \item $\sFmla{\True}{(\lforall[x][!A(x)] \lif !B)}, \sFmla{\False}{\lexists[y][(!A(y) \lif !B)]}$.

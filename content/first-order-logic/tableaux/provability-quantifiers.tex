@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{fol}{tab}{qpr}
-\olsection{\usetoken{S}{derivability} e os quantificadores}
+\olsection{\usetoken{S}{derivability} e os Quantificadores}
 
 \begin{explain}
   O teorema da completude também exige que as regras de tableaux
@@ -16,22 +16,22 @@
 
 \begin{thm}
 \ollabel{thm:strong-generalization} Se $c$ é uma constante que não ocorre
-em $\Gamma$ nem em~$!A(x)$ e $\Gamma \Proves !A(c)$, então $\Gamma
+em $\Gamma$ ou~$!A(x)$ e $\Gamma \Proves !A(c)$, então $\Gamma
 \Proves \lforall[x][!A(x)]$.
 \end{thm}
 
 \begin{proof}
-Suponha que $\Gamma \Proves !A(c)$, O.s.\@, existem $!B_1$, \dots, $!B_n
+Suponha $\Gamma \Proves !A(c)$, i.e., há $!B_1$, \dots, $!B_n
 \in \Gamma$ e um !!{tableau} fechado para
 \begin{align*}
 \{ \sFmla{\False}{!A(c)}, &
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n} \}.
-\intertext{Devemos mostrar que também existe um !!{tableau} fechado para}
+\intertext{Temos de mostrar que há também um !!{tableau} fechado para}
 \{ \sFmla{\False}{\lforall[x][!A(x)]}, &
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n} \}.
 \end{align*}
-Considere o !!{tableau} fechado, substitua a primeira hipótese por
-$\sFmla{\False}{\lforall[x][!A(x)]}$ e insira
+Tome o !!{tableau} fechado e substitua a primeira hipótese por
+$\sFmla{\False}{\lforall[x][!A(x)]}$, e insira
 $\sFmla{\False}{!A(c)}$ depois das hipóteses.
 \begin{center}
 \begin{tableau}{not line numbering}
@@ -53,8 +53,8 @@ $\sFmla{\False}{!A(c)}$ depois das hipóteses.
 O tableau continua fechado, pois todas as !!{sentence}s antes
 disponíveis como hipóteses continuam disponíveis no topo do
 !!{tableau}. A linha inserida resulta de uma aplicação correta de
-$\TRule{\False}{\lforall}$, pois a !!{constant}~$c$ não ocorre em
-$!B_1$, \dots, $!B_n$ nem em $\lforall[x][!A(x)]$, O.s.\@, não ocorre
+$\TRule{\False}{\lforall}$, pois o !!{constant}~$c$ não ocorre em
+$!B_1$, \dots, $!B_n$ nem em $\lforall[x][!A(x)]$, i.e., não ocorre
 acima da linha inserida no novo !!{tableau}.
 \end{proof}
 

@@ -13,20 +13,20 @@
       {\olfileid[pt]{fol}{tab}{ppr}}
       {\olfileid[pt]{pl}{tab}{ppr}}
 
-\olsection{\usetoken{S}{derivability} e os conectivos proposicionais}
+\olsection{\usetoken{S}{derivability} e os Conectivos Proposicionais}
 
 \begin{explain}
-  Estabelecemos que a relação de !!{derivability}~$\Proves$ dos
-  tableaux é forte o bastante para estabelecer alguns fatos básicos
-  que envolvem os conectivos proposicionais, como $!A \land !B \Proves
+  Estabelecemos que a relação de !!{derivability}~$\Proves$ de
+  tableaux é forte o suficiente para estabelecer alguns fatos básicos
+  envolvendo os conectivos proposicionais, tais como $!A \land !B \Proves
   !A$ e $!A, !A \lif !B \Proves !B$ (modus ponens). Esses fatos são
   necessários para a prova do teorema da completude.
 \end{explain}
 
 \begin{prop}\ollabel{prop:provability-land}
   \begin{enumerate}
-  \item \ollabel{prop:provability-land-left} Valem tanto $!A \land !B
-    \Proves !A$ quanto $!A \land !B \Proves !B$.
+  \item \ollabel{prop:provability-land-left} Tanto $!A \land !B \Proves
+    !A$ quanto $!A \land !B \Proves !B$.
   \item \ollabel{prop:provability-land-right} $!A, !B \Proves !A \land
     !B$.
   \end{enumerate}
@@ -75,15 +75,14 @@
 \begin{prop}\ollabel{prop:provability-lor}
   \begin{enumerate}
   \item $\{!A \lor !B, \lnot !A, \lnot !B\}$ é inconsistente.
-  \item Valem tanto $!A \Proves !A \lor !B$ quanto $!B \Proves !A \lor !B$.
+  \item Tanto $!A \Proves !A \lor !B$ quanto $!B \Proves !A \lor !B$.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-  \item Apresentamos um !!{tableau} fechado de
-    $\{\sFmla{\True}{!A \lor !B}, \sFmla{\True}{\lnot !A},
-    \sFmla{\True}{\lnot !B}\}$:
+  \item Damos um !!{tableau} fechado de $\{\sFmla{\True}{!A \lor !B},
+    \sFmla{\True}{\lnot !A}, \sFmla{\True}{\lnot !B}\}$:
     \begin{oltableau}
       [\sFmla{\True}{\formula{A} \lor \formula{B}}, just = \TAss
         [\sFmla{\True}{\lnot \formula{A}}, just = \TAss
@@ -128,7 +127,7 @@
   \begin{enumerate}
   \item \ollabel{prop:provability-lif-left}  $!A, !A \lif !B \Proves !B$.
   \item \ollabel{prop:provability-lif-right}
-    Valem tanto $\lnot !A \Proves !A \lif !B$ quanto $!B \Proves !A \lif !B$.
+    Tanto $\lnot !A \Proves !A \lif !B$ quanto $!B \Proves !A \lif !B$.
   \end{enumerate}
 \end{prop}
 

@@ -12,9 +12,9 @@
 
 \olsection{\usetoken{S}{derivability} e Consistência}
 
-Agora estabeleceremos várias propriedades da relação de
-!!{derivability}. Elas são interessantes por si mesmas, mas cada uma
-desempenhará um papel na demonstração do teorema da completude.
+Estabeleceremos agora uma série de propriedades da relação de
+!!{derivability}.  Elas são interessantes por si mesmas, mas cada uma
+terá um papel na prova do teorema da completude.
 
 \begin{prop}\ollabel{prop:provability-contr}
   Se $\Gamma \Proves !A$ e $\Gamma \cup \{!A\}$ é inconsistente,
@@ -22,8 +22,8 @@ desempenhará um papel na demonstração do teorema da completude.
 \end{prop}
 
 \begin{proof}
-Existem conjuntos finitos $\Gamma_0 = \{!B_1, \dots, !B_n\}$ e $\Gamma_1
-  =\{!C_1, \dots, !C_n\} \subseteq \Gamma$ tais que
+Há $\Gamma_0 = \{!B_1, \dots, !B_n\}$ e $\Gamma_1
+  =\{!C_1, \dots, !C_n\} \subseteq \Gamma$ finitos tais que
   \begin{align*}
     \{\sFmla{\False}{!A}, &
     \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \\
@@ -34,17 +34,17 @@ Existem conjuntos finitos $\Gamma_0 = \{!B_1, \dots, !B_n\}$ e $\Gamma_1
   combiná-los em um único !!{tableau} fechado que mostra que $\Gamma_0
   \cup \Gamma_1$ é inconsistente. Como $\Gamma_0
   \subseteq \Gamma$ e $\Gamma_1 \subseteq \Gamma$, $\Gamma_0 \cup
-  \Gamma_1 \subseteq \Gamma$, logo $\Gamma$~é inconsistente.
+  \Gamma_1 \subseteq \Gamma$; portanto, $\Gamma$~é inconsistente.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ se, e somente se, $\Gamma \cup \{\lnot !A\}$ é
+$\Gamma \Proves !A$ sse $\Gamma \cup \{\lnot !A\}$ é
 inconsistente.
 \end{prop}
 
 \begin{proof}
-Primeiro, suponha $\Gamma \Proves !A$, O.s.\@, existe um
+Primeiro, suponha $\Gamma \Proves !A$, i.e., há um
 !!{tableau} fechado para
 \[
 \{\sFmla{\False}{!A},
@@ -57,13 +57,13 @@ Usando a regra $\TRule{\True}{\lnot}$, ele pode ser transformado em um
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
 \]
 
-Por outro lado, se existe um !!{tableau} fechado para a segunda expressão,
-podemos transformá-lo em um !!{tableau} fechado para a primeira removendo
+Por outro lado, se há um !!{tableau} fechado para o último,
+podemos transformá-lo em um !!{tableau} fechado do primeiro removendo
 toda fórmula que resulte da aplicação de \TRule{\True}{\lnot} à primeira
-hipótese~$\sFmla{\True}{\lnot !A}$, bem como essa própria hipótese, e
-acrescentando a hipótese $\sFmla{\False}{!A}$. De fato, se antes um ramo
-estava fechado porque continha a conclusão de \TRule{\True}{\lnot}
-aplicada a $\sFmla{\True}{\lnot !A}$, O.s.\@, $\sFmla{\False}{!A}$, o
+hipótese~$\sFmla{\True}{\lnot !A}$, bem como essa hipótese, e
+acrescentando a hipótese $\sFmla{\False}{!A}$. Pois, se um ramo
+estava fechado antes porque continha a conclusão de \TRule{\True}{\lnot}
+aplicada a $\sFmla{\True}{\lnot !A}$, i.e., $\sFmla{\False}{!A}$, o
 ramo correspondente no novo !!{tableau} também está fechado. Se um ramo
 do tableau antigo estava fechado porque continha a hipótese
 $\sFmla{\True}{\lnot !A}$, assim como $\sFmla{\False}{\lnot !A}$,
@@ -74,7 +74,7 @@ $\sFmla{\False}{!A}$ como hipótese.
 \end{proof}
 
 \begin{prob}
-Demonstre que $\Gamma \Proves \lnot !A$ se, e somente se,
+Prove que $\Gamma \Proves \lnot !A$ sse
 $\Gamma \cup \{!A\}$ é inconsistente.
 \end{prob}
 
@@ -84,7 +84,7 @@ $\Gamma \cup \{!A\}$ é inconsistente.
 \end{prop}
 
 \begin{proof}
-  Suponha $\Gamma \Proves !A$ e $\lnot !A \in \Gamma$. Então existem
+  Suponha $\Gamma \Proves !A$ e $\lnot !A \in \Gamma$.  Então há
   $!B_1$, \dots, $!B_n \in \Gamma$ tais que \
   \[
   \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
@@ -95,8 +95,8 @@ $\Gamma \cup \{!A\}$ é inconsistente.
   !!{sentence} no !!{tableau} justificada por referência à linha~$1$ do
   !!{tableau} antigo passa a ser justificada por referência à linha~$n+1$.
   Portanto, se o !!{tableau} antigo era fechado, o novo também é. Ele mostra
-  que $\Gamma$ é inconsistente, pois todas as hipóteses pertencem
-  a~$\Gamma$.
+  que $\Gamma$ é inconsistente, pois todas as hipóteses estão
+  em~$\Gamma$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:provability-exhaustive}
@@ -105,7 +105,7 @@ $\Gamma \cup \{!A\}$ é inconsistente.
 \end{prop}
 
 \begin{proof}
-  Se existem $!B_1$, \dots, $!B_n \in \Gamma$ e $!C_1$, \dots,
+  Se há $!B_1$, \dots, $!B_n \in \Gamma$ e $!C_1$, \dots,
   $!C_m \in \Gamma$ tais que
   \begin{align*}
     \{\sFmla{\True}{!A}, &
@@ -113,8 +113,8 @@ $\Gamma \cup \{!A\}$ é inconsistente.
     \{\sFmla{\True}{\lnot !A}, &
     \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
   \end{align*}
-  têm !!{tableau}s fechados, podemos construir um único !!{tableau}
-  combinado que mostra que $\Gamma$ é inconsistente, usando como hipóteses
+  têm ambos !!{tableau}s fechados, podemos construir um único !!{tableau}
+  combinado que mostra que $\Gamma$ é inconsistente usando como hipóteses
   $\sFmla{\True}{!B_1}$, \dots, $\sFmla{\True}{!B_n}$ juntamente com
   $\sFmla{\True}{!C_1}$, \dots, $\sFmla{\True}{!C_m}$, seguidas de uma
   aplicação da regra \Cut{}. Isso produz dois ramos, um começando com
@@ -129,12 +129,12 @@ $\Gamma \cup \{!A\}$ é inconsistente.
   No lado direito, acrescente a parte do segundo !!{tableau} abaixo de sua
   hipótese, removendo os resultados de quaisquer aplicações
   de~$\TRule{\True}{\lnot}$ a $\sFmla{\True}{\lnot !A}$. A conclusão de
-  $\TRule{\True}{\lnot}$ aplicado a $\sFmla{\True}{\lnot !A}$ é
+  $\TRule{\True}{\lnot}$ aplicada a $\sFmla{\True}{\lnot !A}$ é
   $\sFmla{\False}{!A}$, que, não obstante, está disponível, pois é a
   conclusão da regra \Cut{} no lado direito do !!{tableau} combinado.
 
   Se um ramo do segundo tableau estava fechado porque continha a hipótese
-  $\sFmla{\True}{\lnot !A}$ (que já não aparece como hipótese no
+  $\sFmla{\True}{\lnot !A}$ (que não aparece mais como hipótese no
   !!{tableau} combinado), bem como $\sFmla{\False}{\lnot !A}$, podemos
   aplicar $\TRule{\False}{\lnot}$ a $\sFmla{\False}{\lnot !A}$ para obter
   $\sFmla{\True}{!A}$. Agora o ramo correspondente do !!{tableau} combinado

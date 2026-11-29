@@ -10,8 +10,8 @@
 
 \olsection{\usetoken{P}{tableau} com \usetoken{S}{identity}}
 
-!!^{tableau}s com !!{identity} exigem regras de inferência adicionais.
-As regras para $\eq$ são as seguintes ($t$, $t_1$ e $t_2$ são termos fechados):
+!!^{tableau}s com !!{identity} requerem regras de inferência adicionais.
+As regras para $\eq$ são ($t$, $t_1$ e $t_2$ são termos fechados):
 
 \begin{defish}
 \AxiomC{}
@@ -33,8 +33,8 @@ As regras para $\eq$ são as seguintes ($t$, $t_1$ e $t_2$ são termos fechados)
 \UnaryInfC{\sFmla{\False}{!A(t_2)}}
 \DisplayProof
 \end{defish}
-Observe que, diferentemente de todas as outras regras, $\TRule{\True}{\eq}$ e
-$\TRule{\False}{\eq}$ exigem que \emph{duas} !!{formula}s sinalizadas
+Note que, diferentemente de todas as outras regras, $\TRule{\True}{\eq}$ e
+$\TRule{\False}{\eq}$ exigem que \emph{duas} !!{formula}s assinadas
 já apareçam no ramo, a saber, tanto $\sFmla{\True}{\eq[t_1][t_2]}$
 quanto $\sFmla{S}{!A(t_1)}$.
 
@@ -50,10 +50,10 @@ Se $s$ e $t$ são termos fechados, então $\eq[s][t], !A(s)
     ]
   ]
 \end{oltableau}
-Esse resultado talvez seja conhecido como o princípio da substituibilidade dos
+Isso pode ser familiar como o princípio da substitutibilidade de
 idênticos, ou Lei de Leibniz.
 
-!!^{tableau}s demonstram que $\eq$ é simétrica, O.s.\@, que $\eq[s_1][s_2]
+!!^{tableau}s provam que $\eq$ é simétrica, i.e., que $\eq[s_1][s_2]
 \Proves \eq[s_2][s_1]$:
 \begin{oltableau}
   [\sFmla{\False}{\eq[s_2][s_1]}, just = \TAss
@@ -64,13 +64,13 @@ idênticos, ou Lei de Leibniz.
     ]
   ]
 \end{oltableau}
-Aqui, a linha $2$ é a primeira !!{formula} exigida,
-$\sFmla{\True}{\eq[s_1][s_2]}$, por $\TRule{\True}{\eq}$.
+Aqui, a linha $2$ é a primeira !!{formula}
+pré-requisito~$\sFmla{\True}{\eq[s_1][s_2]}$ de $\TRule{\True}{\eq}$.
 A linha~$3$ é a segunda, da forma $\sFmla{\True}{!A(s_2)}$---considere
 $!A(x)$ como
 $\eq[x][s_1]$; então $!A(s_1)$ é $\eq[s_1][s_1]$ e $!A(s_2)$ é $\eq[s_2][s_1]$.
 
-Eles também demonstram que $\eq$ é transitiva, O.s.\@, que $\eq[s_1][s_2],
+Eles também provam que $\eq$ é transitiva, i.e., que $\eq[s_1][s_2],
 \eq[s_2][s_3] \Proves \eq[s_1][s_3]$:
 \begin{oltableau}
   [\sFmla{\False}{\eq[s_1][s_3]}, just = \TAss
@@ -81,17 +81,17 @@ Eles também demonstram que $\eq$ é transitiva, O.s.\@, que $\eq[s_1][s_2],
     ]
   ]
 \end{oltableau}
-Nesse !!{tableau}, a primeira !!{formula} exigida por
+Neste !!{tableau}, a primeira !!{formula} pré-requisito de
 $\TRule{\True}{\eq}$ é a linha~$3$, $\sFmla{\True}{\eq[s_2][s_3]}$
-($s_2$ desempenha o papel de~$t_1$, e $s_3$ o papel de~$t_2$). A
-segunda fórmula exigida, da forma~$\sFmla{\True}{!A(s_2)}$, é a linha~$2$.
+($s_2$ desempenha o papel de~$t_1$, e $s_3$ o papel de~$t_2$). O
+segundo pré-requisito, da forma~$\sFmla{\True}{!A(s_2)}$, é a linha~$2$.
 Aqui, considere $!A(x)$ como $\eq[s_1][x]$; isso transforma $!A(s_2)$ em
-$\eq[t_1][t_2]$ (O.s.\@, a linha~$2$) e $!A(s_3)$ na
+$\eq[t_1][t_2]$ (i.e., a linha~$2$) e $!A(s_3)$ na
 !!{formula}~$\eq[s_1][s_3]$ da conclusão.
 \end{ex}
 
 \begin{prob}
-Forneça !!{tableau}s fechados para as seguintes fórmulas:
+Dê !!{tableau}s fechados para o seguinte:
 \begin{enumerate}
 \item $\sFmla{\False}{\lforall[x][\lforall[y][((x = y \land !A(x))
       \lif !A(y))]]}$

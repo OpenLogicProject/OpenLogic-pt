@@ -8,7 +8,7 @@
 
 \olfileid[pt]{fol}{tab}{qrl}
 
-\olsection{Regras dos quantificadores}
+\olsection{Regras de Quantificadores}
 
 \subsection{Regras para $\lforall$}
 
@@ -24,13 +24,13 @@
 \DisplayProof
 \end{defish}
 
-Em \TRule{\True}{\lforall}, $t$ é um termo fechado (O.s.\@, sem
+Em \TRule{\True}{\lforall}, $t$ é um termo fechado (i.e., um termo sem
 variáveis). Em \TRule{\False}{\lforall}, $a$~é !!a{constant} que
-não pode ocorrer em nenhum ponto do ramo acima da regra
+não pode ocorrer em lugar algum do ramo acima da regra
 \TRule{\False}{\lforall}. Chamamos $a$ de \emph{variável própria} da
 inferência \TRule{\False}{\forall}.\footnote{Usamos o termo
 ``variável própria'' embora $a$ na regra acima seja !!a{constant}.
-Isso se deve a razões históricas.}
+Isso tem razões históricas.}
 
 \subsection{Regras para $\lexists$}
 
@@ -52,36 +52,36 @@ $a$ de \emph{variável própria} da inferência \TRule{\True}{\lexists}.
 
 A condição de que uma variável própria não ocorra no ramo acima da
 inferência \TRule{\False}{\lforall} ou \TRule{\True}{\lexists} é
-chamada \emph{condição de variável própria}.
+chamada de \emph{condição de variável própria}.
 
 \begin{explain}
-Lembre a convenção de que, quando $!A$ é !!a{formula} com a
+Lembre-se da convenção de que, quando $!A$ é !!a{formula} com a
 !!{variable}~$x$ livre, indicamos isso escrevendo~$!A(x)$. No mesmo
-contexto, $!A(t)$ é uma abreviação de~$\Subst{!A}{t}{x}$. Portanto,
-também poderíamos escrever a regra \TRule{\False}{\lexists} assim:
+contexto, $!A(t)$ é então uma abreviação de~$\Subst{!A}{t}{x}$. Assim,
+poderíamos também escrever a regra \TRule{\False}{\lexists} como:
 \begin{prooftree}
   \AxiomC{\sFmla{\False}{\lexists[x][!A]}}
   \RightLabel{\TRule{\False}{\lexists}}
   \UnaryInfC{\sFmla{\False}{\Subst{!A}{t}{x}}}
 \end{prooftree}
-Observe que $t$ pode já ocorrer em~$!A$; p.ex., $!A$~pode
+Note que $t$ pode já ocorrer em~$!A$, p.ex., $!A$~poderia
 ser~$\Atom{\Obj P}{t,x}$. Assim, inferir $\sFmla{\False}{\Atom{\Obj
-P}{t,t}}$ a partir de~$ \sFmla{\False}{\lexists[x][\Atom{\Obj P}{t,x}]}$ é
-uma aplicação correta de~\TRule{\False}{\lexists}. Entretanto, as
+P}{t,t}}$ de~$ \sFmla{\False}{\lexists[x][\Atom{\Obj P}{t,x}]}$ é
+uma aplicação correta de~\TRule{\False}{\lexists}. Contudo, as
 condições de variável própria em \TRule{\False}{\lforall}
-e~\TRule{\True}{\lexists} exigem que a !!{constant}~$a$ não
+e~\TRule{\True}{\lexists} exigem que o !!{constant}~$a$ não
 ocorra em~$!A$. Portanto, não se pode inferir corretamente
-$\sFmla{\False}{\Atom{\Obj P}{a,a}}$ a partir de
+$\sFmla{\False}{\Atom{\Obj P}{a,a}}$ de
 $\sFmla{\False}{\lforall[x][\Atom{\Obj P}{a,x}]}$
 usando~$\TRule{\False}{\lforall}$.
 \end{explain}
 
 \begin{explain}
-Em \TRule{\True}{\lforall} e \TRule{\False}{\lexists}, não há
-restrições ao termo~$t$. Por outro lado, nas regras
+Em \TRule{\True}{\lforall} e \TRule{\False}{\lexists} não há
+restrições sobre o termo~$t$. Por outro lado, nas regras
 \TRule{\True}{\lexists} e \TRule{\False}{\lforall}, a condição de
-variável própria exige que a !!{constant}~$a$ não ocorra em nenhum
-ponto dos ramos acima da respectiva inferência. Ela é necessária para
+variável própria exige que o !!{constant}~$a$ não ocorra em lugar
+algum nos ramos acima da respectiva inferência. Isso é necessário para
 garantir que o sistema seja correto. Sem essa condição, o seguinte
 seria um !!{tableau} fechado para
 $\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$:
@@ -102,7 +102,7 @@ $\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$:
   ]
 \end{tableau}
 \end{center}
-No entanto, $\lexists[x][\formula{A}(x)] \lif
+Contudo, $\lexists[x][\formula{A}(x)] \lif
 \lforall[x][\formula{A}(x)]$ não é válida.
 \end{explain}
 

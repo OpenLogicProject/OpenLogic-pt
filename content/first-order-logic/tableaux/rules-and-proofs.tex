@@ -15,13 +15,13 @@
 !!^a{tableau} é um exame sistemático das maneiras possíveis de
 !!a{sentence} ser verdadeira ou falsa em !!a{structure}. Os elementos
 constitutivos de um tableau são !!{signed formula}s: !!{sentence}s
-acrescidas de um valor de verdade usado como ``sinal'', $\True$ ou
-então~$\False$. Essas !!{formula}s com sinal são dispostas em uma árvore
-(que cresce para baixo).
+mais um ``sinal'' de valor de verdade, $\True$ ou~$\False$. Essas
+!!{formula}s assinadas são dispostas em uma árvore (que cresce para
+baixo).
 
 \begin{defn}
-  Uma \emph{!!{signed formula}} é um par constituído por um valor de
-  verdade e !!a{sentence}, O.s.\@, uma das duas formas:
+  Uma \emph{!!{signed formula}} é um par consistindo em um valor de
+  verdade e !!a{sentence}, i.e., ou:
   \[
   \sFmla{\True}{!A} \text{ ou } \sFmla{\False}{!A}.
   \]
@@ -32,7 +32,7 @@ verdadeira'' e $\sFmla{\False}{!A}$ como ``$!A$ poderia ser falsa'' (em
 alguma !!{structure}).
 
 Cada !!{signed formula} na árvore ou é uma \emph{hipótese} (as hipóteses
-são listadas bem no alto da árvore), ou é obtida a partir de
+são listadas bem no topo da árvore), ou é obtida a partir de
 !!a{signed formula} acima dela por uma de várias regras de inferência.
 Há duas regras para cada possível !!{main operator} da !!{formula}
 anterior: uma para o caso em que o sinal é~$\True$ e outra para o caso em
@@ -56,7 +56,7 @@ forma~$\sFmla{\False}{!A}$.
 
 Um !!{tableau} fechado \emph{para $!A$} é um !!{tableau} fechado com
 raiz~$\sFmla{\False}{!A}$. Se existe um !!{tableau} fechado desse tipo,
-todas as possibilidades de~$!A$ ser falsa foram excluídas; O.s.\@, $!A$
+todas as possibilidades de~$!A$ ser falsa foram excluídas; i.e., $!A$
 deve ser verdadeira em toda !!{structure}.
 
 \end{document}
