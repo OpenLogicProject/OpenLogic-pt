@@ -8,16 +8,16 @@
 
 \olfileid[pt]{int}{tab}{rul}
 
-\olsection{Regras para a lógica intuicionista}
+\olsection{Regras para a Lógica Intuicionista}
 
 As regras para os conectivos $\land$ e $\lor$ são as mesmas que para
-!!{tableau}s proposicionais sinalizados usuais, apenas com o acréscimo de prefixos.
-Em cada caso, a regra aplicada a uma !!{formula} sinalizada
+!!{tableau}s proposicionais assinados usuais, apenas com o acréscimo de prefixos.
+Em cada caso, a regra aplicada a uma !!{formula} assinada
 $\sFmla{S}{!A}[\sigma]$ produz novas !!{formula}s que também têm
 o prefixo~$\sigma$. Isso deve ser intuitivamente claro: p.ex., se $!A
-\land !B$ é verdadeira em um mundo nomeado por~$\sigma$, então $!A$ e $!B$
+\land !B$ é verdadeira em (um mundo nomeado por)~$\sigma$, então $!A$ e $!B$
 são verdadeiras em~$\sigma$ (e não em algum outro mundo). Reunimos as
-regras para $\land$ e $\lor$ em \olref{tab:prop-rules}.
+regras para $\land$ e $\lor$ na \olref{tab:prop-rules}.
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -51,21 +51,21 @@ regras para $\land$ e $\lor$ em \olref{tab:prop-rules}.
     \\[2ex]
     \hline
   \end{array}\]
-  \caption{Regras prefixadas de !!{tableau} para $\land$ e $\lor$}
+  \caption{Regras de !!{tableau} prefixado para $\land$ e $\lor$}
   \ollabel{tab:prop-rules}
 \end{table}
 
 A condição de fechamento é semelhante à dos !!{tableau}s usuais,
 embora exijamos que não apenas as !!{formula}s, mas também os
-prefixos coincidam. Na verdade, podemos ser um pouco mais permissivos: como,
-nos modelos intuicionistas, as !!{formula}s permanecem verdadeiras uma vez que se tornam verdadeiras, é
+prefixos coincidam. De fato, podemos ser um pouco mais permissivos: Como,
+nos modelos intuicionistas, as !!{formula}s, uma vez verdadeiras, permanecem verdadeiras, é
 impossível que $!A$ seja verdadeira em~$\sigma$, mas falsa em algum
-prefixo acessível~$\sigma.{*}$. Portanto, um ramo é fechado se contém ambos
+prefixo acessível~$\sigma.{*}$. Portanto, um ramo é fechado se contém tanto
 \[
-\sFmla{\True}{!A}[\sigma] \quad\text{e}\quad \sFmla{\False}{!A}[\sigma.{*}]
+\sFmla{\True}{!A}[\sigma] \quad\text{quanto}\quad \sFmla{\False}{!A}[\sigma.{*}]
 \]
-para algum prefixo $\sigma$ e alguma !!{formula}~$!A$. Observe que, se os sinais
-estiverem invertidos, O.s.\@, se o ramo contiver
+para algum prefixo $\sigma$ e alguma !!{formula}~$!A$. Note que, se os sinais
+estiverem invertidos, i.e., se o ramo contiver
 \[
 \sFmla{\False}{!A}[\sigma] \quad\text{e}\quad \sFmla{\True}{!A}[\sigma.{*}]
 \]
@@ -73,14 +73,14 @@ o ramo será fechado apenas se $*$ for a sequência vazia.
 
 Além disso, um ramo é fechado se contém~$\sFmla{\True}{\bot}[\sigma]$.
 
-As regras para estabelecer as premissas também são as mesmas que para
+As regras para estabelecer as hipóteses também são as mesmas que para
 !!{tableau}s usuais, exceto que sempre usamos o
-prefixo~$1$ para as premissas. (Não importa qual prefixo usamos, desde que seja
-o mesmo para todas as premissas.) Assim, p.ex., dizemos que
+prefixo~$1$ para as hipóteses. (Não importa qual prefixo usamos, desde que seja
+o mesmo para todas as hipóteses.) Assim, p.ex., dizemos que
 \[
 !B_1, \dots, !B_n \Proves !A
 \]
-se, e somente se, existe um tableau fechado para as premissas
+sse existe um tableau fechado para as hipóteses
 \[
 \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
 \sFmla{\False}{!A}[1].
@@ -91,10 +91,10 @@ modal. A regra $\TRule{\lif}{\True}$ estende um ramo
 que contém $\sFmla{\True}{!A \lif !B}[\sigma]$ com
 $\sFmla{\True}{!A}[\sigma.{*}]$ e $\sFmla{\False}{!B}[\sigma.{*}]$ em dois
 ramos diferentes. Ela só pode ser aplicada a um prefixo~$\sigma.{*}$
-que \emph{já} ocorra no ramo ao qual é aplicada.
-Chamemos tal prefixo de ``usado'' no ramo. (Como $\sigma.{*}$
+que \emph{já} ocorra no ramo em que é aplicada.
+Chamemos tal prefixo de ``usado'' (no ramo). (Como $\sigma.{*}$
 inclui o próprio $\sigma$, a regra sempre pode ser aplicada acrescentando as
-fórmulas sinalizadas prefixadas $\sFmla{\True}{!A}[\sigma]$ e
+fórmulas assinadas prefixadas $\sFmla{\True}{!A}[\sigma]$ e
 $\sFmla{\False}{!B}[\sigma]$ em ramos separados.)
 
 A regra $\TRule{\lif}{\False}$ estende um ramo que contém
@@ -105,7 +105,7 @@ mesmo ramo, sendo $\sigma.n$ um prefixo novo no ramo.
 As regras para $\lnot$ são definidas de modo análogo (usando a definição de
 $\lnot !A$ como $!A \lif \lfalse$).
 
-As regras são apresentadas em \olref{tab:rules-lif-lnot}.
+As regras são apresentadas na \olref{tab:rules-lif-lnot}.
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -138,7 +138,7 @@ As regras são apresentadas em \olref{tab:rules-lif-lnot}.
     \text{$\sigma.{*}$ é usado} & \text{$\sigma.n$ é novo}\\
     \hline
   \end{array}\]
-  \caption{Regras prefixadas de !!{tableau} para $\lnot$ e $\lif$}
+  \caption{Regras de !!{tableau} prefixado para $\lnot$ e $\lif$}
   \ollabel{tab:rules-lif-lnot}
 \end{table}
 
