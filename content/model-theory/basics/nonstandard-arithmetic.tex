@@ -46,7 +46,7 @@ A teoria é finitamente satisfatível; portanto, por compacidade, tem um modelo
 $\Struct{M}$, que pode ser tomado como !!{enumerable} pelo teorema de
 L\"owenheim--Skolem Descendente. Sendo $\Domain{M}$ o domínio de
 $\Struct{M}$, suponha que $\Struct{M}$ interprete as constantes não lógicas de
-$\Lang{L}$ como $\mathbf{z} = \Assign{\Obj{0}}{M} \in \Domain{M}$, ${\prec} =
+$\Lang{L_N}$ como $\mathbf{z} = \Assign{\Obj{0}}{M} \in \Domain{M}$, ${\prec} =
 \Assign{<}{M} \subseteq M^2$, $* = \Assign{\prime}{M} \colon
 \Domain{M} \to \Domain{M}$ e $\oplus = \Assign{+}{M}, \otimes =
 \Assign{\times}{M} \colon \Domain{M}^2 \to \Domain{M}$. Para cada $x
@@ -117,7 +117,7 @@ dos modelos não padrão !!{enumerable}s de $\Theory{N}$.
 \item Suponha que $x \prec y$, em que $x \not\approx y$. Como
   $\Sat{N}{\lforall[x][\lforall[y][(x < y \lif (x' < y \lor x' =
       y))]]}$, ou $x^* \prec y$ ou $x^* = y$. A segunda alternativa é
-  impossível porque implica $x \approx y$; logo, $x \prec
+  impossível porque implica $x \approx y$; logo, $x^* \prec
   y$. Analogamente, se $x \prec y$ e $x \not\approx y$, então $x \prec
   {^*y}$. Portanto, se $x \prec y$ e $x \not\approx y$, todo
   $w \approx x$ é $\prec$-menor do que todo $v \approx y$. Assim,
@@ -166,8 +166,8 @@ dos modelos não padrão !!{enumerable}s de $\Theory{N}$.
   semelhante fornece $u \not\approx y$.
 \end{enumerate}
 Os blocos não padrão são, portanto, ordenados como os racionais: eles
-formam uma ordenação linear !!{enumerable} sem extremos. Segue-se
-que, para quaisquer dois modelos não padrão !!{enumerable}s $\Struct{M}_1$ e
+formam uma ordenação linear densa !!{enumerable} sem extremos. Segue-se
+que, para quaisquer dois modelos não padrão !!{enumerable}s $\Struct{M_1}$ e
 $\Struct{M_2}$ da aritmética verdadeira, os seus redutos à linguagem
 que contém apenas $<$ e $=$ são isomorfos. De fato, um isomorfismo $h$
 pode ser definido da seguinte maneira: as partes padrão de $\Struct{M_1}$ e
@@ -179,7 +179,7 @@ pode ser estendido a um isomorfismo \emph{dentro} dos blocos, fazendo correspond
 elementos arbitrários em cada um e, em seguida, tomando a imagem do
 sucessor de $x$ em $\Struct{M_1}$ como o sucessor da imagem de
 $x$ em $\Struct{M_2}$. Note que \emph{não} se segue que
-$\mathfrak{M}_1$ e $\mathfrak{M}_2$ sejam isomorfos na linguagem completa
+$\Struct{M_1}$ e $\Struct{M_2}$ sejam isomorfos na linguagem completa
 da aritmética (de fato, o isomorfismo é sempre relativo a uma
 assinatura), pois há maneiras não isomorfas de definir a adição e a
 multiplicação em $\Domain{M_1}$ e $\Domain{M_2}$. (Isso também
@@ -222,7 +222,7 @@ automorfismo $h$ de $\Domain{M}$ tal que $h(b)=c$
 (por quê?). Portanto, se $b$ satisfaz $!A$, $c$ também a satisfaz (por quê?).
 Segue-se que $!D$ é verdadeira em $\Struct{M}$ e, portanto, também em
 $\Struct{N}$. Mas isso implica que o subconjunto de $\Struct{N}$
-definido por $!A$ é finito ou cofinito.
+definido por $!A$ é finito ou cofinito.)
 \end{prob}
 
 \end{document}
