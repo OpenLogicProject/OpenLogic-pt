@@ -23,7 +23,7 @@ Assim como definimos uma série de noções semânticas importantes
 \emph{noções prova-teoréticas}\ntrad{teoretico} correspondentes.  Elas não são definidas
 por apelo à satisfação de !!{sentence}s em !!{structure}s, mas por apelo à
 !!{derivability} ou à !!{nonderivability} de certos sequentes.  Foi
-uma descoberta importante que essas noções coincidem.  Que elas coincidem é
+uma descoberta importante que essas noções coincidem.  O fato de coincidirem é
 o conteúdo dos teoremas da \emph{correção} e da \emph{completude}.
 \end{explain}
 
@@ -49,8 +49,8 @@ $\Gamma_0'' \Sequent !A$ para qualquer $\Gamma_0''$ que contenha as mesmas
 !!{sentence}s que~$\Gamma_0'$.  Por exemplo, se $\Gamma_0 = \{!B, !C\}$,
 então tanto $\Gamma_0' = \tuple{!B, !B, !C}$ quanto $\Gamma_0'' =
 \tuple{!C, !C, !B}$ são sequências que contêm apenas as !!{sentence}s
-em~$\Gamma_0$. Se um sequente contendo uma delas é !!{derivable}, o
-outro também é, p.ex.:
+em~$\Gamma_0$. Se um sequente que contém uma delas é !!{derivable}, o
+que contém a outra também é, p.ex.:
 \begin{prooftree}
   \AxiomC{}
   \Deduce$!B, !B, !C \fCenter !A$
@@ -96,7 +96,7 @@ Suponha $\Gamma \Proves !A$, i.e., há um $\Gamma_0
 \subseteq \Gamma$ finito tal que $\Gamma_0 \Sequent !A$ é
 !!{derivable}. Como $\Gamma \subseteq \Delta$, então $\Gamma_0$ também
 é um subconjunto finito de~$\Delta$. A !!{derivation} de $\Gamma_0
-\Sequent !A$ mostra, assim, também que $\Delta \Proves !A$.
+\Sequent !A$ também mostra, assim, que $\Delta \Proves !A$.
 \end{proof}
 
 \begin{prop}[Transitividade]

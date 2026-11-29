@@ -63,7 +63,7 @@ enquanto $\lnot$ está dentro do escopo de outro conectivo, de modo que
 cuidaremos dele depois. Nossas opções de regras lógicas para a inferência
 final são, portanto, a regra \LeftR{\lor} e a regra \RightR{\lif}.
 Poderíamos escolher qualquer uma das regras, na verdade, mas vamos escolher
-a regra \RightR{\lif} (quando não fosse por outro motivo, porque ela nos
+a regra \RightR{\lif} (nem que seja apenas porque ela nos
 permite adiar a divisão em dois ramos). De acordo com a forma das
 inferências \RightR{\lif} que podem produzir o sequente inferior, isto deve
 ser assim:
@@ -162,7 +162,7 @@ na base.
 \UnaryInf$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $
 \end{prooftree}
 Os conectivos principais disponíveis das !!{sentence}s no sequente final são
-o símbolo $\lor$ e o símbolo $\lnot$. Funcionaria aplicar
+o símbolo $\lor$ e o símbolo $\lnot$. Daria certo aplicar
 aqui ou a regra \LeftR{\lor} ou a regra \RightR{\lnot}, mas começamos
 com a regra \RightR{\lnot} porque ela evita, por ora, a divisão em dois
 ramos:
@@ -177,7 +177,7 @@ Agora temos a escolha de olhar para a regra \LeftR{\land} ou a regra
 temos a escolha de começar com o sequente $!A,
 \lnot !A \lor \lnot !B \Sequent \quad$ ou com o sequente $!B, \lnot !A
 \lor \lnot !B \Sequent \quad$. Como a !!{derivation} é simétrica em
-relação a $!A$ e $!B$, vamos com o primeiro:
+relação a $!A$ e $!B$, vamos ficar com o primeiro:
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$!A, \lnot !A \lor \lnot !B \fCenter $
