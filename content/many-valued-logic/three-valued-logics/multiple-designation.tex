@@ -81,7 +81,7 @@ estas \emph{têm} tautologias.
   Mostramos agora, por indução sobre $!A$, que (a)~se $\pValue v(!A)[\LogKs]
   = \False$, então $\pValue {v'}(!A)[\LogCL] = \False$, e (b)~se
   $\pValue v(!A)[\LogKs] = \True$, então $\pValue {v'}(!A)[\LogCL] =
-  \True$
+  \True$.
   \begin{enumerate}
     \item Base da indução: $!A \ident p$. Pela
     \olref[syn][val]{defn:pValue}, $\pValue v(!A)[\LogKs]
@@ -105,13 +105,13 @@ estas \emph{têm} tautologias.
     \begin{enumerate}
       \item Suponha $\pValue v(!B \land !C)[\LogKs] = \False$. Pela
       definição de $\tf{\land}[\LogKs]$, $\pValue v(!B)[\LogKs]  =
-      \False$ ou $\pValue v(!B)[\LogKs]  = \False$. Pela hipótese
+      \False$ ou $\pValue v(!C)[\LogKs]  = \False$. Pela hipótese
       indutiva, caso~(a), obtemos $\pValue {v'}(!B)[\LogCL]  = \False$
       ou $\pValue {v'}(!C)[\LogCL]  = \False$; portanto, $\pValue {v'}(!B \land
       !C)[\LogCL] = \False$.
       \item Suponha $\pValue v(!B \land !C)[\LogKs] = \True$. Pela
       definição de $\tf{\land}[\LogKs]$, $\pValue v(!B)[\LogKs]  =
-      \True$ e $\pValue v(!B)[\LogKs]  = \True$. Pela hipótese
+      \True$ e $\pValue v(!C)[\LogKs]  = \True$. Pela hipótese
       indutiva, caso~(b), obtemos $\pValue {v'}(!B)[\LogCL]  = \True$
       e $\pValue {v'}(!C)[\LogCL]  = \True$; portanto, $\pValue {v'}(!B \land
       !C)[\LogCL] = \True$.

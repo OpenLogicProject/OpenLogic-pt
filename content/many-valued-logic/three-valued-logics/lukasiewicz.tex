@@ -53,9 +53,9 @@ acabar sendo falsa. Portanto,
 \]
 Se o outro conjuntando for falso, contudo, a conjunção não poderá
 acabar sendo verdadeira; portanto, \[\tf{\land}(\False, \Undef) =
-\tf{\land}(\False, \Undef) = \False.\]
+\tf{\land}(\Undef, \False) = \False.\]
 Os demais valores (se os argumentos são valores de verdade resolvidos, $\True$
-ou $\False$, são como na lógica clássica.
+ou $\False$) são como na lógica clássica.
 
 Para o condicional, a situação é um pouco mais delicada. Suponha que $q$
 seja uma afirmação de futuro contingente. Se $p$ for falsa, então $p \lif q$
@@ -173,7 +173,7 @@ usar tabelas de verdade para verificar isso:
 \begin{prob}
   Mostre que as seguintes tautologias clássicas não são tautologias em~\LogLuk[3]:
   \begin{enumerate}
-    \item $(\lnot p \land p) \lif q)$
+    \item $(\lnot p \land p) \lif q$
     \item $((p \lif q) \lif p) \lif p$
     \item $(p \lif (p \lif q)) \lif (p \lif q)$
   \end{enumerate}
