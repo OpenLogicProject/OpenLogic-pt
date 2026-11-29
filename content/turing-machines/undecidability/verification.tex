@@ -67,9 +67,9 @@ Seja $!C(M, w, n)$ a !!{sentence}
 \] 
 em que $q$ é o estado de $M$ no instante~$n$, $M$ está examinando o
 quadrado~$m$ no instante~$n$, o quadrado~$i$ contém o símbolo~$\sigma_i$
-no instante~$n$ para $0 \le i \le k$, e $k$ é o quadrado não vazio
+no instante~$n$ para $0 \le i \le k$, e $k$ é o quadrado não em branco
 mais à direita da fita no instante~$0$, ou o quadrado mais à direita
-que o cabeçote de fita visitou após $n$ passos, o que for maior.
+que o cabeçote da fita visitou após $n$ passos, o que for maior.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -111,8 +111,8 @@ Para cada $n$, se $M$ não parou após $n$ passos, $!T(M, w)
 \end{lem}
 
 \begin{proof}
-Base da indução: Se $n = 0$, então as fórmulas componentes de $!C(M,
-w, 0)$ são também fórmulas componentes de $!T(M, w)$, logo consequências
+Base da indução: Se $n = 0$, então os conjuntandos de $!C(M,
+w, 0)$ são também conjuntandos de $!T(M, w)$, logo consequências
 dela.
 
 Hipótese indutiva: Se $M$ não parou antes do $n$-ésimo passo,
@@ -143,7 +143,7 @@ Consideraremos cada um desses três casos por sua vez.
   y) \land \Obj S_\sigma(x, y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x',
   y') \land \Obj S_{\sigma'}(x, y') \land !A(x, y)))  
-\intertext{é uma fórmula componente de $!T(M,w)$. A seguinte
+\intertext{é um conjuntando de $!T(M,w)$. A seguinte
   !!{sentence} é consequência disso (instanciação universal, $\num{m}$
   por~$x$ e $\num{n}$ por~$y$):}
 & (\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
@@ -156,8 +156,8 @@ Consideraremos cada um desses três casos por sua vez.
 \land \dots \land \Obj S_{\sigma_k}(\num{k}, \num{n}) \land \\
 & \qquad\lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}))]\\
 \intertext{Como após $n$ passos o quadrado de fita~$m$ contém~$\sigma$,
-  a fórmula componente correspondente é~$\Obj S_\sigma(\num{m},
-  \num{n})$, de modo que isso implica:}
+  o conjuntando correspondente é~$\Obj S_\sigma(\num{m},
+  \num{n})$, de modo que o seguinte é consequência disso:}
 & \Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
    \num{n})
 \intertext{Obtemos agora}
@@ -168,24 +168,24 @@ Consideraremos cada um desses três casos por sua vez.
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 como segue: A primeira linha vem diretamente do consequente do
-condicional precedente, por modus ponens. Cada fórmula componente na
+condicional precedente, por modus ponens. Cada conjuntando na
 linha do meio---que exclui $S_{\sigma_m}(\num{m},\num{n}')$---segue
-da fórmula componente correspondente em~$!C(M, w, n)$ junto com
+do conjuntando correspondente em~$!C(M, w, n)$ junto com
 $!A(\num{m}, \num{n})$.
 
 Se $m < k$, $!T(M,w) \Proves \num{m} < \num {k}$
 (\olref[rep]{prop:mlessk}) e, por transitividade de~$<$, temos
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$.  Se $m = k$, então
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$ apenas por lógica.  A
-última linha decorre então da fórmula componente correspondente em
+última linha segue então do conjuntando correspondente em
 $!C(M, w, n)$, de $\lforall[x][(\num{k} < x \lif \num{m} < x)]$ e de
 $!A(\num{m}, \num{n})$.  Se $m<k$, isto já é $!C(M, w, n+1)$.
 
-Agora suponha $m=k$. Nesse caso, após $n+1$ passos, o cabeçote de
+Agora suponha $m=k$. Nesse caso, após $n+1$ passos, o cabeçote da
 fita também visitou o quadrado~$k+1$, que agora é o quadrado mais à
-direita visitado.  Assim, $!C(M, w, n+1)$ tem uma nova fórmula
-componente, $\Obj S_\TMblank(\num{k}',\num{n}')$, e a última fórmula
-componente é $\lforall[x][(\num{k}' < x \lif \Obj S_\TMblank(x,
+direita visitado.  Assim, $!C(M, w, n+1)$ tem um novo
+conjuntando, $\Obj S_\TMblank(\num{k}',\num{n}')$, e o último
+conjuntando é $\lforall[x][(\num{k}' < x \lif \Obj S_\TMblank(x,
 \num{n}'))]$. Temos de verificar que essas duas !!{sentence}s também
 são implicadas.
 
@@ -211,15 +211,15 @@ exercício.)
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
-\intertext{é uma fórmula componente de $!T(M,w)$. Se $m>0$, então seja
-  $l = m - 1$ (i.e., $m = l+1$). O seguinte é consequência da primeira
-  fórmula componente da !!{sentence} acima:}
+\intertext{é um conjuntando de $!T(M,w)$. Se $m>0$, então seja
+  $l = m - 1$ (i.e., $m = l+1$). O seguinte é consequência do primeiro
+  conjuntando da !!{sentence} acima:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
 \num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Caso contrário, seja $l = m = 0$ e considere a seguinte
-  !!{sentence}, que é consequência da segunda fórmula componente:}
+  !!{sentence}, que é consequência do segundo conjuntando:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
@@ -272,7 +272,7 @@ descrição~$!C(M, w, n)$ da configuração de $M$ no instante~$n$ é
 consequência de~$!T(M, w)$.  Suponha que $M$ pare após $k$ passos. Nesse
 ponto, ela estará examinando o quadrado~$m$, para algum~$m \in \Nat$.
 Então $!C(M, w, k)$ descreve uma configuração de parada de~$M$, i.e.,
-contém como fórmulas componentes tanto $\Obj Q_q(\num{m}, \num{k})$
+contém como conjuntandos tanto $\Obj Q_q(\num{m}, \num{k})$
 quanto $\Obj S_\sigma(\num{m}, \num{k})$ com $\delta(q,\sigma)$
 indefinida.  Assim, pelo \olref{lem:halt-config-implies-halt}, $!C(M,
 w, k) \Entails !E(M, w)$. Mas como $!T(M, w) \Entails !C(M, w, k)$,
@@ -306,7 +306,7 @@ e~$\Obj S_\sigma$ como segue:
   o símbolo~$\sigma$}\end{array}}
 \end{align*}
 Em outras palavras, construímos a !!{structure}~$\Struct{M}$ de modo
-que ela descreva o que $M$ iniciada na entrada~$w$ de fato faz, passo
+que ela descreva o que $M$ iniciada na entrada~$w$ na verdade faz, passo
 a passo. Claramente, $\Sat{M}{!T(M, w)}$. Se $\Entails !T(M, w) \lif !E(M, w)$,
 então também $\Sat{M}{!E(M, w)}$, i.e.,
 \[
