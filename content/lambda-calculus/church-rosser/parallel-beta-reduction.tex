@@ -18,7 +18,7 @@ tem a propriedade de Church--Rosser.
   seguinte maneira:
   \begin{enumerate}
     \item \ollabel{defn:bredpar1} $x \bredpar x$.
-    \item \ollabel{defn:bredpar2} Se $N \xrightarrow{\beta} N'$, então
+    \item \ollabel{defn:bredpar2} Se $N \bredpar N'$, então
       $\lambd[x][N] \bredpar \lambd[x][N']$.
     \item \ollabel{defn:bredpar3} Se $P \bredpar P'$ e $Q \bredpar Q'$, então
       $PQ \bredpar P'Q'$.
@@ -88,7 +88,7 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
       $\Subst{(\lambd[x][N])}{R}{y} \bredpar
       \Subst{(\lambd[x][N'])}{R'}{y}$, i.e.,
       $\lambd[x][\Subst{N}{R}{y}] \bredpar
-      \lambd[x][\Subst{N'}{R}{y}]$. Isso decorre imediatamente de
+      \lambd[x][\Subst{N'}{R'}{y}]$. Isso decorre imediatamente de
       \olref{defn:bredpar2} e da hipótese de indução.
     \item O último passo é \olref{defn:bredpar3}: exercício.
     \item O último passo é \olref{defn:bredpar4}: $M$ é
@@ -130,7 +130,7 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
           \Subst{\bcd{N}}{\bcd{Q}}{x}$ por \olref{defn:bredpar4}.
         \item Se $P$ não é uma $\lambd$-abstração, então
           $P'Q' \bredpar \bcd{P}\bcd{Q}$ por \olref{defn:bredpar3}, e o
-          lado direito é $\bcd{PQ}$ pela \olref{defn:bcd3}.
+          lado direito é $\bcd{(PQ)}$ pela \olref{defn:bcd3}.
       \end{enumerate}
     \item A última regra é \olref{defn:bredpar4}: $M$ é
       $(\lambd[x][N])Q$ e $M'$ é $\Subst{N'}{Q'}{x}$ para alguns $x$,
