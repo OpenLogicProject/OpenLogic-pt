@@ -35,17 +35,17 @@
 \definetoken{a}{propositional variable}{uma}\definetoken{A}{propositional variable}{Uma}
 \settexttoken{constant}{símbolo de constante}{símbolos de constante}
 \definetoken{a}{constant}{um}\definetoken{A}{constant}{Um}
-\settexttoken{predicate}{predicado}{predicados}
+\settexttoken{predicate}{símbolo de predicado}{símbolos de predicado}
 \definetoken{a}{predicate}{um}\definetoken{A}{predicate}{Um}
 \settexttoken{function}{símbolo de função}{símbolos de função}
 \definetoken{a}{function}{um}\definetoken{A}{function}{Um}
-\settexttoken{operator}{operador}{operadores}
+\settexttoken{operator}{operador lógico}{operadores lógicos}
 \definetoken{a}{operator}{um}\definetoken{A}{operator}{Um}
 \settexttoken{main operator}{operador principal}{operadores principais}
 \definetoken{a}{main operator}{um}\definetoken{A}{main operator}{Um}
 \settexttoken{free for}{livre para}{livres para}
-\settexttoken{identity}{identidade}{identidades}
-\definetoken{a}{identity}{uma}\definetoken{A}{identity}{Uma}
+\settexttoken{identity}{predicado de identidade}{predicados de identidade}
+\definetoken{a}{identity}{um}\definetoken{A}{identity}{Um}
 \settexttoken{conditional}{condicional}{condicionais}
 \definetoken{a}{conditional}{um}\definetoken{A}{conditional}{Um}
 \settexttoken{biconditional}{bicondicional}{bicondicionais}
@@ -176,8 +176,12 @@
 \DeclareDocumentMacro \Cut {\ensuremath{\mathrm{Corte}}}
 \DeclareDocumentMacro \CutCS {\ensuremath{\mathrm{Corte}_\mathrm{CS}}}
 
+% - `\PL`: rótulo da lógica proposicional nas derivações modais
+%   (o valor inglês é \textsc{pl}); «ool», de «lógica de ordem 0».
+\DeclareDocumentMacro \PL {\textsc{ool}}
+
 % - `\indcase`: casos das provas por indução sobre fórmulas
-%   («is atomic» / «Exercise.» no inglês).
+%   («is atomic» / «exercise.» no inglês).
 \RenewDocumentCommand \indcase { s t{!} m m +m }{%
   \DeclareDocumentMacro \indfrm {#3}%
   \DeclareDocumentMacro \indfrmp {#3}%
@@ -185,7 +189,7 @@
   \IfBooleanTF{#1}
      {$#3$ é atômica: }{$#3 \ident #4$: }
   \IfBooleanTF{#2}
-     {Exercício.}
+     {exercício.}
      {#5}}
 
 % - Diagramas de autômatos e máquinas de Turing: os nós «initial» mostram
@@ -218,20 +222,29 @@
 % Referências cruzadas (cleveref)
 % ----------------------------------------------------------------------
 
-% Formas minúsculas para referências a meio de frase; as formas dos
-% ambientes (Teorema, Definição, ...) estão em open-logic-locale.sty.
+% Seções, capítulos, partes, apêndices e problemas com maiúscula também
+% a meio de frase, como no inglês; as formas dos ambientes (Teorema,
+% Definição, ...) estão em open-logic-locale.sty.
 \AtBeginDocument{%
-  \crefname{section}{seção}{seções}%
+  \crefname{section}{Seção}{Seções}%
   \Crefname{section}{Seção}{Seções}%
-  \crefname{chapter}{capítulo}{capítulos}%
+  \crefname{chapter}{Capítulo}{Capítulos}%
   \Crefname{chapter}{Capítulo}{Capítulos}%
-  \crefname{part}{parte}{partes}%
+  \crefname{part}{Parte}{Partes}%
   \Crefname{part}{Parte}{Partes}%
-  \crefname{appendix}{apêndice}{apêndices}%
+  \crefname{appendix}{Apêndice}{Apêndices}%
   \Crefname{appendix}{Apêndice}{Apêndices}%
-  \crefname{prob}{problema}{problemas}%
+  \crefname{prob}{Problema}{Problemas}%
   \Crefname{prob}{Problema}{Problemas}%
 }
+
+% - Rodapé de revisão do pacote gitinfo2 (estilos giplain, giruled,
+%   giheadings): «Versão» em vez de «Release». Só se aplica quando o
+%   pacote está carregado.
+\ifcsname @gitFootRev\endcsname
+  \expandafter\renewcommand\csname @gitFootRev\endcsname
+    {Versão\gitRels: \gitAbbrevHash{} (\gitAuthorDate)}
+\fi
 
 % ----------------------------------------------------------------------
 % Montagem
@@ -285,16 +298,4 @@
     \endlist
   }%
   \makeatother
-}
-
-% - Seção Patologias (grelha de Hilbert): entrelinha só um pouco abaixo de
-%   1,0 para ganhar altura sem parecer «esmagado»; o resto reparte-se com
-%   \vspace mínimos em pathologies.tex. Se a grelha voltar a saltar, baixar
-%   para 0,972 ou subir \enlargethispage antes do center.
-\newcommand{\PatologiaCompactSpread}{0.976}
-\newenvironment{patologiascompactas}{%
-  \begingroup
-  \linespread{\PatologiaCompactSpread}\selectfont
-}{%
-  \endgroup
 }
