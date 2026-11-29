@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{sol}{syn}{exp}
-\olsection{Poder expressivo}
+\olsection{Poder Expressivo}
 
 \begin{explain}
 A quantificação sobre variáveis de segunda ordem é responsável por um
@@ -15,10 +15,10 @@ enorme aumento no poder expressivo da linguagem em relação ao da lógica de
 primeira ordem. A quantificação existencial de segunda ordem nos permite
 dizer que existem funções ou relações com certas propriedades. Na lógica de
 primeira ordem, a única maneira de fazer isso é especificar um símbolo não
-lógico (O.s.\@, !!a{function} ou !!{predicate}) para esse fim. A
+lógico (i.e., !!a{function} ou !!{predicate}) para esse fim. A
 quantificação universal de segunda ordem nos permite dizer que todos os
-subconjuntos e relações no !!{domain}, ou todas as funções do
-!!{domain} para ele, têm uma propriedade. Na lógica de primeira
+subconjuntos do !!{domain}, todas as relações sobre ele ou todas as funções
+do !!{domain} para si mesmo têm uma propriedade. Na lógica de primeira
 ordem, só podemos dizer que têm uma propriedade os subconjuntos, relações
 ou funções atribuídos a um dos símbolos não lógicos da linguagem. E, ao
 dizer que existem subconjuntos, relações ou funções com uma propriedade,
@@ -32,13 +32,13 @@ que nela não são expressáveis.
 Se $\Struct{M}$ é !!a{structure} para uma linguagem~$\Lang{L}$, uma
 relação~$R \subseteq \Domain{M}^2$ é \emph{definível} em~$\Lang{L}$ se
 existe alguma !!{formula}~$!A_R(x, y)$ cujas únicas variáveis livres são
-$x$ e~$y$, tal que $R(a, b)$ vale (O.s.\@, $\tuple{a,b} \in R$) sse
+$x$ e~$y$, tal que $R(a, b)$ vale (i.e., $\tuple{a,b} \in R$) sse
 $\Sat{M}{!A_R(x, y)}[s]$ para $s(x) = a$ e $s(y) = b$.
 \end{defn}
 
 \begin{ex}
-Na lógica de primeira ordem, podemos definir a relação de identidade
-~$\Id{\Domain{M}}$ (O.s.\@, $\Setabs{\tuple{a,a}}{a \in
+Na lógica de primeira ordem, podemos definir a relação de
+identidade~$\Id{\Domain{M}}$ (i.e., $\Setabs{\tuple{a,a}}{a \in
   \Domain{M}}$) pela fórmula $\eq[x][y]$. Na lógica de segunda ordem,
 podemos definir essa relação \emph{sem~$\eq$}. Pois, se $a$ e $b$ são o
 mesmo !!{element} de~$\Domain{M}$, então são !!{element}s dos mesmos
@@ -56,30 +56,30 @@ Logo, a !!{formula} seguinte define $\Id{\Domain{M}}$:
 \end{ex}
 
 \begin{prob}
-Mostre que $\lforall[X][(X(x) \lif X(y))]$ (observe:
+Mostre que $\lforall[X][(X(x) \lif X(y))]$ (note:
 $\lif$, não~$\liff$!) define $\Id{\Domain{M}}$.
 \end{prob}
 
 \begin{ex}
-Se $R$ é um !!{predicate} binário, $\Assign{R}{M}$ é uma relação binária
-em~$\Domain{M}$. De modo talvez um pouco confuso, usaremos $R$ tanto para o
-!!{predicate}~$R$ quanto para a própria relação~$\Assign{R}{M}$. O
+Se $R$ é um !!{predicate} de dois lugares, $\Assign{R}{M}$ é uma relação de
+dois lugares sobre~$\Domain{M}$. De modo talvez um pouco confuso, usaremos $R$
+tanto para o !!{predicate}~$R$ quanto para a própria relação~$\Assign{R}{M}$. O
 \emph{fecho transitivo}~$R^*$ de~$R$ é a relação que vale entre $a$ e $b$
-sse, para alguns $c_1$, \dots, $c_k$, valem $R(a,c_1)$, $R(c_1, c_2)$,
-\dots, $R(c_k,b)$. Isso inclui o caso $k = 0$, O.s.\@, se $R(a,b)$ vale,
+sse para alguns $c_1$, \dots, $c_k$, valem $R(a,c_1)$, $R(c_1, c_2)$,
+\dots, $R(c_k,b)$. Isso inclui o caso $k = 0$, i.e., se $R(a,b)$ vale,
 então $R^*(a,b)$ também vale. Isso significa que $R \subseteq R^*$. De
-fato, $R^*$ é a menor relação que contém~$R$ e é transitiva. Podemos dizer,
-na lógica de segunda ordem, que $X$ é uma relação transitiva que contém~$R$:
+fato, $R^*$ é a menor relação que inclui~$R$ e é transitiva. Podemos dizer,
+na lógica de segunda ordem, que $X$ é uma relação transitiva que inclui~$R$:
 \begin{multline*}
   !B_R(X) \ident \lforall[x][\lforall[y][(R(x,y) \lif X(x, y))]] \land {}\\
 \lforall[x][\lforall[y][\lforall[z][((X(x,y) \land X(y,z)) \lif X(x,
       z))]]].
 \end{multline*}
-A primeira conjunção diz que $R \subseteq X$, e a segunda, que $X$ é
+A primeira conjuntiva diz que $R \subseteq X$, e a segunda, que $X$ é
 transitiva.
 
-Dizer que $X$ é a menor relação desse tipo equivale a dizer que ela própria
-está contida em toda relação que contém $R$ e é transitiva. Assim, podemos
+Dizer que $X$ é a menor relação desse tipo é dizer que ela própria
+está incluída em toda relação que inclui $R$ e é transitiva. Assim, podemos
 definir o fecho transitivo de~$R$ pela !!{formula}
 \[
 R^*(X) \ident !B_R(X) \land \lforall[Y][(!B_R(Y) \lif

@@ -11,36 +11,36 @@
 \olsection{Termos e \printtoken{P}{formula}}
 
 Assim como na lógica de primeira ordem, as expressões da lógica de segunda
-ordem são construídas a partir de um vocabulário básico que contém
-\emph{!!{variable}s}, \emph{!!{constant}s}, \emph{!!{predicate}s} e, às
-vezes, \emph{!!{function}s}. A partir deles, junto com conectivos lógicos,
-quantificadores e sinais de pontuação como parênteses e vírgulas, formam-se
+ordem são construídas a partir de um vocabulário básico contendo
+\emph{!!{variable}s}, \emph{!!{constant}s}, \emph{!!{predicate}s} e às
+vezes \emph{!!{function}s}. A partir deles, juntamente com conectivos lógicos,
+quantificadores e símbolos de pontuação como parênteses e vírgulas, formam-se
 \emph{termos} e \emph{!!{formula}s}. A diferença é que, além de variáveis
 para objetos, a lógica de segunda ordem também contém variáveis para
-relações e funções, e permite quantificar sobre elas. Portanto, os símbolos
+relações e funções, e permite quantificação sobre elas. Portanto, os símbolos
 lógicos da lógica de segunda ordem são os da lógica de primeira ordem,
-acrescidos dos seguintes:
+mais:
 
 \begin{enumerate}
-\item Um conjunto !!{denumerable}s de !!{variable}s de relação de segunda
-  ordem de cada aridade~$n$: $\Obj V_0^n$, $\Obj V_1^n$, $\Obj V_2^n$,
+\item Um conjunto !!{denumerable} de !!{variable}s de relação de segunda
+  ordem de toda aridade~$n$: $\Obj V_0^n$, $\Obj V_1^n$, $\Obj V_2^n$,
   \dots
-\item Um conjunto !!{denumerable}s de !!{variable}s de função de segunda
+\item Um conjunto !!{denumerable} de !!{variable}s de função de segunda
   ordem: $\Obj u_0^n$, $\Obj u_1^n$, $\Obj u_2^n$, \dots
 \end{enumerate}
 
 Assim como usamos $x$, $y$, $z$ como metavariáveis para as variáveis de
-primeira ordem $\Obj v_i$, usaremos $X$, $Y$, $Z$ etc. como metavariáveis
-para $\Obj V_i^n$, e $u$, $v$ etc. como metavariáveis para~$\Obj u_i^n$.
+primeira ordem $\Obj v_i$, usaremos $X$, $Y$, $Z$, etc., como metavariáveis
+para $\Obj V_i^n$ e $u$, $v$, etc., como metavariáveis para~$\Obj u_i^n$.
 
 \begin{explain}
 Os símbolos não lógicos de uma linguagem de segunda ordem são especificados
-da mesma maneira que os de uma linguagem de primeira ordem: enumerando suas
+da mesma maneira que os de uma linguagem de primeira ordem: listando seus
 !!{constant}s, !!{function}s e !!{predicate}s.
 
 Na lógica de primeira ordem, a !!{identity}~$\eq$ costuma estar incluída.
-Na lógica de primeira ordem, os símbolos não lógicos de uma linguagem
-~$\Lang{L}$ são fundamentais para que possamos expressar algo interessante.
+Na lógica de primeira ordem, os símbolos não lógicos de uma
+linguagem~$\Lang{L}$ são cruciais para que possamos expressar algo interessante.
 É claro que há !!{sentence}s que não usam símbolos não lógicos, mas apenas
 com~$\eq$ é difícil dizer algo interessante. Na lógica de segunda ordem,
 como temos um suprimento ilimitado de variáveis de relação e de função,
@@ -50,9 +50,9 @@ mesmo sem um suprimento especial de símbolos não lógicos.
 
 \begin{defn}[Termos de segunda ordem]
 O conjunto dos \emph{termos de segunda ordem} de~$\Lang L$, $\TrmSOL[L]$,
-é definido acrescentando a \olref[fol][syn][frm]{defn:terms} a cláusula
+é definido acrescentando à \olref[fol][syn][frm]{defn:terms} a cláusula
 \begin{enumerate}
-\item Se $u$ é uma variável de função de $n$ argumentos e $t_1$, \dots,
+\item Se $u$ é uma variável de função de $n$ lugares e $t_1$, \dots,
   $t_n$ são termos, então $\Atom{u}{t_1, \ldots, t_n}$ é um termo.
 \end{enumerate}
 \end{defn}
@@ -64,12 +64,12 @@ contém !!a{function}~$\Obj{f^n_i}$, um termo de segunda ordem pode conter em
 seu lugar uma variável de função~$\Obj{u^n_i}$.
 \end{explain}
 
-\begin{defn}[\usetoken{s}{formula} de segunda ordem]
+\begin{defn}[\usetoken{S}{formula} de segunda ordem]
 O conjunto das \emph{!!{formula}s de segunda ordem}~$\FrmSOL[L]$ da
-linguagem~$\Lang L$ é definido acrescentando a
+linguagem~$\Lang L$ é definido acrescentando à
 \olref[fol][syn][frm]{defn:formulas} as cláusulas
 \begin{enumerate}
-\item Se $X$ é uma variável de predicado de $n$ argumentos e $t_1$, \dots,
+\item Se $X$ é uma variável de predicado de $n$ lugares e $t_1$, \dots,
   $t_n$ são termos de segunda ordem de~$\Lang L$, então
   $\Atom{X}{t_1,\ldots, t_n}$ é uma !!{formula} atômica.
 

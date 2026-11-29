@@ -8,14 +8,14 @@
 
 \olfileid[pt]{sol}{syn}{siz}
 
-\olsection{Infinitude e \usetoken{S}{enumerable}
-  \usetoken{P}{domain}}
+\olsection{Descrevendo \usetoken{P}{domain} Infinitos e
+  \usetoken{P}{enumerable}}
 
-Um conjunto~$M$ é infinito (no sentido de Dedekind) sse existe
-!!a{injective} função~$f\colon M \to M$ que não é !!{surjective}, O.s.\@,
-com $\ran{f} \neq M$. Na lógica de primeira ordem, podemos considerar uma
-!!{function} unária~$f$ e dizer que a função~$\Assign{f}{M}$ atribuída a ela
-em !!a{structure}~$\Struct{M}$ é !!{injective} e
+Um conjunto~$M$ é infinito (de Dedekind) sse existe
+uma função !!{injective}~$f\colon M \to M$ que não é !!{surjective}, i.e.,
+com $\ran{f} \neq M$. Na lógica de primeira ordem, podemos considerar um
+!!{function} de um lugar~$f$ e dizer que a função~$\Assign{f}{M}$ atribuída
+a ele em !!a{structure}~$\Struct{M}$ é !!{injective} e
 $\ran{f} \neq \Domain{M}$:
 \[
 \lforall[x][\lforall[y][(\eq[f(x)][f(y)] \to \eq[x][y])]] \land
@@ -26,9 +26,9 @@ $\Assign{f}{M}: \Domain{M} \to \Domain{M}$ é !!{injective}, e portanto
 $\Domain{M}$ deve ser infinito. Se $\Domain{M}$ é infinito e, assim, existe
 tal função, podemos tomar $\Assign{f}{M}$ como essa função, e $\Struct{M}$
 satisfará a !!{sentence}. Contudo, isso exige que nossa linguagem contenha o
-símbolo não lógico~$f$ usado para esse fim. Na lógica de segunda ordem,
-podemos simplesmente dizer que tal função \emph{existe}. Isso já não exige
-~$f$, e obtemos, na lógica pura de segunda ordem, a !!{sentence}
+símbolo não lógico~$f$ que usamos para esse fim. Na lógica de segunda ordem,
+podemos simplesmente dizer que tal função \emph{existe}. Isso já não
+exige~$f$, e obtemos, na lógica pura de segunda ordem, a !!{sentence}
 \[
 \fn{Inf} \ident \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)]
       \lif \eq[x][y])]] \land \lexists[y][\lforall[x][\eq/[y][u(x)]]])].
@@ -48,9 +48,9 @@ $\Sat{M}{\fn{Inf}}$ sse $\Domain{M}$ é infinito.
 $\Sat{M}{\fn{Inf}}$ sse
   $\Sat{M}{\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]]
     \land \lexists[y][\lforall[x][\eq/[y][u(x)]]]}[s]$ para algum~$s$.
-  Se isso vale, $s(u)$ é !!a{injective} função, e algum
-  $y \in \Domain{M}$ não pertence à imagem de~$s(u)$. Reciprocamente, se
-  existe !!a{injective} $f\colon \Domain{M} \to \Domain{M}$ com
+  Se isso vale, $s(u)$ é uma função !!{injective}, e algum
+  $y \in \Domain{M}$ não está na imagem de~$s(u)$. Reciprocamente, se
+  existe uma função !!{injective} $f\colon \Domain{M} \to \Domain{M}$ com
   $\ran{f} \neq \Domain{M}$, então $s(u) = f$ é uma atribuição de variáveis
   desse tipo.
 \end{proof}
@@ -94,12 +94,12 @@ X(u(x)))])}[\Subst{s}{M}{X}]$. Então $\Subst{s}{M}{X}(z) \in M$, e sempre
 que $x \in M$, também $(\Subst{s}{M}{X}(u))(x) \in M$. Em outras palavras,
 como $\varAssign{\Subst{s}{M}{X}}{s}{X}$, $m_0 \in M$ e, se $x \in M$,
 então $f(x) \in M$; portanto, $m_0 \in M$, $m_1 = f(m_0) \in M$,
-$m_2 = f(f(m_0)) \in M$ etc. Assim, $M = \Domain{M}$ e, portanto,
+$m_2 = f(f(m_0)) \in M$, etc. Assim, $M = \Domain{M}$ e, portanto,
 $\Sat{M}{\lforall[x][X(x)]}[\Subst{s}{M}{X}]$. Como
 $M \subseteq \Domain{M}$ era arbitrário, concluímos:
 $\Sat{M}{\fn{Count}}$.
 
-Suponha agora que $\Sat{M}{\fn{Count}}$, O.s.\@,
+Suponha agora que $\Sat{M}{\fn{Count}}$, i.e.,
 \[
 \Sat{M}{\lforall[X][((X(z) \land \lforall[x][(X(x) \lif X(u(x)))])
     \lif \lforall[x][X(x)])]}[s]
@@ -115,15 +115,15 @@ por hipótese. Além disso, $\Sat{M}{X(z)}[\Subst{s}{M}{X}]$, pois $M \ni m =
 \Subst{s}{M}{X}(z)$, e também
 $\Sat{M}{\lforall[x][(X(x) \lif X(u(x)))]}[\Subst{s}{M}{X}]$, pois, sempre
 que $x \in M$, também $f(x) \in M$. Portanto, como tanto o antecedente
-quanto a condicional são satisfeitos, o consequente também deve ser:
+quanto o condicional são satisfeitos, o consequente também deve ser:
 $\Sat{M}{\lforall[x][X(x)]}[\Subst{s}{M}{X}]$. Mas isso significa que
 $M = \Domain{M}$ e, assim, $\Domain{M}$ é !!{enumerable}, pois $M$ o é por
 definição.
 \end{proof}
 
 \begin{prob}
-A !!{sentence} $\fn{Inf} \land \fn{Count}$ é verdadeira precisamente nos
-!!{denumerable} domínios. Ajuste a definição de $\fn{Count}$ para que ela se
+A !!{sentence} $\fn{Inf} \land \fn{Count}$ é verdadeira em todos os
+domínios !!{denumerable}s, e somente neles. Ajuste a definição de $\fn{Count}$ para que ela se
 torne uma !!{sentence} diferente que expresse diretamente que o domínio é
 !!{denumerable}, e prove que o faz.
 \end{prob}
