@@ -82,7 +82,7 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; logo, $\Gamma \Proves \lfalse$.
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ 
 \end{derivation}
 
-\item Suponhamos que $\Gamma \cup \{ !A \} \Proves \lfalse$ e que
+\item Suponhamos que $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ e que
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 \begin{derivation} 
@@ -115,13 +115,13 @@ Portanto, $\Gamma \Proves !A \lor !B$. A prova para o caso em que $\Gamma \Prove
 !B$ é semelhante.}}
 
 % prop:provability-land-left 
-\tagitem{defAnd}{}{ \iftag{probAnd}{Exercício}{
+\tagitem{defAnd}{}{ \iftag{probAnd}{Exercício.}{
 Suponha que $\Gamma_0 \Proves !A \land !B$
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A \land !B$ & hip. \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
-3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
 \end{derivation}
 
 Logo, $\Gamma \Proves !A$. Uma !!{derivation} semelhante mostra que
@@ -140,7 +140,7 @@ tanto que $\Gamma_0 \Proves !A$ quanto que $\Gamma_0 \Proves !A \lif !B $.
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
-Como $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, isso significa que $\Gamma
+Como $\Gamma_0 \subseteq \Gamma$, isso significa que $\Gamma
 \Proves !B$.}}
 
 % prop:provability-lif 
@@ -194,7 +194,7 @@ $\Gamma$, então existe uma variável $x$ que não ocorre em $!A$ tal que $\Gamm
 que $!A=!A_n$. Escolha uma variável $x$ que não ocorra em $!A_1,\ldots,!A_n$ e considere
 a nova sequência: $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ Essa
 sequência é uma prova de $\Subst{!A}{x}{c}$ a partir de $\Gamma$. De fato, para cada
-$i=1,\ldots,n$: \begin{itemize} \item se $!A$ é um axioma, então
+$i=1,\ldots,n$: \begin{itemize} \item se $!A_i$ é um axioma, então
 $\Subst{!A_i}{x}{c}$ também é; \item se $!A_i \in \Gamma$, como $c$ não ocorre em
 $\Gamma$, temos $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item se $!A_i$
 é obtida de $!A_j$ e $!A_j \lif !A_i$, então $\Subst{!A_i}{x}{c}$
@@ -219,11 +219,11 @@ isso que nos propomos a provar primeiro.
 
 \begin{lem}
 \ollabel{lem:free-for} 
-Se $x$ é livre para $c$ em $!A$ e $y$ não é livre em $!A$, então $x$
+Se $x$ é !!{free for} $c$ em $!A$ e $y$ não é livre em $!A$, então $x$
 é !!{free for} $y$ em $\Subst{!A}{y}{c}$.
 \end{lem}
 
-\begin{proof} Se $x$ não é !!{free for} $y$ em $\Subst{!A}{y}{x}$, então
+\begin{proof} Se $x$ não é !!{free for} $y$ em $\Subst{!A}{y}{c}$, então
 alguma ocorrência livre de $y$ em $\Subst{!A}{y}{c}$ está no escopo de
 um quantificador $\lforall[x]$. Mas, por hipótese, $y$ não é livre em $!A$; portanto,
 todas essas ocorrências vêm da substituição $\Subst{}{y}{c}$. Assim, alguma

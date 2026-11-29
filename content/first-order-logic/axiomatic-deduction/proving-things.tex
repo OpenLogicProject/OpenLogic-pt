@@ -17,7 +17,7 @@
 Suponha que queiramos provar $(\lnot !D \lor !E) \lif (!D \lif
 !E)$. É claro que essa não é uma instância de nenhum de nossos
 axiomas, de modo que precisamos usar a regra \MP{} para derivá-la.
-Nossa única regra é~MP, que, dados $!A$ e $!A \lif !B$, nos permite
+Nossa única regra é~\MP, que, dados $!A$ e $!A \lif !B$, nos permite
 justificar~$!B$. Uma estratégia seria usar a \olref[prp]{ax:lor3} com
 $!A$ igual a $\lnot !D$, $!B$ igual a $!E$ e $!C$ igual a $!D \lif
 !E$, i.e., a instância
@@ -25,7 +25,7 @@ $!A$ igual a $\lnot !D$, $!B$ igual a $!E$ e $!C$ igual a $!D \lif
 (\lnot !D \lif (!D \lif !E)) \lif ((!E \lif (!D \lif !E)) \lif ((\lnot
 !D \lor !E) \lif (!D \lif !E))).
 \]
-Por quê? Duas aplicações de MP produzem a última parte, que é o que
+Por quê? Duas aplicações de \MP{} produzem a última parte, que é o que
 queremos. E vemos facilmente que $\lnot !D \lif (!D \lif !E)$ é uma
 instância da \olref[prp]{ax:lnot2}, e $!E \lif (!D \lif !E)$ é uma
 instância da \olref[prp]{ax:lif1}. Portanto, nossa !!{derivation} é:
