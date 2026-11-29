@@ -62,7 +62,7 @@ expressa que $s(x)$ $s(R)$-codifica $s(Z)$. A
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
 \end{multline*}
 expressa que $s(Y)$ $s(R)$-codifica o conjunto potência de~$s(X)$, i.e.,
 os elementos de $s(Y)$ $s(R)$-codificam exatamente os subconjuntos de
@@ -109,7 +109,7 @@ Se $\cardle{\Real}{\Domain{M}}$, então a !!{formula}
 \lexists[X][\lexists[R][((\fn{Aleph}_0(X) \land
       \fn{Pow}(Y, R, X)) \land \\ 
       \lforall[x][\lforall[y][((Y(x) \land {} 
-      Y(y) \land \lforall[z][R(x,z) \liff R(y,z)]) \lif \eq[x][y])]])]]
+      Y(y) \land \lforall[z][(R(x,z) \liff R(y,z))]) \lif \eq[x][y])]])]]
 \end{multline*}
 expressa que $\cardeq{s(Y)}{\Real}$.
 \end{prop}
@@ -120,7 +120,7 @@ expressa que $\cardeq{s(Y)}{\Real}$.
   $s(Y)$ é pelo menos tão grande quanto a potência do contínuo, embora possa
   ser maior (se vários elementos de $s(Y)$ codificarem o mesmo subconjunto
   de~$X$). Isso é excluído pelo último conjuntando\ntrad{conjuntando}, que exige que a associação
-  entre elementos de $s(Y)$ e subconjuntos de $s(Z)$ por meio de $s(R)$ seja
+  entre elementos de $s(Y)$ e subconjuntos de $s(X)$ por meio de $s(R)$ seja
   !!{injective}.
 \end{proof}
 
