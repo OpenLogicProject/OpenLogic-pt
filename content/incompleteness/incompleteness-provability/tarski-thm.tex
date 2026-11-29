@@ -8,7 +8,7 @@
 
 \olfileid[pt]{inc}{inp}{tar}
 
-\olsection{A indefinibilidade da verdade}
+\olsection{A Indefinibilidade da Verdade}
 
 A noção de \emph{definibilidade} depende de dispormos de uma semântica
 formal para a linguagem da aritmética. Descrevemos um conjunto de fórmulas e
@@ -27,11 +27,11 @@ $R(n_1,\dots,n_k)$ se, e somente se,
 $\Sat{N}{!A(\num n_1,\dots,\num n_k)}$.
 \end{defn}
 
-Em outras palavras, uma relação é definível em $\Struct{N}$ se, e somente
-se, é representável na teoria $\Th{TA}$, onde $\Th{TA} =
+Em outras palavras, uma relação é definível em $\Struct{N}$
+se, e somente se, é representável na teoria $\Th{TA}$, onde $\Th{TA} =
 \Setabs{!A}{\Sat{N}{!A}}$ é o conjunto das sentenças verdadeiras da
-aritmética. (Se isso não lhe parece imediatamente claro, retome as
-definições e convença-se de que esse é o caso.)
+aritmética. (Se isso não está imediatamente claro para você, volte, confira
+as definições e convença-se de que esse é o caso.)
 
 \begin{lem}
 Toda relação computável é definível em~$\Struct{N}$.
@@ -43,8 +43,8 @@ define a mesma relação em $\Struct{N}$.
 \end{proof}
 
 Podemos agora perguntar se a recíproca também é verdadeira. Isto é, toda
-relação definível em~$\Struct{N}$ é computável? A resposta é não. Por
-exemplo:
+relação definível em~$\Struct{N}$ é computável? A resposta é não.
+Por exemplo:
 
 \begin{lem}
 A relação de parada é definível em $\Struct{N}$.
@@ -52,11 +52,12 @@ A relação de parada é definível em $\Struct{N}$.
 
 \begin{proof}
 Lembre-se de que o teorema da forma normal de Kleene afirma que toda função
-computável parcial~$f$ tem um índice~$e$ tal que $f(x) =
+parcial computável~$f$ tem um índice~$e$ tal que $f(x) =
 U(\umin{s}{T(e,x,s)})$ para todo $x \in \Nat$, onde $U$ e $T$ são
-recursivas primitivas e, portanto, totais. Assim, $f(x)$ está definida (O.s.\@, a computação para) sse existe um~$s$ tal que $T(e,x,s)$ vale.
+recursivas primitivas e, portanto, totais. Assim, $f(x)$ está definida
+(i.e., a computação para) sse existe um~$s$ tal que $T(e,x,s)$ vale.
 
-Seja agora $H$ a relação de parada, O.s.\@,
+Seja agora $H$ a relação de parada, i.e.,
 \[
 H = \Setabs{\tuple{e,x}}{\lexists[s][T(e, x, s)]}.
 \]
@@ -83,11 +84,11 @@ aritmética.
 \end{thm}
 
 \begin{proof} 
-Suponha que $!D(x)$ o definisse, O.s.\@, $\Sat{N}{!A}$ sse
+Suponha que $!D(x)$ o definisse, i.e., $\Sat{N}{!A}$ sse
 $\Sat{N}{!D(\gn{!A})}$. Pelo lema do ponto fixo, existe uma fórmula $!A$
 tal que $\Th{Q} \Proves !A \liff \lnot !D(\gn{!A})$ e, portanto,
-$\Sat{N}{!A \liff \lnot !D(\gn{!A})}$. Mas então $\Sat{N}{!A}$ se, e
-somente se, $\Sat{N}{\lnot !D(\gn{!A})}$, o que contradiz o fato de que
+$\Sat{N}{!A \liff \lnot !D(\gn{!A})}$. Mas então $\Sat{N}{!A}$
+se, e somente se, $\Sat{N}{\lnot !D(\gn{!A})}$, o que contradiz o fato de que
 $!D(y)$ deveria definir o conjunto das afirmações verdadeiras da aritmética.
 \end{proof}
 
@@ -104,10 +105,10 @@ O exemplo frequentemente citado de Tarski, para o inglês, é a sentença
 Contudo, para qualquer linguagem forte o suficiente para representar a
 função diagonal e qualquer predicado linguístico $T(x)$, podemos construir
 uma sentença $X$ que satisfaça ``$X$ se, e somente se, não
-$T(\text{`$X$'})$.'' Como não queremos que um predicado de verdade declare
+$T(\text{`$X$'})$''. Como não queremos que um predicado de verdade declare
 algumas sentenças simultaneamente verdadeiras e falsas, Tarski concluiu que
 não se pode especificar um predicado de verdade para todas as sentenças de
-uma linguagem sem, de algum modo, sair dos limites da própria linguagem. Em
+uma linguagem sem, de algum modo, sair dos limites da linguagem. Em
 outras palavras, o predicado de verdade de uma linguagem não pode ser
 definido na própria linguagem.
 

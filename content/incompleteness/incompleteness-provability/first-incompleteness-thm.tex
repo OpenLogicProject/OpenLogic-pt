@@ -8,7 +8,7 @@
 
 \olfileid[pt]{inc}{inp}{1in}
 
-\olsection{O primeiro teorema da incompletude}
+\olsection{O Primeiro Teorema da Incompletude}
 
 Podemos agora descrever a prova original de G\"odel do primeiro teorema da
 incompletude. Seja $\Th{T}$ qualquer teoria axiomatizada computavelmente em
@@ -40,13 +40,13 @@ Seja $\Th{T}$ uma teoria !!{axiomatizable} que contenha~$\Th{Q}$. Então
 $\Prf[\Th{T}](x, y)$ é decidível e, portanto, representável em~$\Th{Q}$ por
 !!a{formula}~$\OPrf[\Th{T}](x, y)$. Seja $\OProv[\Th{T}](y)$ a fórmula
 descrita acima. Pelo lema do ponto fixo, existe uma fórmula $!G_\Th{T}$ tal
-que $\Th{Q}$ (e, portanto, $\Th{T}$) !!{derive}s
+que $\Th{Q}$ (e, portanto, $\Th{T}$) !!{derive}
 \begin{equation}
 \ollabel{eqn:qpf}
 !G_\Th{T} \liff \lnot \OProv[\Th{T}](\gn{!G_\Th{T}}).
 \end{equation}
-Observe que $!G_\Th{T}$ diz, em essência, ``$!G_\Th{T}$ não é
-!!{derivable} em~$\Th{T}$.''
+Note que $!G_\Th{T}$ diz, em essência, ``$!G_\Th{T}$ não é
+!!{derivable} em~$\Th{T}$''.
 
 \begin{lem}\ollabel{lem:cons-G-unprov}
 Se $\Th{T}$ é uma teoria consistente e !!{axiomatizable} que
@@ -54,30 +54,30 @@ estende~$\Th{Q}$, então $\Th{T} \Proves/ !G_\Th{T}$.
 \end{lem}
 
 \begin{proof}
-Suponha que $\Th{T}$ !!{derive}s $!G_\Th{T}$. Então \emph{existe}
+Suponha que $\Th{T}$ !!{derive} $!G_\Th{T}$. Então \emph{existe}
 !!a{derivation} e, portanto, para algum número $m$, vale a relação
-$\Prf[\Th{T}](m, \Gn{!G_\Th{T}})$. Mas então $\Th{Q}$ !!{derive}s a sentença
-$\OPrf[\Th{T}](\num m, \gn{!G_\Th{T}})$. Logo $\Th{Q}$ !!{derive}s
+$\Prf[\Th{T}](m, \Gn{!G_\Th{T}})$. Mas então $\Th{Q}$ !!{derive} a sentença
+$\OPrf[\Th{T}](\num m, \gn{!G_\Th{T}})$. Logo $\Th{Q}$ !!{derive}
 $\lexists[x][\OPrf[\Th{T}](x,\gn{!G_\Th{T}})]$, que, por definição, é
-$\OProv[\Th{T}](\gn{!G_\Th{T}})$. Por \olref{eqn:qpf}, $\Th{Q}$ !!{derive}s
-$\lnot !G_\Th{T}$ e, como $\Th{T}$ estende $\Th{Q}$, $\Th{T}$ também a
-!!{derive}. Mostramos que, se $\Th{T}$ !!{derive}s $!G_\Th{T}$, então também
-!!{derive}s $\lnot !G_\Th{T}$ e, portanto, seria inconsistente.
+$\OProv[\Th{T}](\gn{!G_\Th{T}})$. Pela \olref{eqn:qpf}, $\Th{Q}$ !!{derive}
+$\lnot !G_\Th{T}$ e, como $\Th{T}$ estende $\Th{Q}$, $\Th{T}$ também.
+Mostramos que, se $\Th{T}$ !!{derive} $!G_\Th{T}$, então também
+!!{derive} $\lnot !G_\Th{T}$ e, portanto, seria inconsistente.
 \end{proof}
 
 \begin{defn}
 \ollabel{thm:oconsis-q}
 Uma teoria $\Th{T}$ é \emph{$\omega$-consistente} se vale o seguinte: se
-$\lexists[x][!A(x)]$ é qualquer sentença e $\Th{T}$ !!{derive}s $\lnot
+$\lexists[x][!A(x)]$ é qualquer sentença e $\Th{T}$ !!{derive} $\lnot
 !A(\num 0)$, $\lnot !A(\num 1)$, $\lnot !A(\num 2)$, \dots, então $\Th{T}$
 não prova $\lexists[x][!A(x)]$.
 \end{defn}
 
-Observe que toda teoria $\omega$-consistente também é consistente. Isso
+Note que toda teoria $\omega$-consistente também é consistente. Isso
 decorre simplesmente do fato de que, se $\Th{T}$ é inconsistente, então
 $\Th{T} \Proves !A$ para todo~$!A$. Em particular, se $\Th{T}$ é
-inconsistente, ela !!{derive}s tanto $\lnot !A(\num n)$ para todo~$n$ quanto
-$\lexists[x][!A(x)]$. Assim, se $\Th{T}$ é inconsistente, ela é
+inconsistente, ela tanto !!{derive} $\lnot !A(\num n)$ para todo~$n$ quanto
+!!{derive}~$\lexists[x][!A(x)]$. Assim, se $\Th{T}$ é inconsistente, ela é
 $\omega$-inconsistente. Por contraposição, se $\Th{T}$ é
 $\omega$-consistente, ela deve ser consistente.
 
@@ -87,18 +87,18 @@ estende~$\Th{Q}$, então $\Th{T} \Proves/ \lnot !G_\Th{T}$.
 \end{lem}
 
 \begin{proof}
-Mostramos que, se $\Th{T}$ !!{derive}s $\lnot !G_\Th{T}$, então ela é
-$\omega$-inconsistente. Suponha que $\Th{T}$ !!{derive}s
+Mostramos que, se $\Th{T}$ !!{derive} $\lnot !G_\Th{T}$, então ela é
+$\omega$-inconsistente. Suponha que $\Th{T}$ !!{derive}
 $\lnot !G_\Th{T}$. Se $\Th{T}$ é inconsistente, ela é
 $\omega$-inconsistente, e terminamos. Caso contrário, $\Th{T}$ é
-consistente, logo não !!{derive} $!G_\Th{T}$ por
+consistente, logo não !!{derive} $!G_\Th{T}$ pelo
 \olref{lem:cons-G-unprov}. Como não há !!{derivation} de $!G_\Th{T}$ em
-$\Th{T}$, $\Th{Q}$ !!{derive}s
+$\Th{T}$, $\Th{Q}$ !!{derive}
 \[
 \lnot \OPrf[\Th{T}](\num 0, \gn{!G_\Th{T}}), \lnot \OPrf[\Th{T}](\num 1,
 \gn{!G_\Th{T}}), \lnot \OPrf[\Th{T}](\num 2, \gn{!G_\Th{T}}), \dots
 \]
-e $\Th{T}$ também. Por outro lado, por \olref{eqn:qpf},
+e $\Th{T}$ também. Por outro lado, pela \olref{eqn:qpf},
 $\lnot !G_\Th{T}$ é equivalente a
 $\lexists[x][\OPrf[\Th{T}](x,\gn{!G_\Th{T}})]$. Logo $\Th{T}$ é
 $\omega$-inconsistente.
@@ -106,7 +106,7 @@ $\omega$-inconsistente.
 
 \begin{prob}
   Toda teoria $\omega$-consistente é consistente. Mostre que a recíproca não
-  vale, O.s.\@, que existem teorias consistentes, mas
+  vale, i.e., que existem teorias consistentes, mas
   $\omega$-inconsistentes. Faça isso mostrando que $\Th{Q} \cup
   \{\lnot !G_\Th{Q}\}$ é consistente, mas $\omega$-inconsistente.
 \end{prob}
@@ -119,9 +119,9 @@ $\Th{T}$ não é completa.
 
 \begin{proof}
   Se $\Th{T}$ é $\omega$-consistente, ela é consistente; portanto,
-  $\Th{T} \Proves/ !G_\Th{T}$ por \olref{lem:cons-G-unprov}. Por
+  $\Th{T} \Proves/ !G_\Th{T}$ pelo \olref{lem:cons-G-unprov}. Pelo
   \olref{lem:omega-cons-G-unref}, $\Th{T} \Proves/ \lnot !G_\Th{T}$.
-  Isso significa que $\Th{T}$ é incompleta, pois não !!{derive}s nem
+  Isso significa que $\Th{T}$ é incompleta, pois não !!{derive} nem
   $!G_\Th{T}$ nem $\lnot !G_\Th{T}$.
 \end{proof}
 

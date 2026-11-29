@@ -8,11 +8,11 @@
 
 \olfileid[pt]{inc}{inp}{ros}
 
-\olsection{O teorema de Rosser}
+\olsection{O Teorema de Rosser}
 
 Podemos modificar a prova de G\"odel para obter um resultado mais forte,
 substituindo ``$\omega$-consistente'' simplesmente por ``consistente''? A
-resposta é ``sim'', graças a um artifício descoberto por Rosser. O artifício
+resposta é ``sim'', usando um truque descoberto por Rosser. O truque
 de Rosser consiste em usar um predicado de !!{derivability} ``modificado''
 $\ORProv_T(y)$ em vez de $\OProv[\Th{T}](y)$.
 
@@ -23,7 +23,7 @@ estenda $\Th{Q}$. Então $\Th{T}$ não é completa.
 \end{thm}
 
 \begin{proof}
-Lembre-se de que $\OProv[\Th{T}](y)$ é definido como
+Lembre-se de que $\OProv[\Th{T}](y)$ é definida como
 $\lexists[x][\OPrf[\Th{T}](x, y)]$, onde $\OPrf[\Th{T}](x, y)$ representa
 a relação decidível que vale sse $x$ é o número de G\"odel de
 !!a{derivation} da !!{sentence} com número de G\"odel~$y$. A relação que
@@ -33,7 +33,7 @@ Seja $\fn{not}(x)$ a função recursiva primitiva que faz o seguinte: se $x$
 é o código de uma fórmula $!A$, $\fn{not}(x)$ é um código de $\lnot !A$.
 Então $\Refut[\Th{T}](x, y)$ vale sse
 $\Prf[\Th{T}](x, \fn{not}(y))$. Seja $\ORefut[\Th{T}](x, y)$ uma fórmula
-que a represente. Assim, se $\Th{T} \Proves \lnot !A$ e $\delta$ é uma
+que a represente. Então, se $\Th{T} \Proves \lnot !A$ e $\delta$ é uma
 !!{derivation} correspondente, $\Th{Q} \Proves
 \ORefut[\Th{T}](\gn{\delta}, \gn{!A})$. Definimos $\ORProv[\Th{T}](y)$ como
 \[
@@ -51,56 +51,55 @@ demonstrabilidade!), as duas têm propriedades distintas. Se $\Th{T}$ é
 Rosser''. Como, conforme acabamos de discutir, a demonstrabilidade à Rosser
 não é um tipo especial de demonstrabilidade---em teorias inconsistentes há
 !!{sentence}s demonstráveis, mas não demonstráveis à Rosser---isso pode ser
-confuso. Para evitar a confusão, poderíamos lê-la como ``$y$ é
-shmovível''.)
+confuso. Para evitar a confusão, você poderia, em vez disso, lê-la como
+``$y$ é shmonstrável''.)
 
 Pelo lema do ponto fixo, existe uma fórmula $!R_\Th{T}$ tal que
 \begin{equation}
   \Th{Q} \Proves !R_\Th{T} \liff \lnot \ORProv[\Th{T}](\gn{!R_\Th{T}}).
   \ollabel{RT}
 \end{equation}
-Em contraste com a prova de \olref[1in]{thm:first-incompleteness}, afirmamos
+Em contraste com a prova do \olref[1in]{thm:first-incompleteness}, afirmamos
 aqui que, se $\Th{T}$ é consistente, $\Th{T}$ não !!{derive}
 $!R_\Th{T}$, e $\Th{T}$ tampouco !!{derive} $\lnot !R_\Th{T}$. (Em outras palavras,
 não precisamos da hipótese de $\omega$-consistência.)
 
-Primeiro, mostremos que $\Th{T} \Proves/ !R_{\Th{T}}$. Suponha que ela o
-provasse, de modo que exista !!a{derivation} de~$!R_{\Th{T}}$ a partir
+Primeiro, mostremos que $\Th{T} \Proves/ !R_{\Th{T}}$. Suponha que sim,
+de modo que há !!a{derivation} de~$!R_{\Th{T}}$ a partir
 de~$T$; seja $n$ seu número de G\"odel. Então
 $\Th{Q} \Proves \OPrf[\Th{T}](\num{n}, \gn{!R_{\Th{T}}})$, pois
 $\OPrf[\Th{T}]$ representa $\Prf[\Th{T}]$ em~$\Th{Q}$. Além disso, para
 cada $k < n$, $k$ não é o número de G\"odel de !!a{derivation} de
-$\lnot !R_{\Th{T}}$, pois $\Th{T}$ é consistente. Logo, para cada $k < n$,
-$\Th{Q} \Proves \lnot
-\ORefut[\Th{T}](\num{k}, \gn{!R_{\Th{T}}})$. Por
-\olref[req][min]{lem:less-nsucc},
+$\lnot !R_{\Th{T}}$, pois $\Th{T}$ é consistente. Logo, para cada
+$k < n$, $\Th{Q} \Proves \lnot \ORefut[\Th{T}](\num{k}, \gn{!R_{\Th{T}}})$.
+Pelo \olref[req][min]{lem:less-nsucc},
 $\Th{Q} \Proves \lforall[z][(z < \num{n} \lif \lnot \ORefut[\Th{T}](z,
   \gn{!R_{\Th{T}}}))]$. Portanto,
 \[
 \Th{Q} \Proves \lexists[x][(\OPrf[\Th{T}](x,\gn{!R_{\Th{T}}}) \land \lforall[z][(z
     < x \lif \lnot \ORefut[\Th{T}](z,\gn{!R_{\Th{T}}}))])],
 \]
-mas isso é precisamente $\ORProv[\Th{T}](\gn{!R_{\Th{T}}})$. Por
+mas isso é precisamente $\ORProv[\Th{T}](\gn{!R_{\Th{T}}})$. Pela
 \olref{RT}, $\Th{Q} \Proves \lnot !R_{\Th{T}}$. Como $\Th{T}$ estende
 $\Th{Q}$, também $\Th{T} \Proves \lnot !R_{\Th{T}}$. Supusemos que
 $\Th{T} \Proves !R_{\Th{T}}$; portanto, $\Th{T}$ seria inconsistente,
 contrariando a hipótese do teorema.
 
-Agora mostremos que $\Th{T} \Proves/ \lnot !R_{\Th{T}}$. Suponha novamente
-o contrário, e suponha que $n$ seja o número de G\"odel de
+Agora mostremos que $\Th{T} \Proves/ \lnot !R_{\Th{T}}$. Novamente, suponha
+que sim, e suponha que $n$ seja o número de G\"odel de
 !!a{derivation} de~$\lnot !R_{\Th{T}}$. Então
 $\Refut[\Th{T}](n, \Gn{!R_{\Th{T}}})$ vale e, como $\ORefut[\Th{T}]$
 representa $\Refut[\Th{T}]$ em $\Th{Q}$, $\Th{Q} \Proves
 \ORefut[\Th{T}](\num{n}, \gn{!R_{\Th{T}}})$. Mostraremos outra vez que
-$\Th{T}$ seria então inconsistente, pois também !!{derive}ria
-~$!R_{\Th{T}}$. Como
+$\Th{T}$ seria então inconsistente, pois também derivaria~$!R_{\Th{T}}$.
+Como
 \begin{align*}
 \Th{Q} & \Proves !R_{\Th{T}} \liff \lnot \ORProv[\Th{T}](\gn{!R_{\Th{T}}}), 
 \intertext{e como $\Th{T}$ estende~$\Th{Q}$, basta mostrar que}
 \Th{Q} & \Proves \lnot \ORProv[\Th{T}](\gn{!R_{\Th{T}}}).
 \end{align*}
 A !!{sentence} $\lnot
-\ORProv[\Th{T}](\gn{!R_{\Th{T}}})$, O.s.\@,
+\ORProv[\Th{T}](\gn{!R_{\Th{T}}})$, i.e.,
 \begin{align*}
   \lnot & \lexists[x][(\OPrf[\Th{T}](x,\gn{!R_{\Th{T}}}) \land
     \lforall[z][(z < x \lif \lnot \ORefut[\Th{T}](z,\gn{!R_{\Th{T}}}))])],
@@ -108,15 +107,15 @@ A !!{sentence} $\lnot
   & \lforall[x][(\OPrf[\Th{T}](x,\gn{!R_{\Th{T}}}) \lif
     \lexists[z][(z < x \land \ORefut[\Th{T}](z,\gn{!R_{\Th{T}}}))])].
 \end{align*}
-Argumentamos informalmente, usando a lógica e fatos sobre o que $\Th{Q}$
-!!{derive}s. Suponha que $x$ seja arbitrário e que
+Argumentamos informalmente, usando a lógica e fazendo uso de fatos sobre o
+que $\Th{Q}$ !!{derive}. Suponha que $x$ seja arbitrário e que
 $\OPrf[\Th{T}](x, \gn{!R_{\Th{T}}})$. Já sabemos que
 $\Th{T} \Proves/ !R_{\Th{T}}$ e, portanto, para todo $k$,
 $\Th{Q} \Proves \lnot \OPrf[\Th{T}](\num{k}, \gn{!R_{\Th{T}}})$. Logo,
 para todo $k$, segue-se que $\eq/[x][\num{k}]$. Em particular, temos (a)
 $\eq/[x][\num{n}]$. Também temos $\lnot(\eq[x][\num{0}]
-\lor \eq[x][\num{1}] \lor \dots \lor \eq[x][\num{n-1}])$ e, por
-\olref[req][min]{lem:less-nsucc}, (b) $\lnot(x < \num{n})$. Por
+\lor \eq[x][\num{1}] \lor \dots \lor \eq[x][\num{n-1}])$ e, portanto, pelo
+\olref[req][min]{lem:less-nsucc}, (b) $\lnot(x < \num{n})$. Pelo
 \olref[req][min]{lem:trichotomy}, $\num{n} < x$. Como $\Th{Q} \Proves
 \ORefut[\Th{T}](\num{n}, \gn{!R_{\Th{T}}})$, temos $\num{n} < x \land
 \ORefut[\Th{T}](\num{n}, \gn{!R_{\Th{T}}})$ e, daí, $\lexists[z][(z < x
