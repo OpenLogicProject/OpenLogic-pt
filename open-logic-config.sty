@@ -238,6 +238,20 @@
   \Crefname{prob}{Problema}{Problemas}%
 }
 
+% - \tagrefs imprime uma ou várias referências, conforme as tags ativas
+%   («Proposição 6.3» ou «Proposições 6.3 e 7.4»); o artigo que as precede
+%   tem de concordar em número. \iftagplural{tags}{plural}{singular}
+%   imprime o segundo argumento se duas ou mais tags da lista estiverem
+%   ativas e o terceiro caso contrário:
+%     \iftagplural{prfSC,prfND}{Pelas}{Pela}
+%     \tagrefs{prfSC/{...},prfND/{...}}
+\newcounter{oltagsativas}
+\newcommand{\iftagplural}[3]{%
+  \setcounter{oltagsativas}{0}%
+  \def\do##1{\iftoggle{##1}{\stepcounter{oltagsativas}}{}}%
+  \docsvlist{#1}%
+  \ifnumgreater{\value{oltagsativas}}{1}{#2}{#3}}
+
 % - Rodapé de revisão do pacote gitinfo2 (estilos giplain, giruled,
 %   giheadings): «Versão» em vez de «Release». Só se aplica quando o
 %   pacote está carregado.
