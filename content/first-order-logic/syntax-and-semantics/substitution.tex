@@ -11,8 +11,8 @@
 \olsection{Substituição}
 
 \begin{defn}[Substituição em um termo]
-Definimos $\Subst{s}{t}{x}$, o resultado de \emph{substituir} $t$
-por toda ocorrência de~$x$ em $s$, recursivamente:
+Definimos $\Subst{s}{t}{x}$, o resultado de \emph{substituir} toda
+ocorrência de~$x$ em $s$ por $t$, recursivamente:
 \begin{enumerate}
 \item \indcase{s}{c}{$\Subst{\indfrm}{t}{x}$ é simplesmente $s$.}
 
@@ -45,7 +45,7 @@ liga uma variável em~$t$.
 \begin{defn}[Substituição em !!a{formula}]
 Se $!A$ é !!a{formula}, $x$~é !!a{variable}, e $t$~é um termo
 !!{free for}~$x$ em~$!A$, então $\Subst{!A}{t}{x}$ é o resultado de
-substituir $t$ por todas as ocorrências livres de~$x$ em~$!A$.
+substituir todas as ocorrências livres de~$x$ em~$!A$ por $t$.
 \begin{enumerate}
 \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\Subst{\indfrm}{t}{x}$ é
     $\lfalse$.}}{}
