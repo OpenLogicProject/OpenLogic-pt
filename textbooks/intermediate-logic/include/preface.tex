@@ -1,0 +1,296 @@
+% !TeX root = ../il-screen.tex
+
+\chapter{Sobre este Livro}
+
+Este livro é uma introdução à metalógica, voltada especialmente a
+estudantes de ciência da computação e de filosofia. ``Metalógica'' é
+assim chamada porque é a disciplina que estuda a própria lógica. A
+lógica propriamente dita trata dos cânones de inferência válida, e sua
+versão simbólica ou formal apresenta esses cânones usando linguagens
+formais, como as da lógica proposicional e da lógica de predicados, t.c.c.,
+lógica de primeira ordem. A metalógica investiga as propriedades dessas
+linguagens e dos cânones de inferência correta que as utilizam. Ela
+estuda tópicos como o de dar significado preciso às expressões
+dessas linguagens formais, como justificar os cânones de inferência
+válida, quais são as propriedades de vários sistemas de !!{derivation}, incluindo
+suas propriedades computacionais. Essas questões são importantes e
+interessantes por si mesmas, porque as linguagens e os sistemas de
+prova investigados são aplicados em muitas áreas diferentes---em
+matemática, filosofia, ciência da computação e linguística,
+especialmente---, mas também servem como exemplos de como estudar sistemas
+formais em geral. As linguagens lógicas que estudamos aqui não são as
+únicas de interesse. Por exemplo, linguistas e
+filósofos se interessam por linguagens muito mais
+complicadas do que as da lógica proposicional e da lógica de primeira ordem, e
+cientistas da computação se interessam por \emph{tipos} inteiramente
+diferentes de linguagens, como linguagens de programação. E os métodos que discutimos
+aqui---como dar semântica a linguagens formais, como provar
+resultados sobre linguagens formais, como investigar as propriedades de
+linguagens formais---também são aplicáveis nesses casos.
+
+Como qualquer disciplina, a metalógica tem um conjunto de resultados ou
+fatos e um repertório de métodos e técnicas, e este texto cobre ambos.
+Alguns estudantes não precisarão conhecer alguns dos resultados que
+discutimos fora deste curso, mas precisarão e usarão os métodos que
+empregamos para estabelecê-los. O teorema de L\"owenheim-Skolem, por
+exemplo, não aparece com frequência em ciência da computação, mas os
+métodos que usamos para prová-lo sim. Por outro lado, muitos dos
+resultados que discutimos têm relevância para certos debates, digamos,
+na filosofia da ciência e na metafísica. Estudantes de filosofia podem
+não precisar ser capazes de provar esses resultados fora deste curso,
+mas precisam entender quais são os resultados---e você só
+\emph{entende} de fato esses resultados se refletiu sobre as
+definições e provas necessárias para estabelecê-los. Essas são, em
+parte, as razões pelas quais os resultados e os métodos cobertos neste
+texto são estudo recomendado---em alguns casos até obrigatório---para
+estudantes de ciência da computação e de filosofia.
+
+O material está dividido em três partes. A \olref[sfr][][]{part} trata
+da teoria dos conjuntos. Lógica e metalógica estão historicamente
+muito ligadas ao que se chama ``fundamentos da
+matemática''.  Os fundamentos matemáticos tratam de como, em última
+instância, objetos matemáticos como inteiros, racionais e reais,
+funções, espaços etc. devem ser entendidos. A teoria dos conjuntos
+fornece uma resposta (há outras), e por isso teoria dos conjuntos e lógica há
+muito são estudadas em paralelo. Conjuntos, relações e funções também são
+onipresentes em qualquer investigação formal, não só em
+matemática, mas também em ciência da computação e em alguns cantos mais
+técnicos da filosofia. Certamente, para
+formular e provar resultados sobre semântica e teoria da prova
+da lógica e sobre os fundamentos da computabilidade, é essencial dispor de uma
+linguagem para isso. Por exemplo, falaremos de conjuntos
+de expressões, relações de consequência e de demonstrabilidade,
+interpretações de símbolos de predicado (que se revelam relações),
+funções computáveis e várias relações e construções
+que as envolvem. Será bom ter símbolos abreviados para
+isso e refletir sobre as propriedades gerais de conjuntos, relações
+e funções para fazê-lo. Se você não está acostumado a pensar
+matematicamente e a formular provas matemáticas, pense na
+primeira parte sobre teoria dos conjuntos como um campo de treino: todas as
+definições básicas serão dadas, e apresentaremos provas cada vez mais
+complicadas usando-as. Note que entender essas provas---e ser
+capaz de encontrá-las e formulá-las você mesmo---é talvez mais importante
+do que entender os resultados, e, especialmente na primeira parte, e
+especialmente se o pensamento matemático é novo para você, é importante
+que você reflita sobre os exemplos e problemas.
+
+Na primeira parte estabeleceremos um resultado importante, no entanto.
+Esse resultado---o teorema de Cantor---depende de um dos exemplos mais
+marcantes de análise conceitual que podem ser encontrados em qualquer parte das ciências,
+a saber, a análise do infinito por Cantor. O infinito intrigou
+matemáticos e filósofos por séculos. Ninguém sabia como
+pensar adequadamente sobre ele. Muitas pessoas chegaram a pensar que era um erro
+sequer pensar sobre o infinito, que a noção de objeto infinito ou de
+coleção infinita em si era incoerente. Cantor transformou o infinito em
+um assunto com o qual podemos trabalhar de forma coerente e desenvolveu toda uma teoria
+de coleções infinitas---e números infinitos com os quais podemos
+medir os tamanhos de coleções infinitas---e mostrou que há
+diferentes níveis de infinito. Essa teoria de números ``transfinitos''
+é bela e intricada, e não nos aprofundaremos muito nela; mas
+seremos capazes de mostrar que há diferentes níveis de infinito,
+especificamente, que há níveis ``contáveis'' e ``incontáveis''
+de infinito. Esse resultado tem aplicações importantes, mas
+também é realmente o tipo de resultado que qualquer matemático,
+cientista da computação ou filósofo que se preze deveria conhecer.
+
+Na \olref[fol][][]{part} passamos à lógica de primeira ordem. Definiremos a
+linguagem da lógica de primeira ordem e sua semântica, i.e., o que
+são estruturas de primeira ordem e quando uma sentença da lógica de primeira ordem é
+verdadeira numa estrutura. Isso nos permitirá fazer duas coisas importantes:
+(1)~podemos definir, com precisão matemática, quando uma sentença é
+consequência lógica de outra; (2)~também podemos considerar como as
+relações que compõem uma estrutura de primeira ordem são
+descritas---caracterizadas---pelas sentenças que são verdadeiras nelas.
+Isso nos leva, em particular, a uma discussão do método axiomático,
+no qual sentenças de linguagens de primeira ordem são usadas para caracterizar
+certos tipos de estruturas. A teoria da prova nos ocupará em seguida, e
+consideraremos a versão original do cálculo de sequentes e da dedução
+natural definidas na década de 1930 por Gerhard Gentzen. (Seu professor
+pode optar por cobrir apenas um deles; então qualquer referência a ``derivações''
+e ``demonstrabilidade'' significará o sistema que ele escolheu.) A
+noção semântica de consequência e a noção sintática de demonstrabilidade
+nos dão duas maneiras completamente diferentes de tornar precisa a ideia de que uma
+sentença pode seguir de outras. Os teoremas de correção e completude
+ligam essas duas caracterizações. Em particular, provaremos
+o teorema da completude de G\"odel, que afirma que sempre que uma sentença
+é consequência semântica de outras, ela também é demonstrável
+a partir delas. Uma formulação equivalente é: se uma coleção de sentenças
+é consistente---no sentido de que nada contraditório pode ser provado
+a partir delas---, então existe uma estrutura que torna todas elas verdadeiras.
+
+A segunda formulação do teorema da completude é talvez a mais
+surpreendente. Por volta da época em que G\"odel provou esse resultado (em 1929), o
+matemático alemão David Hilbert defendia famosamente a visão (que se baseia em uma visão semelhante do eminente matemático francês Henri Poincar\'e) de que
+consistência (i.e., ausência de contradição) é tudo o que a existência
+matemática exige. Em outras palavras, sempre que um matemático pode
+descrever coerentemente uma estrutura ou classe de estruturas, ele
+deveria ter o direito de acreditar na existência dessas estruturas.
+Na época, muitos achavam essa ideia absurda: só porque você pode
+descrever uma estrutura sem se contradizer, certamente não se
+segue que tal estrutura existe de fato. Mas é exatamente isso
+que o teorema da completude de G\"odel diz. Além desse aspecto
+paradoxal---e certamente intrigante do ponto de vista filosófico---, o
+teorema da completude também tem duas aplicações importantes que nos
+permitem provar outros resultados sobre a existência de estruturas que
+tornam certas sentenças verdadeiras. São os teoremas da compacidade e
+de L\"owenheim-Skolem.
+
+Na \cref{incompleteness}, apresentaremos (no
+\olref[inc][inp][]{chap}) o que veio a ser chamado de
+\emph{Teoremas da Incompletude de G\"odel}, dois resultados que constituem
+a segunda grande contribuição de G\"odel à lógica
+matemática.\footnote{Acredite ou não, houve uma terceira, a prova da
+consistência relativa do Axioma da Escolha e da Hipótese Generalizada
+do Contínuo com os axiomas padrão da teoria dos conjuntos. Qualquer uma
+dessas contribuições teria feito de G\"odel um gigante da
+disciplina!{}} Mencionamos Hilbert acima. Outra de suas contribuições
+extremamente importantes (da década de 1890) foi a insistência no
+método axiomático, sobretudo para estudar provas de independência e
+consistência relativa, e, por meio disso, uma noção de
+dependência lógica muito mais refinada do que tinha sido possível até então.\footnote{O empenho
+no método axiomático foi o que levou à tese ``consistência
+$\Rightarrow$ existência'' mencionada no parágrafo anterior.}
+Parte da ideia por trás disso era que as teorias (como a da aritmética
+dos números naturais ou a dos conjuntos) têm de ser formuladas por sistemas de
+axiomas finitamente apresentados que sejam `autossuficientes' no sentido de que
+todos os principais fatos aritméticos ou conjunto-teoréticos\ntrad{teoretico} podem ser derivados
+nos sistemas de axiomas. Isso leva a duas questões em particular:
+\begin{enumerate}
+  \item Como podemos mostrar que os sistemas de axiomas que damos são
+  \emph{consistentes}, i.e., não levam à prova de contradições?
+  (A lógica, por si só, não leva, como mostraremos, mas axiomas especiais para
+  números ou conjuntos acrescentados ao sistema lógico poderiam levar.)
+  \item Há verdades, sobre números, digamos, que não podem ser derivadas
+  de um sistema de axiomas natural para a aritmética? Podemos derivar algumas
+  verdades, por exemplo \[2+2=4\] ou \[\forall m, n (m+n=n+m),\] mas
+  sabemos que capturamos \emph{todas} elas?
+\end{enumerate}
+O trabalho de G\"odel relaciona-se diretamente com essas questões.
+
+\emph{O Primeiro Teorema da Incompletude} aborda a segunda questão.
+O que G\"odel inventou foi um método geral muito poderoso para a
+construção de \emph{sentenças autorreferenciais} dentro das
+linguagens em questão (desde que elas disponham de certos mecanismos),
+por exemplo, sentenças da linguagem restrita da aritmética (veja o
+\olref[inc][art][]{chap}). Para sermos mais específicos, seremos capazes de
+formar sentenças na linguagem aritmética especial de primeira ordem que
+falam sobre si mesmas e podem descrever propriedades fundamentais que
+elas possuem. Isso é análogo à seguinte sentença do português:
+`Sou uma sentença que contém quatro vírgulas, consiste em 25 palavras,
+e, quando escrita e composta no computador de Richard Zach, aparece em
+letras pretas'. Se contamos corretamente o número de vírgulas e de palavras,
+essa sentença é, muito simplesmente, \emph{verdadeira}.
+O método de G\"odel permitiu a formulação de uma sentença perfeitamente comum
+(logicamente bastante simples, mas um tanto longa) da aritmética
+que diz algo como `Eu não sou dedutível do sistema de
+axiomas para a aritmética', e é fácil mostrar que (dado que o
+sistema de axiomas para a aritmética é consistente---e estaremos em
+apuros bastante sérios se isso não for correto) essa sentença tem de ser
+\emph{verdadeira}, e que, portanto, o que ela diz tem de ser correto, de
+onde se segue que ela de fato não é dedutível. Note isto:
+\emph{verdadeira}, mas \emph{não dedutível}!{} Logo, a aritmética é
+\emph{incompleta}. O procedimento de G\"odel nos dá uma receita geral para
+a produção de sentenças verdadeiras mas inderiváveis para uma gama muito ampla
+de teorias e suas linguagens. Por exemplo, suponha que, por
+frustração, acrescentemos a sentença inderivável particular que acabamos de
+descrever como um novo axioma para obter uma nova teoria da aritmética; então
+podemos usar exatamente o mesmo procedimento para produzir uma \emph{nova} sentença que
+é verdadeira e não pode ser derivada desse sistema de axiomas expandido. É
+a natureza \emph{geral} do procedimento (aquilo que hoje normalmente queremos dizer
+quando nos referimos ao `Primeiro Teorema da Incompletude de G\"odel') que dá
+ao resultado de G\"odel seu enorme poder e garante que ele não
+apresenta uma mera curiosidade, mas um genuíno dilema filosófico.
+
+Intimamente relacionado ao Primeiro Teorema da Incompletude de G\"odel está
+o \emph{Teorema de Tarski} sobre a indefinibilidade da verdade para sistemas
+de axiomas razoáveis para a aritmética que usam a linguagem usual, e
+também o veremos. Mencionamos acima a importância crucial da
+suposição da consistência da aritmética. O que Tarski viu foi
+que, se a verdade \emph{fosse} definível dentro da linguagem da
+aritmética, então poderíamos mostrar que a aritmética seria de fato
+\emph{inconsistente}, pois poderíamos, na prática, produzir na linguagem
+da aritmética uma versão da chamada `sentença do Mentiroso', uma sentença
+que é contraditória, pois tem de ser simultaneamente verdadeira e
+falsa, exatamente como a sentença do português comum `Esta sentença não
+é verdadeira'.  (O paralelo com a sentença de G\"odel padrão, que
+diz algo como `Esta sentença não é derivável', é consciente e
+deliberado da parte de G\"odel. A sentença de G\"odel é uma sentença da
+linguagem da aritmética; a sentença do Mentiroso não é.)
+
+G\"odel produziu uma modificação bastante direta (mas difícil de executar)
+da prova do Primeiro Teorema, que ele usou para mostrar
+o seguinte: a consistência da aritmética só pode ser mostrada por uma
+teoria que tenha recursos teóricos \emph{mais fortes} do que os
+disponíveis à própria aritmética. Isso (expresso no \emph{Segundo
+Teorema da Incompletude}) aborda a \emph{primeira} questão colocada
+acima, pois, em certo sentido, diz que não podemos realmente provar a
+consistência da aritmética de modo algum, pelo menos não se o fazemos para
+garantir a `saúde e segurança' da aritmética formal.  (É claro que
+há outras razões para estudar a estrutura inferencial das
+teorias, e portanto a consistência, e elas têm sido amplamente exploradas.)
+Novamente, o Segundo Teorema da Incompletude de G\"odel tem alcance
+extraordinário e aplica-se a uma faixa muito ampla de teorias comuns,
+de uso corrente, entre elas a teoria dos conjuntos.
+
+Intimamente relacionado tanto ao Primeiro quanto ao Segundo Teorema está um
+resultado chamado \emph{Teorema de L\"ob}, que também veremos
+brevemente. Examinaremos também outro resultado que, de certo modo, prenuncia
+o Primeiro Teorema da Incompletude de G\"odel, frequentemente chamado de \emph{Teorema
+de Skolem}, que diz respeito ao mundo austero e estranho dos modelos
+não padrão da aritmética. Estes contêm os números naturais usuais, que
+se comportam exatamente como esperamos que se comportem, mas muito (muito mesmo!{})
+mais, a saber, uma vasta multiplicidade do que chamamos de \emph{números
+não padrão}, com estrutura muito esquisita (veja o \cref{mod:chap}.)
+
+Em suma, veremos que esses resultados (alguns dos teoremas mais
+importantes da lógica do século XX) nos dizem muito sobre o
+poder e também sobre as limitações da lógica de primeira ordem. (Mas qual é a
+alternativa à lógica de primeira ordem? Toca-se nisso no
+\olref[fol][byd][]{chap}.) Desses resultados centrais, de natureza
+altamente técnica, começam a fluir consequências \emph{filosóficas} mais
+amplas, certamente consequências importantes para a filosofia da
+matemática, por exemplo a respeito do papel da prova e da
+demonstrabilidade e das conexões entre prova e verdade, e para
+o programa de Hilbert, em algumas das quais tocamos acima, mas também
+consequências para a filosofia de modo mais geral, por exemplo para a
+teoria computacional da mente, para a teoria da verdade (e, assim, para a
+filosofia da linguagem), e consequências a respeito da natureza das
+teorias matemáticas e científicas.
+
+\bigskip
+
+\noindent O material aqui é bastante cumulativo, e os resultados
+emergem lentamente. Por isso, é importante tanto manter-se em dia quanto ser
+paciente. Acredite em nós, vale a pena!{} E lembre-se o tempo todo de que
+o que estamos fazendo é realmente provar coisas de maneira \emph{informal}
+sobre linguagens \emph{formais} e sistemas de !!{derivation}, ainda que ajude
+estar familiarizado com fazer provas \emph{formais} (seguindo regras de
+prova) e com a semântica das linguagens de primeira ordem.
+
+A lógica neste nível é um assunto difícil mas muito belo, e é
+muito diferente, em natureza e abordagem, do assunto da lógica tal como
+apresentado em seu primeiro curso de lógica. Ser bom naquilo não garante, de
+modo algum, que você será bom nisto. O que isto requer é,
+acima de tudo, não conhecimento matemático, nem mesmo habilidade matemática,
+mas antes algo a que poderíamos, de modo um tanto obscuro, nos referir como
+\emph{aptidão matemática}.
+
+Comecemos.
+
+% \section*{Acknowledgments}
+
+% The material in the OLP used in
+% \cref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap}
+% was based originally on Jeremy Avigad's lecture notes on
+% ``Computability and Incompleteness,'' which he contributed to the OLP.
+% I have heavily revised and expanded this material. The lecture notes,
+% e.g., based theories of arithmetic on an axiomatic proof system. Here,
+% we use Gentzen's standard natural deduction system (described in
+% \cref{fol:nd:chap}), which requires dealing with trees primitive
+% recursively (in \cref{cmp:rec:tre:sec}) and a more complicated
+% approach to the arithmetization of !!{derivation}s (in
+% \cref{inc:art:pnd:sec}).
+
+% The biographies of logicians in \cref{bios:chap} and much of the
+% material in \cref{fol:nd:chap} are originally due to Samara Burns.
+% Dana H\"agg originally worked on the material in \cref{fol:part}.

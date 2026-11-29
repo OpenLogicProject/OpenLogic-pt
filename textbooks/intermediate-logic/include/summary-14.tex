@@ -1,0 +1,34 @@
+O programa de Hilbert visava mostrar que toda a matemática poderia ser
+formalizada em uma teoria axiomatizada em uma linguagem formal, como a
+linguagem da aritmética ou a da teoria dos conjuntos.  Ele acreditava que
+tal teoria seria \textbf{completa}. Isto é, para toda !!{sentence}~$!A$,
+ou $\Th{T} \Proves !A$ ou $\Th{T} \Proves \lnot !A$. Nesse sentido,
+então, $\Th{T}$ teria resolvido toda questão matemática: ela
+provaria ou que é verdadeira ou que é falsa. Se Hilbert estivesse
+certo, também teria resultado que a matemática é
+\textbf{!!{decidable}}. Isso porque toda teoria !!{axiomatizable}
+é \textbf{!!{computably enumerable}}, i.e., há uma função
+computável que lista todos os seus teoremas. Podemos testar se uma
+!!{sentence}~$!A$ é um teorema listando todos eles até
+encontrarmos~$!A$ (caso em que ela é um teorema) ou $\lnot !A$ (caso em
+que não é). Infelizmente, Hilbert estava errado. G\"odel provou que nenhuma
+teoria !!{axiomatizable} e consistente que seja ``forte o suficiente'' é
+completa. Esse é o \textbf{primeiro teorema da incompletude}. A
+exigência de que a teoria seja ``forte o suficiente'' equivale a ela
+representar todas as funções e relações computáveis.  Especificamente,
+a teoria muito fraca $\Th{Q}$ satisfaz essa propriedade, e qualquer teoria
+que seja pelo menos tão forte quanto~$\Th{Q}$ também a satisfaz. Ele também
+mostrou---esse é o \textbf{segundo teorema da incompletude}---que a
+sentença que expressa a consistência da teoria é ela própria
+indecidível nela, i.e., a teoria não prova nem ela nem sua
+negação. Assim, o objetivo adicional de Hilbert, o de encontrar uma prova
+``finitária'' de consistência de toda a matemática, não pode ser realizado. Pois
+qualquer prova finitária de consistência seria, presumivelmente, formalizável em uma teoria que
+captura toda a matemática. Por fim, estabelecemos que teorias
+que representam todas as funções e relações computáveis não
+são \textbf{!!{decidable}s}. Note que, embora axiomatizabilidade e
+completude impliquem decidibilidade, a incompletude não implica
+indecidibilidade.  Assim, esse resultado mostra que o segundo dos objetivos
+de Hilbert, a saber, que haja um procedimento que decida se
+$\Th{T} \Proves !A$ ou não, também não pode ser alcançado, pelo menos não para
+teorias pelo menos tão fortes quanto~$\Th{Q}$.
