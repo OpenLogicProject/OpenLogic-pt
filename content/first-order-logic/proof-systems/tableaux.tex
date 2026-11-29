@@ -35,7 +35,7 @@ regra $\TRule{\True}{\land}$ se aplica a $\sFmla{\True}{!A \land !B}$,
 e permite a adição das duas !!{signed formula}s
 $\sFmla{\True}{!A}$ e~$\sFmla{\True}{!B}$ ao final de qualquer ramo
 que contém $\sFmla{\True}{!A \land !B}$, e a regra
-$\TRule{\False}{!A \land !B}$ permite que um ramo seja dividido
+$\TRule{\False}{\land}$ permite que um ramo seja dividido
 adicionando $\sFmla{\False}{!A}$ e $\sFmla{\False}{!B}$ lado a lado.
 !!^a{tableau} é fechado se cada um de seus ramos contém um
 par correspondente de !!{signed formula}s $\sFmla{\True}{!A}$ e
@@ -54,8 +54,8 @@ Por exemplo, aqui está um !!{tableau} fechado que mostra que $\Proves
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
