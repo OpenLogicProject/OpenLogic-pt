@@ -13,7 +13,7 @@
 A linguagem da lógica de segunda ordem permite quantificar não apenas
 sobre !!a{domain} de indivíduos, mas também sobre relações nesse
 !!{domain}. Dada uma linguagem de primeira ordem $\Lang{L}$, para cada
-$k$ adiciona-se !!{variable}s $R$ que variam sobre relações $k$-árias, e
+$k$ adicionam-se !!{variable}s $R$ que variam sobre relações $k$-árias, e
 permite-se quantificação sobre essas variáveis. Se $R$ é !!a{variable} para uma
 relação $k$-ária, e $t_1$, \dots,~$t_k$ são termos ordinários (de primeira ordem),
 $\Atom{R}{t_1,\dots,t_k}$ é uma !!{formula} atômica. De resto, o conjunto de
@@ -61,7 +61,7 @@ axioma da forma
 \Atom{R}{x_1, \dots, x_k})]],
 \]
 um para cada !!{formula}~$!A$ na linguagem de segunda ordem, em que
-$R$ não é uma variável livre. (Exercício: mostre que se $R$ for permitida
+$R$ não é uma variável livre. (Exercício: mostre que, se $R$ puder ocorrer
 em~$!A$, esse esquema é inconsistente!)
 
 Quando lógicos se referem aos ``axiomas da lógica de segunda ordem'', geralmente
@@ -73,7 +73,7 @@ o esquema de axiomas de compreensão é \emph{impredicativo}: ele permite
 afirmar a existência de uma relação $\Atom{R}{x_1, \dots, x_k}$
 que é ``definida'' por !!a{formula} com quantificadores de segunda ordem; e
 esses quantificadores variam sobre o conjunto de todas essas relações---um conjunto
-que inclui $R$ em si!{} Por volta da virada do século XX, uma
+que inclui a própria $R$!{} Por volta da virada do século XX, uma
 reação comum ao paradoxo de Russell foi atribuir a culpa a tais
 definições e evitá-las ao desenvolver os fundamentos da
 matemática. Se se proíbe o uso de quantificadores de segunda ordem na
@@ -126,7 +126,7 @@ demonstrável, então há \emph{alguma} !!{structure}, não necessariamente a
 plena, na qual ela é falsa.
 
 A linguagem da lógica de segunda ordem é bastante rica. Pode-se identificar
-relações unárias com subconjuntos do !!{domain}, e assim, em particular, pode-se
+relações unárias com subconjuntos do !!{domain}, e assim, em particular, você pode
 quantificar sobre esses conjuntos; por exemplo, pode-se expressar indução
 para os números naturais com um único axioma
 \[
@@ -194,7 +194,7 @@ que não há separação não trivial dos vértices em partes desconectadas:
   \land \lforall[w][\lforall[z][((\Atom{A}{w} \land \lnot \Atom{A}{z})
       \lif \lnot \Atom{R}{w,z})]])].
 \]
-Como mais um exemplo, pode-se tentar, como exercício, definir a
+Como mais um exemplo, você pode tentar, como exercício, definir a
 classe de !!{structure}s finitas cujo !!{domain} tem tamanho par. De
 modo ainda mais impressionante, pode-se fornecer uma descrição categórica dos números
 reais como um corpo ordenado completo que contém os racionais.
@@ -227,7 +227,7 @@ da seguinte forma. Uma sorte é interpretada como o !!{domain} ordinário
 de ``primeira ordem'', e então, para cada $k$, temos !!a{domain}
 de ``relações de aridade $k$''. Tomamos a linguagem com símbolos de relação
 incorporados ``$\Atom{\Obj{verd}_k}{R,x_1,\dots,x_k}$'', destinados a
-afirmar que $R$ vale de $x_1$, \dots,~$x_k$, onde $R$ é uma
+afirmar que $R$ vale para $x_1$, \dots,~$x_k$, onde $R$ é uma
 variável da sorte ``relação $k$-ária'' e $x_1$, \dots,~$x_k$ são
 objetos da sorte de primeira ordem.
 

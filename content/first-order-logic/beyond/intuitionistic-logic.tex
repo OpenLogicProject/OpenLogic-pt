@@ -19,12 +19,12 @@ motivações subjacentes.
 Suponha que alguém se aproximasse de você um dia e anunciasse que havia
 determinado um número natural~$x$, com a propriedade de que se $x$ é
 primo, a hipótese de Riemann é verdadeira, e se $x$ é composto, a
-hipótese de Riemann é falsa. Ótimas notícias!{} Se a hipótese de Riemann
-é verdadeira ou não é uma das grandes questões em aberto da
-matemática, e aqui parecem ter reduzido o problema a um cálculo, isto
-é, à determinação de se um número específico é primo ou não.
+hipótese de Riemann é falsa. Ótimas notícias!{} Saber se a hipótese de
+Riemann é ou não verdadeira é uma das grandes questões em aberto da
+matemática, e aqui essa pessoa parece ter reduzido o problema a um
+cálculo, isto é, à determinação de se um número específico é primo ou não.
 
-Qual é o valor mágico de $x$? Eles o descrevem assim: $x$ é o número
+Qual é o valor mágico de $x$? Ela o descreve assim: $x$ é o número
 natural que é igual a $7$ se a hipótese de Riemann é verdadeira, e $9$
 caso contrário.
 
@@ -71,13 +71,13 @@ pois $3^{\log_3 x} = x$.
 A lógica intuicionista foi concebida para modelar um tipo de
 raciocínio no qual movimentos como o da primeira prova são
 proibidos. Provar a existência de um $x$ que satisfaz~$!A(x)$ significa
-que se deve fornecer um~$x$ específico e uma prova de que ele satisfaz
+que você deve fornecer um~$x$ específico e uma prova de que ele satisfaz
 $!A$, como na segunda prova. Provar que $!A$ ou $!B$ vale requer que
-se possa provar um ou outro.
+você possa provar um ou outro.
 
-Formalmente falando, a lógica intuicionista de primeira ordem é o que se
-obtém se se restringe um sistema de !!{derivation} para a lógica de
-primeira ordem de certa maneira. Similarmente, há versões intuicionistas
+Formalmente falando, a lógica intuicionista de primeira ordem é o que você
+obtém se restringir de certa maneira um sistema de !!{derivation} para a
+lógica de primeira ordem. Similarmente, há versões intuicionistas
 da lógica de segunda ou de ordem superior. Do ponto de vista matemático,
 estes são apenas sistemas dedutivos formais, mas, como já observado, são
 destinados a modelar um tipo de raciocínio matemático. Pode-se tomar
@@ -87,8 +87,9 @@ tomá-lo como um tipo de raciocínio matemático mais ``concreto'' e
 satisfatório (na linha do construtivismo de Bishop); e pode-se discutir
 se a descrição formal captura ou não a motivação informal. Mas quaisquer
 que sejam as posições filosóficas que possamos ter, podemos estudar a
-lógica intuicionista como uma lógica formalmente apresentada; e por
-quaisquer razões, muitos lógicos matemáticos acham interessante fazê-lo.
+lógica intuicionista como uma lógica formalmente apresentada; e,
+quaisquer que sejam as razões, muitos lógicos matemáticos acham
+interessante fazê-lo.
 
 Há uma interpretação construtiva informal dos conectivos intuicionistas,
 usualmente conhecida como interpretação BHK (em homenagem a Brouwer,
@@ -104,9 +105,9 @@ um valor de~$x$, juntamente com uma prova de que esse valor
 satisfaz~$!A$. Pode-se descrever a interpretação em termos
 computacionais conhecidos como o ``isomorfismo de Curry--Howard'' ou o
 ``paradigma !!{formula}s-como-tipos'': pense em !!a{formula} como
-especificando um certo tipo de dado, e provas como objetos computacionais
-desses tipos de dados que nos permitem ver que a !!{formula} correspondente
-é verdadeira.
+a especificação de um certo tipo de dado, e nas provas como objetos
+computacionais desses tipos de dados que nos permitem ver que a
+!!{formula} correspondente é verdadeira.
 
 A lógica intuicionista é frequentemente pensada como a lógica clássica
 ``menos'' a lei do terceiro excluído. O seguinte teorema torna isso mais
@@ -157,7 +158,7 @@ Gentzen, independentemente. Temos
 Podemos agora imaginar o seguinte diálogo. Matemático clássico:
 ``Provei $!A$!'' Matemático intuicionista: ``Sua prova não é
 válida. O que você realmente provou é $!A^N$.'' Matemático clássico:
-``Tudo bem para mim!'' Para o matemático clássico, o intuicionista
+``Por mim, tudo bem!'' Para o matemático clássico, o intuicionista
 está apenas se prendendo a minúcias, pois os dois são equivalentes. Mas o
 intuicionista insiste que há uma diferença.
 
@@ -172,22 +173,22 @@ Se $\Gamma$ prova $!A$ classicamente, então $\Gamma^N$ prova $!A^N$
 intuicionisticamente.
 \end{thm}
 
-Em outras palavras, se $!A$ é demonstrável a partir de algumas hipóteses
-classicamente, então $!A^N$ é demonstrável a partir de suas traduções
+Em outras palavras, se $!A$ é demonstrável classicamente a partir de
+algumas hipóteses, então $!A^N$ é demonstrável a partir de suas traduções
 de dupla negação.
 
 Para mostrar que uma sentença ou !!{formula} proposicional é
-intuicionisticamente válida, basta fornecer uma prova. Mas como se pode
+intuicionisticamente válida, basta fornecer uma prova. Mas como você pode
 mostrar que ela não é válida? Para esse propósito, precisamos de uma
 semântica que seja correta e, de preferência, completa. Uma semântica
-devida a Kripke se encaixa bem.
+devida a Kripke serve muito bem.
 
-Podemos jogar o mesmo jogo que fizemos para a lógica clássica: definir a
+Podemos jogar o mesmo jogo que jogamos para a lógica clássica: definir a
 semântica e provar correção e completude. Vale a pena, no entanto, notar
 a seguinte distinção. No caso da lógica clássica, a semântica era a
 ``óbvia'', em certo sentido implícita no significado dos conectivos. Embora
 se possa fornecer alguma motivação intuitiva para a semântica de Kripke,
-esta não oferece o mesmo sentimento de inevitabilidade. Além disso, a
+esta não oferece a mesma sensação de inevitabilidade. Além disso, a
 noção de !!{structure} clássica é uma noção matemática natural, de modo
 que podemos ou tomar a noção de !!{structure} como uma ferramenta para
 estudar a lógica clássica de primeira ordem, ou tomar a lógica clássica

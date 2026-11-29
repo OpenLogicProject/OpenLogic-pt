@@ -16,8 +16,8 @@ linguagem formal. Por que parar aí? Por exemplo, a lógica de terceira
 ordem deveria nos permitir lidar com conjuntos de conjuntos de objetos,
 ou talvez até conjuntos que contenham tanto objetos quanto conjuntos de
 objetos. E a lógica de quarta ordem nos permitirá falar sobre conjuntos
-de objetos desse tipo. Como se pode imaginar, pode-se iterar essa ideia
-arbitrariamente.
+de objetos desse tipo. Como você deve ter adivinhado, pode-se iterar essa
+ideia arbitrariamente.
 
 Na prática, a lógica de ordem superior é frequentemente formulada em
 termos de funções em vez de relações. (Módulo as identificações naturais,
@@ -32,7 +32,7 @@ queremos em nosso !!{domain}; $\sigma \to \tau$ descreve aqueles objetos que
 são funções que levam objetos de tipo~$\sigma$ a objetos de
 tipo~$\tau$. Por exemplo, podemos querer ter um tipo $\Omega$ de
 valores de verdade, ``verdadeiro'' e ``falso'', e um tipo $\Nat$ de números
-naturais. Nesse caso, pode-se pensar em objetos de tipo $\Nat \to
+naturais. Nesse caso, você pode pensar em objetos de tipo $\Nat \to
 \Omega$ como relações unárias, ou subconjuntos de $\Nat$; objetos de tipo
 $\Nat \to \Nat$ são funções de números naturais para números naturais;
 e objetos de tipo $(\Nat \to \Nat) \to \Nat$ são ``funcionais'',
@@ -43,7 +43,7 @@ ordem superior como uma espécie de lógica polissortida, em que
 há uma sorte para cada tipo de objeto que queremos considerar. Mas é
 usualmente mais
 claro simplesmente definir a sintaxe da lógica de tipo superior a
-partir dos fundamentos. Por exemplo, podemos definir um conjunto de tipos
+partir do zero. Por exemplo, podemos definir um conjunto de tipos
 finitos indutivamente, da seguinte forma:
 \begin{enumerate}
 \item $\Nat$ é um tipo finito.
@@ -96,11 +96,11 @@ tomar os axiomas do sistema como as equações básicas que governam os
 termos definidos acima, juntamente com as regras usuais da lógica com
 quantificadores e !!{identity}.
 
-Se se aumenta o sistema de tipos finitos com um tipo $\Omega$ de valores
-de verdade, é preciso incluir axiomas que governem seu uso também. De
-fato, se se for astuto, pode-se eliminar !!{formula}s complexas
+Se o sistema de tipos finitos for ampliado com um tipo $\Omega$ de valores
+de verdade, é preciso incluir também axiomas que governem seu uso. De
+fato, com engenhosidade, pode-se eliminar !!{formula}s complexas
 inteiramente, substituindo-as por termos de tipo $\Omega$!{} O sistema de
-prova pode então ser modificado de acordo. O resultado é essencialmente a
+prova pode então ser modificado de acordo com isso. O resultado é essencialmente a
 \emph{teoria simples dos tipos} apresentada por Alonzo Church na década de
 1930.
 
@@ -108,7 +108,7 @@ Como no caso da lógica de segunda ordem, há diferentes versões de
 semântica de tipo superior que se pode querer usar. Na versão plena,
 variáveis de tipo $\sigma \to \tau$ variam sobre o conjunto de \emph{todas}
 as funções dos objetos de tipo~$\sigma$ para objetos de tipo~$\tau$.
-Como se pode imaginar, essa semântica é forte demais para admitir um
+Como você poderia esperar, essa semântica é forte demais para admitir um
 sistema de !!{derivation} completo e efetivo. Mas pode-se considerar uma
 semântica mais fraca, em que !!a{structure} consiste em conjuntos de
 elementos $T_\tau$ para cada tipo $\tau$, juntamente com operações
