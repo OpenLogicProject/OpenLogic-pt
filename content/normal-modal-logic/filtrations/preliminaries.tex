@@ -12,7 +12,7 @@
 
 As filtrações nos permitem estabelecer a decidibilidade de nossos
 sistemas de lógica modal mostrando que eles têm a \emph{propriedade
-  dos modelos finitos}, O.s.\@, que toda !!{formula} verdadeira
+  do modelo finito}, i.e., que toda !!{formula} verdadeira
 (falsa) em um modelo também é verdadeira (falsa) em um modelo
 \emph{finito}. As filtrações são definidas relativamente a conjuntos
 de !!{formula}s fechados sob subfórmulas.
@@ -26,10 +26,10 @@ de !!{formula}s fechados sob subfórmulas.
 \end{defn}
 
 Por exemplo, dada !!a{formula}~$!A$, o conjunto de todas as suas
-sub-!!{formula}s é fechado sob sub-!!{formula}s. Quando definimos uma
+sub-!!{formula}s é fechado sob sub-!!{formula}s. Quando definirmos uma
 filtração de um modelo pelo conjunto de sub-!!{formula}s de~$!A$, ela
-tem a propriedade que buscamos: torna $!A$ verdadeira (falsa) se e
-somente se o modelo original o faz.
+terá a propriedade que buscamos: torna $!A$ verdadeira (falsa) sse
+o modelo original o faz.
 
 O conjunto de mundos de uma filtração de~$\mModel{M}$ por~$\Gamma$ é
 definido como o conjunto de todas as classes de equivalência da
@@ -39,9 +39,9 @@ seguinte relação de equivalência.
 Seja $\mModel{M} =\tuple{W, R, V}$ e suponha que $\Gamma$ seja fechado
 sob sub-!!{formula}s. Defina uma relação $\equiv$ em $W$ que valha para
 quaisquer dois mundos que tornem verdadeiras as mesmas !!{formula}s de
-$\Gamma$, O.s.:
+$\Gamma$, i.e.:
 \[
-u \equiv v \quad \text{se e somente se } \quad
+u \equiv v \quad \text{se, e somente se, } \quad
 \forall !A \in \Gamma : \mSat{M}{!A}[u] \Leftrightarrow \mSat{M}{!A}[v].
 \]
 A classe de equivalência~$[w]_\equiv$ de um mundo~$w$, ou simplesmente
@@ -53,7 +53,7 @@ $[w]$, é o conjunto de todos os mundos $\equiv$-equivalentes a~$w$:
 
 \begin{prop}
   Dados $\mModel{M}$ e $\Gamma$, a relação $\equiv$ definida acima é
-  uma relação de equivalência, O.s.\@, é reflexiva, simétrica e
+  uma relação de equivalência, i.e., é reflexiva, simétrica e
   transitiva.
 \end{prop}
 
@@ -68,10 +68,10 @@ $[w]$, é o conjunto de todos os mundos $\equiv$-equivalentes a~$w$:
 \end{proof}
 
 A relação $\equiv$, como qualquer relação de equivalência, divide~$W$
-em \emph{partes}, O.s.\@, subconjuntos de~$W$ dois a dois disjuntos
+em \emph{partições}, i.e., subconjuntos de~$W$ dois a dois disjuntos
 que, em conjunto, cobrem todo~$W$. Todo $w \in W$ é !!a{element} de
-uma das partes, a saber, de~$[w]$, pois $w \equiv w$. Portanto, as
-partes $[w]$ cobrem todo~$W$. Elas são duas a duas disjuntas, pois, se
+uma das partições, a saber, de~$[w]$, pois $w \equiv w$. Portanto, as
+partições $[w]$ cobrem todo~$W$. Elas são duas a duas disjuntas, pois, se
 $u \in [w]$ e $u \in [v]$, então $u \equiv w$ e $u \equiv v$ e, pela
 simetria e transitividade, $w \equiv v$; logo, $[w] = [v]$.
 

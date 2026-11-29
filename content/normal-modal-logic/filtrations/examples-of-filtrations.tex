@@ -8,13 +8,14 @@
 
 \olfileid[pt]{nml}{fil}{exf}
 
-\olsection{Exemplos de filtrações}
+\olsection{Exemplos de Filtrações}
 
-Ainda não mostramos que existe alguma filtração. Na verdade, para todo
-modelo $\mModel{M}$ há muitas filtrações de $\mModel{M}$ por meio de
-$\Gamma$. Destacamos duas: a filtração mais fina e a mais grossa.
-Filtrações dos mesmos modelos diferem em sua relação de acessibilidade
-(pois \olref[fil]{defn:filtration} estipula diretamente como devem ser
+Ainda não mostramos que existe alguma filtração. Mas, de fato, para
+qualquer modelo $\mModel{M}$, há muitas filtrações de $\mModel{M}$ por
+$\Gamma$. Identificamos duas, em particular: a filtração mais fina e a
+mais grossa. Filtrações dos mesmos modelos diferem em sua relação de
+acessibilidade
+(pois a \olref[fil]{defn:filtration} estipula diretamente como devem ser
 $W^*$ e~$V^*$). A filtração mais fina terá o menor número possível de
 mundos relacionados, ao passo que a mais grossa terá o maior número
 possível.
@@ -33,7 +34,7 @@ possível.
 \end{prop}
 
 \begin{proof}
-  Precisamos verificar que $R^*$, assim definida, satisfaz
+  Precisamos verificar que $R^*$, assim definida, satisfaz a
   \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R}.
   Verificamos sucessivamente as três condições.
 
@@ -46,7 +47,7 @@ possível.
         $R^*[u][v]$ e $\mSat{M}{\Box!A}[u]$. Pela definição de
         $R^*$, existem $u' \equiv u$ e $v' \equiv v$ tais que
         $Ru'v'$. Como $u$ e $u'$ concordam em $\Gamma$, também
-        $\mSat{M}{\Box!A}[u']$; logo, $\mSat{M}{!A}[v']$. Pelo fechamento
+        $\mSat{M}{\Box!A}[u']$; logo, $\mSat{M}{!A}[v']$. Pelo fecho
         de $\Gamma$ sob sub-!!{formula}s, $v$ e $v'$ concordam em
         $!A$; portanto, $\mSat{M}{!A}[v]$, como desejado.}}{}
   
@@ -62,13 +63,13 @@ possível.
 \end{proof}
 
 \begin{probtag}{probBox,probDiamond}
-  Complete a demonstração de \olref[nml][fil][exf]{prop:finest}.
+  Complete a prova da \olref[nml][fil][exf]{prop:finest}.
 \end{probtag}
 
 \begin{defn}
-  Se $\Gamma$ é fechado sob subfórmulas, a filtração \emph{mais grossa}
-  ~$\mModel{M^*}$ de um modelo~$\mModel{M}$ é definida estipulando que
-  $R^*[u][v]$ se, e somente se,
+  Se $\Gamma$ é fechado sob subfórmulas, a filtração \emph{mais
+  grossa}~$\mModel{M^*}$ de um modelo~$\mModel{M}$ é definida estipulando
+  que $R^*[u][v]$ se, e somente se,
   \iftag{notprvBox,notprvDiamond}{a condição a seguir é
     satisfeita:}{\emph{ambas} as condições a seguir são satisfeitas:}
   \begin{tagenumerate}{prvBox,prvDiamond}
@@ -99,11 +100,11 @@ possível.
 \end{proof}
 
 \begin{ex}
-  Seja $W = \PosInt$, valha $Rnm$ sse $m = n + 1$ e seja
+  Sejam $W = \PosInt$, $Rnm$ sse $m = n + 1$, e
   $V(p) = \Setabs{2n}{n \in \Nat}$. O modelo $\mModel{M} =
-  \tuple{W, R, V}$ é representado em \olref{fig:ex-filtration}. Os
-  mundos são $1$, $2$ etc.; cada mundo acessa exatamente um outro
-  mundo---seu sucessor---e $p$ é verdadeira em todos, e somente, os
+  \tuple{W, R, V}$ é representado na \olref{fig:ex-filtration}. Os
+  mundos são $1$, $2$, etc.; cada mundo pode acessar exatamente um outro
+  mundo---seu sucessor---e $p$ é verdadeira em todos e somente os
   números pares.
 
   \begin{figure}
@@ -137,25 +138,26 @@ possível.
   \end{figure}
   
   Seja agora $\Gamma$ o conjunto das sub-!!{formula}s de~$\Box p \lif p$,
-  O.s.\@, $\{p, \Box p, \Box p \lif p\}$. $p$ é verdadeira em todos,
-  e somente, os números pares; $\Box p$ é verdadeira em todos, e somente,
-  os números ímpares; logo, $\Box p \lif p$ é verdadeira em todos, e
-  somente, os números pares. Em outras palavras, todo número ímpar torna
+  i.e., $\{p, \Box p, \Box p \lif p\}$. $p$ é verdadeira em todos
+  e somente os números pares, $\Box p$ é verdadeira em todos e somente
+  os números ímpares; logo, $\Box p \lif p$ é verdadeira em todos e
+  somente os números pares. Em outras palavras, todo número ímpar torna
   $\Box p$ verdadeira, mas $p$ e~$\Box p \lif p$ falsas; todo número par
-  torna $p$ e $\Box p \lif p$ verdadeiras mas $\Box p$ falsa. Portanto,
+  torna $p$ e $\Box p \lif p$ verdadeiras, mas $\Box p$ falsa. Portanto,
   $W^* = \{ [1], [2] \}$, em que $[1] = \{1, 3, 5, \dots\}$ e
   $[2] = \{2, 4, 6, \dots\}$. Como $2 \in V(p)$, $[2] \in V^*(p)$;
   como $1 \notin V(p)$, $[1] \notin V^*(p)$. Logo, $V^*(p) = \{[2]\}$.
 
   Toda filtração baseada em $W^*$ deve ter uma relação de acessibilidade
   que inclua $\tuple{[1], [2]}, \tuple{[2],[1]}$: como $R12$, devemos ter
-  $R^*[1][2]$ por \olref[fil]{defn:filtration}
-  \olref[fil]{defn:filtration-R1}; como $R23$, devemos ter $R^*[2][3]$,
-  e $[3]=[1]$. Ela não pode incluir $\tuple{[1],[1]}$: se incluísse,
-  teríamos $R^*[1][1]$, $\mSat{M}{\Box p}[1]$, mas $\mSat/{M}{p}[1]$,
-  em contradição com \olref[fil]{defn:filtration-R2}. Nada exige nem
-  exclui $R^*[2][2]$. Há, portanto, duas filtrações possíveis de
-  ~$\mModel{M}$, correspondentes às duas relações de acessibilidade
+  $R^*[1][2]$ pela
+  \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R1}, e, como
+  $R23$, devemos ter $R^*[2][3]$, e $[3]=[1]$. Ela não pode incluir
+  $\tuple{[1],[1]}$: se incluísse, teríamos $R^*[1][1]$,
+  $\mSat{M}{\Box p}[1]$, mas $\mSat/{M}{p}[1]$, em contradição com
+  \olref[fil]{defn:filtration-R2}. Nada exige nem exclui que
+  $R^*[2][2]$. Há, portanto, duas filtrações possíveis
+  de~$\mModel{M}$, correspondentes às duas relações de acessibilidade
   \[
   \{\tuple{[1],[2]}, \tuple{[2],[1]}\} \text{ e }
   \{\tuple{[1],[2]}, \tuple{[2],[1]}, \tuple{[2],[2]}\}.

@@ -8,16 +8,17 @@
 
 \olfileid[pt]{nml}{fil}{acc}
 
-\olsection{Filtrações e propriedades de acessibilidade}
+\olsection{Filtrações e Propriedades de Acessibilidade}
 
 Como observamos, filtrações de modelos universais, seriais e reflexivos
 são sempre também universais, seriais ou reflexivas. Mas nem toda
 filtração de um modelo simétrico ou transitivo é, respectivamente,
 simétrica ou transitiva. Em alguns casos, porém, é possível definir
 filtrações de modo que isso valha. Para fazê-lo, procedemos como na
-definição da filtração mais grossa, mas acrescentamos condições à
-definição de~$R^*$. Seja $\Gamma$ fechado sob sub-!!{formula}s. Considere
-as relações~$C_i(u,v)$ de \olref{tab:Cn-filtrations} entre mundos $u$,
+definição da filtração mais grossa, mas acrescentamos condições
+adicionais à definição de~$R^*$. Seja $\Gamma$ fechado sob
+sub-!!{formula}s. Considere
+as relações~$C_i(u,v)$ da \olref{tab:Cn-filtrations} entre mundos $u$,
 $v$ em um modelo $\mModel{M} =\tuple{W, R, V}$. Podemos definir
 $R^*[u][v]$ com base em combinações dessas condições. Por exemplo, se
 estipulamos que $R^*[u][v]$ sse vale a condição $C_1(u,v)$, obtemos
@@ -70,7 +71,7 @@ satisfazem $C_1(u,v)$ e $C_2(u,v)$ do que apenas $C_1(u,v)$.
 
 \begin{thm}\ollabel{thm:more-filtrations}
   Seja $\mModel{M} =\tuple{W,R,V}$ um modelo e seja $\Gamma$ fechado sob
-  sub-!!{formula}s. Sejam $W^*$ e $V^*$ definidos como em
+  sub-!!{formula}s. Sejam $W^*$ e $V^*$ definidos como na
   \olref[fil]{defn:filtration}. Então:
   \begin{enumerate}
   \item Suponha $R^*[u][v]$ se, e somente se, $C_1(u, v) \land
@@ -96,25 +97,27 @@ satisfazem $C_1(u,v)$ e $C_2(u,v)$ do que apenas $C_1(u,v)$.
     \item É imediato que $R^*$ é simétrica, pois $C_1(u,v)
       \Leftrightarrow C_2(v,u)$ e $C_2(u,v) \Leftrightarrow
       C_1(v,u)$. Resta mostrar que, se $\mModel{M}$ é simétrico, então
-      $\mModel{M^*}$ é uma filtração por meio de~$\Gamma$. A condição
-      $C_1(u,v)$ garante o cumprimento de
+      $\mModel{M^*}$ é uma filtração por~$\Gamma$. A condição
+      $C_1(u,v)$ garante que
       \iftag{prvBox}{%
         \iftag{prvDiamond}{%
           \olref[fil]{defn:filtration-R2} e
-          \olref[fil]{defn:filtration-R3} de
-          \olref[fil]{defn:filtration}}{%
-          \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R2}}}{%
-        \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R3}}.
-      Assim, precisamos apenas verificar
+          \olref[fil]{defn:filtration-R3} da
+          \olref[fil]{defn:filtration} são satisfeitas}{%
+          a \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R2} é
+          satisfeita}}{%
+        a \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R3} é
+        satisfeita}.
+      Assim, precisamos apenas verificar a
       \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R1},
-      O.s.\@, que $Ruv$ implica $R^*[u][v]$.
+      i.e., que $Ruv$ implica $R^*[u][v]$.
 
       Suponha, portanto, $Ruv$. Para mostrar $R^*[u][v]$, precisamos
       estabelecer $C_1(u,v)$ e $C_2(u,v)$. Para $C_1$:
       \iftag{prvBox}{se $\Box!A \in\Gamma$ e $\mSat{M}{\Box!A}[u]$,
-        então também $\mSat{M}{!A}[v]$ (pois $Ruv$).
-        \iftag{prvDiamond}{ De modo semelhante, }{}}{}
-      \iftag{prvDiamond}{se $\Diamond!A \in \Gamma$ e
+        então também $\mSat{M}{!A}[v]$ (pois
+        $Ruv$).\iftag{prvDiamond}{ De modo semelhante,
+        }{}}{}\iftag{prvDiamond}{se $\Diamond!A \in \Gamma$ e
         $\mSat{M}{!A}[v]$, então $\mSat{M}{\Diamond!A}[u]$, pois
         $Ruv$.}{} Para $C_2$: \iftag{prvBox}{se $\Box!A \in \Gamma$ e
         $\mSat{M}{\Box!A}[v]$, então $Ruv$ implica $Rvu$ por simetria;
@@ -129,7 +132,7 @@ satisfazem $C_1(u,v)$ e $C_2(u,v)$ do que apenas $C_1(u,v)$.
 \end{proof}
 
 \begin{prob}
-  Complete a demonstração de \olref[nml][fil][acc]{thm:more-filtrations}.
+  Complete a prova do \olref[nml][fil][acc]{thm:more-filtrations}.
 \end{prob}
 
 \end{document}
