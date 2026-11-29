@@ -41,7 +41,7 @@ Seja $\delta$ uma !!{derivation} de $!A$. Procedemos por
 indução sobre o número de inferências em~$\delta$.
 
 Para a base da indução, mostramos a alegação\ntrad{alegacao} quando o número de
-inferências é~$0$. Neste caso, $\delta$ consiste apenas de uma única
+inferências é~$0$. Neste caso, $\delta$ consiste apenas em uma única
 !!{sentence}~$!A$, i.e., uma hipótese. Essa hipótese é
 !!{undischarged}, pois hipóteses só podem ser !!{discharged}s por
 inferências, e não há inferências.  Assim, qualquer
@@ -50,7 +50,7 @@ que satisfaz todas as hipóteses !!{undischarged}s da prova
 também satisfaz~$!A$.
 
 Agora o passo indutivo. Suponha que $\delta$ contém~$n$
-inferências. A(s) premissa(s) da inferência mais abaixo são !!{derive}das
+inferências. A(s) premissa(s) da inferência mais abaixo são !!{derivada}s
 usando sub-!!{derivation}s, cada uma das quais contém menos de~$n$
 inferências.  Supomos a hipótese de indução: as premissas da
 inferência mais abaixo seguem das hipóteses !!{undischarged}s das
@@ -199,7 +199,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $!A(a)$ é apenas $\Subst{!A(x)}{a}{x}$). Assim,
   $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, pela
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Mas $s$
-  foi uma atribuição de variáveis arbitrária, de modo que
+  era uma atribuição de variáveis arbitrária, de modo que
   $\Sat{M}{\lforall[x][!A(x)]}$.
   
 \item A última inferência é \Intro{\lexists}: Exercício.
@@ -237,7 +237,7 @@ Agora consideremos as possíveis inferências com várias premissas:
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, pois $\Gamma_1 \Entails !A$, e
   como $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_2}$,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, pois $\Gamma_2 \Entails
-  !B$. Juntas, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
+  !B$. Em conjunto, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
   
 \item A última inferência é \Elim{\lor}: Exercício.
 

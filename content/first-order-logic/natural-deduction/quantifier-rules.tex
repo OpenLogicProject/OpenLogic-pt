@@ -26,7 +26,7 @@
 
 Nas regras para~$\lforall$, $t$ é um termo fechado (um termo que não
 contém nenhuma variável), e $a$~é !!a{constant} que não
-ocorre na conclusão~$\lforall[x][!A(x)]$, nem em qualquer hipótese
+ocorre na conclusão~$\lforall[x][!A(x)]$, nem em nenhuma hipótese
 que esteja !!{undischarged} na !!{derivation} que termina com a
 premissa~$!A(a)$. Chamamos $a$ de \emph{variável própria} da
 inferência \Intro{\lforall}.\footnote{Usamos o termo ``variável própria''
@@ -51,12 +51,12 @@ históricas.}
 
 Novamente, $t$ é um termo fechado, e $a$ é !!a{constant} que não
 ocorre na premissa $\lexists[x][!A(x)]$, na conclusão~$!C$, nem em
-qualquer hipótese que esteja !!{undischarged} nas !!{derivation}s que terminam
+nenhuma hipótese que esteja !!{undischarged} nas !!{derivation}s que terminam
 com as duas premissas (além das hipóteses $!A(a)$). Chamamos
 $a$ de \emph{variável própria} da inferência \Elim{\lexists}.
 
 A condição de que uma variável própria não ocorra nem nas premissas nem
-em qualquer hipótese que esteja !!{undischarged} nas !!{derivation}s
+em nenhuma hipótese que esteja !!{undischarged} nas !!{derivation}s
 que levam às premissas para a inferência \Intro{\lforall} ou \Elim{\lexists}
 é chamada de \emph{condição de variável própria}.
 
@@ -73,11 +73,11 @@ poderíamos também escrever a regra $\Intro\lexists$ como:
 Note que $t$ pode já ocorrer em~$!A$, p.ex., $!A$~poderia
 ser~$\Atom{\Obj P}{t,x}$.  Assim, inferir $\lexists[x][\Atom{\Obj
 P}{t,x}]$ de~$\Atom{\Obj P}{t,t}$ é uma aplicação correta
-de~$\Intro\lexists$---pode-se ``substituir'' uma ou mais, e não
-necessariamente todas, as ocorrências de~$t$ na premissa pela
+de~$\Intro\lexists$---você pode ``substituir'' uma ou mais
+ocorrências de~$t$ na premissa, e não necessariamente todas, pela
 !!{variable}~$x$ ligada. Contudo, as condições de variável própria em
 $\Intro\lforall$ e~$\Elim\lexists$ exigem que o !!{constant}~$a$
-não ocorra em~$!A$. Portanto, não se pode inferir corretamente
+não ocorra em~$!A$. Portanto, você não pode inferir corretamente
 $\lforall[x][\Atom{\Obj P}{a,x}]$ de $\Atom{\Obj P}{a,a}$
 usando~$\Intro\lforall$.
 \end{explain}
