@@ -10,7 +10,7 @@
 \section{Ordens Lineares Densas}
 
 \begin{defn}
-  Uma \emph{ordem linear densa sem extremos} é !!a{structure}
+  Uma \emph{ordenação linear densa sem extremos} é !!a{structure}
   $\Struct{M}$, para a !!{language} que contém um único
   !!{predicate} de 2 lugares~$<$, que satisfaz as seguintes sentenças:
   \begin{enumerate}
@@ -26,12 +26,12 @@
 \end{defn}
 
 \begin{thm}\ollabel{thm:cantorQ}
-  Quaisquer duas ordens lineares densas !!{enumerable}s sem
+  Quaisquer duas ordenações lineares densas !!{enumerable}s sem
   extremos são isomorfas.
 \end{thm}
 
 \begin{proof}
-  Sejam $\Struct{M_1}$ e $\Struct{M_2}$ ordens lineares densas !!{enumerable}s
+  Sejam $\Struct{M_1}$ e $\Struct{M_2}$ ordenações lineares densas !!{enumerable}s
   sem extremos, com ${<_1} = \Assign{<}{M_1}$ e ${<_2} =
   \Assign{<}{M_2}$, e seja $\PIso{I}$ o conjunto de todos os isomorfismos
   parciais entre elas. $\PIso{I}$ não é vazio, pois ao menos
@@ -53,7 +53,7 @@
    \Domain{M_2}$ tal que $b_i <_2 b <_2 b_{i+1}$.
   \end{enumerate}
   Sempre é possível encontrar um $b$ com a propriedade desejada, pois
-  $\Struct{M_2}$ é uma ordem linear densa sem extremos. Defina
+  $\Struct{M_2}$ é uma ordenação linear densa sem extremos. Defina
   $q = p \cup \{ \langle a, b \rangle \}$, de modo que $q \in \PIso{I}$ é
   a extensão desejada de $p$. Isso estabelece a propriedade de Ida.
   A propriedade de Volta é semelhante. Portanto, $\Struct{M_1} \iso[p]
@@ -67,14 +67,14 @@
 \end{prob}
 
 \begin{rem}
-  Seja $\Struct{S}$ qualquer ordem linear densa !!{enumerable} sem
+  Seja $\Struct{S}$ qualquer ordenação linear densa !!{enumerable} sem
   extremos. Então (pelo \olref{thm:cantorQ}) $\Struct{S} \iso
-  \Struct{Q}$, em que $\Struct{Q} = (\Rat, <)$ é a ordem linear densa !!{enumerable}
+  \Struct{Q}$, em que $\Struct{Q} = (\Rat, <)$ é a ordenação linear densa !!{enumerable}
   cujo domínio é o conjunto $\Rat$ dos números racionais.
   Agora, considere novamente a !!{structure}~$\Struct{R} =
   (\Real, <)$ da \olref[thm]{remark:R}. Vimos que existe
   !!a{structure}~$\Struct{S}$ !!{enumerable} tal que $\Struct{R}
-  \elemequiv \Struct{S}$. Mas $\Struct{S}$ é uma ordem
+  \elemequiv \Struct{S}$. Mas $\Struct{S}$ é uma ordenação
   linear densa !!{enumerable} sem extremos e, portanto, é isomorfa (e,
   consequentemente, elementarmente equivalente) à !!{structure}~$\Struct{Q}$. Pela
   transitividade da equivalência elementar, $\Struct{R} \elemequiv
