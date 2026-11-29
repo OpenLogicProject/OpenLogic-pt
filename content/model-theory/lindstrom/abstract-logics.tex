@@ -71,7 +71,7 @@ $\Lang{L}$ é \emph{normal} se satisfaz as seguintes propriedades:
   para cada !!{structure}~$\Struct{M}$ e !!{sentence}~$!E$,
   $\Struct{M} \models_L !E$ se, e somente se,
   $\Struct{M}' \models_L !E'$, onde $\Struct{M}'$ é a
-  $\Lang{L}'$-!!{structure} correspondente a $\Lang{L}$ e
+  $\Lang{L}'$-!!{structure} correspondente a $\Struct{M}$ e
   $!E' \in L(\Lang{L}')$.
 \item (\emph{Propriedade Booleana}) A lógica abstrata
   $\tuple{L, \models_L}$ é fechada sob os conectivos booleanos no
@@ -93,7 +93,7 @@ $\Lang{L}$ é \emph{normal} se satisfaz as seguintes propriedades:
   $!E \in L(\Lang{L})$ e símbolos $R$, $c_1$, \dots, $c_n$ que não
   estão em $\Lang{L}$, existe !!a{sentence}
   $!F \in L(\Lang{L} \cup \{R,c_1,\ldots,c_n\})$, chamada
-  \emph{relativização} de $!E$ a $\Atom{R}{x, c_1, \dots c_n}$, tal
+  \emph{relativização} de $!E$ a $\Atom{R}{x, c_1, \dots, c_n}$, tal
   que, para cada !!{structure}~$\Struct{M}$:
   \[
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ se, e
