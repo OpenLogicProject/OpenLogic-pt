@@ -10,7 +10,7 @@
 \olsection{Funções \usetoken{P}{lambda definable} são Fechadas sob Recursão Primitiva}
 
 Quando chegamos à recursão primitiva, finalmente precisamos trabalhar um
-pouco. Teremos de avançar por etapas. Como antes, na suposição de que já temos
+pouco. Teremos de avançar por estágios. Como antes, na suposição de que já temos
 termos $G$ e $H$ que !!{lambda define}s as funções $g$ e~$h$,
 respectivamente, queremos um termo $H$ que $\lambda$-defina a função~$f$
 definida por
@@ -111,7 +111,7 @@ temos
 \item $\num{0} (T, \tuple{\num 0, G}) \equiv \tuple{\num{0}, G}$
 \item $F(\num{0}) \equiv G$
 \end{enumerate}
-Por indução em~$n$, podemos mostrar que, para cada número natural, vale o
+Por indução sobre~$n$, podemos mostrar que, para cada número natural, vale o
 seguinte:
 \begin{enumerate}
 \item $\num{n+1}(T, \tuple{\num{0}, G}) \equiv \tuple{\num{n+1}, F(\num{n+1})}$
