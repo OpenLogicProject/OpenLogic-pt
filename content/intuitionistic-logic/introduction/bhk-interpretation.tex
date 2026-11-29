@@ -94,13 +94,13 @@ Apresentemos uma construção de $((!A \land !B) \lif !C) \lif (!A \lif
 (!B \lif !C))$, i.e., uma função $f$ que transforma uma construção~$g$
 de $(!A \land !B) \lif !C$ em uma construção de $(!A \lif (!B \lif
 !C))$. A construção $g$ é ela própria uma função (de construções de
-$!A \land !B$ para construções de~$C$). E a saída $f(g)$ é uma
+$!A \land !B$ para construções de~$!C$). E a saída $f(g)$ é uma
 função~$h_g$ de construções de $!A$ para funções de construções
 de~$!B$ para construções de~$!C$.
 
 Certo, isso é confuso. Temos de construir uma certa função $h_g$, que
 será a saída de $f$ para a entrada~$g$. A entrada de~$h_g$ é uma
-construção~$M$ de~$!A$. A saída de $h_g(M)$ deve ser uma função~$k_M$
+construção~$M$ de~$!A$. A saída de $h_g(M)$ deve ser uma função~$k_{g,M}$
 de construções~$N$ de~$!B$ para construções de~$!C$. Seja
 $k_{g,M}(N) = g(\tuple{M, N})$. Lembre-se de que $\tuple{M, N}$ é uma
 construção de~$!A \land !B$. Assim, $k_{g,M}$ é uma construção de
