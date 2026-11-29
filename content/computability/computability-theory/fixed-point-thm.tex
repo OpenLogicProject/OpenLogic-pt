@@ -52,14 +52,14 @@ para provar contradições.
 
 O \olref{lem:fixed-equiv} apresenta duas maneiras equivalentes de
 enunciar o teorema do ponto fixo. Do ponto de vista lógico, a
-equivalência dos enunciados decorre do fato de ambos serem verdadeiros;
-mas o que realmente queremos dizer é que cada um decorre diretamente
-do outro, de modo que podem ser tomados como enunciados alternativos
+equivalência das afirmações segue do fato de ambas serem verdadeiras;
+mas o que realmente queremos dizer é que cada uma segue diretamente
+da outra, de modo que podem ser tomadas como enunciados alternativos
 do mesmo teorema.
 
 \begin{lem}
 \ollabel{lem:fixed-equiv}
-Os seguintes enunciados são equivalentes:
+As seguintes afirmações são equivalentes:
 \begin{enumerate}
 \item Para toda função parcial computável $g(x,y)$, existe um
   índice~$e$ tal que, para todo~$y$,
@@ -95,9 +95,9 @@ Isso conclui a prova.
 \end{proof}
 
 \begin{explain}
-Antes de mostrar que o enunciado (1) é verdadeiro (e, portanto, (2)
-também), considere como ele é bizarro. Pense em $e$ como um programa
-de computador; o enunciado (1) diz que, dada qualquer $g(x,y)$
+Antes de mostrar que a afirmação (1) é verdadeira (e, portanto, (2)
+também), considere como ela é bizarra. Pense em $e$ como um programa
+de computador; a afirmação (1) diz que, dada qualquer $g(x,y)$
 parcial computável, você pode encontrar um programa de
 computador $e$ que computa $g_e(y) \simeq g(e,y)$. Em outras palavras,
 você pode encontrar um programa de computador que computa uma função
@@ -105,8 +105,8 @@ que faz referência ao próprio programa.
 \end{explain}
 
 \begin{thm}
-Os dois enunciados do \olref{lem:fixed-equiv} são
-verdadeiros. Especificamente, para toda função parcial computável
+As duas afirmações do \olref{lem:fixed-equiv} são
+verdadeiras. Especificamente, para toda função parcial computável
 $g(x,y)$, existe um índice~$e$ tal que, para todo~$y$,
 \[
 \cfind{e}(y) \simeq g(e,y).
@@ -149,7 +149,7 @@ $e = \fn{diag}(\gn{l})$. Então, para todo $y$, temos
 & \simeq g(\fn{diag}(\gn{l}),y) \\
 & \simeq g(e, y),
 \end{align*}
-como queríamos.
+como requerido.
 \end{proof}
 
 \begin{explain}
