@@ -8,15 +8,15 @@
 
 \olfileid[pt]{int}{sem}{sem}
 
-\olsection{Noções semânticas}
+\olsection{Noções Semânticas}
 
 \begin{defn}
   Dizemos que $!A$ é \emph{verdadeira no modelo
   $\mModel{M} = \tuple{W,R,V}$,} $\mSat{M}{!A}$, sse
   $\mSat{M}{!A}[w]$ para todo $w \in W$. $!A$ é \emph{válida},
-  $\Entails !A$, sse é verdadeira em todos os modelos. Dizemos que um
-  conjunto de !!{formula}s~$\Gamma$ \emph{implica}~$!A$, $\Gamma
-  \Entails !A$, sse, para todo modelo~$\mModel{M}$ e todo~$w$ tais
+  $\Entails !A$, sse é verdadeira em todos os modelos. Dizemos que
+  $!A$ é \emph{consequência} de um conjunto de !!{formula}s~$\Gamma$,
+  $\Gamma \Entails !A$, sse para todo modelo~$\mModel{M}$ e todo~$w$ tais
   que $\mSat{M}{\Gamma}[w]$, $\mSat{M}{!A}[w]$.
 \end{defn}
 
@@ -66,10 +66,10 @@
 \end{prop}
 
 \begin{proof}
-  Suponha $\mSat{M}{\Gamma}[w]$. Pela \olref{prop:restrict} aplicada
+  Suponha que $\mSat{M}{\Gamma}[w]$. Pela \olref{prop:restrict} aplicada
   a todo~$!B \in \Gamma$, temos $\mSat{M_w}{\Gamma}$. Pela hipótese,
-  temos $\mSat{M_w}{!A}$. Aplicando novamente
-  \olref{prop:restrict}, obtemos $\mSat{M}{!A}[w]$.
+  temos $\mSat{M_w}{!A}$. Pela \olref{prop:restrict} novamente,
+  obtemos $\mSat{M}{!A}[w]$.
 \end{proof}
 
 \end{document}

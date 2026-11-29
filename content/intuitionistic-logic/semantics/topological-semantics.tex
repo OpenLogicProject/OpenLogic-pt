@@ -8,7 +8,7 @@
 
 \olfileid[pt]{int}{sem}{top}
 
-\olsection{Semântica topológica}
+\olsection{Semântica Topológica}
 
 Outra maneira de fornecer uma semântica para a lógica intuicionista é
 usar o conceito matemático de topologia.
@@ -23,15 +23,15 @@ usar o conceito matemático de topologia.
   \item O conjunto vazio e o espaço inteiro são abertos: $\emptyset$, $X \in
     \Top{O}$.
   \item Os conjuntos abertos são fechados sob interseções finitas: se
-    $U$, $V \in \Top{O}$, então $U \cap V \in \Top{O}$.
+    $U$, $V \in \Top{O}$, então $U \cap V \in \Top{O}$
   \item Os conjuntos abertos são fechados sob uniões arbitrárias: se
     $U_i \in \Top{O}$ para todo $i \in I$, então $\bigcup \Setabs{U_i}{i \in
       I} \in \Top{O}$.
   \end{enumerate}
 \end{defn}
 
-Podemos escrever $X$ para uma topologia quando a coleção de conjuntos
-abertos puder ser inferida do contexto; observe, ainda assim, que $X$
+Podemos escrever $X$ para uma topologia se a coleção de conjuntos
+abertos puder ser inferida do contexto; note que, ainda assim, $X$
 só pode ser chamado de topologia depois de ser dotado de conjuntos
 abertos.
 
@@ -59,7 +59,7 @@ abertos.
   \]
 \end{defn}
 
-Observe que o interior de qualquer conjunto é sempre aberto, pois é
+Note que o interior de qualquer conjunto é sempre aberto, pois é
 uma união de conjuntos abertos. Portanto, $\Prop{X}{!A}$ é sempre um
 conjunto aberto.
 
@@ -70,13 +70,13 @@ avaliadas. O conjunto de todos os pontos nos quais $!A$ é verdadeira é
 a proposição expressa por~$!A$. Nem todo conjunto de pontos é uma
 proposição possível; somente os !!{element}s de $\Top{O}$ o são.
 $!A \Entails !B$ sse $!B$ é verdadeira em todo ponto no qual~$!A$ é
-verdadeira, O.s.\@, $\Prop{X}{!A} \subseteq \Prop{X}{!B}$, para
+verdadeira, i.e., $\Prop{X}{!A} \subseteq \Prop{X}{!B}$, para
 todo~$X$. A afirmação absurda~$\lfalse$ nunca é verdadeira; portanto,
 $\Prop{X}{\lfalse} = \emptyset$.
 
 Como devem as proposições expressas por $!B \land !C$, $!B \lor !C$
 e $!B \lif !C$ relacionar-se com as expressas por $!B$ e~$!C$ para que
-valham as leis intuicionisticamente válidas, O.s.\@, para que
+valham as leis intuicionisticamente válidas, i.e., para que
 $!A \Proves !B$ sse $\Prop{X}{!A} \subset \Prop{X}{!B}$? Exigimos
 $\lfalse \Proves !A$ para todo $!A$, o que é satisfeito porque
 $\emptyset \subseteq U$ para todo $U$. Como $!B \land !C \Proves !B$,
@@ -89,8 +89,9 @@ $\Prop{X}{!C} \subseteq \Prop{X}{!B \lor !C}$. O menor conjunto~$W$
 tal que $U \subseteq W$ e $V \subseteq W$ é $U \cup V$.
 
 A definição de $\lif$ é delicada: $!A \lif !B$ expressa a proposição
-mais fraca que, combinada com $!A$, implica $!B$. Que $!A \lif !B$,
-combinada com $!A$, implica~$!B$ fica claro por
+mais fraca que, combinada com $!A$, tem $!B$ como consequência. Que
+$!A \lif !B$, combinada com $!A$, tem~$!B$ como consequência fica claro
+por
 $(!A \lif !B) \land !A \Proves !B $. Assim, $\Prop{X}{!A \lif !B}$
 deve ser o maior conjunto aberto tal que
 $\Prop{X}{!A \lif !B} \cap \Prop{X}{!A} \subset \Prop{X}{!B}$, o que

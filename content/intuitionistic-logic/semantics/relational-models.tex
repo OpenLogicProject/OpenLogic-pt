@@ -20,12 +20,12 @@ consequência. Uma dessas semânticas é dada por !!{relational model}s.
   !!^a{relational model} para a lógica proposicional intuicionista é
   uma tripla $\mModel{M} = \tuple{W, R, V}$, em que
   \begin{enumerate}
-  \item $W$ é um conjunto não vazio;
-  \item $R$ é uma ordem parcial (O.s.\@, uma relação binária reflexiva,
-    antissimétrica e transitiva) sobre~$W$; e
+  \item $W$ é um conjunto não vazio,
+  \item $R$ é uma ordem parcial (i.e., uma relação binária reflexiva,
+    antissimétrica e transitiva) em~$W$, e
   \item $V$ é uma função que atribui a cada !!{propositional
     variable}~$p$ um subconjunto de~$W$, de modo que
-  \item $V$ é monotônica em relação a $R$, O.s.\@, se $w
+  \item $V$ é monótona em relação a $R$, i.e., se $w
     \in V(p)$ e $Rww'$, então $w' \in V(p)$.
   \end{enumerate}
 \end{defn}
@@ -42,7 +42,7 @@ consequência. Uma dessas semânticas é dada por !!{relational model}s.
     $\mSat{M}{!B}[w]$ e $\mSat{M}{!C}[w]$}.
   \item \indcase{!A}{!B \lor !C}{$\mSat{M}{\indfrm}[w]$ sse
     $\mSat{M}{!B}[w]$ ou $\mSat{M}{!C}[w]$ (ou ambos)}.
-  \item \indcase{!A}{!B \lif !C}{$\mSat{M}{\indfrm}[w]$ sse, para todo
+  \item \indcase{!A}{!B \lif !C}{$\mSat{M}{\indfrm}[w]$ sse para todo
     $w'$ tal que $Rww'$, não $\mSat{M}{!B}[w']$ ou
     $\mSat{M}{!C}[w']$} (ou ambos).
   \end{enumerate}
@@ -57,7 +57,7 @@ consequência. Uma dessas semânticas é dada por !!{relational model}s.
 \end{prob}
 
 \begin{prop}\ollabel{prop:true-monotonic}
-  A verdade nos mundos é monotônica em relação a~$R$, O.s.\@, se
+  A verdade nos mundos é monotônica em relação a~$R$, i.e., se
   $\mSat{M}{!A}[w]$ e $Rww'$, então $\mSat{M}{!A}[w']$.
 \end{prop}
 
