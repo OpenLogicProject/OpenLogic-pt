@@ -21,7 +21,7 @@ Fechamos este capítulo extraindo alguns resultados da Substituição. O primeir
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	Usando a primeira conjuntiva de $\psi(X)$, sempre que $\Th{T} \Proves \sigma$, temos que $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Então, por \eqref{Mpsi}:
+	Usando o primeiro conjuntando de $\psi(X)$, sempre que $\Th{T} \Proves \sigma$, temos que $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Então, por \eqref{Mpsi}:
 	\begin{align*}
 		\Th{T} &\Proves \forall X(\psi(X) \lif (\exists N \psi(N))^X)\\
 	\intertext{Usando isso, e \eqref{Mpsi} novamente:}
@@ -44,7 +44,7 @@ Eis um resultado semelhante, notado por \citet[223]{Potter2004}:
 
 	Como no \olref{zfnotfinitely}, podemos estabelecer o esquema de que, sempre que $\Th{T} \Proves \sigma$, temos que $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Terminamos então nossa prova, exatamente como no \olref{zfnotfinitely}.
 
-	No entanto, estabelecer o esquema envolve um pouco mais de trabalho do que no \olref{zfnotfinitely}. Afinal, as instâncias de Separação estão em $\Th{T}$, mas não são conjuntivas de $\theta$. Contudo, podemos superar esse obstáculo provando que $\Th{T} \Proves \forall X(X\text{ é transitivo} \lif \sigma^X)$, para toda instância de Separação $\sigma$. Deixamos isso para o leitor.
+	No entanto, estabelecer o esquema envolve um pouco mais de trabalho do que no \olref{zfnotfinitely}. Afinal, as instâncias de Separação estão em $\Th{T}$, mas não são conjuntandos de $\theta$. Contudo, podemos superar esse obstáculo provando que $\Th{T} \Proves \forall X(X\text{ é transitivo} \lif \sigma^X)$, para toda instância de Separação $\sigma$. Deixamos isso para o leitor.
 \end{proof}
 \begin{prob}
 	Mostre que, para toda instância de Separação $\sigma$, temos: $\Z \Proves \forall X(X\text{ é transitivo} \lif \sigma^X)$. (Usamos esse esquema na \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}.)
