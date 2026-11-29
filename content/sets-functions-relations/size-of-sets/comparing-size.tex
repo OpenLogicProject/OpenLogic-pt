@@ -11,9 +11,9 @@
 \olsection{Conjuntos de Tamanhos Diferentes e o Teorema de Cantor}
 
 \begin{explain}
-Apresentamos uma formulação precisa da ideia de que dois conjuntos têm o mesmo
-tamanho. Também podemos precisar a ideia de que um conjunto é menor que outro. A
-nossa definição de ``é menor do que (ou equinumeroso)'' exigirá, em vez de
+Apresentamos uma afirmação precisa da ideia de que dois conjuntos têm o mesmo
+tamanho. Também podemos apresentar uma afirmação precisa da ideia de que um
+conjunto é menor que outro. A nossa definição de ``é menor do que (ou equinumeroso)'' exigirá, em vez de
 !!a{bijection} entre os conjuntos, !!a{injection} do primeiro para o segundo. Se
 tal função existir, o tamanho do primeiro conjunto é menor ou igual ao do
 segundo. Intuitivamente, !!a{injection} de um conjunto em outro garante que a
@@ -27,8 +27,8 @@ $A$ \emph{não é maior do que}~$B$, escrevendo-se $\cardle{A}{B}$, sse existir
 !!a{injection} $f \colon A \to B$.
 \end{defn}
 
-É claro que isto é uma relação reflexiva e transitiva, mas não simétrica (fica
-como exercício). Podemos ainda introduzir uma noção que diz que um conjunto é
+É claro que isto é uma relação reflexiva e transitiva, mas não simétrica (isto é
+deixado como exercício). Podemos ainda introduzir uma noção que diz que um conjunto é
 (estritamente) menor que outro.
 
 \begin{defn}
@@ -37,7 +37,7 @@ $A$ é \emph{menor do que}~$B$, escrevendo-se $\cardless{A}{B}$, sse existir
 i.e., $\cardle{A}{B}$ e $\cardneq{A}{B}$.
 \end{defn}
 
-É claro que esta relação é irreflexiva e transitiva. (Também fica como
+É claro que esta relação é irreflexiva e transitiva. (Isto é deixado como
 exercício.) Com esta notação, um conjunto $A$ é !!{enumerable} sse
 $\cardle{A}{\Nat}$, e $A$ é !!{nonenumerable} sse $\cardless{\Nat}{A}$. Isto
 permite reformular o
@@ -54,7 +54,7 @@ $\cardless{A}{\Pow{A}}$, para qualquer conjunto $A$.
 \end{thm}
 
 \begin{proof}
-A aplicação $f(x) = \{x\}$ é !!a{injection} $f \colon A \to \Pow{A}$, pois se $x
+O mapa $f(x) = \{x\}$ é !!a{injection} $f \colon A \to \Pow{A}$, pois se $x
 \neq y$, então também $\{x\} \neq \{y\}$ por extensionalidade, logo $f(x) \neq
 f(y)$. Temos pois $\cardle{A}{\Pow{A}}$.
 
@@ -69,19 +69,19 @@ uma prova mais curta alinhada com a \olref[nen-alt]{sec}.
   Suponhamos que $g\colon A \to \Pow{A}$. Como $g$ é total, todo $x \in A$ é
   mapeado para um subconjunto $g(x) \subseteq A$. Podemos mostrar que $g$ não pode
   ser sobrejetora. Para isso, definimos um subconjunto~$\overline{A} \subseteq A$
-  que, por definição, não pode estar no contradomínio de~$g$. Seja
+  que, por definição, não pode estar na imagem de~$g$. Seja
   \[
   \overline{A} = \Setabs{x \in A}{x \notin g(x)}.
   \]
   Como $g(x)$ está definido para todo $x \in A$, $\overline{A}$ é claramente um
-  subconjunto bem definido de~$A$. Mas não pode estar no contradomínio de~$g$.
+  subconjunto bem definido de~$A$. Mas não pode estar na imagem de~$g$.
   Seja $x \in A$ arbitrário; mostramos que $\overline{A} \neq g(x)$. Se $x \in
   g(x)$, então não satisfaz $x \notin g(x)$, logo, pela definição de~$\overline{A}$,
   temos $x \notin \overline{A}$. Se $x \in \overline{A}$, tem de satisfazer a
   propriedade definidora de~$\overline{A}$, i.e., $x \in A$ e $x \notin g(x)$.
   Como $x$ era arbitrário, isto mostra que, para cada $x \in A$, $x \in g(x)$ sse
   $x \notin \overline{A}$, logo $g(x) \neq \overline{A}$. Em outras palavras,
-  $\overline{A}$ não pode estar no contradomínio de~$g$, o que contradiz a
+  $\overline{A}$ não pode estar na imagem de~$g$, o que contradiz a
   suposição de que~$g$ é sobrejetora.}{Resta mostrar que
   $\cardneq{A}{\Pow{A}}$. Por \emph{redução ao absurdo}, suponhamos $\cardeq{A}{\Pow{A}}$,
   i.e., que existe alguma !!{bijection} $g \colon A \to \Pow{A}$. Consideremos:
@@ -109,8 +109,8 @@ uma prova mais curta alinhada com a \olref[nen-alt]{sec}.
   de~$g(x)$ para cada $x \in A$, porque $x \in g(x)$ sse $x \notin \overline{A}$.
   De novo, há sempre !!a{element} de~$A$ que é !!a{element} de um entre $g(x)$ e
   $\overline{A}$ mas não do outro. E tal como $\overline{Z}$ portanto não pode
-  estar na lista $Z_1$, $Z_2$, \dots, $\overline{A}$ não pode estar no
-  contradomínio de~$g$.}{}
+  estar na lista $Z_1$, $Z_2$, \dots, $\overline{A}$ não pode estar na
+  imagem de~$g$.}{}
 
 \oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{É instrutivo comparar a prova do
   \olref{thm:cantor} com a do \olref[nen-alt]{thm:nonenum-pownat}. Ali mostramos
