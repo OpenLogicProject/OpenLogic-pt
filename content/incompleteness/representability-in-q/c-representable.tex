@@ -15,13 +15,13 @@ $f(x_0,\dots,x_{k-1})$ em $C$ uma fórmula
 $!A_f(x_0,\dots,x_{k-1},y)$ que a represente.
 
 \begin{lem}
-Dados números naturais $n$ e $m$, se $n \neq m$, então $Q \Proves \num
+Dados números naturais $n$ e $m$, se $n \neq m$, então $\Th{Q} \Proves \num
 n \neq \num m$.
 \end{lem}
 
 \begin{proof}
 Use indução sobre $n$ para mostrar que, para todo $m$, se $n \neq m$, então
-$Q \Proves \eq/[\num n][\num m]$.
+$\Th{Q} \Proves \eq/[\num n][\num m]$.
 
 No caso base, $n = 0$. Se $m$ não é igual a $0$, então $m = k + 1$ para
 algum número natural $k$. Temos um axioma que afirma
@@ -50,7 +50,7 @@ geral exige algum cuidado. Note também que, embora estejamos usando
 indução, trata-se de indução \emph{fora} de $\Th{Q}$.
 
 Seremos capazes de representar o zero, o sucessor, a soma, o produto, a
-função característica da igualdade e as projeções. Em cada caso, a função
+função característica da igualdade e as projeções. Em cada caso, a fórmula
 representante apropriada é inteiramente direta; por exemplo, o zero é
 representado pela fórmula
 \[
@@ -179,7 +179,7 @@ conversamente, em qualquer sistema de !!{derivation} no qual a noção de
 prova seja computável, toda função representável é computável.
 Assim, por exemplo, o conjunto das funções computáveis pode ser
 caracterizado como o conjunto das funções representadas na aritmética de
-Peano ou até mesmo na teoria dos conjuntos de Zermelo Fraenkel. Como
+Peano ou até mesmo na teoria dos conjuntos de Zermelo--Fraenkel. Como
 G\"odel observou, isso é um tanto surpreendente. Veremos que, no que diz
 respeito à demonstrabilidade, as questões são muito sensíveis a qual teoria
 você considera; grosso modo, quanto mais fortes os axiomas, mais você consegue

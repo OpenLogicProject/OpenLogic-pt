@@ -113,7 +113,7 @@ Dados os termos $t_1$ e $t_2$, fixamos $n = \Value{t_1}{N}$ e
 $m = \Value{t_2}{N}$.
 
 Suponha $!A \ident t_1 = t_2$. Pelo \olref{lem:q-proves-clterm-id},
-$\Th{Q} \Proves \eq[t_1][\num n]$ e $\Th{Q} \Proves \eq[t_2][\num n]$.
+$\Th{Q} \Proves \eq[t_1][\num n]$ e $\Th{Q} \Proves \eq[t_2][\num m]$.
 Se $n = m$, então $\Th{Q} \Proves \eq[\num n][\num m]$ e, portanto,
 $\Th{Q} \Proves \eq[t_1][t_2]$ pela transitividade da identidade.
 Se $n \neq m$, então $\Th{Q} \Proves \eq/[\num n][\num m]$ e,
@@ -144,10 +144,10 @@ $\Th{Q} \Proves \eq[t_2][\num m]$, $\eq[z' + \num n][\num m]$.
 %
 Por uma indução externa sobre~$m$, usando~$!Q_5$,
 $\eq[z' + \num{n - m}][\Obj 0]$.
-Se $m = n$, então $\eq/[z'][\Obj 0]$, o que produz uma contradição
-por~$!Q_3$. Se $m < n$, então
+Se $m = n$, então $\eq[z'][\Obj 0]$, o que produz uma contradição
+por~$!Q_2$. Se $m < n$, então
 $\eq[(z' + \num{n - m - 1})'][\Obj 0]$ novamente por~$!Q_5$, o que
-produz uma contradição por~$!Q_3$. Logo,
+produz uma contradição por~$!Q_2$. Logo,
 $\Th{Q} \Proves \lnot(t_1 < t_2)$.
 \end{proof}
 
@@ -287,7 +287,7 @@ $\Th{Q} \Proves !A$.
 \end{thm}
 
 \begin{proof}
-Se $\lexists{x}!A(x)$ é !!a{sentence} $\Sigma_1$ verdadeira
+Se $\lexists[x][!A(x)]$ é !!a{sentence} $\Sigma_1$ verdadeira
 em~$\Struct{N}$, então existem um número natural~$n$ e uma atribuição
 de variáveis~$s$ tais que $s(x) = n$ e $\Sat{N}{!A(x)}[s]$. Pelos
 fatos usuais sobre a relação de satisfação, segue-se que

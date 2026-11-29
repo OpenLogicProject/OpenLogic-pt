@@ -16,7 +16,7 @@ em~$\Th{Q}$.
 \begin{lem}\ollabel{lem:rep-q}
   Se $f(x_0,
   \dots, x_k)$ é representável em~$\Th{Q}$, existe
-  !!a{formula}~$!A(x_0, \dots, x_k, y)$ tal que
+  !!a{formula}~$!A_f(x_0, \dots, x_k, y)$ tal que
   \[
   \Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})
   \quad\text{sse}\quad m = f(n_0, \dots, n_k).
@@ -32,7 +32,7 @@ $m \neq f(n_0, \dots, n_k)$. Seja $l = f(n_0, \dots, n_k)$. Pela
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:a}, $\Th{Q}
 \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{l})$. Pela
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:b},
-$\lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif \num{l} =
+$\Th{Q} \Proves \lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif \num{l} =
 y)]$. Usando lógica e a suposição de que $\Th{Q} \Proves
 !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})$, obtemos que $\Th{Q}
 \Proves \eq[\num{l}][\num{m}]$. Por outro lado, pelo
@@ -96,8 +96,8 @@ R(n_0, \dots, n_k, s) \quad\text{sse}\quad \Prf[\Th{Q}]((s)_0, A(n_0,
 \]
 Se encontrarmos um~$s$ tal que $R(n_0, \dots, n_k, s)$ vale, teremos
 encontrado um par de números---$(s)_0$ e~$(s)_1$---tal que $(s)_0$ é o
-número de G\"odel de !!a{derivation} de~$A_f(\num{n_0}, \dots,
-\num{n_k}, (s)_1)$. Assim, procurar~$s$ é como procurar o par $d$
+número de G\"odel de !!a{derivation} de~$!A_f(\num{n_0}, \dots,
+\num{n_k}, \num{(s)_1})$. Assim, procurar~$s$ é como procurar o par $d$
 e $m$ na prova informal. E uma função computável que ``procure'' tal
 $s$ pode ser definida por minimização regular. Note que $R$ é
 regular: para todos $n_0$, \dots, $n_k$, existe !!a{derivation}~$\delta$

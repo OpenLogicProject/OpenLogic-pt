@@ -15,7 +15,7 @@ a cada função básica $k$-ária $f(x_0,\dots,x_{k-1})$ !!a{formula}
 $!A_f(x_0,\dots,x_{k-1},y)$ que a represente.
 
 Poderemos representar zero, sucessor, adição, multiplicação, a função
-característica da igualdade e as projeções. Em cada caso, a função
+característica da igualdade e as projeções. Em cada caso, a fórmula
 representante adequada é inteiramente direta; por exemplo, o zero é
 representado pela fórmula $y = \Obj 0$, o sucessor é representado pela
 !!{formula} $x_0' = y$ e a adição é representada pela !!{formula}
@@ -77,13 +77,13 @@ $n \neq m$, então $\Th{Q} \Proves \eq/[\num n][\num m]$.
 
 \begin{proof}
 Use indução sobre $n$ para mostrar que, para todo $m$, se $n \neq m$,
-então $Q \Proves \eq/[\num n][\num m]$.
+então $\Th{Q} \Proves \eq/[\num n][\num m]$.
 
 No caso base, $n = 0$. Se $m$ não é igual a $0$, então $m = k + 1$
 para algum número natural $k$. Temos um axioma que diz
-$\lforall[x][\eq/[0][x']]$. Por um axioma de quantificador,
+$\lforall[x][\eq/[\Obj 0][x']]$. Por um axioma de quantificador,
 substituindo $x$ por $\num k$, podemos concluir
-$\eq/[0][\num k']$. Mas $\num k'$ é simplesmente $\num m$.
+$\eq/[\Obj 0][\num k']$. Mas $\num k'$ é simplesmente $\num m$.
 
 No passo de indução, podemos supor que a alegação\ntrad{alegacao} é verdadeira para
 $n$ e considerar $n+1$. Seja $m$ um número natural qualquer. Há duas

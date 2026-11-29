@@ -39,9 +39,9 @@ A prova, como de costume, é por indução sobre $n$. No caso base,
 $n = 0$, precisamos mostrar que $\Th{Q}$ prova
 $\eq[(a' + \Obj 0)][(a + \Obj 0)']$. Mas temos:
 \begin{align}
-  \Th{Q} & \Proves \eq[(a' + \Obj 0)][a'] \quad \text{pelo axioma $Q_4$}
+  \Th{Q} & \Proves \eq[(a' + \Obj 0)][a'] \quad \text{pelo axioma $!Q_4$}
   \ollabel{step1}\\
-  \Th{Q} & \Proves  \eq[(a + \Obj 0)][a] \quad \text{pelo axioma $Q_4$}
+  \Th{Q} & \Proves  \eq[(a + \Obj 0)][a] \quad \text{pelo axioma $!Q_4$}
   \ollabel{step2} \\
   \Th{Q} & \Proves \eq[(a + \Obj 0)'][a'] \quad \text{pela \olref{step2}}
   \ollabel{step3} \\
@@ -55,9 +55,9 @@ $\eq[(a' + \num{n}')][(a + \num{n}')']$. Temos:
 \begin{align}
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{pelo axioma $!Q_5$} \ollabel{step5}\\
-  \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
-  \text{hipótese indutiva} \ollabel{step6}\\
   \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
+  \text{hipótese indutiva} \ollabel{step6}\\
+  \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
   \text{pela \olref{step5} e pela \olref{step6}.} \notag
 \end{align}
 \end{proof}
@@ -90,7 +90,7 @@ axioma~$!Q_2$, também temos $\eq/[b'][\Obj 0]$, uma contradição.
 
 Caso 2: para algum $c$, $\eq[a][c']$. Nesse caso, temos
 $\eq[(b' + c')][\Obj 0]$. Pelo axioma~$!Q_5$, temos
-$\eq[(b' + c)'][\Obj 0]$, contradizendo novamente o axioma~$Q_2$.
+$\eq[(b' + c)'][\Obj 0]$, contradizendo novamente o axioma~$!Q_2$.
 \end{proof}
 
 \begin{lem}
