@@ -18,8 +18,8 @@ conjunto é menor que outro. A nossa definição de ``é menor do que (ou equinu
 tal função existir, o tamanho do primeiro conjunto é menor ou igual ao do
 segundo. Intuitivamente, !!a{injection} de um conjunto em outro garante que a
 imagem da função tem pelo menos tantos !!{element}s quanto o domínio,
-pois não há dois !!{element}s do domínio que vão parar ao mesmo !!{element} da
-imagem.
+pois não há dois !!{element}s do domínio que sejam mapeados para o mesmo
+!!{element} da imagem.
 \end{explain}
 
 \begin{defn}
@@ -27,7 +27,7 @@ $A$ \emph{não é maior do que}~$B$, escrevendo-se $\cardle{A}{B}$, sse existir
 !!a{injection} $f \colon A \to B$.
 \end{defn}
 
-É claro que isto é uma relação reflexiva e transitiva, mas não simétrica (isto é
+É claro que esta é uma relação reflexiva e transitiva, mas não simétrica (isto é
 deixado como exercício). Podemos ainda introduzir uma noção que diz que um conjunto é
 (estritamente) menor que outro.
 
@@ -101,14 +101,14 @@ uma prova mais curta alinhada com a \olref[nen-alt]{sec}.
   \olref{thm:cantor} com a do \olref[nen]{thm:nonenum-pownat}. Ali mostramos que,
   para qualquer lista $Z_1$, $Z_2$, \dots, de subconjuntos de~$\PosInt$, se pode
   construir um conjunto~$\overline{Z}$ de números garantidamente fora da lista.
-  Estava garantido que não estava na lista porque, para todo $n \in \PosInt$, $n
+  Estava garantidamente fora da lista porque, para todo $n \in \PosInt$, $n
   \in Z_n$ sse $n \notin \overline{Z}$. Assim, há sempre algum número que é
-  !!a{element} de um entre $Z_n$ ou $\overline{Z}$ mas não do outro. Seguimos a
+  !!a{element} de um dos conjuntos $Z_n$ e $\overline{Z}$ mas não do outro. Seguimos a
   mesma ideia aqui, exceto que os índices~$n$ são agora !!{element}s de~$A$ em vez
   de~$\PosInt$. O conjunto $\overline{A}$ está definido de modo a diferir
   de~$g(x)$ para cada $x \in A$, porque $x \in g(x)$ sse $x \notin \overline{A}$.
-  De novo, há sempre !!a{element} de~$A$ que é !!a{element} de um entre $g(x)$ e
-  $\overline{A}$ mas não do outro. E tal como $\overline{Z}$ não pode, portanto,
+  De novo, há sempre !!a{element} de~$A$ que é !!a{element} de um dos conjuntos
+  $g(x)$ e $\overline{A}$ mas não do outro. E tal como $\overline{Z}$ não pode, portanto,
   estar na lista $Z_1$, $Z_2$, \dots, $\overline{A}$ não pode estar na
   imagem de~$g$.}{}
 
@@ -116,7 +116,7 @@ uma prova mais curta alinhada com a \olref[nen-alt]{sec}.
   \olref{thm:cantor} com a do \olref[nen-alt]{thm:nonenum-pownat}. Ali mostramos
   que, para qualquer lista $N_0$, $N_1$, $N_2$, \dots, de subconjuntos de~$\Nat$,
   podemos construir um conjunto~$D$ de números garantidamente fora da lista. Estava
-  garantido que não estava na lista porque $n \in N_n$ sse $n \notin D$, para todo
+  garantidamente fora da lista porque $n \in N_n$ sse $n \notin D$, para todo
   $n \in \Nat$. Seguimos a mesma ideia aqui, exceto que os índices~$n$ são agora
   !!{element}s de~$A$ em vez de~$\Nat$. O conjunto $D$ está definido de modo a
   diferir de~$g(x)$ para cada $x \in A$, porque $x \in g(x)$ sse $x \notin D$.}{}

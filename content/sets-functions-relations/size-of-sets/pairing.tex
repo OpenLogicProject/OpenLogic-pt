@@ -11,7 +11,7 @@
 
 \begin{explain}
 O método do zigue-zague de Cantor torna visualmente evidente a
-enumerabilidade de~$\Nat^n$. Mas vamos concentrar-nos na nossa matriz que
+enumerabilidade de~$\Nat^n$. Mas vamos nos concentrar na nossa matriz que
 representa~$\Nat^2$. Seguindo a linha em zigue-zague na matriz e contando as
 posições, podemos verificar que $\tuple{1,2}$ fica associado ao
 número~$7$. Seria útil, contudo, poder computar isto de modo mais direto.
@@ -23,7 +23,7 @@ g(\tuple{0,1}) = 1, \;
 g(\tuple{1,0}) = 2, \; \dots,  
 g(\tuple{1,2}) = 7, \; \dots
 \]
-Isto permitir-nos-ia calcular exatamente em que posição da enumeração cai
+Isto nos permitiria calcular exatamente em que posição da enumeração cai
 $\tuple{n, m}$.
 
 De fato, podemos definir $g$ diretamente com base em duas observações.
@@ -36,8 +36,8 @@ observações, consideremos a função:
 \[
   g(n,m) = \frac{(n+m+1)(n+m)}{2} + n
 \]
-Escreve-se frequentemente $g(n, m)$ em vez de $g(\tuple{n, m})$, já que é mais
-fácil para os olhos. Isto diz a você para determinar primeiro o $(n+m)$-ésimo número
+Frequentemente escrevemos apenas $g(n, m)$ em vez de $g(\tuple{n, m})$, já que é mais
+agradável aos olhos. Isto diz a você para determinar primeiro o $(n+m)$-ésimo número
 triangular e depois somar~$n$ a ele. A função preenche a matriz exatamente da maneira
 que desejamos. Em particular, o par $\tuple{1, 2}$ é enviado para $\frac{4 \times 3}{2} +
 1 = 7$.

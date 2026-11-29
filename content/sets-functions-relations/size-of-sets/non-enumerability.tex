@@ -26,12 +26,12 @@ Em primeiro lugar, talvez já seja surpreendente que existam
 conjuntos !!{nonenumerable}s. Para qualquer conjunto !!{enumerable}~$A$ há
 uma função !!{surjective} $f \colon \PosInt \to A$. Se um conjunto é
 !!{nonenumerable}, não há tal função. Isto é, nenhuma função
-mapeando os infinitos !!{element}s de~$\PosInt$ para~$A$ pode
+que mapeie os infinitos !!{element}s de~$\PosInt$ para~$A$ pode
 esgotar todo~$A$. Assim, há ``mais'' !!{element}s em~$A$ do que
 os infinitos inteiros positivos.
 
 Como se provaria que um conjunto é !!{nonenumerable}? É preciso mostrar
-que nenhuma tal função sobrejetora pode existir. Equivalentemente, é preciso
+que não pode existir nenhuma função sobrejetora desse tipo. Equivalentemente, é preciso
 mostrar que os elementos de~$A$ não podem ser enumerados em uma lista
 infinita em uma direção. A melhor maneira de fazer isso é mostrar que toda lista de
 !!{element}s de~$A$ deve deixar de fora pelo menos um elemento; ou que nenhuma
@@ -90,7 +90,7 @@ lendo a diagonal da matriz acima (daí o nome
 ``método diagonal'') e depois trocando cada $1$ por $0$ e cada
 $0$ por~$1$. De maneira mais abstrata, definimos $\overline{s}(n)$ como $0$
 ou $1$ conforme o $n$-ésimo !!{element} da diagonal,
-$s_n(n)$, é $1$ ou $0$.
+$s_n(n)$, seja $1$ ou $0$.
 \[
 \overline{s}(n) =
 \begin{cases}
@@ -126,10 +126,10 @@ os casos $\overline{s}(k) \neq s_{k}(k)$.
 Começamos supondo que há uma lista de !!{element}s de
 $\Bin^\omega$, $s_1$, $s_2$, \dots{} A partir dessa lista construímos uma
 sequência~$\overline{s}$ que provamos não poder estar na lista. Mas ela
-definitivamente é uma sequência de $0$s e $1$s se todos os $s_i$ são
+certamente é uma sequência de $0$s e $1$s se todos os $s_i$ são
 sequências de $0$s e $1$s, i.e., $\overline{s} \in
 \Bin^\omega$. Isso mostra em particular que não pode haver lista de
-\emph{todos} os !!{element}s de~$\Bin^\omega$, já que para qualquer tal lista
+\emph{todos} os !!{element}s de~$\Bin^\omega$, já que para qualquer lista desse tipo
 também poderíamos construir uma sequência~$\overline{s}$ garantidamente fora
 da lista, de modo que a suposição de que há uma lista de todas as sequências
 em~$\Bin^\omega$ leva a uma contradição.
@@ -177,7 +177,7 @@ na lista $Z_1$, $Z_2$, \dots
 
 \begin{explain}
 A prova precedente não mencionou uma diagonal, mas você pode pensar nela
-como envolvendo uma diagonal se a imaginar assim: imagine os
+como envolvendo uma diagonal se a visualizar assim: imagine os
 conjuntos $Z_1$, $Z_2$, \dots, escritos em uma matriz, onde cada
 !!{element}~$j \in Z_i$ é listado na~$j$-ésima coluna. Digamos que os primeiros
 quatro conjuntos nessa lista são $\{1,2,3,\dots\}$, $\{2, 4, 6, \dots\}$,
