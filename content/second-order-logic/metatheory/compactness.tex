@@ -8,25 +8,25 @@
 
 \olfileid[pt]{sol}{met}{com}
 
-\olsection{A lógica de segunda ordem não é compacta}
+\olsection{A Lógica de Segunda Ordem Não é Compacta}
 
 \begin{explain}
-Chamamos um conjunto de sentenças~$\Gamma$ de \emph{finitamente
+Chame um conjunto de sentenças~$\Gamma$ de \emph{finitamente
 satisfatível} se cada um de seus subconjuntos finitos é satisfatível. A
 lógica de primeira ordem tem a propriedade de que, se um conjunto de
 !!{sentence}s~$\Gamma$ é finitamente satisfatível, então é satisfatível.
 Essa propriedade se chama \emph{compacidade}. Ela tem uma versão equivalente
 que envolve consequência: se $\Gamma \Entails !A$, então já temos
-$\Gamma_0 \Entails !A$ para algum subconjunto finito
-~$\Gamma_0 \subseteq \Gamma$. Nessa versão, ela é um corolário imediato do
+$\Gamma_0 \Entails !A$ para algum subconjunto
+finito~$\Gamma_0 \subseteq \Gamma$. Nessa versão, ela é um corolário imediato do
 teorema da completude: pois, se $\Gamma \Entails !A$, pela completude
-$\Gamma \Proves !A$. Mas !!{derivation} só pode usar um número finito de
+$\Gamma \Proves !A$. Mas uma !!{derivation} só pode usar um número finito de
 !!{sentence}s de~$\Gamma$.
 
 A compacidade não vale para a lógica de segunda ordem. Há conjuntos de
 !!{sentence}s de segunda ordem que são finitamente satisfatíveis, mas não
-satisfatíveis, e que acarretam algum~$!A$ sem que um subconjunto finito
-acarrete~$!A$.
+satisfatíveis, e dos quais algum~$!A$ é consequência sem que $!A$~seja
+consequência de um subconjunto finito.
 \end{explain}
 
 
@@ -52,9 +52,10 @@ Considere o conjunto de !!{sentence}s
 \[
 \Gamma = \{\lnot \fn{Inf}, !A^{\ge 1}, !A^{\ge 2}, !A^{\ge 3}, \dots\}.
 \]
-Ele é finitamente satisfatível, pois, para qualquer subconjunto finito
-~$\Gamma_0 \subseteq \Gamma$, existe algum $k$ tal que
-$!A^{\ge k} \in \Gamma$, mas nenhum $!A^{\ge n} \in \Gamma$ para $n>k$.
+Ele é finitamente satisfatível, pois para qualquer subconjunto finito~$\Gamma_0
+\subseteq \Gamma$
+existe algum $k$ tal que $!A^{\ge k} \in \Gamma$, mas nenhum $!A^{\ge n}
+\in \Gamma$ para $n>k$.
 Se $\Domain{M}$ tem $k$ !!{element}s, então $\Sat{M}{\Gamma_0}$. Mas
 $\Gamma$ não é satisfatível: se $\Sat{M}{\lnot \fn{Inf}}$, então
 $\Domain{M}$ deve ser finito, digamos, de tamanho~$k$. Nesse caso,
@@ -63,8 +64,8 @@ $\Sat/{M}{!A^{\ge k+1}}$.
 
 \begin{prob}
 Dê um exemplo de um conjunto~$\Gamma$ e de !!a{sentence}~$!A$ tais que
-$\Gamma \Entails !A$, mas, para todo subconjunto finito
-~$\Gamma_0 \subseteq \Gamma$, $\Gamma_0 \Entails/ !A$.
+$\Gamma \Entails !A$, mas, para todo subconjunto
+finito~$\Gamma_0 \subseteq \Gamma$, $\Gamma_0 \Entails/ !A$.
 \end{prob}
 
 

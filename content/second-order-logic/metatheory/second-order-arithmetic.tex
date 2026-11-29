@@ -8,9 +8,9 @@
 
 \olfileid[pt]{sol}{met}{spa}
 
-\olsection{Aritmética de segunda ordem}
+\olsection{Aritmética de Segunda Ordem}
 
-Lembre-se de que a teoria $\Th{PA}$ da aritmética de Peano contém os oito
+Lembre-se de que a teoria $\Th{PA}$ da aritmética de Peano inclui os oito
 axiomas de~$\Th{Q}$,
 \begin{align*}
 & \lforall[x][\eq/[x'][\Obj 0]]\\
@@ -21,27 +21,27 @@ axiomas de~$\Th{Q}$,
 & \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]]\\
 & \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]]]\\
 & \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y]])]]\\
-\intertext{além de todas as sentenças da forma}
+\intertext{mais todas as sentenças da forma}
 & (!A(\Obj 0) \land \lforall[x][(!A(x) \lif !A(x'))]) \lif \lforall[x][!A(x)].
 \end{align*}
-Esta última é um ``esquema'', O.s.\@, um padrão que gera infinitas
+Esta última é um ``esquema'', i.e., um padrão que gera infinitas
 !!{sentence}s da linguagem da aritmética, uma para cada !!{formula}~$!A(x)$.
 Chamamos esse esquema de \emph{esquema de axiomas de indução} (de primeira
 ordem). Na aritmética de Peano de \emph{segunda ordem}~$\Th{PA^2}$, a
-indução pode ser enunciada por uma única sentença. $\Th{PA^2}$ consiste nos
+indução pode ser enunciada como uma única sentença. $\Th{PA^2}$ consiste nos
 oito primeiros axiomas acima mais o \emph{axioma de indução} (de segunda
 ordem):
 \[
 \lforall[X][((X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif \lforall[x][X(x)])].
 \]
-Ele diz que, se um subconjunto~$X$ do !!{domain} contém
-~$\Assign{\Obj{0}}{M}$ e, com cada~$x \in \Domain{M}$, também contém
-~$\Assign{\prime}{M}(x)$ (O.s.\@, é ``fechado sob o sucessor''), então
-contém tudo no !!{domain} (O.s.\@, $X = \Domain{M}$).
+Ele diz que, se um subconjunto~$X$ do !!{domain}
+contém~$\Assign{\Obj{0}}{M}$ e, com qualquer~$x \in \Domain{M}$, também
+contém~$\Assign{\prime}{M}(x)$ (i.e., é ``fechado sob sucessor''), então
+contém tudo no !!{domain} (i.e., $X = \Domain{M}$).
 
 O axioma de indução garante que qualquer !!{structure} que o satisfaça
-contenha apenas os !!{element}s de~$\Domain{M}$ cuja existência os axiomas
-exigem, O.s.\@, os valores de~$\num{n}$ para $n \in \Nat$. Um modelo de
+contenha apenas os !!{element}s de~$\Domain{M}$ que os axiomas exigem que
+lá estejam, i.e., os valores de~$\num{n}$ para $n \in \Nat$. Um modelo de
 $\Th{PA^2}$ não contém números não padrão.
 
 \begin{thm}
@@ -55,7 +55,7 @@ Seja $N = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$, e suponha que
 $\Sat{M}{\Th{PA^2}}$. É claro que, para qualquer $n \in \Nat$,
 $\Value{\num{n}}{M} \in \Domain{M}$, portanto $N \subseteq \Domain{M}$.
 
-Agora consideremos a inclusão na outra direção. Tome uma atribuição de
+Agora, a inclusão na outra direção. Considere uma atribuição de
 variáveis $s$ com $s(X) = N$. Por hipótese,
 \begin{align*}
 \Sat{M}{\lforall[X][((X(\Obj 0) \land \lforall[x][(X(x)
@@ -63,9 +63,9 @@ variáveis $s$ com $s(X) = N$. Por hipótese,
 \Sat{M}{(X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif
   \lforall[x][X(x)]}[s]. & 
 \end{align*}
-Considere o antecedente dessa condicional. $\Value{\Obj{0}}{M} \in N$ e,
-portanto, $\Sat{M}{X(\Obj{0})}[s]$. A segunda conjunção,
-$\lforall[x][(X(x) \lif X(x'))]$, também é satisfeita. Com efeito, suponha
+Considere o antecedente desse condicional. $\Value{\Obj{0}}{M} \in N$ e,
+portanto, $\Sat{M}{X(\Obj{0})}[s]$. A segunda conjuntiva,
+$\lforall[x][(X(x) \lif X(x'))]$, também é satisfeita. Pois suponha
 que $x \in N$. Pela definição de~$N$, $x = \Value{\num{n}}{M}$ para
 algum~$n$. Isso dá $\Assign{\prime}{M}(x) = \Value{\num{n+1}}{M} \in N$.
 Logo, $\Assign{\prime}{M}(x) \in N$.
@@ -82,15 +82,15 @@ Quaisquer dois modelos de~$\Th{PA^2}$ são isomorfos.
 \end{cor}
 
 \begin{proof}
-Por \olref{thm:sol-pa-standard}, o domínio de qualquer modelo de
+Pelo \olref{thm:sol-pa-standard}, o domínio de qualquer modelo de
 $\Th{PA^2}$ é esgotado por $\Value{\num{n}}{M}$. Todo modelo desse tipo
-também é modelo de~$\Th{Q}$. Por
+também é modelo de~$\Th{Q}$. Pela
 \olref[mod][mar][stm]{prop:thq-standard}, todo modelo desse tipo é padrão,
-O.s.\@, isomorfo a~$\Struct{N}$.
+i.e., isomorfo a~$\Struct{N}$.
 \end{proof}
 
 Acima definimos $\Th{PA^2}$ como a teoria que contém os oito primeiros
-axiomas aritméticos mais o axioma de indução de segunda ordem. Na verdade,
+axiomas aritméticos mais o axioma de indução de segunda ordem. De fato,
 graças ao poder expressivo da lógica de segunda ordem, apenas os
 \emph{dois primeiros} axiomas aritméticos, juntamente com a indução, são
 necessários para a aritmética de Peano de segunda ordem.
@@ -127,7 +127,7 @@ $k+l=m$.
 \end{proof}
 
 \begin{prob}
-Complete a prova de \olref[sol][met][spa]{prop:sol-pa-definable}.
+Complete a prova da \olref[sol][met][spa]{prop:sol-pa-definable}.
 \end{prob}
 
 \end{document}

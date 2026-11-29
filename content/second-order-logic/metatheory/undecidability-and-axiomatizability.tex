@@ -8,7 +8,7 @@
 
 \olfileid[pt]{sol}{met}{nax}
 
-\olsection{A lógica de segunda ordem não é axiomatizável}
+\olsection{A Lógica de Segunda Ordem Não é Axiomatizável}
 
 
 \begin{thm}
@@ -30,13 +30,14 @@ segunda ordem.
 
 \begin{proof}
 Seja $!A$ !!a{sentence} na linguagem da aritmética. $\Sat{N}{!A}$ sse
-$\Th{PA^2} \Entails !A$. Seja $!P$ a conjunção dos nove axiomas de
-~$\Th{PA^2}$. $\Th{PA^2} \Entails !A$ sse $\Entails !P \lif !A$, O.s.\@,
+$\Th{PA^2} \Entails !A$. Seja $!P$ a conjunção dos nove axiomas
+de~$\Th{PA^2}$. $\Th{PA^2} \Entails !A$ sse $\Entails !P \lif !A$, i.e.,
 $\Sat{M}{!P \lif !A}$. Considere agora a !!{sentence}
-$\lforall[z][\lforall[u][\lforall[u'][\lforall[u''][\lforall[L][(!P' \lif !A')]]]]]$
-obtida substituindo $\Obj{0}$ por $z$, $\prime$ pela variável de função
-unária $u$, $+$ e $\times$ pelas variáveis de função binária $u'$ e $u''$,
-respectivamente, e $<$ pela variável de relação binária~$L$, e quantificando
+$\lforall[z][\lforall[u][\lforall[u'][\lforall[u''][\lforall[L][(!P' \lif !A')]]]]]$ obtida
+substituindo $\Obj{0}$ por $z$, $\prime$ pela variável de função
+de um lugar $u$, $+$ e $\times$ pelas variáveis de função de dois lugares
+$u'$ e $u''$, respectivamente, e $<$ pela variável de relação de dois
+lugares~$L$, e quantificando
 universalmente. Ela é uma sentença válida da lógica pura de segunda ordem
 sse a sentença original era válida, sse $\Th{PA^2} \Entails !A$, sse
 $\Sat{N}{!A}$. Assim, se houvesse um sistema de prova correto e completo
@@ -45,7 +46,7 @@ enumeração computável $f\colon \Nat \to \Sent[L_A]$ das !!{sentence}s
 verdadeiras em~$\Struct{N}$. Essa função seria representável em~$\Th{Q}$
 por alguma fórmula de primeira ordem~$!B_f(x, y)$. Então a
 !!{formula}~$\lexists[x][!B_f(x, y)]$ definiria o conjunto das !!{sentence}s
-de primeira ordem verdadeiras de~$\Struct{N}$, contradizendo o teorema de
+de primeira ordem verdadeiras de~$\Struct{N}$, contradizendo o Teorema de
 Tarski.
 \end{proof}
 
