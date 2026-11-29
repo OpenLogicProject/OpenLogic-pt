@@ -13,24 +13,24 @@
 \begin{explain}
   Para mostrar que o método dos !!{tableau}s é completo, precisamos
   mostrar que, sempre que não há um !!{tableau} fechado que mostre
-  $\Gamma \Proves !A$, então $\Gamma \Entails/ !A$, O.s.\@, há um
+  $\Gamma \Proves !A$, então $\Gamma \Entails/ !A$, i.e., há um
   contramodelo. Mas ``não há um !!{tableau} fechado'' significa que toda
-  maneira pela qual poderíamos tentar construir um deve deixar de fechar.
-  O truque consiste em perceber que, se toda maneira desse tipo deixa de
+  maneira pela qual poderíamos tentar construir um tem de falhar em fechar.
+  O truque consiste em perceber que, se toda maneira desse tipo falha em
   fechar, então uma maneira específica, \emph{sistemática e exaustiva},
-  também deixa de fechar. E essa maneira sistemática e exaustiva fecharia
-  se existisse um !!{tableau} fechado. O único tableau conterá, entre seus
+  também falha em fechar. E essa maneira sistemática e exaustiva fecharia
+  se existisse um !!{tableau} fechado. Esse único tableau conterá, entre seus
   ramos abertos, toda a informação necessária para definir um contramodelo.
-  O contramodelo fornecido por um ramo aberto desse tableau conterá como
+  O contramodelo dado por um ramo aberto desse tableau conterá como
   mundos todos os prefixos usados nesse ramo, e !!a{propositional
-    variable}~$p$ será verdadeira em $\sigma$ sse
-  $\sFmla{\True}{p}[\sigma]$ ocorrer no ramo.
+    variable}~$p$ é verdadeira em $\sigma$ sse
+  $\sFmla{\True}{p}[\sigma]$ ocorre no ramo.
 \end{explain}
 
 \begin{defn}
   Um ramo de !!a{tableau} é chamado completo se, sempre que contém uma
   !!{formula} prefixada $\sFmla{S}{!A}[\sigma]$ à qual uma regra pode
-  ser aplicada, também contém:
+  ser aplicada, também contém
   \begin{enumerate}
     \item as !!{formula}s prefixadas que são as conclusões correspondentes
       da regra, no caso das regras proposicionais de empilhamento;
@@ -70,7 +70,7 @@ $\sigma.n$ seja usado no ramo.
   cada uma dessas !!{formula}s prefixadas para a qual as condições
   (1)--(4) ainda não valem, aplique as regras aplicáveis a ela para
   estender o ramo. Em alguns casos, isso produzirá ramificações; aplique
-  a regra na extremidade de cada ramo resultante para todas as !!{formula}s
+  a regra na ponta de cada ramo resultante para todas as !!{formula}s
   prefixadas restantes. Como o número de !!{formula}s prefixadas é finito
   e o número de prefixos usados no ramo é finito, esse procedimento acaba
   produzindo (possivelmente muitos) ramos que estendem o ramo original.
@@ -85,8 +85,8 @@ $\sigma.n$ seja usado no ramo.
 
 \begin{proof}
 Pela proposição, $\Gamma$ tem !!a{tableau} no qual todo ramo é completo.
-Como não tem !!{tableau} fechado, tem !!a{tableau} no qual ao menos um
-ramo é aberto e completo. Seja $\Delta$ o conjunto das !!{formula}s
+Como não tem !!{tableau} fechado, tem, portanto, !!a{tableau} no qual ao
+menos um ramo é aberto e completo. Seja $\Delta$ o conjunto das !!{formula}s
 prefixadas no ramo e seja $P(\Delta)$ o conjunto dos prefixos que nele
 ocorrem.
 
@@ -114,7 +114,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
     Se $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, então
     $\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$, pois, do contrário,
-    o ramo seria fechado. Logo, $\sigma \notin V(p)$ e
+    o ramo seria fechado. Logo, $\sigma \notin V(p)$ e, portanto,
     $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
   \item \indcase{!A}{\lnot !B}{\iftag{probNot}{Exercício.}{Se
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, então
@@ -171,7 +171,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{Exercício.}{Se
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, então, como o ramo é
       completo, $\sFmla{\True}{!B}[\sigma.n] \in \Delta$ para todo
-      $\sigma.n$ usado no ramo, O.s.\@, para todo $\sigma' \in P(\Delta)$
+      $\sigma.n$ usado no ramo, i.e., para todo $\sigma' \in P(\Delta)$
       tal que $R\sigma\sigma'$. Pela hipótese de indução,
       $\mSat{M(\Delta)}{!B}[\sigma']$ para todo $\sigma'$ tal que
       $R\sigma\sigma'$. Portanto,
@@ -180,20 +180,20 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       Se $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, então, para algum
       $\sigma.n$, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$, pois o ramo
       é completo. Pela hipótese de indução,
-      $\mSat/{M(\Delta)}{!B}[\sigma.n]$. Como $R\sigma(\sigma.n)$, há um
-      ~$\sigma'$ tal que $\mSat/{M(\Delta)}{!B}[\sigma']$. Portanto,
+      $\mSat/{M(\Delta)}{!B}[\sigma.n]$. Como $R\sigma(\sigma.n)$, há
+      um~$\sigma'$ tal que $\mSat/{M(\Delta)}{!B}[\sigma']$. Portanto,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{Exercício.}{Se
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, então, para algum
       $\sigma.n$, $\sFmla{\True}{!B}[\sigma.n] \in \Delta$, pois o ramo
       é completo. Pela hipótese de indução,
-      $\mSat{M(\Delta)}{!B}[\sigma.n]$. Como $R\sigma(\sigma.n)$, há um
-      ~$\sigma'$ tal que $\mSat{M(\Delta)}{!B}[\sigma']$. Portanto,
+      $\mSat{M(\Delta)}{!B}[\sigma.n]$. Como $R\sigma(\sigma.n)$, há
+      um~$\sigma'$ tal que $\mSat{M(\Delta)}{!B}[\sigma']$. Portanto,
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
       Se $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, então, como o
       ramo é completo, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$ para
-      todo $\sigma.n$ usado no ramo, O.s.\@, para todo
+      todo $\sigma.n$ usado no ramo, i.e., para todo
       $\sigma' \in P(\Delta)$ tal que $R\sigma\sigma'$. Pela hipótese de
       indução, $\mSat/{M(\Delta)}{!B}[\sigma']$ para todo $\sigma'$ tal
       que $R\sigma\sigma'$. Portanto,
@@ -203,7 +203,7 @@ Como $\Gamma \subseteq \Delta$, $\mSat{M(\Delta)}{\Gamma}$.
 \end{proof}
 
 \begin{prob}
-Complete a demonstração de \olref[nml][tab][cpl]{thm:tableau-completeness}.
+Complete a prova do \olref[nml][tab][cpl]{thm:tableau-completeness}.
 \end{prob}
 
 \begin{cor}

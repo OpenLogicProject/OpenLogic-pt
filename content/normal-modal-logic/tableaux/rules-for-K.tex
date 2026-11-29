@@ -11,13 +11,13 @@
 \olsection{Regras para \Ax{K}}
 
 As regras para os conectivos proposicionais usuais são as mesmas dos
-!!{tableau}s proposicionais assinalados usuais, apenas com o acréscimo
-de prefixos. Em cada caso, a regra aplicada a uma !!{formula} assinalada
+!!{tableau}s proposicionais assinados usuais, apenas com o acréscimo
+de prefixos. Em cada caso, a regra aplicada a uma !!{formula} assinada
 $\sFmla{S}{!A}[\sigma]$ produz novas !!{formula}s, também prefixadas
 por~$\sigma$. Isso deve ser intuitivamente claro: p.ex., se
 $!A \land !B$ é verdadeira em (um mundo nomeado por)~$\sigma$, então
 $!A$ e $!B$ são verdadeiras em~$\sigma$ (e não em algum outro mundo).
-Reunimos as regras proposicionais em \olref{tab:prop-rules}.
+Reunimos as regras proposicionais na \olref{tab:prop-rules}.
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -81,7 +81,7 @@ Reunimos as regras proposicionais em \olref{tab:prop-rules}.
   \ollabel{tab:prop-rules}
 \end{table}
 
-A condição de fechamento é a mesma dos !!{tableau}s comuns, embora
+A condição de fechamento é a mesma dos !!{tableau}s ordinários, embora
 exijamos que coincidam não apenas as !!{formula}s, mas também os
 prefixos. Assim, um ramo é fechado se contém tanto
 \[
@@ -90,7 +90,7 @@ prefixos. Assim, um ramo é fechado se contém tanto
 para algum prefixo $\sigma$ e alguma !!{formula}~$!A$.
 
 As regras para estabelecer hipóteses também são as mesmas dos
-!!{tableau}s comuns, exceto que, para hipóteses, usamos sempre o
+!!{tableau}s ordinários, exceto que, para hipóteses, usamos sempre o
 prefixo~$1$. (Não importa qual prefixo usamos, desde que seja o mesmo
 para todas as hipóteses.) Assim, p.ex., dizemos que
 \[
@@ -102,16 +102,17 @@ sse há um tableau fechado para as hipóteses
 \sFmla{\False}{!A}[1].
 \]
 
-Para os operadores modais\iftag{prvBox}{\iftag{prvDiamond}{~$\Box$
-    e}{~$\Box$}}{}\iftag{prvDiamond}{~$\Diamond$}{}, o prefixo da
+Para o\iftag{prvBox}{\iftag{prvDiamond}{s operadores modais~$\Box$
+    e}{ operador modal~$\Box$}}{ operador
+  modal}\iftag{prvDiamond}{~$\Diamond$}{}, o prefixo da
 conclusão da regra aplicada a !!a{formula} com prefixo~$\sigma$ é
-$\sigma.n$. Contudo, o valor permitido de $n$ depende de o sinal ser
-~$\True$ ou~$\False$.
+$\sigma.n$. Contudo, qual $n$ é permitido depende de o sinal
+ser~$\True$ ou~$\False$.
 
 \iftag{prvBox}{A regra $\TRule{\True}{\Box}$ estende um ramo que contém
   $\sFmla{\True}{\Box !A}[\sigma]$ com
   $\sFmla{\True}{!A}[\sigma.n]$.\iftag{prvDiamond}{ De modo semelhante,
-    }{}}{}\iftag{prvDiamond}{a regra $\TRule{\False}{\Diamond}$ estende
+    a}{}}{A}\iftag{prvDiamond}{ regra $\TRule{\False}{\Diamond}$ estende
   um ramo que contém $\sFmla{\False}{\Diamond !A}[\sigma]$ com
   $\sFmla{\False}{!A}[\sigma.n]$.}{}
 \iftag{notprvBox,notprvDiamond}{Ela só pode ser aplicada}{Elas só podem
@@ -121,7 +122,7 @@ aplicada. Chamemos tal prefixo de ``usado'' (no ramo).
 \iftag{prvBox}{A regra $\TRule{\False}{\Box}$ estende um ramo que contém
   $\sFmla{\False}{\Box !A}[\sigma]$ com
   $\sFmla{\False}{!A}[\sigma.n]$.\iftag{prvDiamond}{ De modo semelhante,
-    }{}}{}\iftag{prvDiamond}{a regra $\TRule{\True}{\Diamond}$ estende
+    a}{}}{A}\iftag{prvDiamond}{ regra $\TRule{\True}{\Diamond}$ estende
   um ramo que contém $\sFmla{\True}{\Diamond !A}[\sigma]$ com
   $\sFmla{\True}{!A}[\sigma.n]$.}{}
 \iftag{notprvBox,notprvDiamond}{Essa regra, contudo, só pode ser aplicada}{Essas regras,
@@ -129,7 +130,7 @@ contudo, só podem ser aplicadas} a um prefixo~$\sigma.n$ que \emph{ainda não} 
 no ramo em que a regra é aplicada. Chamamos tais prefixos de ``novos''
 (para o ramo).
 
-As regras são apresentadas em \olref{tab:rules-K}.
+As regras são apresentadas na \olref{tab:rules-K}.
 
 \begin{table}
   \begin{center}
@@ -220,7 +221,7 @@ A exigência de que o prefixo para
 \end{oltableau}}
 
 Mas $\Box \formula{A} \Entails/ \Diamond \formula{A}$; portanto, nosso
-sistema de demonstração seria incorreto. Analogamente,
+sistema de prova seria incorreto. Analogamente,
 $\Diamond \formula{A} \Entails/ \Box \formula{A}$, mas, sem a restrição
 de que o prefixo para
 \iftag{prvBox}{\TRule{\False}{\Box}}{\TRule{\True}{\Diamond}} seja novo,

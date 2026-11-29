@@ -8,7 +8,7 @@
 
 \olfileid[pt]{nml}{tab}{msn}
       
-\olsection{Correção das regras adicionais}
+\olsection{Correção para Regras Adicionais}
 
 Dizemos que uma regra é correta para uma classe de modelos se, sempre que
 um ramo de !!a{tableau} é satisfatível em um modelo dessa classe, o ramo
@@ -32,7 +32,7 @@ classe.
       formula}~$\sFmla{\True}{!B}[\sigma]$ no ramo. Suponha
     $\mSat{M}{\Gamma}[f]$, em particular, $\mSat{M}{\Box
       !B}[f(\sigma)]$. Como $R$ é reflexiva, sabemos que
-    $Rf(\sigma)f(\sigma)$. Logo, $\mSat{M}{!B}[f(\sigma)]$, O.s.\@,
+    $Rf(\sigma)f(\sigma)$. Logo, $\mSat{M}{!B}[f(\sigma)]$, i.e.,
     $\mModel{M}, f$ satisfaz $\sFmla{\True}{!B}[\sigma]$.}}{}
 \tagitem{prvDiamond}{O ramo é expandido pela aplicação de T$\Diamond$ a
   $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$:
@@ -40,14 +40,14 @@ classe.
       formula}~$\sFmla{\False}{!B}[\sigma]$ no ramo. Suponha
     $\mSat{M}{\Gamma}[f]$, em particular, $\mSat/{M}{\Diamond
       !B}[f(\sigma)]$. Como $R$ é reflexiva, sabemos que
-    $Rf(\sigma)f(\sigma)$. Logo, $\mSat/{M}{!B}[f(\sigma)]$, O.s.\@,
+    $Rf(\sigma)f(\sigma)$. Logo, $\mSat/{M}{!B}[f(\sigma)]$, i.e.,
     $\mModel{M}, f$ satisfaz $\sFmla{\False}{!B}[\sigma]$.}}{}
 \end{tagenumerate}
 \end{proof}
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  Complete a demonstração de \olref[nml][tab][msn]{prop:soundness-T}
+  Complete a prova da \olref[nml][tab][msn]{prop:soundness-T}
 \end{prob}
 \tagendprob
 
@@ -85,7 +85,7 @@ classe.
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  Complete a demonstração de \olref[nml][tab][msn]{prop:soundness-D}
+  Complete a prova da \olref[nml][tab][msn]{prop:soundness-D}
 \end{prob}
 \tagendprob
 
@@ -125,7 +125,7 @@ classe.
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  Complete a demonstração de \olref[nml][tab][msn]{prop:soundness-B}
+  Complete a prova da \olref[nml][tab][msn]{prop:soundness-B}
 \end{prob}
 \tagendprob
 
@@ -147,8 +147,8 @@ classe.
     $\mSat{M}{\Gamma}[f]$, em particular,
     $\mSat{M}{\Box !B}[f(\sigma)]$. Como $f$ é uma interpretação dos
     prefixos do ramo em~$\mModel{M}$ e $\sigma.n$ deve ser usado,
-    sabemos que $Rf(\sigma)f(\sigma.n)$. Seja $w$ um mundo qualquer tal
-    que $Rf(\sigma.n)w$. Como $R$ é transitiva, $Rf(\sigma)w$. Como
+    sabemos que $Rf(\sigma)f(\sigma.n)$. Seja agora $w$ um mundo qualquer
+    tal que $Rf(\sigma.n)w$. Como $R$ é transitiva, $Rf(\sigma)w$. Como
     $\mSat{M}{\Box !B}[f(\sigma)]$, $\mSat{M}{!B}[w]$. Logo,
     $\mSat{M}{\Box !B}[f(\sigma.n)]$ e $\mModel{M}, f$ satisfaz
     $\sFmla{\True}{\Box !B}[\sigma.n]$.}}{}
@@ -159,8 +159,8 @@ classe.
     $\mSat{M}{\Gamma}[f]$, em particular,
     $\mSat/{M}{\Diamond !B}[f(\sigma)]$. Como $f$ é uma interpretação
     dos prefixos do ramo em~$\mModel{M}$ e $\sigma.n$ deve ser usado,
-    sabemos que $Rf(\sigma)f(\sigma.n)$. Seja $w$ um mundo qualquer tal
-    que $Rf(\sigma.n)w$. Como $R$ é transitiva, $Rf(\sigma)w$. Como
+    sabemos que $Rf(\sigma)f(\sigma.n)$. Seja agora $w$ um mundo qualquer
+    tal que $Rf(\sigma.n)w$. Como $R$ é transitiva, $Rf(\sigma)w$. Como
     $\mSat/{M}{\Diamond !B}[f(\sigma)]$, $\mSat/{M}{!B}[w]$. Logo,
     $\mSat/{M}{\Diamond !B}[f(\sigma.n)]$ e $\mModel{M}, f$ satisfaz
     $\sFmla{\False}{\Diamond !B}[\sigma.n]$.}}{}
@@ -169,7 +169,7 @@ classe.
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  Complete a demonstração de \olref[nml][tab][msn]{prop:soundness-4}
+  Complete a prova da \olref[nml][tab][msn]{prop:soundness-4}
 \end{prob}
 \tagendprob
 
@@ -190,8 +190,8 @@ classe.
       formula}~$\sFmla{\True}{\Box!B}[\sigma]$ no ramo. Suponha
     $\mSat{M}{\Gamma}[f]$, em particular, $\mSat{M}{\Box
       !B}[f(\sigma.n)]$. Como $f$ é uma interpretação dos prefixos do
-    ramo em~$\mModel{M}$, sabemos que $Rf(\sigma)f(\sigma.n)$. Seja $w$
-    um mundo qualquer tal que $Rf(\sigma)w$. Como $R$ é euclidiana,
+    ramo em~$\mModel{M}$, sabemos que $Rf(\sigma)f(\sigma.n)$. Seja agora
+    $w$ um mundo qualquer tal que $Rf(\sigma)w$. Como $R$ é euclidiana,
     $Rf(\sigma.n)w$. Como $\mSat{M}{\Box !B}[f(\sigma).n]$,
     $\mSat{M}{!B}[w]$. Logo, $\mSat{M}{\Box !B}[f(\sigma)]$ e
     $\mModel{M}, f$ satisfaz $\sFmla{\True}{\Box !B}[\sigma]$.}}{}
@@ -201,8 +201,8 @@ classe.
       formula}~$\sFmla{\True}{\Box!B}[\sigma]$ no ramo. Suponha
     $\mSat{M}{\Gamma}[f]$, em particular, $\mSat/{M}{\Diamond
       !B}[f(\sigma.n)]$. Como $f$ é uma interpretação dos prefixos do
-    ramo em~$\mModel{M}$, sabemos que $Rf(\sigma)f(\sigma.n)$. Seja $w$
-    um mundo qualquer tal que $Rf(\sigma)w$. Como $R$ é euclidiana,
+    ramo em~$\mModel{M}$, sabemos que $Rf(\sigma)f(\sigma.n)$. Seja agora
+    $w$ um mundo qualquer tal que $Rf(\sigma)w$. Como $R$ é euclidiana,
     $Rf(\sigma.n)w$. Como $\mSat/{M}{\Diamond !B}[f(\sigma).n]$,
     $\mSat/{M}{!B}[w]$. Logo, $\mSat/{M}{\Diamond !B}[f(\sigma)]$ e
     $\mModel{M}, f$ satisfaz $\sFmla{\False}{\Diamond !B}[\sigma]$.}}{}
@@ -211,12 +211,12 @@ classe.
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  Complete a demonstração de \olref[nml][tab][msn]{prop:soundness-4r}
+  Complete a prova da \olref[nml][tab][msn]{prop:soundness-4r}
 \end{prob}
 \tagendprob
 
 \begin{cor}
-\ollabel{cor:soundness-logics} Os sistemas de !!{tableau} apresentados em
+\ollabel{cor:soundness-logics} Os sistemas de !!{tableau} apresentados na
 \olref[mru]{tab:logics-rules} são corretos para as respectivas classes de
 modelos.
 \end{cor}

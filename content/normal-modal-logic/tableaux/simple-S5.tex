@@ -8,22 +8,22 @@
 
 \olfileid[pt]{nml}{tab}{s5}
 
-\olsection{\usetoken{P}{tableau} simples para \Log{S5}}
+\olsection{\usetoken{P}{tableau} Simples para \Log{S5}}
 
 \Log{S5} é correta e completa em relação à classe dos modelos universais,
-O.s.\@, modelos nos quais todo mundo é acessível a partir de todo mundo.
+i.e., modelos nos quais todo mundo é acessível a partir de todo mundo.
 Em modelos universais, a relação de acessibilidade não faz diferença:
 ``há um mundo~$w$ em que $\mSat{M}{!A}[w]$'' é verdadeira se, e somente
 se, há um tal $w$ acessível a partir de~$u$. Assim, em \Log{S5}, podemos
-definir modelos simplesmente como um conjunto de mundos e uma valoração
-~$V$. Isso sugere que também devemos poder simplificar as regras de
-!!{tableau}. No caso geral, tomamos como prefixos sequências de inteiros
-positivos, de modo a registrar quais prefixos nomeiam mundos acessíveis a
-partir de outros: $\sigma.n$ nomeia um mundo acessível a partir de
-~$\sigma$. Mas, em \Log{S5}, qualquer mundo é acessível a partir de
-qualquer outro; portanto, não é necessário manter esse registro. Em vez
+definir modelos simplesmente como um conjunto de mundos e uma
+valoração~$V$. Isso sugere que também devemos poder simplificar as regras
+de !!{tableau}. No caso geral, tomamos como prefixos sequências de inteiros
+positivos, de modo a registrar quais desses prefixos nomeiam mundos
+acessíveis a partir de outros: $\sigma.n$ nomeia um mundo acessível a
+partir de~$\sigma$. Mas, em \Log{S5}, qualquer mundo é acessível a partir
+de qualquer mundo; portanto, não é necessário manter esse registro. Em vez
 disso, podemos usar inteiros positivos como prefixos. As regras
-simplificadas são apresentadas em \olref{tab:rules-S5}.
+simplificadas são apresentadas na \olref{tab:rules-S5}.
 
 \begin{table}
   \begin{center}
@@ -63,8 +63,8 @@ simplificadas são apresentadas em \olref{tab:rules-S5}.
 \end{table}
 
 \begin{ex}
-  Apresentamos um tableau fechado simplificado que mostra
-  $\Log{S5} \Proves \Ax{5}$, O.s.\@, $\Diamond!A \lif \Box\Diamond!A$.
+  Damos um tableau fechado simplificado que mostra
+  $\Log{S5} \Proves \Ax{5}$, i.e., $\Diamond!A \lif \Box\Diamond!A$.
   \begin{oltableau}
     [\pFmla{\False}{\Diamond\formula{A} \lif \Box\Diamond \formula{A}}{1},
       just = \TAss

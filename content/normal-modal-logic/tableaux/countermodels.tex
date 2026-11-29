@@ -8,38 +8,41 @@
 
 \olfileid[pt]{nml}{tab}{cou}
       
-\olsection{Contramodelos a partir de \usetoken{P}{tableau}}
+\olsection{Contramodelos a Partir de \usetoken{P}{tableau}}
 
 \begin{explain}
-  A demonstração do teorema da completude não mostra apenas que, se
+  A prova do teorema da completude não mostra apenas que, se
   $\Entails !A$, então $\Proves !A$; ela também nos fornece um método
   para construir contramodelos para~$!A$ se $\Entails/ A$. No caso
   de~$\Log{K}$, esse método constitui um \emph{procedimento de decisão}.
-  Com efeito, suponha $\Entails/ !A$. A demonstração de
+  Com efeito, suponha $\Entails/ !A$. A prova da
   \olref[cpl]{prop:complete-tableau} fornece então um método para construir
-  um !!{tableau} completo. Na verdade, o método sempre termina. As regras
+  um !!{tableau} completo. O método, de fato, sempre termina. As regras
   proposicionais para~$\Log{K}$ acrescentam apenas !!{formula}s prefixadas
-  de menor complexidade, O.s.\@, cada regra proposicional só precisa ser
-  aplicada uma vez em um ramo para cada fórmula assinalada
-  $\sFmla{S}{!A}[\sigma]$. Prefixos novos são gerados apenas pela
+  de menor complexidade, i.e., cada regra proposicional só precisa ser
+  aplicada uma vez em um ramo para qualquer fórmula assinada
+  $\sFmla{S}{!A}[\sigma]$. Prefixos novos são gerados apenas por
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
-    e }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{regra}{regras}, que também só precisa
-  ser aplicada uma vez (e produz um único prefixo novo).
+    e }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}%
+  \iftag{notprvBox,notprvDiamond}{, regra que também só tem de ser
+    aplicada uma vez (e produz um único prefixo novo)}{, regras que
+    também só têm de ser aplicadas uma vez (e produzem um único prefixo
+    novo)}.
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     e }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{pode}{podem} precisar ser aplicada
+  \iftag{notprvBox,notprvDiamond}{tem de ser aplicada}{têm de ser
+    aplicadas} potencialmente
   várias vezes, mas apenas uma vez por prefixo, e somente um número finito
   de prefixos novos é gerado. Assim, depois de um número finito de etapas,
   a construção produz um ramo fechado ou um ramo completo.
 
-  Uma vez construído um tableau com um ramo aberto completo, a demonstração
-  de \olref[cpl]{thm:tableau-completeness} nos fornece um modelo explícito
+  Uma vez construído um tableau com um ramo aberto completo, a prova
+  do \olref[cpl]{thm:tableau-completeness} nos fornece um modelo explícito
   que satisfaz o conjunto original de !!{formula}s prefixadas. Portanto,
   não apenas ocorre que, se $\Gamma \Entails !A$, então existe um
   !!{tableau} fechado e $\Gamma \Proves !A$: se procurarmos o !!{tableau}
   fechado da maneira correta e terminarmos com um !!{tableau} ``completo'',
-  não só saberemos que $\Gamma \Entails/ !A$, mas poderemos de fato
+  não só saberemos que $\Gamma \Entails/ !A$, mas, na verdade, poderemos
   construir um contramodelo.
 \end{explain}
 
@@ -74,7 +77,7 @@
   consideramos a única linha sem marca de verificação: a !!{formula}
   prefixada $\sFmla{\True}{\Box(p \lor q)}[1]$ na linha~$2$. A construção
   do tableau fechado determina a aplicação da regra
-  $\TRule{\True}{\Box}$ a todo prefixo usado no ramo, O.s.\@, tanto a
+  $\TRule{\True}{\Box}$ a todo prefixo usado no ramo, i.e., tanto a
   $1.1$ quanto a $1.2$:
   \begin{oltableau}
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
@@ -154,8 +157,8 @@
   $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ e a atribuição
   $V(p) = \{1.2\}$ (pois a linha~11 contém
   $\sFmla{\True}{p}[1.2]$) e $V(q) = \{1.1\}$ (pois a linha~10 contém
-  $\sFmla{\True}{q}[1.1]$). O modelo é representado em
-  \olref{fig:counter-Box}, e pode-se verificar que ele é um contramodelo
+  $\sFmla{\True}{q}[1.1]$). O modelo é representado na
+  \olref{fig:counter-Box}, e você pode verificar que ele é um contramodelo
   para $\Box(p \lor q) \lif (\Box p \lor \Box q)$.
   \begin{figure}
   \begin{center}
@@ -178,7 +181,7 @@
 {
 \begin{ex}
   Sabemos que $\Proves/ (\Diamond p \land \Diamond q) \lif \Diamond(p
-  \land q)$. A construção de um tableau começa por:
+  \land q)$. A construção de um tableau começa com:
   \begin{oltableau}
     [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
@@ -206,7 +209,7 @@
   consideramos a única linha sem marca de verificação: a !!{formula}
   prefixada $\sFmla{\True}{\Diamond(p \land q)}[1]$ na linha~$3$. A construção
   do tableau fechado determina a aplicação da regra
-  $\TRule{\True}{\Diamond}$ a todo prefixo usado no ramo, O.s.\@, tanto a
+  $\TRule{\True}{\Diamond}$ a todo prefixo usado no ramo, i.e., tanto a
   $1.1$ quanto a $1.2$:
   \begin{oltableau}
     [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
@@ -286,8 +289,8 @@
   $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ e a atribuição $V(p) =
   \{1.1\}$ (pois a linha~6 contém $\sFmla{\True}{p}[1.1]$) e
   $V(q) = \{1.2\}$ (pois a linha~7 contém
-  $\sFmla{\True}{q}[1.1]$). O modelo é representado em
-  \olref{fig:counter-Diamond}, e pode-se verificar que ele é um
+  $\sFmla{\True}{q}[1.1]$). O modelo é representado na
+  \olref{fig:counter-Diamond}, e você pode verificar que ele é um
   contramodelo para $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$.
   \begin{figure}
   \begin{center}

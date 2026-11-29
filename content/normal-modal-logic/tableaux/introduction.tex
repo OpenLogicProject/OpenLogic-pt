@@ -10,8 +10,8 @@
 
 \olsection{Introdução}
 
-Os !!^{tableau}s são certas árvores (ramificadas para baixo) de
-!!{signed formula}s, O.s.\@, pares formados por um sinal de valor de
+Os !!{tableau}s são certas árvores (ramificadas para baixo) de
+!!{signed formula}s, i.e., pares formados por um sinal de valor de
 verdade ($\True$ ou $\False$) e !!a{sentence}
 \[
 \sFmla{\True}{!A} \text{ ou } \sFmla{\False}{!A}.
@@ -19,8 +19,8 @@ verdade ($\True$ ou $\False$) e !!a{sentence}
 !!^a{tableau} começa com certo número de \emph{hipóteses}. Cada
 !!{signed formula} posterior é gerada pela aplicação de uma das regras
 de inferência. Algumas regras de inferência acrescentam uma ou mais
-!!{signed formula}s a uma extremidade da árvore; outras acrescentam duas
-novas extremidades, produzindo dois ramos. As regras produzem !!{signed
+!!{signed formula}s a uma ponta da árvore; outras acrescentam duas
+novas pontas, produzindo dois ramos. As regras produzem !!{signed
 formula}s nas quais a !!{formula} é menos complexa que a da !!{signed
 formula} à qual a regra foi aplicada. Quando um ramo contém tanto
 $\sFmla{\True}{!A}$ quanto $\sFmla{\False}{!A}$, dizemos que o ramo é
@@ -35,12 +35,13 @@ que há um !!{tableau} fechado para as hipóteses
 \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
 \]
 
-Para as lógicas modais, precisamos estender a noção de !!{signed
-formula} e acrescentar regras que tratem de~\iftag{prvBox}{$\Box$
-\iftag{prvDiamond}{ e $\Diamond$}}{$\Diamond$}. Além de um sinal
+Para as lógicas modais, precisamos tanto estender a noção de !!{signed
+formula} quanto acrescentar regras que tratem
+de~\iftag{prvBox}{$\Box$\iftag{prvDiamond}{ e
+    $\Diamond$}}{$\Diamond$}. Além de um sinal
 ($\True$ ou $\False$), as !!{formula}s em !!{tableau}s modais também
 têm \emph{prefixos}~$\sigma$. Os prefixos são sequências não vazias de
-inteiros positivos, O.s.\@, $\sigma \in (\PosInt)^* \setminus
+inteiros positivos, i.e., $\sigma \in (\PosInt)^* \setminus
 \{\emptyseq\}$. Escrevemos tais prefixos sem os delimitadores
 $\tuple{\ }$ e separamos os !!{element}s individuais por~$.$, em vez
 de~$,$. Se $\sigma$ é um prefixo, então $\sigma.n$ é $\sigma
@@ -53,8 +54,8 @@ de~$,$. Se $\sigma$ é um prefixo, então $\sigma.n$ é $\sigma
 \emph{!!{formula} prefixada}).
 
 Intuitivamente, o prefixo nomeia um mundo de um modelo que poderia
-satisfazer as !!{formula}s de um ramo de !!a{tableau}; se $\sigma$
+satisfazer as !!{formula}s de um ramo de !!a{tableau}, e, se $\sigma$
 nomeia algum mundo, então $\sigma.n$ nomeia um mundo acessível a partir
-do mundo nomeado por~$\sigma$.
+de (o mundo nomeado por)~$\sigma$.
 
 \end{document}
