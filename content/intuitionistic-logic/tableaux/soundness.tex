@@ -28,7 +28,7 @@
   insatisfatíveis, qualquer !!{tableau} para um conjunto satisfatível de
   !!{formula}s prefixadas deve ter pelo menos um ramo aberto.
 
-  Para aplicar essa estratégia no caso modal, precisamos estender
+  Para aplicar essa estratégia no caso intuicionista, precisamos estender
   nossa definição de ``satisfatível'' a modelos relacionais e prefixos. Com
   isso em mãos, porém, a prova é direta.
 \end{explain}
@@ -72,12 +72,13 @@ $Rf(\sigma)f(\sigma.{*})$.
 
 \begin{proof}
   Como temos sempre $\mSat/{M}{\lfalse}[f(\sigma)]$, um $\Gamma$ que
-  contém $\sFmla{\True}{\lfalse}$ é insatisfatível.
+  contém $\sFmla{\True}{\lfalse}[\sigma]$ é insatisfatível.
 
   Também não pode haver um modelo~$\mModel{M}$ e uma interpretação~$f$ de
-  $P(\Gamma)$ tais que ambos. Se $\mSat{M}{!A}[f(\sigma)]$, então, pela
+  $P(\Gamma)$ tais que tanto $\mSat{M}{!A}[f(\sigma)]$ quanto
+  $\mSat/{M}{!A}[f(\sigma.{*})]$. Se $\mSat{M}{!A}[f(\sigma)]$, então, pela
   \olref[sem][rel]{prop:true-monotonic}, como
-  $Rf(\sigma)(\sigma.{*})$, $\mSat{M}{!A}[f(\sigma)]$. Portanto, não podemos
+  $Rf(\sigma)f(\sigma.{*})$, $\mSat{M}{!A}[f(\sigma.{*})]$. Portanto, não podemos
   ter simultaneamente $\mSat{M}{!A}[f(\sigma)]$ e
   $\mSat/{M}{!A}[f(\sigma.{*})]$.
 \end{proof}
@@ -138,7 +139,7 @@ ramos resultantes é satisfatível.
   tanto $\sFmla{\True}{!B}[\sigma]$ quanto $\sFmla{\True}{!C}[\sigma]$
   com respeito a~$f$.
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\lor}$ a
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Exercício.
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Exercício.
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\lif}$ a
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Isso produz duas
   novas !!{signed formula}s no ramo: $\sFmla{\True}{!B}[\sigma.n]$ e
@@ -148,7 +149,7 @@ ramos resultantes é satisfatível.
   Como $\Gamma$ é satisfatível, existem um $\mModel{M}$ e uma
   interpretação~$f$ de $P(\Gamma)$ tais que $\mSat{M}{\Gamma}[f]$, em
   particular $\mSat/{M}{!B \lif !C}[f(\sigma)]$. Precisamos mostrar que
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ é
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$ é
   satisfatível. Para isso, definimos uma interpretação de $P(\Gamma)
   \cup \{\sigma.n\}$ como segue:
   
@@ -161,9 +162,9 @@ ramos resultantes é satisfatível.
   $\mSat{M}{!B}[f'(\sigma.n)]$ e $\mSat/{M}{!C}[f'(\sigma.n)]$.
   Como $f(\sigma') = f'(\sigma')$ para todos os prefixos $\sigma' \in
   P(\Gamma)$, $\mSat{M}{\Gamma}[f']$. Portanto, $\mModel{M}, f'$ satisfaz
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$.
 \end{enumerate}
-Consideremos agora as inferências possíveis com duas premissas.
+Consideremos agora as inferências possíveis com duas conclusões.
 \begin{enumerate}
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\land}$ a
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, o que produz
@@ -202,7 +203,7 @@ Se $\Gamma \Proves !A$, então $\Gamma \Entails !A$.
   de~$P(\Delta)$ em~$\mModel{M}$, e $\mModel{M}$ satisfaz~$\Delta$ com
   respeito a~$f$. Mas, pelo \olref{thm:tableau-soundness}, $\Delta$ é
   insatisfatível, pois tem um !!{tableau} fechado, uma
-  contradição. Portanto, afinal devemos ter $\Gamma \Proves !A$.
+  contradição. Portanto, afinal devemos ter $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{cor}

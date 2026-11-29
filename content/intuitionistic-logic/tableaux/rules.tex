@@ -87,17 +87,17 @@ sse existe um tableau fechado para as hipóteses
 \]
 
 Para o condicional~$\lif$, as regras diferem dos casos clássico e
-modal. A regra $\TRule{\lif}{\True}$ estende um ramo
+modal. A regra $\TRule{\True}{\lif}$ estende um ramo
 que contém $\sFmla{\True}{!A \lif !B}[\sigma]$ com
-$\sFmla{\True}{!A}[\sigma.{*}]$ e $\sFmla{\False}{!B}[\sigma.{*}]$ em dois
+$\sFmla{\False}{!A}[\sigma.{*}]$ e $\sFmla{\True}{!B}[\sigma.{*}]$ em dois
 ramos diferentes. Ela só pode ser aplicada a um prefixo~$\sigma.{*}$
 que \emph{já} ocorra no ramo em que é aplicada.
 Chamemos tal prefixo de ``usado'' (no ramo). (Como $\sigma.{*}$
 inclui o próprio $\sigma$, a regra sempre pode ser aplicada acrescentando as
-fórmulas assinadas prefixadas $\sFmla{\True}{!A}[\sigma]$ e
-$\sFmla{\False}{!B}[\sigma]$ em ramos separados.)
+fórmulas assinadas prefixadas $\sFmla{\False}{!A}[\sigma]$ e
+$\sFmla{\True}{!B}[\sigma]$ em ramos separados.)
 
-A regra $\TRule{\lif}{\False}$ estende um ramo que contém
+A regra $\TRule{\False}{\lif}$ estende um ramo que contém
 $\sFmla{\False}{!A \lif !B}[\sigma]$ com
 $\sFmla{\True}{!A}[\sigma.n]$ e $\sFmla{\False}{!B}[\sigma.n]$ no
 mesmo ramo, sendo $\sigma.n$ um prefixo novo no ramo. 
