@@ -58,13 +58,13 @@ Mostremos que $R$ é universal. Se $S(y)$ é uma relação computável
 qualquer, então é representável em $\Th{Q}$ (e, portanto, em $\Th{T}$)
 por uma fórmula $!D_S(u)$. Então, para todo $n$, temos
 \begin{eqnarray*}
-S(\num n) & \lif & T \vdash !D_S(\num n) \\
+S(n) & \lif & \Th{T} \Proves !D_S(\num n) \\
 & \lif & R(\Gn{!D_S(u)}, n)
 \end{eqnarray*}
 e
 \begin{eqnarray*}
-\lnot S(\num n) & \lif & T \vdash \lnot !D_S(\num n) \\
-& \lif & T \not\vdash !D_S(\num n) \quad \text{(pois $\Th{T}$ é
+\lnot S(n) & \lif & \Th{T} \Proves \lnot !D_S(\num n) \\
+& \lif & \Th{T} \Proves/ !D_S(\num n) \quad \text{(pois $\Th{T}$ é
   consistente)} \\
 & \lif & \lnot R(\Gn{!D_S(u)}, n).
 \end{eqnarray*}

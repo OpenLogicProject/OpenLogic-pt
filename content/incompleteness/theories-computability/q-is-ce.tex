@@ -21,13 +21,13 @@ Não é difícil ver que $\Th{Q}$ é !!{c.e.}, pois ela é o conjunto de
 (códigos para) sentenças $y$ tais que existe uma prova $x$ de $y$ em
 $\Th{Q}$:
 \[
-Q = \Setabs{y}{\lexists[x][\Prf[\Th{Q}](x,y)]}.
+\Th{Q} = \Setabs{y}{\lexists[x][\Prf[\Th{Q}](x,y)]}.
 \]
 Mas sabemos que $\Prf[\Th{Q}](x,y)$ é computável (de fato, recursiva
 primitiva), e todo conjunto que pode ser escrito na forma acima é c.e.
 
 Dizer que ela é um conjunto c.e.\ completo equivale a dizer que
-$K \leq_m Q$, em que $K = \Setabs{x}{!A_x(x) \downarrow}$. Mostremos,
+$K \leq_m \Th{Q}$, em que $K = \Setabs{x}{!A_x(x) \downarrow}$. Mostremos,
 portanto, que $K$ é redutível a $\Th{Q}$. Como o predicado de Kleene
 $T(e,x,s)$ é recursivo primitivo, ele é representável em $\Th{Q}$,
 digamos, por $!A_T$. Então, para todo $x$, temos
@@ -47,8 +47,8 @@ contradição. Logo, $T(x,x,n)$ deve ser verdadeira, o que implica
 $!A_x(x) \downarrow$.
 
 Em suma, para todo $x$, temos que $x$ pertence a $K$ se, e somente se,
-$\Th{Q}$ prova $\lexists[s][T(\num x,\num x,s)]$. Assim, a função $f$
-que leva $x$ a (um código para) a sentença $\lexists[s][T(\num x,
+$\Th{Q}$ prova $\lexists[s][!A_T(\num x,\num x,s)]$. Assim, a função $f$
+que leva $x$ a (um código para) a sentença $\lexists[s][!A_T(\num x,
   \num x, s)]$ é uma redução de $K$ a $\Th{Q}$.
 \end{proof}
 
