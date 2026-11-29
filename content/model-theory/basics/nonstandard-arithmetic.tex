@@ -59,7 +59,7 @@ $s$ uma atribuição qualquer em $\Struct{N}$ tal que $s(x) = n$. Então
 $\Sat{N}{\eq[\num{n}][x]}[s]$; pela prova do \olref[iso]{thm:isom},
 também $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$, de modo que $\Assign{c}{M} =
 \mathbf{z}^{*\cdots *}$ (com $*$ iterado $n$ vezes). Mas isso é impossível,
-pois, por hipótese, $\Sat{M}{\num{n} < c}$ e $\prec$ é
+pois, por suposição, $\Sat{M}{\num{n} < c}$ e $\prec$ é
 irreflexiva. Logo, $\Struct{M}$ é não padrão.
 \end{proof}
 
@@ -82,7 +82,7 @@ dos modelos não padrão !!{enumerable}s de $\Theory{N}$.
 \item Nenhum membro de $\Domain{M}$ é $\prec$-menor do que si mesmo: a sentença
   $\lforall[x][\lnot x < x]$ é verdadeira em $\Struct{N}$ e, portanto, em
   $\Struct{M}$.
-\item Por um raciocínio semelhante, obtemos que $\prec$ é uma \emph{ordem
+\item Por um raciocínio semelhante, obtemos que $\prec$ é uma \emph{ordenação
     linear} de $\Domain{M}$, i.e., uma relação total, irreflexiva e transitiva
   em $\Domain{M}$. 
 \item O elemento $\mathbf{z}$ é o $\prec$-menor elemento de $\Domain{M}$.
@@ -128,7 +128,7 @@ dos modelos não padrão !!{enumerable}s de $\Theory{N}$.
   \]
   que é chamada de $Z$-cadeia porque tem o tipo de ordem dos
   inteiros.
-\item A ordem $\prec$ pode ser elevada aos blocos: se $x \prec y$,
+\item A ordenação $\prec$ pode ser elevada aos blocos: se $x \prec y$,
   então o bloco de $x$ é menor do que o bloco de $y$. Um bloco é
   \emph{não padrão} se contém um elemento não padrão. O
   bloco padrão é o menor bloco.
@@ -149,7 +149,7 @@ dos modelos não padrão !!{enumerable}s de $\Theory{N}$.
   e, afinal, $x$ seria padrão. Analogamente, se $y = x \oplus x
   \oplus \mathbf{z}^*$.
 \item Por um argumento semelhante, não existe um maior bloco.
-\item A ordem dos blocos é densa: se $[x]$ é menor do que $[y]$
+\item A ordenação dos blocos é densa: se $[x]$ é menor do que $[y]$
   (em que $x \not\approx y$), então existe um bloco $[z]$ distinto de
   ambos e situado entre eles. Suponha $x \prec y$. Como antes, $x \oplus
   y$ é divisível por dois (possivelmente com resto); portanto, existe $u
@@ -166,7 +166,7 @@ dos modelos não padrão !!{enumerable}s de $\Theory{N}$.
   semelhante fornece $u \not\approx y$.
 \end{enumerate}
 Os blocos não padrão são, portanto, ordenados como os racionais: eles
-formam uma ordem linear !!{enumerable} sem extremos. Segue-se
+formam uma ordenação linear !!{enumerable} sem extremos. Segue-se
 que, para quaisquer dois modelos não padrão !!{enumerable}s $\Struct{M}_1$ e
 $\Struct{M_2}$ da aritmética verdadeira, os seus redutos à linguagem
 que contém apenas $<$ e $=$ são isomorfos. De fato, um isomorfismo $h$
@@ -183,8 +183,8 @@ $\mathfrak{M}_1$ e $\mathfrak{M}_2$ sejam isomorfos na linguagem completa
 da aritmética (de fato, o isomorfismo é sempre relativo a uma
 assinatura), pois há maneiras não isomorfas de definir a adição e a
 multiplicação em $\Domain{M_1}$ e $\Domain{M_2}$. (Isso também
-decorre de um famoso teorema de Vaught segundo o qual o número de
-modelos enumeráveis de uma teoria completa não pode ser~2.)
+segue de um famoso teorema de Vaught segundo o qual o número de
+modelos contáveis de uma teoria completa não pode ser~2.)
 
 \begin{prob}
 Mostre que não pode existir um maior bloco em um modelo não padrão da
