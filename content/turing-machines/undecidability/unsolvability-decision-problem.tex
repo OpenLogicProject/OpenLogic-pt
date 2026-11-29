@@ -25,8 +25,8 @@ que, dado como entrada o número~$e$ da máquina de Turing~$M_e$ e a
 entrada~$w$, computa a !!{sentence} correspondente~$!T(M_e, w) \lif
 !E(M_e, w)$ e para, examinando o quadrado mais à esquerda na fita.  A
 máquina $E \concat D$ então, dada a entrada $e$ e $w$, primeiro
-computaria~$!T(M_e, w) \lif !E(M_e, w)$ e depois executaria a máquina
-do problema da decisão~$D$ nessa entrada.  $D$ para com saída~$1$
+computaria~$!T(M_e, w) \lif !E(M_e, w)$ e depois executaria a
+máquina~$D$ do problema da decisão nessa entrada.  $D$ para com saída~$1$
 sse $!T(M_e, w) \lif !E(M_e, w)$ é válida, e produz~$0$ caso
 contrário. Pelo \olref[ver]{lem:halt-if-valid} e pelo
 \olref[ver]{lem:valid-if-halt}, $!T(M_e, w) \lif !E(M_e, w)$ é válida

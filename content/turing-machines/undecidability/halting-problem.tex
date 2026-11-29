@@ -64,7 +64,7 @@ A função~$s$ não é Turing-computável.
 \end{lem}
 
 \begin{proof}
-Suponha, por contradição, que a função~$s$ seja Turing-computável.
+Supomos, por contradição, que a função~$s$ seja Turing-computável.
 Então haveria uma máquina de Turing~$S$ que computa~$s$. Podemos supor,
 sem perda de generalidade, que quando $S$ para, ela o faz examinando o
 primeiro quadrado (i.e., que ela é disciplinada). Esta máquina pode
@@ -77,20 +77,20 @@ $M_e$ para algum~$e$ (i.e., aparece em algum lugar da enumeração).
 Inicie $M_e$ em uma entrada de~$e$ $\TMstroke$. Há duas
 possibilidades: ou $M_e$ para ou não para.
 \begin{enumerate}
-\item Suponha que $M_e$ pare para uma entrada de $e$ $\TMstroke$. Então
+\item Suponha que $M_e$ pare com uma entrada de $e$ $\TMstroke$. Então
   $s(e) = 1$. Assim, $S$, quando iniciada em~$e$, para com um único
   $\TMstroke$ como saída na fita. Então $J$ começa com um $\TMstroke$
   na fita. Nesse caso, $J$ não para. Mas $M_e$ é a máquina $S \concat
   J$, de modo que ela deveria fazer exatamente o que $S$ seguida de
   $J$ faria (i.e., neste caso, vaguear para a direita e nunca
-  parar). Logo, $M_e$ não pode parar para uma entrada de $e$
+  parar). Logo, $M_e$ não pode parar com uma entrada de $e$
   $\TMstroke$.
 
-\item Agora suponha que $M_e$ não pare para uma entrada de $e$
+\item Agora suponha que $M_e$ não pare com uma entrada de $e$
   $\TMstroke$. Então $s(e) = 0$, e $S$, quando iniciada na entrada~$e$,
   para com uma fita em branco. $J$,~quando iniciada em uma fita em
   branco, para imediatamente. Novamente, $M_e$ faz o que $S$ seguida
-  de~$J$ faria, de modo que $M_e$ deve parar para uma entrada de $e$
+  de~$J$ faria, de modo que $M_e$ deve parar com uma entrada de $e$
   $\TMstroke$.
 \end{enumerate}
 Em cada caso chegamos a uma contradição com nossa suposição. Isso
