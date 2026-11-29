@@ -13,7 +13,7 @@
 Para aritmetizar !!{derivation}s, precisamos representar
 !!{derivation}s como números. Como !!{derivation}s são árvores de
 sequentes nas quais cada inferência também possui um rótulo, uma
-representação recursiva é a abordagem mais evidente: representamos
+representação recursiva é a abordagem mais óbvia: representamos
 !!a{derivation} como uma tupla cujos componentes são o sequente final,
 o rótulo e as representações das sub-!!{derivation}s que levam às
 premissas da última inferência.
@@ -211,7 +211,7 @@ Definimos então $\fn{Correct}(p)$ como
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
   (p)_0 = 0 \land \fn{InitialSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-A primeira linha garante que o sequente final de~$d$ é de fato um
+A primeira linha garante que o sequente final de~$d$ é na verdade um
 sequente constituído de !!{sentence}s. A última linha cobre o caso em
 que $p$ é apenas um sequente inicial.
 \end{proof}
