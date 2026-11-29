@@ -16,13 +16,13 @@ pode ser finitamente descrita. O conjunto de estados e o vocabulário
 da fita são conjuntos finitos. A função de transição é uma função
 parcial de $Q \times \Sigma$ a $Q \times \Sigma \times \{\TMleft,
 \TMright, \TMstay\}$ e, portanto, também pode ser especificada
-listando-se seus valores para os finitos pares de argumentos para os
+listando-se seus valores para o número finito de pares de argumentos para os
 quais está definida.
 
 Isso é verdade até certo ponto, mas há uma diferença sutil. A
 definição de máquinas de Turing não fez restrição alguma sobre quais
 !!{element}s o conjunto de estados e o alfabeto da fita podem ter.
-Assim, por exemplo, para todo número real, há tecnicamente uma máquina
+Assim, p.ex., para todo número real, há tecnicamente uma máquina
 de Turing que usa esse número como um estado. Contudo, o
 \emph{comportamento} da máquina de Turing é independente de quais
 objetos servem como estados e vocabulário. Considere as duas máquinas
@@ -60,8 +60,8 @@ de fita $\Sigma = \{\TMendtape,\TMblank,\TMstroke\}$ e conjunto de
 estados $\{q_0,q_1\}$, e $M'$ com alfabeto $\Sigma' =
 \{\TMendtape,\TMblank,A\}$ e estados $\{s,h\}$. Mas, quanto ao resto,
 suas instruções são as mesmas: $M$ para em uma sequência de
-$n$ $\TMstroke$ se, e somente se, $n$ é par, e $M'$ para em uma
-sequência de $n$ $A$ se, e somente se, $n$ é par. Tudo o que fizemos
+$n$ $\TMstroke$ sse $n$ é par, e $M'$ para em uma
+sequência de $n$ $A$ sse $n$ é par. Tudo o que fizemos
 foi renomear $\TMstroke$ para~$A$, $q_0$ para~$s$ e $q_1$ para~$h$.
 Esse exemplo se generaliza: podemos considerar máquinas de Turing como
 sendo a mesma desde que uma resulte da outra por tal renomeação de
@@ -101,7 +101,7 @@ inteiros positivos? Primeiro listaremos o número de estados, os
 próprios estados, o número de símbolos, os próprios símbolos e o
 estado inicial. (Lembre-se, todos esses são inteiros positivos, já que
 $M$ é uma máquina padrão.) E quanto a~$\delta$? O conjunto de
-argumentos possíveis, isto é, pares $\tuple{q,\sigma}$, é finito, já
+argumentos possíveis, i.e., pares $\tuple{q,\sigma}$, é finito, já
 que $Q$ e~$\Sigma$ são finitos. Assim, a informação em~$\delta$ é
 simplesmente a lista finita de todas as $5$-uplas $\tuple{q, \sigma,
 q', \sigma', d}$ em que $\delta(q,\sigma) = \tuple{q', \sigma', D}$, e
@@ -109,7 +109,7 @@ $d$ é um número que codifica a direção~$D$ (digamos, $1$ para~$\TMleft$,
 $2$ para~$\TMright$ e $3$ para~$\TMstay$).
 
 Dessa forma, toda máquina de Turing padrão pode ser descrita por uma
-lista finita de inteiros positivos, isto é, como uma sequência $s_M \in
+lista finita de inteiros positivos, i.e., como uma sequência $s_M \in
 (\PosInt)^*$. Por exemplo, a máquina \emph{Par} padrão é codificada
 pela sequência
 \[

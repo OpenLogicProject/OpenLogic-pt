@@ -14,11 +14,11 @@
 O problema da decisão é insolúvel: Não há máquina de Turing~$D$ tal
 que, quando iniciada em uma fita que contém como entrada
 !!a{sentence}~$!B$ da lógica de primeira ordem, $D$~eventualmente para
-e produz~$1$ se, e somente se, $!B$ é válida, e $0$ caso contrário.
+e produz~$1$ sse $!B$ é válida, e $0$ caso contrário.
 \end{thm}
 
 \begin{proof}
-Suponha que o problema da decisão fosse solúvel, isto é, suponha que
+Suponha que o problema da decisão fosse solúvel, i.e., suponha que
 houvesse uma máquina de Turing~$D$. Então poderíamos resolver o
 problema da parada como segue. Construímos uma máquina de Turing~$E$
 que, dado como entrada o número~$e$ da máquina de Turing~$M_e$ e a
@@ -26,14 +26,14 @@ entrada~$w$, computa a !!{sentence} correspondente~$!T(M_e, w) \lif
 !E(M_e, w)$ e para, examinando o quadrado mais à esquerda na fita.  A
 máquina $E \concat D$ então, dada a entrada $e$ e $w$, primeiro
 computaria~$!T(M_e, w) \lif !E(M_e, w)$ e depois executaria a máquina
-do problema da decisão~$D$ nessa entrada.  $D$ para com saída~$1$ se,
-e somente se, $!T(M_e, w) \lif !E(M_e, w)$ é válida, e produz~$0$ caso
-contrário. Por \olref[ver]{lem:halt-if-valid} e
+do problema da decisão~$D$ nessa entrada.  $D$ para com saída~$1$
+sse $!T(M_e, w) \lif !E(M_e, w)$ é válida, e produz~$0$ caso
+contrário. Pelo \olref[ver]{lem:halt-if-valid} e
 \olref[ver]{lem:valid-if-halt}, $!T(M_e, w) \lif !E(M_e, w)$ é válida
-se, e somente se, $M_e$ para na entrada~$w$. Assim, $E\concat D$, dada
-a entrada $e$ e $w$, para com saída~$1$ se, e somente se, $M_e$ para na
+sse $M_e$ para na entrada~$w$. Assim, $E\concat D$, dada
+a entrada $e$ e $w$, para com saída~$1$ sse $M_e$ para na
 entrada~$w$, e para com saída~$0$ caso contrário. Em outras palavras,
-$E \concat D$ resolveria o problema da parada.  Mas sabemos, por
+$E \concat D$ resolveria o problema da parada.  Mas sabemos, pelo
 \olref[hal]{thm:halting-problem}, que não pode existir tal máquina de
 Turing.
 \end{proof}
@@ -54,11 +54,11 @@ Turing.
   apague-o; se o quadrado~$1$ está vazio, escreva um~$\TMstroke$ e
   então pare.
 
-  Essa máquina de Turing sempre para, e sua saída é~$1$ se, e somente
-  se, $\lnot !B$ é insatisfatível, e $0$~caso contrário. Como $!B$ é
-  válida se, e somente se, $\lnot !B$~é insatisfatível, a máquina
-  produz~$1$ se, e somente se, $!B$ é válida, e $0$~caso contrário,
-  isto é, ela resolveria o problema da decisão.
+  Essa máquina de Turing sempre para, e sua saída é~$1$ sse
+  $\lnot !B$ é insatisfatível, e $0$~caso contrário. Como $!B$ é
+  válida sse $\lnot !B$~é insatisfatível, a máquina
+  produz~$1$ sse $!B$ é válida, e $0$~caso contrário,
+  i.e., ela resolveria o problema da decisão.
 \end{proof}
 
 \begin{explain}
@@ -76,7 +76,7 @@ da correção e completude da lógica de primeira ordem, e do fato de que
   A validade de !!{sentence}s de primeira ordem é semidecidível: Há
   uma máquina de Turing~$E$ que, quando iniciada em uma fita que
   contém como entrada !!a{sentence}~$!B$ da lógica de primeira ordem,
-  $E$~eventualmente para e produz~$1$ se, e somente se, $!B$ é válida,
+  $E$~eventualmente para e produz~$1$ sse $!B$ é válida,
   mas não para caso contrário.
 \end{thm}
 

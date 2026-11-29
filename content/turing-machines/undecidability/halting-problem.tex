@@ -67,13 +67,13 @@ A função~$s$ não é Turing-computável.
 Suponha, por contradição, que a função~$s$ seja Turing-computável.
 Então haveria uma máquina de Turing~$S$ que computa~$s$. Podemos supor,
 sem perda de generalidade, que quando $S$ para, ela o faz examinando o
-primeiro quadrado (isto é, que ela é disciplinada). Esta máquina pode
+primeiro quadrado (i.e., que ela é disciplinada). Esta máquina pode
 ser ``conectada'' a outra máquina~$J$, que para se for iniciada na
-entrada~$0$ (isto é, se ela lê $\TMblank$ no estado inicial enquanto
+entrada~$0$ (i.e., se ela lê $\TMblank$ no estado inicial enquanto
 examina o quadrado à direita do símbolo de fim de fita), e caso
 contrário vagueia para a direita, sem nunca parar. $S \concat J$, a
 máquina criada conectando-se $S$ a~$J$, é uma máquina de Turing, logo é
-$M_e$ para algum~$e$ (isto é, aparece em algum lugar da enumeração).
+$M_e$ para algum~$e$ (i.e., aparece em algum lugar da enumeração).
 Inicie $M_e$ em uma entrada de~$e$ $\TMstroke$. Há duas
 possibilidades: ou $M_e$ para ou não para.
 \begin{enumerate}
@@ -82,7 +82,7 @@ possibilidades: ou $M_e$ para ou não para.
   $\TMstroke$ como saída na fita. Então $J$ começa com um $\TMstroke$
   na fita. Nesse caso, $J$ não para. Mas $M_e$ é a máquina $S \concat
   J$, de modo que ela deveria fazer exatamente o que $S$ seguida de
-  $J$ faria (isto é, neste caso, vaguear para a direita e nunca
+  $J$ faria (i.e., neste caso, vaguear para a direita e nunca
   parar). Logo, $M_e$ não pode parar para uma entrada de $e$
   $\TMstroke$.
 
@@ -99,8 +99,8 @@ Turing-computável.
 \end{proof}
 
 \begin{thm}[Insolubilidade do Problema da Parada]
-\ollabel{thm:halting-problem} O problema da parada é insolúvel, isto
-é, a função~$h$ não é Turing-computável.
+\ollabel{thm:halting-problem} O problema da parada é insolúvel, i.e.,
+a função~$h$ não é Turing-computável.
 \end{thm}
 
 \begin{proof}
@@ -111,7 +111,7 @@ símbolo~$\TMblank$). Depois, voltar ao início e executar~$H$.
 Claramente podemos fazer uma máquina que realiza a primeira tarefa
 (veja \cref{tur:mac:dis:prob:copier}), e se $H$ existisse, poderíamos
 ``conectá-la'' a tal máquina copiadora para obter uma nova máquina que
-determinaria se $M_e$ para na entrada~$e$, isto é, computa~$s$. Mas já
+determinaria se $M_e$ para na entrada~$e$, i.e., computa~$s$. Mas já
 mostramos que não pode existir tal máquina. Portanto, $h$~também não é
 Turing-computável.
 \end{proof}
@@ -134,7 +134,7 @@ solúvel para os casos em que $e = n$.
 Provamos que o problema da parada é insolúvel se a entrada é um
 número~$e$, que identifica uma máquina de Turing~$M_e$ por meio de uma
 enumeração de todas as máquinas de Turing. E se permitirmos a
-descrição de máquinas de Turing de \olref[tur][und][enu]{sec}
+descrição de máquinas de Turing da \olref[tur][und][enu]{sec}
 diretamente como entrada? Pode haver uma máquina de Turing que decide
 o problema da parada, mas que recebe como entrada descrições de
 máquinas de Turing em vez de índices? Explique por que sim ou por que

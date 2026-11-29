@@ -13,7 +13,7 @@
 A fim de verificar que nossa representação funciona, temos de provar
 duas coisas. Primeiro, temos de mostrar que se $M$ para na entrada~$w$,
 então $!T(M, w) \lif !E(M, w)$ é válida. Em seguida, temos de mostrar a
-recíproca, isto é, que se $!T(M, w) \lif !E(M, w)$ é válida, então $M$
+recíproca, i.e., que se $!T(M, w) \lif !E(M, w)$ é válida, então $M$
 de fato eventualmente para quando executada na entrada~$w$.
 
 A estratégia para prová-las é bem diferente. Para o primeiro
@@ -35,25 +35,25 @@ passos. Ora, se $M$ para na entrada~$w$ após, digamos, $n$ passos,
 $!C(M, w, n)$ descreverá uma configuração de parada. Mostraremos também
 que $!C(M, w, n) \Entails !E(M, w)$ sempre que $!C(M, w, n)$ descreve
 uma configuração de parada. Assim, se $M$ para na entrada~$w$, então
-para algum~$n$, $M$ estará em uma configuração de parada após $n$~
-passos. Logo, $!T(M, w) \Entails !C(M, w, n)$ em que $!C(M, w, n)$
+para algum~$n$, $M$ estará em uma configuração de parada após
+$n$~passos. Logo, $!T(M, w) \Entails !C(M, w, n)$ em que $!C(M, w, n)$
 descreve uma configuração de parada, e como nesse caso $!C(M, w, n)
-\Entails !E(M, w)$, obtemos que $T(M, w) \Entails !E(M, w)$, isto é,
+\Entails !E(M, w)$, obtemos que $T(M, w) \Entails !E(M, w)$, i.e.,
 que $\Entails !T(M, w) \lif !E(M, w)$.
 
 A estratégia para a recíproca é bem diferente. Aqui supomos que
 $\Entails !T(M, w) \lif !E(M, w)$ e temos de provar que $M$ para na
-entrada~$w$. Da hipótese obtemos que $!T(M, w) \Entails !E(M, w)$, isto
-é, $!E(M, w)$ é verdadeira em toda !!{structure} em que $!T(M, w)$ é
+entrada~$w$. Da hipótese obtemos que $!T(M, w) \Entails !E(M, w)$, i.e.,
+$!E(M, w)$ é verdadeira em toda !!{structure} em que $!T(M, w)$ é
 verdadeira. Assim, descreveremos !!a{structure}~$\Struct{M}$ em que
 $!T(M, w)$ é verdadeira: seu domínio será $\Nat$, e a interpretação de
 todos os $\Obj Q_q$ e $\Obj S_\sigma$ será dada pelas configurações
-de~$M$ durante uma execução na entrada~$w$. Assim, por exemplo,
-$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ se, e somente se, $T$, quando
+de~$M$ durante uma execução na entrada~$w$. Assim, p.ex.,
+$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ sse $T$, quando
 executada na entrada~$w$ por $n$ passos, está no estado~$q$ e
 examinando o quadrado~$m$. Ora, como $!T(M, w) \Entails !E(M, w)$ por
 hipótese, e como $\Sat{M}{!T(M, w)}$ por construção, $\Sat{M}{!E(M,
-w)}$. Mas $\Sat{M}{!E(M, w)}$ se, e somente se, há algum $n \in
+w)}$. Mas $\Sat{M}{!E(M, w)}$ sse há algum $n \in
 \Domain{M} = \Nat$ tal que $M$, executada na entrada~$w$, está em uma
 configuração de parada após~$n$ passos.
 \end{explain}
@@ -67,7 +67,7 @@ Seja $!C(M, w, n)$ a !!{sentence}
 \] 
 em que $q$ é o estado de $M$ no instante~$n$, $M$ está examinando o
 quadrado~$m$ no instante~$n$, o quadrado~$i$ contém o símbolo~$\sigma_i$
-no instante~$n$ para $0 \le i \le k$, e $k$ é o quadrado não-vazio
+no instante~$n$ para $0 \le i \le k$, e $k$ é o quadrado não vazio
 mais à direita da fita no instante~$0$, ou o quadrado mais à direita
 que o cabeçote de fita visitou após $n$ passos, o que for maior.
 \end{defn}
@@ -112,8 +112,8 @@ Para cada $n$, se $M$ não parou após $n$ passos, $!T(M, w)
 
 \begin{proof}
 Base da indução: Se $n = 0$, então as fórmulas componentes de $!C(M,
-w, 0)$ são também fórmulas componentes de $!T(M, w)$, logo implicadas
-por ela.
+w, 0)$ são também fórmulas componentes de $!T(M, w)$, logo consequências
+dela.
 
 Hipótese de indução: Se $M$ não parou antes do $n$-ésimo passo,
 então $!T(M,w) \Entails !C(M, w, n)$. Temos de mostrar que (a menos
@@ -137,21 +137,21 @@ Consideraremos cada um desses três casos por sua vez.
 
 \begin{enumerate} 
 \item Suponha que haja uma instrução da forma~\olref{right}.
-  Por \olref[rep]{defn:tm-descr}\olref[rep]{rep-right}, isso significa que
+  Pela \olref[rep]{defn:tm-descr}\olref[rep]{rep-right}, isso significa que
 \begin{align*} 
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x,
   y) \land \Obj S_\sigma(x, y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x',
   y') \land \Obj S_{\sigma'}(x, y') \land !A(x, y)))  
-\intertext{é uma fórmula componente de $!T(M,w)$. Isso implica a
-  seguinte !!{sentence} (instanciação universal, $\num{m}$ por~$x$ e
-  $\num{n}$ por~$y$):}
+\intertext{é uma fórmula componente de $!T(M,w)$. A seguinte
+  !!{sentence} é consequência disso (instanciação universal, $\num{m}$
+  por~$x$ e $\num{n}$ por~$y$):}
 & (\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
 \num{n})) \lif {}\\
 & \qquad (\Obj Q_{q'}(\num{m}', \num{n}') \land
 \Obj S_{\sigma'}(\num{m}, \num{n}') \land !A(\num{m}, \num{n})).
 \intertext{Por hipótese de indução, $!T(M, w) \Entails !C(M, w, n)$,
-  isto é,}
+  i.e.,}
 & \Obj Q_q(\num{m}, \num{n}) \land \Obj S_{\sigma_0}(\num{0}, \num{n})
 \land \dots \land \Obj S_{\sigma_k}(\num{k}, \num{n}) \land \\
 & \qquad\lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}))]\\
@@ -201,7 +201,7 @@ transitividade de~$<$ nos dá $\lforall[x][(\num{k}' < x \lif \Obj
 exercício.)
 
 \item Suponha que haja uma instrução da forma~\olref{left}.
-  Então, por \olref[rep]{defn:tm-descr}\olref[rep]{rep-left},
+  Então, pela \olref[rep]{defn:tm-descr}\olref[rep]{rep-left},
 \begin{align*} 
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
@@ -212,14 +212,14 @@ exercício.)
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{é uma fórmula componente de $!T(M,w)$. Se $m>0$, então seja
-  $l = m - 1$ (isto é, $m = l+1$). A primeira fórmula componente da
-  !!{sentence} acima implica o seguinte:}
+  $l = m - 1$ (i.e., $m = l+1$). O seguinte é consequência da primeira
+  fórmula componente da !!{sentence} acima:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
 \num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Caso contrário, seja $l = m = 0$ e considere a seguinte
-  !!{sentence} implicada pela segunda fórmula componente:}
+  !!{sentence}, que é consequência da segunda fórmula componente:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
@@ -241,14 +241,14 @@ Mostramos que para qualquer~$n$, $!T(M, w) \Entails !C(M, w, n)$.
 \end{proof}
 
 \begin{prob}
-Complete o caso~\olref[tur][und][ver]{stay} da prova de
+Complete o caso~\olref[tur][und][ver]{stay} da prova do
 \olref[tur][und][ver]{lem:config}.
 \end{prob}
 
 \begin{prob}
 Dê !!a{derivation} de $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ a partir de
 $\Obj S_{\sigma_i}(\num{i}, \num{n})$ e $!A(m, n)$ (supondo $i \neq
-m$, isto é, $i < m$ ou $m < i$).
+m$, i.e., $i < m$ ou $m < i$).
 \end{prob}
 
 \begin{prob}
@@ -267,14 +267,14 @@ Se $M$ para na entrada~$w$, então $!T(M, w) \lif
 \end{lem}
 
 \begin{proof}
-Por \olref{lem:config}, sabemos que, para qualquer instante~$n$, a
+Pelo \olref{lem:config}, sabemos que, para qualquer instante~$n$, a
 descrição~$!C(M, w, n)$ da configuração de $M$ no instante~$n$ é
-implicada por~$!T(M, w)$.  Suponha que $M$ pare após $k$ passos. Nesse
+consequência de~$!T(M, w)$.  Suponha que $M$ pare após $k$ passos. Nesse
 ponto, ela estará examinando o quadrado~$m$, para algum~$m \in \Nat$.
-Então $!C(M, w, k)$ descreve uma configuração de parada de~$M$, isto
-é, contém como fórmulas componentes tanto $\Obj Q_q(\num{m}, \num{k})$
+Então $!C(M, w, k)$ descreve uma configuração de parada de~$M$, i.e.,
+contém como fórmulas componentes tanto $\Obj Q_q(\num{m}, \num{k})$
 quanto $\Obj S_\sigma(\num{m}, \num{k})$ com $\delta(q,\sigma)$
-indefinida.  Assim, por \olref{lem:halt-config-implies-halt}, $!C(M,
+indefinida.  Assim, pelo \olref{lem:halt-config-implies-halt}, $!C(M,
 w, k) \Entails !E(M, w)$. Mas como $!T(M, w) \Entails !C(M, w, k)$,
 temos $!T(M, w) \Entails !E(M, w)$ e portanto $!T(M, w) \lif !E(M, w)$
 é válida.
@@ -308,7 +308,7 @@ e~$\Obj S_\sigma$ como segue:
 Em outras palavras, construímos a !!{structure}~$\Struct{M}$ de modo
 que ela descreva o que $M$ iniciada na entrada~$w$ de fato faz, passo
 a passo. Claramente, $\Sat{M}{!T(M, w)}$. Se $\Entails !T(M, w) \lif !E(M, w)$,
-então também $\Sat{M}{!E(M, w)}$, isto é,
+então também $\Sat{M}{!E(M, w)}$, i.e.,
 \[
 \Sat{M}{\lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]}.
@@ -318,7 +318,7 @@ $\Sat{M}{\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
 \num{n})}$ para algum~$q$ e~$\sigma$ tais que $\delta(q, \sigma)$ é
 indefinida. Pela definição de~$\Struct M$, isso significa que $M$
 iniciada na entrada~$w$ após~$n$ passos está no estado~$q$ e lendo o
-símbolo~$\sigma$, e a função de transição é indefinida, isto é,
+símbolo~$\sigma$, e a função de transição é indefinida, i.e.,
 $M$~parou.
 \end{proof}
 

@@ -9,8 +9,8 @@
 \olfileid[pt]{tur}{und}{dec}
 \olsection{O Problema da Decisão}
 
-Dizemos que a lógica de primeira ordem é \emph{decidível} se, e
-somente se, há um método efetivo para determinar se uma dada
+Dizemos que a lógica de primeira ordem é \emph{decidível} sse
+há um método efetivo para determinar se uma dada
 !!{sentence} é válida ou não. Acontece que não existe tal método: o
 problema de decidir a validade de sentenças de primeira ordem é
 insolúvel.
@@ -20,7 +20,7 @@ o problema da decisão não pode ser resolvido por uma máquina de
 Turing. Isto é, mostramos que não existe máquina de Turing que, sempre
 que iniciada em uma fita que contém uma !!{sentence} de primeira
 ordem, eventualmente para e produz $1$ ou~$0$ conforme a
-!!{sentence} seja válida ou não. Pela tese de Church-Turing, toda
+!!{sentence} seja válida ou não. Pela tese de Church--Turing, toda
 função que é computável é Turing-computável. Logo, se essa ``função de
 validade'' fosse de algum modo efetivamente computável, ela seria
 Turing-computável. Se ela não é Turing-computável, então também não
@@ -42,11 +42,11 @@ $!T(M, w)$ representando o conjunto de instruções de~$M$ e a
 entrada~$w$, e !!a{sentence}~$!E(M, w)$ exprimindo ``$M$ eventualmente
 para'', tal que:
 \begin{quote}
-  $\Entails !T(M, w) \lif !E(M,w)$ se, e somente se, $M$ para na
+  $\Entails !T(M, w) \lif !E(M,w)$ sse $M$ para na
   entrada~$w$.
 \end{quote}
 A maior parte de nossa prova consistirá em descrever essas sentenças
 $!T(M, w)$ e~$!E(M, w)$ e em verificar que $!T(M, w) \lif !E(M, w)$
-é válida se, e somente se, $M$~para na entrada~$w$.
+é válida sse $M$~para na entrada~$w$.
 
 \end{document}
