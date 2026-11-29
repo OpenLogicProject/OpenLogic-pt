@@ -83,7 +83,7 @@ em dois sequentes superiores como segue:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -101,7 +101,7 @@ uma troca de um sequente inicial, e então estará pronto:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -122,7 +122,7 @@ estamos diante de uma instância da regra \LeftR{\lnot}.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -144,7 +144,7 @@ enfraquecimento e uma troca de finalizar também este ramo esquerdo.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -175,8 +175,8 @@ ramos:
 Agora temos a escolha de olhar para a regra \LeftR{\land} ou a regra
 \LeftR{\lor}. Vejamos o que acontece quando aplicamos a regra \LeftR{\land}:
 temos a escolha de começar com o sequente $!A,
-\lnot !A \lor !B \Sequent \quad$ ou com o sequente $!B, \lnot !A
-\lor !B \Sequent \quad$. Como a !!{derivation} é simétrica em
+\lnot !A \lor \lnot !B \Sequent \quad$ ou com o sequente $!B, \lnot !A
+\lor \lnot !B \Sequent \quad$. Como a !!{derivation} é simétrica em
 relação a $!A$ e $!B$, vamos com o primeiro:
 \begin{prooftree}
 \AxiomC{}

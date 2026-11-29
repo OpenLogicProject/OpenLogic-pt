@@ -194,7 +194,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \Gamma \Sequent \Delta, !B$ é válido, ao menos um dos seguintes
   casos ocorre: (a)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$,
   (b)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$,
-  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum~$~!C \in \Gamma$, ou
+  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum~$!C \in \Gamma$, ou
   (d)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in \Delta$.
   Nos casos (a) e~(b), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$
   e assim há um $!C \in \Delta, !A \lif !B$ tal que
@@ -221,7 +221,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   ou (c)~$\Sat{M}{!C}$ para algum $!C \in \Delta$.  No caso~(a), pela
   \olref[syn][sem]{prop:quant-terms}, se
   $\Sat{M}{\lforall[x][!A(x)]}$, então $\Sat{M}{!A(t)}$. Como
-  $\Sat/{M}{!A(t)}$, $\Sat/{M}{\lforall[x][!A(x)]}$ . Nos casos (b)
+  $\Sat/{M}{!A(t)}$, $\Sat/{M}{\lforall[x][!A(x)]}$. Nos casos (b)
   e~(c), $\Struct{M}$ também satisfaz $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$.  Como $\Struct M$ era arbitrária,
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, i.e., $\Theta \Sequent
