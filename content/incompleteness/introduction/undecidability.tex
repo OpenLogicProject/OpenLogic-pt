@@ -37,9 +37,9 @@ O conjunto $D$ é !!{decidable}, pois podemos testar se $n \in D$
 computando primeiro $!A_n(x)$ e, a partir dela,
 $\lnot !A_n(\num{n})$. Obviamente, substituir pelo termo $\num{n}$
 toda ocorrência livre de $x$ em $!A_n(x)$ e prefixar
-$!A(\num{n})$ com $\lnot$ é uma questão mecânica. Por suposição,
+$!A_n(\num{n})$ com $\lnot$ é uma questão mecânica. Por suposição,
 $\Gamma$ é !!{decidable}, de modo que podemos testar se
-$\lnot !A(\num{n}) \in \Gamma$. Se pertencer, $n \in D$; se não
+$\lnot !A_n(\num{n}) \in \Gamma$. Se pertencer, $n \in D$; se não
 pertencer, $n \notin D$. Logo, $D$ também é !!{decidable}.
 
 Como $\Gamma$ !!{represents} todas as propriedades !!{decidable}s, ela
@@ -88,7 +88,7 @@ ela é !!{computably enumerable}. Pois podemos enumerar por uma
 função computável todas as !!{derivation}s corretas a partir dos
 axiomas de~$\Gamma$. De uma !!{derivation} correta podemos computar a
 !!{sentence} que ela !!{derive}; conjuntamente, portanto, há uma função
-computável que enumera todos os teoremas de~$\Gamma$. Uma !!{sentence}
+computável que enumera todos os teoremas de~$\Gamma$. Uma !!{sentence}~$!A$
 é teorema de~$\Gamma$ sse $\lnot !A$ não é teorema, pois $\Gamma$
 é consistente e completa. Podemos, portanto, decidir se
 $!A \in \Gamma$ da seguinte maneira. Enumere todos os teoremas de
