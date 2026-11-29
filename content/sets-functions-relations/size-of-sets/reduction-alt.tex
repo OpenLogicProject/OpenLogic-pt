@@ -11,65 +11,65 @@
 \olsection{Redução}
 
 \begin{editorial}
-  Esta seção prova a não enumerabilidade por redução, alinhada com os resultados
+  Esta seção prova a não enumerabilidade por redução, correspondendo aos resultados
   na \olref[nen-alt]{sec}. Uma versão alternativa, ligeiramente mais elaborada,
-  alinhada com os resultados na \olref[nen]{sec}, encontra-se na
+  correspondente aos resultados na \olref[nen]{sec}, é fornecida na
   \olref[red]{sec}.
 \end{editorial}
 
 Provamos que $\Bin^\omega$ é !!{nonenumerable} por um argumento de
-diagonalização. Usamos um argumento semelhante para mostrar que $\Pow{\Nat}$ é
-!!{nonenumerable}. Há outra forma de provar que $\Pow{\Nat}$ é
-!!{nonenumerable}: mostrar que \emph{se $\Pow{\Nat}$ é !!{enumerable} então
+diagonalização. Usamos um argumento de diagonalização semelhante para mostrar que $\Pow{\Nat}$ é
+!!{nonenumerable}. Mas eis outra maneira de provar que $\Pow{\Nat}$ é
+!!{nonenumerable}: mostre que \emph{se $\Pow{\Nat}$ é !!{enumerable} então
 $\Bin^\omega$ também é !!{enumerable}}. Como sabemos que $\Bin^\omega$ é
-!!{nonenumerable}, segue que $\Pow{\Nat}$ também o é.
+!!{nonenumerable}, seguirá que $\Pow{\Nat}$ também é.
 
-Isto chama-se \emph{reduzir} um problema a outro. Neste caso, reduzimos o problema
+Isso é chamado de \emph{reduzir} um problema a outro. Neste caso, reduzimos o problema
 de enumerar $\Bin^\omega$ ao problema de enumerar $\Pow{\Nat}$. Uma solução para
-este último---uma enumeração de $\Pow{\Nat}$---daria uma solução para o
+o último---uma enumeração de $\Pow{\Nat}$---daria uma solução para o
 primeiro---uma enumeração de $\Bin^\omega$.
 
 Para reduzir o problema de enumerar um conjunto~$B$ ao de enumerar um
-conjunto~$A$, indicamos uma forma de transformar uma enumeração de~$A$ numa
-enumeração de~$B$. A forma mais simples é definir !!a{surjection} $f\colon A \to
-B$. Se $x_1$, $x_2$, \dots{} enumeram~$A$, então $f(x_1)$, $f(x_2)$, \dots{}
-enumerariam~$B$. No nosso caso, procuramos !!a{surjection} $f\colon \Pow{\Nat}
+conjunto~$A$, fornecemos uma maneira de transformar uma enumeração de~$A$ em uma
+enumeração de~$B$. A maneira mais fácil de fazer isso é definir !!a{surjection} $f\colon A \to
+B$. Se $x_1$, $x_2$, \dots{} enumera~$A$, então $f(x_1)$, $f(x_2)$, \dots{}
+enumeraria~$B$. Em nosso caso, procuramos !!a{surjection} $f\colon \Pow{\Nat}
 \to \Bin^\omega$.
 
 \begin{prob}
-Mostre que, se existir uma função !!{injective} $g\colon B \to A$, e $B$~for
-!!{nonenumerable}, então $A$ também o é. Faça-o mostrando como pode usar~$g$ para
-transformar uma enumeração de~$A$ numa de~$B$.
+Mostre que se há uma função !!{injective} $g\colon B \to A$, e $B$~é
+!!{nonenumerable}, então $A$ também é. Faça isso mostrando como você pode usar~$g$ para
+transformar uma enumeração de~$A$ em uma de~$B$.
 \end{prob}
 
 \begin{proof}[Prova do {\olref[nen-alt]{thm:nonenum-pownat}} por redução]
-Para a redução, suponhamos que $\Pow{\Nat}$ é !!{enumerable} e portanto que existe
-uma enumeração $N_{1}$, $N_{2}$, $N_{3}$, \dots
+Para uma redução, suponha que $\Pow{\Nat}$ é !!{enumerable}, e portanto que há
+uma enumeração dele, $N_{1}$, $N_{2}$, $N_{3}$, \dots
 
-Definimos a função $f \colon \Pow{\Nat} \to \Bin^\omega$ pondo $f(N)$ igual à
+Defina a função $f \colon \Pow{\Nat} \to \Bin^\omega$ fazendo $f(N)$ ser a
 cadeia $s_{k}$ tal que $s_{k}(n) = 1$ sse $n \in N$, e $s_k(n) = 0$ caso contrário.
 
-Isto define claramente uma função, pois sempre que $N \subseteq \Nat$, qualquer
+Isso define claramente uma função, já que sempre que $N \subseteq \Nat$, qualquer
 $n \in \Nat$ ou é !!a{element} de $N$ ou não é. Por exemplo, o conjunto
 $2\Nat = \Setabs{2n}{n \in \Nat} = \{0,2, 4, 6, \dots\}$ dos naturais pares é
 mapeado para a cadeia $1010101\dots$; $\emptyset$ é mapeado para $0000\dots$;
 $\Nat$ é mapeado para $1111\dots$.
 
-Também é !!{surjective}: toda a cadeia de $0$s e~$1$s corresponde a algum
-conjunto de números naturais, nomeadamente aquele que tem como membros os naturais
-nas posições em que a cadeia tem um~$1$. Com mais precisão, se $s \in \Bin^\omega$,
-defina-se $N \subseteq \Nat$ por:
+Também é !!{surjective}: toda cadeia de $0$s e~$1$s corresponde a algum
+conjunto de números naturais, a saber, aquele que tem como membros os números naturais
+correspondentes às posições onde a cadeia contém um~$1$. Mais precisamente, se $s \in \Bin^\omega$,
+então defina $N \subseteq \Nat$ por:
 \[
 N = \Setabs{n \in \Nat}{s(n) = 1}
 \]
-Então $f(N) = s$, como se verifica consultando a definição de~$f$.
+Então $f(N) = s$, como pode ser verificado consultando a definição de~$f$.
 
-Consideremos agora a lista
+Agora considere a lista
 \[
 f(N_1), f(N_2), f(N_3), \dots
 \]
-Como $f$ é !!{surjective}, todo o membro de $\Bin^\omega$ tem de aparecer como
-valor de~$f$ para algum argumento, e portanto na lista. Esta lista teria de
+Como $f$ é !!{surjective}, todo membro de $\Bin^\omega$ deve aparecer como
+valor de~$f$ para algum argumento, e assim deve aparecer na lista. Essa lista portanto deve
 enumerar todo~$\Bin^\omega$.
 
 Logo, se $\Pow{\Nat}$ fosse !!{enumerable}, $\Bin^\omega$ seria !!{enumerable}.
@@ -97,13 +97,13 @@ Logo $\Pow{\Nat}$ é !!{nonenumerable}.
 
 \begin{prob}\label{sfr:siz:red:prob:nat-nat}
   Mostre que o conjunto~$X$ de todas as funções $f\colon \Nat \to \Nat$ é
-  !!{nonenumerable} por um argumento de redução (Sugestão: dê uma função
+  !!{nonenumerable} por um argumento de redução (Dica: dê uma função
   sobrejetora de $X$ para~$\Bin^\omega$.)
 \end{prob}
 
 \begin{prob}
 Mostre que o conjunto de todos os \emph{conjuntos de} pares de números naturais,
-isto é, $\Pow{\Nat \times \Nat}$, é !!{nonenumerable} por um argumento de redução.
+i.e., $\Pow{\Nat \times \Nat}$, é !!{nonenumerable} por um argumento de redução.
 \end{prob}
 
 \begin{prob}
@@ -120,7 +120,7 @@ naturais, é !!{nonenumerable} por um argumento de redução.
 
 \begin{prob}
 Seja $S$ o conjunto de todas as !!{surjection}s de $\Nat$ para o conjunto
-$\{0,1\}$, isto é, $S$ consiste em todas as !!{surjection}s~$f \colon \Nat \to
+$\{0,1\}$, i.e., $S$ consiste em todas as !!{surjection}s~$f \colon \Nat \to
 \Bin$. Mostre que $S$ é !!{nonenumerable}.
 \end{prob}
 

@@ -7,15 +7,15 @@
 \begin{document}
 
 \olfileid[pt]{sfr}{siz}{pai}
-\olsection{Funções de Pareamento e Códigos}
+\olsection{Funções de Emparelhamento e Códigos}
 
 \begin{explain}
 O método do zigue-zague de Cantor torna visualmente evidente a
 enumerabilidade de~$\Nat^n$. Mas vamos concentrar-nos na nossa matriz que
 representa~$\Nat^2$. Seguindo a linha em zigue-zague na matriz e contando as
 posições, podemos verificar que $\tuple{1,2}$ fica associado ao
-número~$7$. Seria útil, contudo, poder calcular isto de modo mais direto. Ou
-seja, seria útil dispor da \emph{inversa} da enumeração em zigue-zague,
+número~$7$. Seria útil, contudo, poder calcular isto de modo mais direto.
+Isto é, seria útil dispor da \emph{inversa} da enumeração em zigue-zague,
 $g\colon \Nat^2 \to \Nat$, tal que
 \[
 g(\tuple{0,0}) = 0, \;
@@ -48,15 +48,15 @@ Tais funções chamam-se \emph{funções de emparelhamento}.
 
 \begin{defn}[Função de emparelhamento] 
   Uma função $f\colon A \times B \to \Nat$ é uma \emph{função de emparelhamento}
-  aritmética se $f$ for injetiva. Dizemos também que $f$ \emph{codifica}
+  aritmética se $f$ for injetora. Dizemos também que $f$ \emph{codifica}
   $A \times B$, e que $f(x,y)$ é o \emph{código} de $\tuple{x,y}$.
 \end{defn}
 
 \begin{explain}
-Podemos usar funções de emparelhamento para codificar, por exemplo, pares de
+Podemos usar funções de emparelhamento para codificar, p.ex., pares de
 números naturais; ou, em outras palavras, podemos representar cada \emph{par} de
 elementos por um \emph{único} número. Usando a inversa da função de
-emparelhamento, podemos \emph{descodificar} o número, isto é, determinar que par
+emparelhamento, podemos \emph{decodificar} o número, i.e., determinar que par
 representa.
 \end{explain}
 
@@ -86,10 +86,10 @@ Mostre que o conjunto de todos os subconjuntos finitos de um conjunto infinito
 \end{prob}
 
 \begin{prob}
-Um subconjunto de $\Nat$ diz-se \emph{confinito} sse for o complemento de um
-conjunto finito; isto é, $A \subseteq \Nat$ é confinito sse $\Nat\setminus A$ for
+Um subconjunto de $\Nat$ diz-se \emph{cofinito} sse for o complemento de um
+conjunto finito; isto é, $A \subseteq \Nat$ é cofinito sse $\Nat\setminus A$ for
 finito. Seja $I$ o conjunto cujos !!{element}s são exatamente os subconjuntos
-finitos e confinitos de~$\Nat$. Mostre que $I$ é !!{enumerable}.
+finitos e cofinitos de~$\Nat$. Mostre que $I$ é !!{enumerable}.
 \end{prob}
 
 \begin{prob}

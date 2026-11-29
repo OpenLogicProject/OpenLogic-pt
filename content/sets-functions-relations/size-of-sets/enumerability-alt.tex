@@ -8,69 +8,69 @@
 
 \olfileid[pt]{sfr}{siz}{enm-alt}
 
-\olsection{Enumerações e Conjuntos Enumeráveis}
+\olsection{Enumerações e Conjuntos \usetoken{P}{enumerable}}
 
 \begin{editorial}
   Esta seção define enumerações como bijeções com (segmentos iniciais)
-  de~$\Nat$, como se faz em teoria dos conjuntos. Por isso difere ligeiramente
-  das definições em~\olref[enm]{sec} e repete os exemplos dessa seção. É também
-  um pouco mais concisa.
+  de~$\Nat$, como se faz em teoria dos conjuntos. Por isso conflita ligeiramente
+  com as definições na~\olref[enm]{sec} e repete todos os exemplos de lá. É também
+  um pouco mais concisa do que aquela seção.
 \end{editorial}
 
-Podemos especificar um conjunto finito simplesmente enumerando os seus
-!!{element}s. Fazemo-lo quando definimos um conjunto assim:
+Podemos especificar um conjunto finito simplesmente enumerando seus
+!!{element}s. Fazemos isso quando definimos um conjunto assim:
 \[
   A = \{a_1, a_2, \ldots, a_n\}.
 \]
 Supondo que os !!{element}s $a_1$, \dots, $a_n$ são todos distintos,
 obtemos !!a{bijection} entre $A$ e os primeiros $n$ números naturais $0$, \dots,
-$n-1$. Reciprocamente, como todo o conjunto finito tem apenas finitos
-!!{element}s, todo o conjunto finito pode ser posto nessa correspondência. Em
+$n-1$. Reciprocamente, como todo conjunto finito tem apenas um número finito de
+!!{element}s, todo conjunto finito pode ser posto nessa correspondência. Em
 outras palavras, se $A$ é finito, existe !!a{bijection} entre $A$ e $\{0, \dots,
 n-1\}$, onde $n$ é o número de !!{element}s de~$A$.
 
 Se admitirmos certos tipos de conjuntos infinitos, admitiremos também que alguns
-conjuntos infinitos possam ser enumerados. Podemos precisar isto dizendo que um
-conjunto infinito é enumerado por !!a{bijection} entre ele e todo o~$\Nat$.
+conjuntos infinitos possam ser enumerados. Podemos tornar isso preciso dizendo que um
+conjunto infinito é enumerado por !!a{bijection} entre ele e todo~$\Nat$.
 
-\begin{defn}[Enumeração, no sentido conjuntista]
-Uma \emph{enumeração} de um conjunto $A$ é !!a{bijection} cujo contradomínio é
+\begin{defn}[Enumeração, teórico-conjuntista]
+Uma \emph{enumeração} de um conjunto $A$ é !!a{bijection} cuja imagem é
 $A$ e cujo domínio é ou um conjunto inicial de números naturais $\{0,
-1, \ldots, n\}$ \emph{ou} todo o conjunto dos números naturais~$\Nat$.
+1, \ldots, n\}$ {ou} todo o conjunto dos números naturais~$\Nat$.
 \end{defn}
 
 \begin{explain}
-Há uma base intuitiva para este uso da palavra \emph{enumeração}. Dizer que
+Há uma base intuitiva para este uso da palavra \emph{enumeração}. Pois dizer que
 enumeramos um conjunto $A$ é dizer que existe !!a{bijection} $f$ que nos permite
-\emph{contar} os elementos do conjunto $A$. O elemento de índice~$0$ é $f(0)$, o
-de índice~$1$ é $f(1)$, \ldots o de índice~$n$ é $f(n)$\ldots.\footnote{Sim,
+contar os elementos do conjunto $A$. O $0$º elemento é $f(0)$, o
+1º é $f(1)$, \ldots o $n$-ésimo é $f(n)$\ldots.\footnote{Sim,
 contamos a partir de~$0$. Claro que também poderíamos começar em~$1$. Não faria
-grande diferença. Bastaria substituir~$\Nat$ por~$\PosInt$.} O raciocínio fica
-ainda mais claro com o seguinte:
+grande diferença. Bastaria substituir~$\Nat$ por~$\PosInt$.} A razão disso pode ficar
+ainda mais clara acrescentando o seguinte:
 \end{explain}
 
 \begin{defn}
   \ollabel{defn:enumerable}
-  Um conjunto~$A$ é !!{enumerable} se e só se $A = \emptyset$ ou existe
-  uma enumeração de~$A$. Dizemos que $A$ é !!{nonenumerable} se e só se $A$
-  \emph{não} é !!{enumerable}.
+  Um conjunto~$A$ é !!{enumerable} sse $A = \emptyset$ ou existe
+  uma enumeração de~$A$. Dizemos que $A$ é !!{nonenumerable} sse $A$
+  não é !!{enumerable}.
 \end{defn}
 
 \begin{explain}
-Logo um conjunto é !!{enumerable} se e só se é vazio ou se podemos usar uma
-enumeração para contar os seus !!{element}s.
+Logo um conjunto é !!{enumerable} sse é vazio ou você pode usar uma
+enumeração para contar seus !!{element}s.
 \end{explain}
 
 \begin{ex}
 Uma função que enumera os números naturais é simplesmente a função identidade
 $\Id{\Nat} \colon \Nat \to \Nat$ dada por $\Id{\Nat}(n) = n$. Uma função que
 enumera os números naturais \emph{positivos}, $\Nat^+ =
-\Nat \setminus \{0\}$, é a função $g(n) = n + 1$, isto é, a função sucessora.
+\Nat \setminus \{0\}$, é a função $g(n) = n + 1$, i.e., a função sucessora.
 \end{ex}
 
 \begin{prob}
-Mostre que um conjunto $A$ é !!{enumerable} se e só se $A = \emptyset$ ou existe
-!!a{surjection} $f\colon \Nat \to A$. Mostre que $A$ é !!{enumerable} se e só se
+Mostre que um conjunto $A$ é !!{enumerable} sse $A = \emptyset$ ou existe
+!!a{surjection} $f\colon \Nat \to A$. Mostre que $A$ é !!{enumerable} sse
 existe !!a{injection} $g\colon A \to \Nat$.
 \end{prob}
 
@@ -89,7 +89,7 @@ Defina uma enumeração dos quadrados perfeitos $1$, $4$, $9$, $16$, \dots
 \end{prob}
 
 \begin{ex}
-Seja $\lceil x \rceil$ a função \emph{teto}, que arredonda $x$ por excesso para
+Seja $\lceil x \rceil$ a função \emph{teto}, que arredonda $x$ para cima até
 o inteiro mais próximo. Então a função $f \colon \Nat \to \Int$ dada por:
 \[
   f(n) = (-1)^{n} \left\lceil\tfrac{n}{2}\right\rceil
@@ -102,8 +102,8 @@ f(0) & f(1) & f(2) & f(3) & f(4) & f(5) & f(6) & \dots \\ \\
 0 & -1 & 1 & -2 & 2 & -3 & 3& \dots
 \end{array}
 \]
-Repare como $f$ gera os valores de $\Int$ ``saltitando'' entre inteiros
-positivos e negativos. Também se pode ver $f$ definida por casos assim:
+Note como $f$ gera os valores de $\Int$ ``saltando'' de um lado para outro entre inteiros
+positivos e negativos. Você também pode pensar em $f$ como definida por casos da seguinte forma:
 \[
 f(n) = \begin{cases}
   \frac{n}{2} & \text{se $n$ é par}\\
