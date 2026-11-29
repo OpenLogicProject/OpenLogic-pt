@@ -58,7 +58,7 @@ na verdade queremos dizer é que $\Atom{\Obj P}{\Obj v_0}$ é satisfeita
 \emph{para algum valor de~$\Obj v_0$}.  Para tornar isso preciso,
 precisamos de uma maneira de atribuir !!{element}s de~$\Domain{M}$ não
 apenas a $\Obj a$, mas também a~$\Obj v_0$. Para isso, introduzimos
-\emph{atribuições de variáveis}. Uma atribuição de variáveis é
+\emph{atribuições} de !!{variable}s. Uma atribuição de !!{variable}s é
 simplesmente uma função~$s$ que mapeia !!{variable}s para
 !!{element}s de~$\Domain{M}$ (em nosso exemplo, para um entre $1$,
 $2$ ou~$3$).  Como não sabemos de antemão quais !!{variable}s podem
@@ -69,7 +69,7 @@ Usaremos apenas aquelas de que precisarmos.
 
 Em vez de definir a satisfação de !!{formula}s apenas em relação a uma
 !!{structure}, definiremos em relação a uma !!{structure}~$\Struct{M}$
-\emph{e} uma atribuição de variáveis~$s$, e escreveremos
+\emph{e} uma atribuição de !!{variable}s~$s$, e escreveremos
 $\Sat{M}{!A}[s]$ por brevidade. Nossa definição agora incluirá uma
 cláusula adicional para lidar com !!{formula}s atômicas contendo
 !!{variable}s:
@@ -89,7 +89,7 @@ v_0}]$ temos que fazer mais uma coisa: queremos que
 $\Sat{M}{\lexists[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]}[s]$ sse
 $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[s']$ para \emph{alguma} maneira
 $s'$ de atribuir um valor a~$\Obj v_0$. Mas o valor atribuído a~$\Obj
-v_0$ não precisa necessariamente ser o valor que $s(\Obj v_0)$ escolhe.
+v_0$ não precisa necessariamente ser o valor que $s(\Obj v_0)$ designa.
 Introduziremos uma notação para isso: se $m \in \Domain{M}$, então
 tomamos $\Subst{s}{m}{\Obj v_0}$ como a atribuição que é igual a~$s$
 (para todas as !!{variable}s diferentes de~$\Obj v_0$), exceto que a
