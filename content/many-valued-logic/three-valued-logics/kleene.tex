@@ -25,13 +25,13 @@ Para computar uma conjunção $!A \land !B$, há duas opções: pode-se
 computar primeiro~$!A$, depois $!B$, e então o resultado seria $\True$ se
 o resultado de ambos for~$\True$, e $\False$ caso contrário. Se qualquer uma das
 computações não parar, o procedimento inteiro também não para. Assim,
-nesse caso, se uma conjuntiva é indefinida, a conjunção também é.
+nesse caso, se um conjuntando é indefinido, a conjunção também é.
 O mesmo vale para a disjunção.
 
 Contudo, se pudermos avaliar $!A$ e $!B$ em paralelo, poderemos fazer melhor.
 Então, se um dos dois procedimentos parar e devolver $\False$, poderemos
 parar, pois a resposta deve ser falsa. Nesse caso, portanto, uma conjunção com
-uma conjuntiva falsa é falsa, mesmo que a outra conjuntiva seja indefinida.
+um conjuntando falso é falsa, mesmo que o outro conjuntando seja indefinido.
 De modo semelhante, ao computar uma disjunção em paralelo, podemos parar assim que
 o procedimento para um dos dois disjuntandos tiver devolvido verdadeiro: a
 disjunção deve então ser verdadeira. Nesse caso, podemos saber qual é o resultado

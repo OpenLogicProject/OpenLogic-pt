@@ -15,8 +15,8 @@ polivalente deve-se ao filósofo polonês Jan \L ukasiewicz, em 1921. \L
 ukasiewicz foi motivado pelo problema aristotélico da batalha naval: parece
 que, \emph{hoje}, a sentença ``Haverá uma batalha naval
 amanhã'' não é verdadeira nem falsa: seu valor de verdade ainda não está
-estabelecido. \L ukasiewicz propôs introduzir um terceiro valor de verdade
-para tais sentenças ``contingentes futuras''.
+resolvido. \L ukasiewicz propôs introduzir um terceiro valor de verdade
+para tais sentenças de ``futuro contingente''.
 \begin{quote}
 Posso supor, sem contradição, que minha presença em Varsóvia em um
 determinado momento do próximo ano, p.ex., ao meio-dia de 21 de dezembro, não está,
@@ -40,25 +40,25 @@ incomum hoje, a saber, no sentido de possível, mas não necessário.}
 
 As funções de verdade dos conectivos $\lnot$, $\land$ e $\lor$
 são fáceis de determinar segundo essa interpretação: a negação de uma sentença
-contingente futura também é uma sentença contingente futura; portanto,
-$\tf{\lnot}(\Undef) = \Undef$. Se uma conjuntiva de uma
-conjunção é indeterminada e a outra é verdadeira, a conjunção também é
-indeterminada---afinal, dependendo do que a conjuntiva contingente
-futura acabar sendo, a conjunção pode acabar sendo verdadeira, e pode
+de futuro contingente também é uma sentença de futuro contingente; portanto,
+$\tf{\lnot}(\Undef) = \Undef$. Se um conjuntando de uma
+conjunção é indeterminado e o outro é verdadeiro, a conjunção também é
+indeterminada---afinal, dependendo do que o conjuntando de futuro
+contingente acabar sendo, a conjunção pode acabar sendo verdadeira, e pode
 acabar sendo falsa. Portanto,
 \[
     \tf{\land}(\True, \Undef) =
 \tf{\land}(\Undef, \True) =
 \Undef.
 \]
-Se a outra conjuntiva for falsa, contudo, a conjunção não poderá
+Se o outro conjuntando for falso, contudo, a conjunção não poderá
 acabar sendo verdadeira; portanto, \[\tf{\land}(\False, \Undef) =
 \tf{\land}(\False, \Undef) = \False.\]
-Os demais valores (se os argumentos são valores de verdade estabelecidos, $\True$
+Os demais valores (se os argumentos são valores de verdade resolvidos, $\True$
 ou $\False$, são como na lógica clássica.
 
 Para o condicional, a situação é um pouco mais delicada. Suponha que $q$
-seja uma afirmação contingente futura. Se $p$ for falsa, então $p \lif q$
+seja uma afirmação de futuro contingente. Se $p$ for falsa, então $p \lif q$
 será verdadeira, seja qual for o resultado de $q$; portanto, devemos definir
 $\tf{\lif}(\False, \Undef) = \True$. E, se $p$ for verdadeira, então
 $q \lif p$ será verdadeira, seja qual for o resultado de $q$; portanto,
@@ -67,7 +67,7 @@ $\tf{\lif}(\Undef, \True) = \True$. Se $p$ for verdadeira, então $p
 \Undef) = \Undef$. De modo semelhante, se $p$ for falsa, então $q
 \lif p$ poderá acabar sendo verdadeira ou falsa; logo,
 $\tf{\lif}(\Undef, \False) = \Undef$. Resta o
-caso em que $p$ e $q$ são ambas contingentes futuras. Com base na
+caso em que $p$ e $q$ são ambas futuros contingentes. Com base na
 motivação, deveríamos realmente atribuir $\Undef$ nesse caso.
 Entretanto, isso faria com que $!A \lif !A$ \emph{não} fosse uma tautologia. \L
 ukasiewicz não teve dificuldade em abandonar $!A \lor \lnot !A$ e $\lnot(!A
@@ -220,8 +220,8 @@ sistema trivalente, introduzindo um conectivo de um lugar $\Diamond
     $\False$ & $\False$ 
   \end{tabular}
 \end{center}
-Em outras palavras, $p$ é possível sse ainda não estiver estabelecido como falso;
-e $p$ é necessário sse já estiver estabelecido como verdadeiro.
+Em outras palavras, $p$ é possível sse ainda não estiver resolvido como falso;
+e $p$ é necessário sse já estiver resolvido como verdadeiro.
 
 \begin{prob}
   Mostre que $\Box p \liff \lnot\Diamond \lnot p$ e $\Diamond p \liff
@@ -231,7 +231,7 @@ e $p$ é necessário sse já estiver estabelecido como verdadeiro.
 
 Contudo, as deficiências dessa lógica modal proposta logo se tornaram
 evidentes: aconteça o que acontecer, $p \land \lnot p$ nunca poderá
-acabar sendo verdadeira. Portanto, mesmo que não esteja estabelecida agora (e seja, portanto,
+acabar sendo verdadeira. Portanto, mesmo que não esteja resolvida agora (e seja, portanto,
 indeterminada), ela deveria contar como impossível, i.e., $\lnot \Diamond(p
 \land \lnot p)$ deveria ser uma tautologia. No entanto, se $\pAssign v(p) =
 \Undef$, então $\pValue v(\lnot \Diamond(p \land \lnot p)) =

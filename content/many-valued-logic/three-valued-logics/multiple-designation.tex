@@ -105,14 +105,14 @@ estas \emph{têm} tautologias.
     \begin{enumerate}
       \item Suponha $\pValue v(!B \land !C)[\LogKs] = \False$. Pela
       definição de $\tf{\land}[\LogKs]$, $\pValue v(!B)[\LogKs]  =
-      \False$ ou $\pValue v(!B)[\LogKs]  = \False$. Pela hipótese de
-      indução, caso~(a), obtemos $\pValue {v'}(!B)[\LogCL]  = \False$
+      \False$ ou $\pValue v(!B)[\LogKs]  = \False$. Pela hipótese
+      indutiva, caso~(a), obtemos $\pValue {v'}(!B)[\LogCL]  = \False$
       ou $\pValue {v'}(!C)[\LogCL]  = \False$; portanto, $\pValue {v'}(!B \land
       !C)[\LogCL] = \False$.
       \item Suponha $\pValue v(!B \land !C)[\LogKs] = \True$. Pela
       definição de $\tf{\land}[\LogKs]$, $\pValue v(!B)[\LogKs]  =
-      \True$ e $\pValue v(!B)[\LogKs]  = \True$. Pela hipótese de
-      indução, caso~(b), obtemos $\pValue {v'}(!B)[\LogCL]  = \True$
+      \True$ e $\pValue v(!B)[\LogKs]  = \True$. Pela hipótese
+      indutiva, caso~(b), obtemos $\pValue {v'}(!B)[\LogCL]  = \True$
       e $\pValue {v'}(!C)[\LogCL]  = \True$; portanto, $\pValue {v'}(!B \land
       !C)[\LogCL] = \True$.
     \end{enumerate}
