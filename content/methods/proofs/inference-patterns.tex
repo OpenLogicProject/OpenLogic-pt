@@ -23,8 +23,8 @@ alguns padrões comuns de inferência que são usados com muita frequência em p
 percorreremos alguns deles abaixo. Alguns padrões de inferência, como as provas
 por indução, são mais elaborados (e serão discutidos mais adiante).
 
-Já discutimos um padrão de inferência: desdobrar, ou
-aplicar, uma definição. Quando desdobramos uma definição, apenas reenunciamos
+Já discutimos um padrão de inferência: desempacotar, ou
+aplicar, uma definição. Quando desempacotamos uma definição, apenas reenunciamos
 algo que envolve o definiendum usando o definiens. Por
 exemplo, suponha que já tenhamos estabelecido no curso de uma
 prova que $D = E$ (a). Então podemos aplicar a definição de $=$ para conjuntos
@@ -60,7 +60,7 @@ conclusão uma das conjuntivas de uma conjunção. Em outras palavras: se
 supusemos ou já provamos que $p$ e~$q$, então temos o
 direito de inferir que~$p$ (e também que~$q$).  Essa é uma inferência tão básica
 que muitas vezes não é mencionada.  Por exemplo, uma vez que tenhamos
-desdobrado a definição de $D = E$, estabelecemos que todo
+desempacotado a definição de $D = E$, estabelecemos que todo
 !!{element} de~$D$ é !!a{element} de~$E$ e vice-versa. Disso
 podemos concluir que todo !!{element} de~$E$ é !!a{element} de~$D$
 (essa é a parte do ``vice-versa'').  
@@ -118,7 +118,7 @@ que cada passo realmente seja um ``sse.''
 
 Usar uma afirmação universal é simples: se algo é verdadeiro para qualquer coisa,
 é verdadeiro para cada coisa particular.  Então, se, digamos, a hipótese da
-sua prova é $A \subseteq B$, isso significa (desdobrando a definição
+sua prova é $A \subseteq B$, isso significa (desempacotando a definição
 de~$\subseteq$) que, para todo $x \in A$, $x \in B$. Assim, se você
 já sabe que $z \in A$, você pode concluir $z \in B$.
 
@@ -203,7 +203,7 @@ D \cup E$.
   $x \in C$, então $x \in D$ ou $x \in E$.
 
   \begin{quote}
-  Até aqui só desdobramos definições!{} Reformulamos nossa
+  Até aqui só desempacotamos definições!{} Reformulamos nossa
   proposição sem $\subseteq$ e $\cup$ e ficamos tentando
   provar uma afirmação condicional universal. Pelo que discutimos
   acima, isso é feito supondo que $x$ é algo a respeito do qual
@@ -299,7 +299,7 @@ Se $A \neq \emptyset$, então $A \cup B \neq \emptyset$.
   \begin{quote}
     Aqui apenas reenunciamos a hipótese da
     proposição. Essa hipótese, i.e., $A \neq \emptyset$, esconde uma
-    afirmação existencial, à qual você só chega desdobrando algumas
+    afirmação existencial, à qual você só chega desempacotando algumas
     definições. A definição de $=$ nos diz que $A = \emptyset$
     sse todo $x \in A$ também está $\in \emptyset$ e todo $x \in
     \emptyset$ também está $\in A$. Negando ambos os lados, obtemos: $A \neq
