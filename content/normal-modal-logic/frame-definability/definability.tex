@@ -39,7 +39,7 @@ quadro~$\mModel{F}$, então $\mModel{F}$ possui a propriedade do lado esquerdo.
     $\mModel{F} \Entails \Box p \lif \Diamond p$. Seja
     $\mModel{M} = \tuple{W, R, V}$ um modelo baseado em~$\mModel{F}$, e seja
     $w \in W$. Precisamos mostrar que existe um $v$ tal que~$Rwv$. Suponha
-    que não: então temos tanto $\mSat{M}{\Box !A}$ como
+    que não: então temos tanto $\mSat{M}{\Box !A}[w]$ como
     $\mSat/{M}{\Diamond !A}[w]$ para qualquer~$!A$, inclusive~$p$. Mas, nesse caso,
     $\mSat/{M}{\Box p \lif \Diamond p}[w]$, contradizendo a suposição de que
     $\mModel{F} \Entails \Box p \lif \Diamond p$.
@@ -47,7 +47,7 @@ quadro~$\mModel{F}$, então $\mModel{F}$ possui a propriedade do lado esquerdo.
     $\mModel{F} \Entails \Box p \lif p$. Seja $w \in W$ um mundo arbitrário;
     precisamos mostrar que $Rww$. Defina $u \in V(p)$ se, e somente se, $Rwu$
     (quando $q$ é distinto de $p$, $V(q)$ é arbitrário, digamos,
-    $V(q) = \emptyset)$. Seja $\mModel{M} = \tuple{W, R, V}$. Por construção,
+    $V(q) = \emptyset$). Seja $\mModel{M} = \tuple{W, R, V}$. Por construção,
     para todo $u$ tal que $Rwu$: $\mSat{M}{p}[u]$ e, portanto,
     $\mSat{M}{\Box p}[w]$. Mas, por hipótese, $\Box p \lif p$ é verdadeira
     em~$w$, de modo que $\mSat{M}{p}[w]$; pela definição de $V$, porém, isso

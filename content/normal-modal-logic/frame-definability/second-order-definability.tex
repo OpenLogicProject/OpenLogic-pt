@@ -27,7 +27,7 @@ um !!{predicate}~$P_i$ de um lugar para as
   maneira:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -37,7 +37,7 @@ um !!{predicate}~$P_i$ de um lugar para as
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
       \lif \ST_x(!C))$.}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
-      \liff \ST_x(!C))}$.}{}
+      \liff \ST_x(!C))$.}}{}
   \tagitem{prvBox}{\indcase{!A}{\Box !B}{$\ST_x(\indfrm) =
       \lforall[y][(\Atom{Q}{x,y} \lif \ST_y(!B))]$.}}{}
   \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{$\ST_x(\indfrm) =
@@ -99,11 +99,11 @@ correspondente:
 \begin{defn}
   Uma classe~$\mClass{F}$ de quadros é \emph{definível em segunda ordem} se
   existe !!a{sentence}~$!A$ na linguagem de segunda ordem com um único
-  !!{predicate}~$P$ de dois lugares e quantificadores apenas sobre variáveis
+  !!{predicate}~$Q$ de dois lugares e quantificadores apenas sobre variáveis
   monádicas de conjuntos, tal que
   $\mModel{F} = \tuple{W, R} \in \mClass{F}$ sse $\Sat{M}{!A}$
   na !!{structure}~$\Struct{M}$ com $\Domain{M} = W$ e
-  $\Assign{P}{M} = R$.
+  $\Assign{Q}{M} = R$.
 \end{defn}
 
 \begin{cor}
@@ -132,7 +132,7 @@ Como $x$ e $X$ são universalmente quantificados, o restante deve valer para
 qualquer $x \in W$ e qualquer conjunto~$X \subseteq W$, p.ex., o
 conjunto $\Setabs{z}{Rxz}$, onde $R = \Assign{Q}{M}$. Assim, para todo~$s$ com
 $s(x) \in W$ e $s(X) = \Setabs{z}{Rxz}$, temos $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{X}{y})] \lif \Atom{X}{x}}$. Mas, pela maneira como escolhemos
+    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$. Mas, pela maneira como escolhemos
 $s(X)$, isso significa $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$, que é equivalente a
 $\Atom{Q}{x,x}$, pois o antecedente é válido. Como $s(x)$ é arbitrário, temos
