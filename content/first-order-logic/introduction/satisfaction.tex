@@ -91,7 +91,7 @@ $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[s']$ para \emph{alguma} maneira
 $s'$ de atribuir um valor a~$\Obj v_0$. Mas o valor atribuído a~$\Obj
 v_0$ não precisa necessariamente ser o valor que $s(\Obj v_0)$ escolhe.
 Introduziremos uma notação para isso: se $m \in \Domain{M}$, então
-deixamos $\Subst{s}{m}{\Obj v_0}$ ser a atribuição que é igual a~$s$
+tomamos $\Subst{s}{m}{\Obj v_0}$ como a atribuição que é igual a~$s$
 (para todas as !!{variable}s diferentes de~$\Obj v_0$), exceto que a
 $\Obj v_0$ atribui~$m$. Agora nossa definição pode ser:
 \begin{enumerate}\setcounter{enumi}{4}
@@ -103,8 +103,8 @@ $\Sat{M}{\lexists[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]}[s]$ sse
 há um $m \in \Domain{M}$ tal que $\Sat{M}{\Atom{\Obj P}{\Obj
 v_0}}[\Subst{s}{m}{\Obj v_0}]$. E há: podemos escolher $m = 1$ ou
 $m = 2$. Note que isso é verdadeiro mesmo que o valor~$s(\Obj v_0)$
-atribuído a~$\Obj v_0$ por $s$---neste caso, $0$---não faça o
-trabalho. Temos $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[\Subst{s}{1}{\Obj
+atribuído a~$\Obj v_0$ pela própria $s$---neste caso, $0$---não
+sirva. Temos $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[\Subst{s}{1}{\Obj
 v_0}]$, mas não $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[s]$.
 
 Se isso parece confuso e trabalhoso: é. Mas a complexidade adicional é
