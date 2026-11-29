@@ -8,14 +8,14 @@
 
 \olfileid[pt]{lam}{cr}{pbe}
 
-\olsection{$\beta\eta$-redução paralela}
+\olsection{$\beta\eta$-Redução Paralela}
 
 Nesta seção, provamos a propriedade de Church-Rosser para a
 $\beta\eta$-redução paralela, a noção de redução paralela correspondente à
 $\beta\eta$-redução.
 
 \begin{defn}[$\beta\eta$-redução paralela, $\beredpar$] \ollabel{defn:beredpar}
-  A \emph{$\beta\eta$-redução paralela} ($\beredpar$) em termos é definida
+  A \emph{$\beta\eta$-redução paralela} ($\beredpar$) sobre termos é definida
   indutivamente da seguinte maneira:
   \begin{enumerate}
     \item \ollabel{defn:beredpar1} $x \beredpar x$.
@@ -39,7 +39,7 @@ $\beta\eta$-redução.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[lam][cr][pbe]{thm:refl}.
+  Prove \olref[lam][cr][pbe]{thm:refl}.
 \end{prob}
 
 \begin{defn}[desenvolvimento $\beta\eta$-completo]\ollabel{defn:becd}
@@ -48,7 +48,7 @@ Demonstre \olref[lam][cr][pbe]{thm:refl}.
   \begin{align}
     \becd{x} &= x \ollabel{defn:becd1} \\
     \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
-    \becd{(PQ)} &= \becd{P}\becd{Q} && \text{se $P$ não é uma abstração-$\lambd$}
+    \becd{(PQ)} &= \becd{P}\becd{Q} && \text{se $P$ não é uma $\lambd$-abstração}
     \ollabel{defn:becd3} \\
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
                              \ollabel{defn:becd4} \\
@@ -65,13 +65,13 @@ Demonstre \olref[lam][cr][pbe]{thm:refl}.
 \begin{proof}
   Por indução na !!{derivation} de $M \beredpar M'$.
 
-  Os quatro primeiros casos são exatamente como os de
+  Os quatro primeiros casos são exatamente como os do
   \olref[pb]{lem:comp}. Se a última regra é \olref{defn:beredpar5}, então
   $M$ é $\lambd[x][Nx]$, $M'$ é $N'$ para alguns $x$ e~$N'$, onde
   $x \notin FV(N)$ e $N \beredpar N'$. Queremos mostrar que
-  $\Subst{(\lambd[x][Nx])}{R}{y} \beredpar \Subst{N'}{R'}{y}$, O.s.\@,
+  $\Subst{(\lambd[x][Nx])}{R}{y} \beredpar \Subst{N'}{R'}{y}$, i.e.,
   $\lambd[x][\Subst{N}{R}{y} x] \beredpar \Subst{N'}{R'}{y}$. Isso decorre
-  de \olref{defn:beredpar}\olref{defn:beredpar5} e da hipótese de indução.
+  da \olref{defn:beredpar}\olref{defn:beredpar5} e da hipótese de indução.
 \end{proof}
 
 \begin{lem}\ollabel{lem:cont}
@@ -81,11 +81,11 @@ Demonstre \olref[lam][cr][pbe]{thm:refl}.
 \begin{proof}
   Por indução na !!{derivation} de $M \beredpar M'$.
 
-  Os quatro primeiros casos são como os de \olref[pb]{lem:cont}. Se a
+  Os quatro primeiros casos são como os do \olref[pb]{lem:cont}. Se a
   última regra é \olref{defn:beredpar5}, então $M$ é $\lambd[x][Nx]$ e $M'$
   é $N'$ para alguns $x$, $N$, $N'$, onde $x \notin FV(N)$ e
   $N \beredpar N'$. Queremos mostrar que $N' \beredpar
-  \becd{(\lambd[x][Nx])}$, O.s.\@, $N' \beredpar \becd{N}$, o que é
+  \becd{(\lambd[x][Nx])}$, i.e., $N' \beredpar \becd{N}$, o que é
   imediato pela hipótese de indução.
 \end{proof}
 
@@ -94,7 +94,7 @@ Demonstre \olref[lam][cr][pbe]{thm:refl}.
 \end{thm}
 
 \begin{proof}
-  Imediato de \olref{lem:cont}.
+  Imediato do \olref{lem:cont}.
 \end{proof}
 
 \end{document}

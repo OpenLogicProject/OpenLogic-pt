@@ -8,16 +8,16 @@
 
 \olfileid[pt]{lam}{cr}{b}
 
-\olsection{$\beta$-redução}
+\olsection{$\beta$-Redução}
 
 \begin{lem}\ollabel{lem:one-par}
   Se $M \bredone M'$, então $M \bredpar M'$.
 \end{lem}
 \begin{proof} Se $M \bredone M'$, então $M$ é
     $(\lambd[x][N])Q$, $M'$ é $\Subst{N}{Q}{x}$, para alguns
-    $x$, $N$ e~$Q$. Como $N \bredpar N$ e $Q \bredpar Q$ por
+    $x$, $N$ e~$Q$. Como $N \bredpar N$ e $Q \bredpar Q$ pelo
     \olref[pb]{thm:refl}, temos imediatamente $(\lambd[x][N])Q
-    \bredpar \Subst{N}{Q}{x}$ por
+    \bredpar \Subst{N}{Q}{x}$ pela
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4}.
 \end{proof}
 
@@ -56,13 +56,13 @@
 \begin{proof}
   Seja $\xred$ a menor relação transitiva que contém $\bredpar$.
 
-  $\bred \subseteq \xred$: suponha $M \bred M'$, O.s.\@, $M \ident M_1
-  \bredone \dots \bredone M_k \ident M'$. Por \olref{lem:one-par}, $M
+  $\bred \subseteq \xred$: suponha $M \bred M'$, i.e., $M \ident M_1
+  \bredone \dots \bredone M_k \ident M'$. Pelo \olref{lem:one-par}, $M
   \ident M_1 \bredpar \dots \bredpar M_k \ident M'$. Como $\xred$
   contém $\bredpar$ e é transitiva, $M \xred M'$.
 
-  $\xred \subseteq \bred$: suponha $M \xred M'$, O.s.\@, $M
-  \ident M_1 \bredpar \dots \bredpar M_k \ident M'$. Por
+  $\xred \subseteq \bred$: suponha $M \xred M'$, i.e., $M
+  \ident M_1 \bredpar \dots \bredpar M_k \ident M'$. Pelo
   \olref{lem:par-red}, $M \ident M_1 \bred \dots \bred M_k \ident M'$.
   Como $\bred$ é transitiva, $M \bred M'$.
 \end{proof}
@@ -72,7 +72,8 @@
 \end{thm}
 
 \begin{proof}
-  Imediato de \olref[dap]{thm:str}, \olref[pb]{thm:cr} e \olref{lem:str}.
+  Imediato do \olref[dap]{thm:str}, do \olref[pb]{thm:cr} e do
+  \olref{lem:str}.
 \end{proof}
 
 \end{document}

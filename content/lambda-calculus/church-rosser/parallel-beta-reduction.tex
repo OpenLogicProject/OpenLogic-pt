@@ -8,7 +8,7 @@
 
 \olfileid[pt]{lam}{cr}{pb}
 
-\olsection{$\beta$-redução paralela}
+\olsection{$\beta$-Redução Paralela}
 
 Introduzimos a noção de \emph{$\beta$-redução paralela} e provamos que ela
 tem a propriedade de Church--Rosser.
@@ -28,9 +28,9 @@ tem a propriedade de Church--Rosser.
 \end{defn}
 
 A $\beta$-redução paralela nos permite reduzir qualquer número de redexes
-em um termo em um único passo. Ela difere da $\beta$-redução porque só
-podemos contrair redexes presentes no termo original, e não redexes que
-surjam da própria $\beta$-redução paralela. Por exemplo, o termo
+em um termo em um único passo. Ela difere da $\beta$-redução no sentido de
+que só podemos contrair redexes que ocorrem no termo original, mas não
+redexes que surjam da $\beta$-redução paralela. Por exemplo, o termo
 $(\lambd[f][fx])(\lambd[y][y])$ só pode ser $\beta$-reduzido paralelamente
 a si próprio ou a $(\lambd[y][y])x$, mas não mais adiante até~$x$, embora
 ele se $\beta$-reduza a~$x$, pois esse redex só surge depois de um passo de
@@ -46,7 +46,7 @@ contudo, produz~$x$.
 \end{proof}
 
 \begin{prob}
-Demonstre \olref[lam][cr][pb]{thm:refl}.
+  Prove \olref[lam][cr][pb]{thm:refl}.
 \end{prob}
 
 \begin{defn}[desenvolvimento $\beta$-completo]\ollabel{defn:bcd}
@@ -55,7 +55,7 @@ Demonstre \olref[lam][cr][pb]{thm:refl}.
   \begin{align}
     \bcd{x} &= x \ollabel{defn:bcd1} \\
     \bcd{(\lambd[x][N])} &= \lambd[x][\bcd{N}] \ollabel{defn:bcd2}\\
-    \bcd{(PQ)} &= \bcd{P}\bcd{Q} && \text{se $P$ não é uma abstração-$\lambd$}
+    \bcd{(PQ)} &= \bcd{P}\bcd{Q} && \text{se $P$ não é uma $\lambd$-abstração}
     \ollabel{defn:bcd3} \\
     \bcd{((\lambd[x][N])Q)} &= \Subst{\bcd{N}}{\bcd{Q}}{x} \ollabel{defn:bcd4}
   \end{align}
@@ -69,7 +69,7 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
 
 \begin{editorial}
   Esta definição tem o problema de que ainda não introduzimos como definir
-  recursivamente funções sobre termos (do $\lambd$). Isso será corrigido no
+  recursivamente funções sobre ($\lambd$-)termos. Isso será corrigido no
   futuro.
 \end{editorial}
 
@@ -86,15 +86,15 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
       $\lambd[x][N]$ e $M'$ é $\lambd[x][N']$,
       onde $N \bredpar N'$. Queremos provar que
       $\Subst{(\lambd[x][N])}{R}{y} \bredpar
-      \Subst{(\lambd[x][N'])}{R'}{y}$, O.s.\@,
+      \Subst{(\lambd[x][N'])}{R'}{y}$, i.e.,
       $\lambd[x][\Subst{N}{R}{y}] \bredpar
       \lambd[x][\Subst{N'}{R}{y}]$. Isso decorre imediatamente de
       \olref{defn:bredpar2} e da hipótese de indução.
     \item O último passo é \olref{defn:bredpar3}: exercício.
     \item O último passo é \olref{defn:bredpar4}: $M$ é
-      $(\lambd[x][N])Q$ e $M'$ é $\Subst{N'}{Q'}{x}$. Queremos provar que
-      $\Subst{((\lambd[x][N])Q)}{R}{y} \bredpar
-      \Subst{\Subst{N'}{Q'}{x}}{R'}{y}$, O.s.\@,
+      $(\lambd[x][N])Q$ e $M'$ é $\Subst{N'}{Q'}{x}$. Queremos
+      provar que $\Subst{((\lambd[x][N])Q)}{R}{y} \bredpar
+      \Subst{\Subst{N'}{Q'}{x}}{R'}{y}$, i.e.,
       $(\lambd[x][\Subst{N}{R}{y}])\Subst{Q}{R}{y} \bredpar
       \Subst{\Subst{N'}{R'}{y}}{\Subst{Q'}{R'}{y}}{x}$. Isso decorre de
       \olref{defn:bredpar4} e da hipótese de indução.
@@ -102,7 +102,7 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
 \end{proof}
 
 \begin{prob}
-  Complete a prova de \olref[lam][cr][pb]{lem:comp}.
+  Complete a prova do \olref[lam][cr][pb]{lem:comp}.
 \end{prob}
 
 \begin{lem}\ollabel{lem:cont}
@@ -115,8 +115,8 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
     \item A última regra é \olref{defn:bredpar2}: $M$ é
       $\lambd[x][N]$ e $M'$ é $\lambd[x][N']$, com
       $N \bredpar N'$. Queremos mostrar que $\lambd[x][N'] \bredpar
-      \bcd{(\lambd[x][N])}$, O.s.\@, $\lambd[x][N'] \bredpar
-      \lambd[x][\bcd{N}]$ por \olref{defn:bcd2}. Isso decorre de
+      \bcd{(\lambd[x][N])}$, i.e., $\lambd[x][N'] \bredpar
+      \lambd[x][\bcd{N}]$ pela \olref{defn:bcd2}. Isso decorre de
       \olref{defn:bredpar2} e da hipótese de indução.
     \item A última regra é \olref{defn:bredpar3}: $M$ é $PQ$ e $M'$ é
       $P'Q'$ para alguns $P$, $Q$, $P'$ e $Q'$, com $P \bredpar P'$ e
@@ -128,22 +128,22 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
           hipótese de indução, temos $N' \bredpar \bcd{N}$ e
           $Q' \bredpar \bcd{Q}$. Então $(\lambd[x][N'])Q' \bredpar
           \Subst{\bcd{N}}{\bcd{Q}}{x}$ por \olref{defn:bredpar4}.
-        \item Se $P$ não é uma abstração-$\lambd$, então
+        \item Se $P$ não é uma $\lambd$-abstração, então
           $P'Q' \bredpar \bcd{P}\bcd{Q}$ por \olref{defn:bredpar3}, e o
-          lado direito é $\bcd{PQ}$ por \olref{defn:bcd3}.
+          lado direito é $\bcd{PQ}$ pela \olref{defn:bcd3}.
       \end{enumerate}
     \item A última regra é \olref{defn:bredpar4}: $M$ é
       $(\lambd[x][N])Q$ e $M'$ é $\Subst{N'}{Q'}{x}$ para alguns $x$,
       $N$, $Q$, $N'$ e~$Q'$, com $N \bredpar N'$ e $Q \bredpar Q'$. Pela
       hipótese de indução, sabemos que $N' \bredpar \bcd{N}$ e
-      $Q' \bredpar \bcd{Q}$. Por \olref{lem:comp}, temos
+      $Q' \bredpar \bcd{Q}$. Pelo \olref{lem:comp}, temos
       $\Subst{N'}{Q'}{x} \bredpar \Subst{\bcd{N}}{\bcd{Q}}{x}$, cujo lado
       direito é exatamente $\bcd{((\lambd[x][N])Q)}$.
   \end{enumerate}
 \end{proof}
 
 \begin{prob}
-  Complete a prova de \olref[lam][cr][pb]{lem:cont}.
+  Complete a prova do \olref[lam][cr][pb]{lem:cont}.
 \end{prob}
 
 \begin{thm}\ollabel{thm:cr}
@@ -151,7 +151,7 @@ $(\lambd[f][fx])(\lambd[y][y])$ é $(\lambd[y][y])x$, e não o próprio termo.
 \end{thm}
 
 \begin{proof}
-  Imediato de \olref{lem:cont}.
+  Imediato do \olref{lem:cont}.
 \end{proof}
 
 \end{document}
