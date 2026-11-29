@@ -17,9 +17,9 @@ como conclusão; ou $\Sequent !A$ se $\Gamma$ é vazio.
 Escrevemos $\Gamma, !A_1, \dots, !A_n$ para $\Gamma \cup \{!A_1, \dots,
 !A_n\}$ e $\Gamma, \Delta$ para $\Gamma \cup \Delta$.
 
-Observe que, quando temos $\Gamma \Sequent !A \land !A$, o que significa
+Observe que, quando temos $\Gamma \Sequent !A \land !B$, o que significa
 que temos !!a{derivation} com $\Gamma$ como hipóteses !!{undischarged}s e
-$!A \land !A$ como !!{formula} final, então, aplicando $\Elim{\land}$
+$!A \land !B$ como !!{formula} final, então, aplicando $\Elim{\land}$
 embaixo, podemos obter !!a{derivation} com as mesmas hipóteses
 !!{undischarged}s e $!A$ como conclusão. Em outras palavras, se $\Gamma
 \Sequent !A \land !B$, então $\Gamma \Sequent !A$.
@@ -116,11 +116,11 @@ registra não apenas a !!{formula} derivada, mas também as hipóteses
   \Axiom$!A \fCenter !A$
   \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
   \Axiom $!B \fCenter !B$
-  \BinaryInf$!A, !B\lif \fCenter \lfalse$
-  \UnaryInf$(!B \fCenter !A \lif \lfalse$
-  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$(!B \fCenter !B$
-  \BinaryInf$(!B \fCenter \lfalse$
+  \BinaryInf$!A, !B \fCenter \lfalse$
+  \UnaryInf$!B \fCenter !A \lif \lfalse$
+  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom$!B \fCenter !B$
+  \BinaryInf$!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
 em que $!B$ abrevia $(!A \lor (!A \lif \lfalse))\lif \lfalse$.

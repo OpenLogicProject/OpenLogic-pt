@@ -49,7 +49,7 @@ o de~$\delta_2$, então podemos dizer que o termo de prova da
 prova à esquerda se reduz (em um passo) ao termo de prova da prova à
 direita:
 \[
-  \proj{i}{\pair{N_1, N_2}} \redone N_i
+  \proj{i}{\pair{N_1}{N_2}} \redone N_i
 \]
 No cálculo lambda tipado, essa é a regra de \emph{beta-redução} para o
 tipo produto.
@@ -61,7 +61,7 @@ $\redone$ é chamado de \emph{redex}, e o termo à direita, de
 \emph{reductum}. Ao contrário do cálculo lambda não tipado, no qual apenas
 $(\lambd[x][N])Q$ é considerado um redex, no cálculo lambda tipado a
 sintaxe é estendida aos termos que envolvem $\pair{N}{M}$,
-$\proj{i}{N}$, $\inj{i}{!A}{N}$, $\dcase{N}{x_1}{M_1}{x_2}{M_2}$ e
+$\proj{i}{N}$, $\inj[!A]{i}{N}$, $\dcase{N}{x_1}{M_1}{x_2}{M_2}$ e
 $\abort{!A}{N}$, com os redexes correspondentes.
 
 De modo semelhante, temos a redução para a disjunção:
@@ -97,8 +97,8 @@ Isso corresponde a uma redução nos termos de prova:
 \end{gather*}
 onde $M$ é o termo de prova de~$\delta$ e $N_i$ é o termo de prova
 de~$\delta_i$. Essa é a regra de beta-redução para os tipos soma.
-Aqui, $\Subst{M}{N_i}{x}$ significa substituir todas as ocorrências
-livres da variável~$x$ em $M$ por~$N_i$.
+Aqui, $\Subst{N_i}{M}{x_i}$ significa substituir todas as ocorrências
+livres da variável~$x_i$ em $N_i$ por~$M$.
 
 A redução do tipo função corresponde à remoção de um desvio formado por
 uma $\Intro\lif$ seguida por uma $\Elim\lif$.
@@ -189,7 +189,7 @@ semelhante, a $\beta$-redução aplica-se a subtermos de $\lambd$-termos.
 Se $N$ é um subtermo de $M$, $N \redone N'$, podemos substituir o
 subtermo $N$ em~$M$ por $N'$ para obter $M'$. Nesse caso, também
 escrevemos $M \redone M'$. Se existe uma sequência $M = M_1 \redone M_2
-\redone M_2 \redone \dots \redone M_k = M'$ (incluindo o caso em que
+\redone M_3 \redone \dots \redone M_k = M'$ (incluindo o caso em que
 $k=1$, i.e., $M = M'$), escrevemos $M \red M'$.
 
 Uma !!{proof} à qual nenhuma conversão pode ser aplicada em nenhuma

@@ -35,7 +35,7 @@ A complexidade de um redex~$M$ é medida por seu \emph{posto de
   \cutrank{\ore{\ori{i}{!A_{i}}{\typeof{M}{!A_i}}}
     {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
     {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
-  \len{!A} + \len{!B} + 1
+  \len{!A_1} + \len{!A_2} + 1
 \end{align*}
 A complexidade de um termo de prova é medida pelo redex mais complexo
 que ele contém, e é $0$ se ele é normal:
@@ -51,13 +51,13 @@ que ele contém, e é $0$ se ele é normal:
   \item o próprio $M$ é um redex, ou
   \item $M$ tem a forma $\ande{i}{x}$, e $N$ tem a forma
     $\andi{P_1}{P_2}$
-  \item $M$ tem a forma $\ore{i}{x_1}{P_1}{x_2}{P_2}$, e $N$ tem
+  \item $M$ tem a forma $\ore{x}{x_1}{P_1}{x_2}{P_2}$, e $N$ tem
     a forma $\ori{i}{}{Q}$
   \item $M$ tem a forma $x Q$, e $N$ tem a forma
     $\lambd[x][P]$
   \end{enumerate}
   No primeiro caso, $\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$; nos
-  outros casos, $\cutrank{\Subst{M}{N}{x}} = \len{!A})$.
+  outros casos, $\cutrank{\Subst{M}{N}{x}} = \len{!A}$.
 \end{lem}
 \begin{proof}
   Prova por indução sobre~$M$.
@@ -218,7 +218,7 @@ que $N_1 \red N'$ e $N_2 \red N'$.
   subtermo de $O_1$, então converter $M_2$ resulta em $O_1'$. Assim,
   converter primeiro $M_1$ e depois $M_2$ resulta em $O_1'$. Mas
   converter primeiro $M_2$ resulta em $\proj{1}{\pair{O_1'}{O_2}}$, e
-  isso também se reduz a~$O_2$.
+  isso também se reduz a~$O_1'$.
 \end{proof}
 
 \begin{lem}[Lema de Newman]

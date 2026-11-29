@@ -39,7 +39,7 @@ $d^\land_1$ (de 1 lugar). Em \Log{tN2i}, essas regras tornam-se então
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
 \RightLabel{\Intro{\land}}
-\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, M) : !A \land !B $
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N: !A \land !B$
@@ -75,7 +75,7 @@ carregam essa informação, p.ex.,
 \[
 \Axiom$\Gamma \fCenter N:!A$
 \RightLabel{\Intro{\lor}[1]}
-\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1(N):!A \lor !B$
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N:\lfalse$
@@ -110,7 +110,7 @@ $\proj{i}{N}$ em vez de~$d^\land_i(N)$.
   \item Se $N$ é um termo de prova, então $\proj{i}{N}$ também é um termo
     de prova, onde $i$ é $1$ ou~$2$~(\Elim\land[i]).
   \item Se $N$ é um termo de prova e $!A$ é uma fórmula, então
-    $\inj[!A]{i}{!M}$ é um termo de prova, onde $i$ é $1$ ou~$2$~(\Intro\lor[i]).
+    $\inj[!A]{i}{N}$ é um termo de prova, onde $i$ é $1$ ou~$2$~(\Intro\lor[i]).
   \item Se $M$, $N_1$, $N_2$ são termos de prova e $x_1$, $x_2$ são
     variáveis, então $\dcase{M}{x_1}{N_1}{x_2}{N_2}$ é um termo de
     prova~(\Elim\lor).
