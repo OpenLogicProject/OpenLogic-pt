@@ -130,7 +130,7 @@ completar o ramo.
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
 \AxiomC{$\Discharge{!A}{3}$}
-\RightLabel{\Intro{\lfalse}}
+\RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \RightLabel{\FalseInt}
 \UnaryInfC{$!B$}
@@ -151,7 +151,7 @@ perceber que a definição de !!{derivation} \emph{permite que hipóteses
   sejam descarregadas} mas \emph{não exige} que o sejam.  Em outras
 palavras, se pudermos derivar $!B$ a partir de uma das suposições $!A$ e $!B$
 sem usar a outra, tudo bem.  E para derivar $!B$ a partir de~$!B$
-é trivial: $!B$ por si só é tal !!a{derivation}, e nenhuma inferência
+é trivial: $!B$ por si só é uma tal !!{derivation}, e nenhuma inferência
 é necessária.  Portanto, podemos simplesmente eliminar a suposição~$!A$.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -304,7 +304,7 @@ Dê !!{derivation}s que mostrem o seguinte:
 \item $(!A \lif !B) \lif !A \Proves !A$.
 \item $\Proves (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(Todos exigem a regra $\FalseCl$~.)
+(Todos exigem a regra~$\FalseCl$.)
 \end{prob}
 
 \end{document}

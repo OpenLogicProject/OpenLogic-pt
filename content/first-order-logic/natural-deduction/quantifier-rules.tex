@@ -70,13 +70,13 @@ poderíamos também escrever a regra $\Intro\lexists$ como:
 \RightLabel{\Intro{\lexists}}
 \UnaryInfC{$\lexists[x][!A]$}
 \end{prooftree}
-Note que $t$ pode já ocorrer em~$!A$, por exemplo, $!A$~poderia
+Note que $t$ pode já ocorrer em~$!A$, p.ex., $!A$~poderia
 ser~$\Atom{\Obj P}{t,x}$.  Assim, inferir $\lexists[x][\Atom{\Obj
 P}{t,x}]$ de~$\Atom{\Obj P}{t,t}$ é uma aplicação correta
 de~$\Intro\lexists$---pode-se ``substituir'' uma ou mais, e não
 necessariamente todas, as ocorrências de~$t$ na premissa pela
 !!{variable}~$x$ ligada. Contudo, as condições de variável própria em
-$\Intro\lforall$ e~$\Elim\lexists$ exigem que a !!{constant}~$a$
+$\Intro\lforall$ e~$\Elim\lexists$ exigem que o !!{constant}~$a$
 não ocorra em~$!A$. Portanto, não se pode inferir corretamente
 $\lforall[x][\Atom{\Obj P}{a,x}]$ de $\Atom{\Obj P}{a,a}$
 usando~$\Intro\lforall$.
@@ -86,10 +86,10 @@ usando~$\Intro\lforall$.
 Em \Intro{\lexists} e \Elim{\lforall} não há restrições, e
 o termo~$t$ pode ser qualquer coisa, de modo que não temos de nos
 preocupar com nenhuma condição. Por outro lado, nas regras \Elim{\lexists} e
-\Intro{\lforall}, a condição de variável própria exige que a
+\Intro{\lforall}, a condição de variável própria exige que o
 !!{constant}~$a$ não ocorra em lugar algum na conclusão nem em uma
 hipótese !!{undischarged}. A condição é necessária para garantir que
-o sistema seja correto, isto é, que só !!{derive}s !!{sentence}s de
+o sistema seja correto, i.e., que só !!{derive} !!{sentence}s de
 hipóteses !!{undischarged}s das quais elas se seguem. Sem essa
 condição, o seguinte seria permitido:
 \begin{prooftree}

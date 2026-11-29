@@ -42,7 +42,7 @@ indução no número de inferências em~$\delta$.
 
 Para a base da indução, mostramos a afirmação quando o número de
 inferências é~$0$. Neste caso, $\delta$ consiste apenas de uma única
-!!{sentence}~$!A$, isto é, uma hipótese. Essa hipótese é
+!!{sentence}~$!A$, i.e., uma hipótese. Essa hipótese é
 !!{undischarged}, pois hipóteses só podem ser !!{discharged}s por
 inferências, e não há inferências.  Assim, qualquer
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
@@ -77,7 +77,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$. Suponha por redução ao
   absurdo que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mas
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, isto é,
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, i.e.,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Isto significaria que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$. Isto é
   contrário à nossa hipótese de indução. Logo,
@@ -101,7 +101,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Pela nossa hipótese
   de indução ($\Gamma \Entails !A \land !B$), sabemos que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$. Por definição,
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ se, e somente se,
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ sse
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ e
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$.  (O caso em que $!B$ é
   inferido de $!A \land !B$ é tratado de forma similar.)
@@ -128,7 +128,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   \lor !B$ é inferido de~$!B$ é tratado de forma similar.)
   
 \item A última inferência é \Intro{\lif}: $!A \lif !B$ é inferido
-  de uma subprova com hipótese~$!A$ e conclusão~$!B$, isto é,
+  de uma subprova com hipótese~$!A$ e conclusão~$!B$, i.e.,
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
     \RightLabel{$\delta_1$}
@@ -137,7 +137,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
   Pela hipótese de indução, $!B$ segue das hipóteses
-  !!{undischarged}s de~$\delta_1$, isto é, $\Gamma \cup \{!A\} \Entails
+  !!{undischarged}s de~$\delta_1$, i.e., $\Gamma \cup \{!A\} \Entails
   !B$. Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. As
   hipóteses !!{undischarged}s de~$\delta$ são apenas $\Gamma$, pois
@@ -148,7 +148,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$. Assim,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ e
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. Mas por hipótese, $!B$ é uma
-  consequência de $\Gamma \cup \{!A\}$, isto é,
+  consequência de $\Gamma \cup \{!A\}$, i.e.,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, o que é uma contradição. Logo,
   $\Gamma \Entails !A \lif !B$.
 
@@ -187,17 +187,17 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   é !!a{sentence}, isto significa que temos que mostrar que para toda
   atribuição de variáveis~$s$, $\Sat{M}{!A(x)}[s]$
   (\olref[syn][ass]{prop:sat-quant}). Como $\Gamma$ consiste inteiramente
-  em sentenças, $\Sat{M}{!B}[s]$ para todo $!B \in \Gamma$ por
+  em sentenças, $\Sat{M}{!B}[s]$ para todo $!B \in \Gamma$ pela
   \olref[syn][sat]{defn:satisfaction}.  Seja $\Struct{M'}$ como
   $\Struct{M}$, exceto que $\Assign{a}{M'} = s(x)$.  Como $a$ não
-  ocorre em~$\Gamma$, $\Sat{M'}{\Gamma}$ por
+  ocorre em~$\Gamma$, $\Sat{M'}{\Gamma}$ pelo
   \olref[syn][ext]{cor:extensionality-sent}. Como $\Gamma \Entails
   !A(a)$, $\Sat{M'}{!A(a)}$.  Como $!A(a)$ é !!a{sentence},
-  $\Sat{M'}{!A(a)}[s]$ por
-  \olref[syn][ass]{prop:sentence-sat-true}. $\Sat{M'}{!A(x)}[s]$ se, e somente se,
-  $\Sat{M'}{!A(a)}$ por \olref[syn][ext]{prop:ext-formulas} (lembre que
+  $\Sat{M'}{!A(a)}[s]$ pela
+  \olref[syn][ass]{prop:sentence-sat-true}. $\Sat{M'}{!A(x)}[s]$ sse
+  $\Sat{M'}{!A(a)}$ pela \olref[syn][ext]{prop:ext-formulas} (lembre que
   $!A(a)$ é apenas $\Subst{!A(x)}{a}{x}$). Assim,
-  $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, por
+  $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, pela
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Mas $s$
   foi uma atribuição de variáveis arbitrária, de modo que
   $\Sat{M}{\lforall[x][!A(x)]}$.
@@ -278,13 +278,13 @@ Agora consideremos as possíveis inferências com várias premissas:
 
 \tagprob{FOL}
 \begin{prob}
-Complete a prova de \olref[fol][ntd][sou]{thm:soundness}.
+Complete a prova do \olref[fol][ntd][sou]{thm:soundness}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Complete a prova de \olref[pl][ntd][sou]{thm:soundness}.
+Complete a prova do \olref[pl][ntd][sou]{thm:soundness}.
 \end{prob}
 \tagendprob
 
@@ -300,15 +300,15 @@ Se $\Gamma$ é satisfatível, então é consistente.
 
 \begin{proof}
 Provamos a contrapositiva.  Suponha que $\Gamma$ não é consistente.
-Então $\Gamma \Proves \lfalse$, isto é, há uma !!{derivation} de
-$\lfalse$ a partir de hipóteses !!{undischarged}s em~$\Gamma$. Por
+Então $\Gamma \Proves \lfalse$, i.e., há uma !!{derivation} de
+$\lfalse$ a partir de hipóteses !!{undischarged}s em~$\Gamma$. Pelo
 \olref{thm:soundness}, qualquer
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
 que satisfaz $\Gamma$ deve satisfazer $\lfalse$.  Como
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ para toda
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
 nenhuma \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} pode satisfazer $\Gamma$,
-isto é, $\Gamma$ não é satisfatível.
+i.e., $\Gamma$ não é satisfatível.
 \end{proof}
 
 \end{document}
