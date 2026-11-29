@@ -28,7 +28,7 @@ conjuntos (como $X \cup Y$ e $\Pow{X}$), muito menos outras
 construções que envolvem coisas diferentes de conjuntos, como relações
 e funções.
 
-Para começar, ``é um elemento de'' não é a única relação na qual estamos
+Em primeiro lugar, ``é um elemento de'' não é a única relação na qual estamos
 interessados: ``é um subconjunto de'' parece quase tão importante.  Mas nós
 podemos \emph{definir} ``é um subconjunto de'' em termos de ``é um elemento de''.
 Para fazer isso, temos que encontrar !!a{formula}~$!A(x, y)$ na
@@ -102,7 +102,7 @@ relação $\tuple{x, y} = z$, i.e., $\{\{x\}, \{x, y\}\} = z$:
 Isso diz que os !!{element}s~$u$ de~$z$ são exatamente aqueles conjuntos que
 ou têm $x$ como seu único !!{element} ou têm $x$ e~$y$ como seus
 únicos !!{element}s (em outras palavras, aqueles conjuntos que são ou idênticos
-a $\{x\}$ ou idênticos a $\{x, y\}$).  Uma vez que temos isso, podemos dizer
+a $\{x\}$ ou idênticos a $\{x, y\}$).  Uma vez que tenhamos isso, podemos dizer
 outras coisas, p.ex., que $X \times Y = Z$:
 \[
 \lforall[z][(z \in Z \liff \lexists[x][\lexists[y][(x \in
@@ -162,7 +162,7 @@ princípio da compreensão afirma
 \lexists[y][\lforall[x][(x \in y \liff x \notin x)]],
 \]
 i.e., afirma a existência de um conjunto de todos os conjuntos que não são
-!!{element}s de si mesmos. Nenhum tal conjunto pode existir---este é o
+!!{element}s de si mesmos. Não pode existir tal conjunto---este é o
 Paradoxo de Russell.  $\Log{ZFC}$, de fato, contém uma versão restrita---e
 consistente---deste princípio, o princípio da separação:
 \[

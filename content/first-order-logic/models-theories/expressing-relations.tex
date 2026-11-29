@@ -12,7 +12,7 @@
   \printtoken{S}{structure}}
 
 \begin{explain}
-Um uso principal que se pode dar às !!{formula}s é expressar propriedades e
+Um dos principais usos que se pode dar às !!{formula}s é expressar propriedades e
 relações em !!a{structure}~$\Struct M$ em termos dos primitivos da
 linguagem~$\Lang L$ de~$\Struct M$.  Com isso queremos dizer o seguinte:
 o !!{domain} de $\Struct M$ é um conjunto de objetos.  Os !!{constant}s,
@@ -27,7 +27,7 @@ $\Obj v_2$ para $b \in \Domain M$, então
 \[
 Rab \text{\quad sse\quad} \Sat{M}{\Atom{\Obj A^2_0}{\Obj v_1, \Obj v_2}}[s].
 \]
-Note que temos que envolver atribuições de variáveis aqui: não podemos simplesmente
+Note que temos que recorrer a atribuições de variáveis aqui: não podemos simplesmente
 dizer ``$Rab$ sse $\Sat{M}{\Atom{\Obj A^2_0}{a, b}}$'' porque $a$ e
   $b$ não são símbolos da nossa linguagem: eles são !!{element}s
   de~$\Domain{M}$.
@@ -61,7 +61,7 @@ expressa a relação sucessora, i.e., a relação $R \subseteq
 $\eq[\Obj v_1][\Obj v_2']$ expressa a relação predecessora.  As
 !!{formula}s $\lexists[\Obj v_3][(\eq/[\Obj v_3][\Obj 0] \land
   \eq[\Obj v_2][(\Obj v_1 + \Obj v_3)])]$ e $\lexists[\Obj
-  v_3][\eq[(\Obj v_1 + {\Obj v_3}')][\Obj v_2]]$ ambas expressam a relação $\Obj <$.
+  v_3][\eq[(\Obj v_1 + {\Obj v_3}')][\Obj v_2]]$ expressam ambas a relação $\Obj <$.
 Isso significa que o símbolo de predicado~$<$ é, na verdade,
 supérfluo na linguagem da aritmética; ele pode ser definido.
 \end{ex}
