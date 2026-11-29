@@ -10,11 +10,11 @@
 
 \olsection{Separação de \printtoken{P}{sentence}}
 
-Precisamos de alguma preparação antes de prosseguir com a demonstração
+Precisamos de alguma preparação antes de prosseguir com a prova
 do teorema da interpolação. Um interpolante para $!A$ e $!B$ é
 !!a{sentence}~$!C$ tal que $!A \Entails !C$ e $!C \Entails !B$. Por
-contraposição, esta última relação vale se, e somente se,
-$\lnot !B \Entails \lnot !C$. Dizemos que !!^a{sentence}~$!C$ com essa
+contraposição, esta última relação vale sse
+$\lnot !B \Entails \lnot !C$. Diz-se que !!a{sentence}~$!C$ com essa
 propriedade \emph{separa} $!A$ e $\lnot !B$. Assim, encontrar um
 interpolante para $!A$ e $!B$ equivale a encontrar !!a{sentence} que
 separe $!A$ e $\lnot !B$. Como tantas vezes ocorre, será útil
@@ -48,11 +48,11 @@ $\Delta$ e $!C$ são representadas abaixo:
 
 
 \begin{lem}\ollabel{lem:sep1}
-Suponha que $\Lang{L}_0$ seja a linguagem que contém toda
+Suponha que $\Lang{L}_0$ seja a linguagem que contém todo
 !!{constant}, !!{function} e !!{predicate} (exceto $\doteq$) que ocorre
-\emph{tanto} em $\Gamma$ quanto em $\Delta$, e obtenha $\Lang{L}'_0$
-acrescentando infinitas novas !!{constant}s $\Obj c_n$ para $n \ge 0$.
-Se $\Gamma$ e $\Delta$ são inseparáveis em $\Lang{L}_0$, então também
+\emph{tanto} em $\Gamma$ quanto em $\Delta$, e seja $\Lang{L}'_0$ obtida
+pela adição de infinitos novos !!{constant}s $\Obj c_n$ para $n \ge 0$.
+Então, se $\Gamma$ e $\Delta$ são inseparáveis em $\Lang{L}_0$, também
 são inseparáveis em $\Lang{L}'_0$.
 \end{lem}
 
@@ -61,9 +61,9 @@ Procedemos indiretamente: suponha, para obter uma contradição, que
 $\Gamma$ e $\Delta$ sejam separados em $\Lang{L}'_0$. Então
 $\Gamma \Entails \Subst{!C}{c}{x}$ e
 $\Delta \Entails \lnot \Subst{!C}{c}{x}$ para algum
-$!C \in \Lang{L}_0$ (onde $c$ é uma nova !!{constant}---o caso em que
-$!C$ contém mais de uma nova !!{constant} desse tipo é semelhante).
-Pela compacidade, existem subconjuntos \emph{finitos} $\Gamma_0$ de
+$!C \in \Lang{L}_0$ (onde $c$ é um novo !!{constant}---o caso em que
+$!C$ contém mais de um novo !!{constant} desse tipo é semelhante).
+Por compacidade, existem subconjuntos \emph{finitos} $\Gamma_0$ de
 $\Gamma$ e $\Delta_0$ de $\Delta$ tais que
 $\Gamma_0 \Entails \Subst{!C}{c}{x}$ e
 $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$. Seja $!G$ a conjunção de
@@ -87,8 +87,8 @@ $\Lang{L}_0$.
 
 \begin{lem}\ollabel{lem:sep2}
 Suponha que $\Gamma \cup \{ \lexists[x][!S] \}$ e $\Delta$ sejam
-inseparáveis e que $c$ seja uma nova !!{constant} que não ocorre em
-$\Gamma$, $\Delta$ nem em $!S$. Então
+inseparáveis e que $c$ seja um novo !!{constant} que não está em
+$\Gamma$, $\Delta$ ou $!S$. Então
 $\Gamma \cup \{ \lexists[x][!S], \Subst{!S}{c}{x} \}$ e $\Delta$
 também são inseparáveis.
 \end{lem}
@@ -96,7 +96,7 @@ também são inseparáveis.
 \begin{proof}
 Suponha, para obter uma contradição, que $!C$ separe
 $\Gamma \cup \{ \lexists[x][!S], \Subst{!S}{c}{x}\}$ e $\Delta$,
-enquanto $\Gamma \cup \{\lexists[x]{!S} \}$ e $\Delta$ sejam
+enquanto, ao mesmo tempo, $\Gamma \cup \{\lexists[x]{!S} \}$ e $\Delta$ são
 inseparáveis. Distinguimos dois casos:
 \begin{enumerate}
 \item $c$ não ocorre em $!C$: nesse caso,

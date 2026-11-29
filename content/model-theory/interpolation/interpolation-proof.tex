@@ -13,7 +13,7 @@
 \begin{thm}[Teorema da Interpolação de Craig]
 \ollabel{thm:interpol} 
 Se $\Entails !A \lif !B$, então existe !!a{sentence} $!C$ tal que
-$\Entails !A \lif !C$ e $\Entails !C \lif !B$, e toda !!{constant},
+$\Entails !A \lif !C$ e $\Entails !C \lif !B$, e todo !!{constant},
 !!{function} e !!{predicate} (exceto $\eq$) em $!C$ ocorre tanto em
 $!A$ quanto em~$!B$. A !!{sentence} $!C$ é chamada de
 \emph{interpolante} de $!A$ e~$!B$.
@@ -23,8 +23,8 @@ $!A$ quanto em~$!B$. A !!{sentence} $!C$ é chamada de
 Suponha que $\Lang{L}_1$ seja a linguagem de $!A$ e $\Lang{L}_2$, a
 linguagem de $!B$. Seja
 $\Lang{L}_0 = \Lang{L}_1 \cap \Lang{L}_2$. Para cada
-$i \in \{0, 1, 2 \}$, obtenha $\Lang{L}'_i$ de $\Lang{L}_i$
-acrescentando as infinitas novas !!{constant}s $\Obj c_0, \Obj c_1,
+$i \in \{0, 1, 2 \}$, seja $\Lang{L}'_i$ obtida de $\Lang{L}_i$
+pela adição dos infinitos novos !!{constant}s $\Obj c_0, \Obj c_1,
 \Obj c_2, \dots$.
 
 Se $!A$ é insatisfatível, $\lexists[x][\eq/[x][x]]$ é um
@@ -32,13 +32,13 @@ interpolante. Se $\lnot !B$ é insatisfatível (e, portanto, $!B$ é
 válida), $\lexists[x][\eq[x][x]]$ é um interpolante. Assim, também
 podemos supor que tanto $!A$ quanto $\lnot !B$ sejam satisfatíveis.
 
-Para demonstrar a contrapositiva do Teorema da Interpolação, suponha
+Para provar a contrapositiva do Teorema da Interpolação, suponha
 que não haja interpolante para $!A$ e $!B$. Em outras palavras,
 suponha que $\{!A\}$ e $\{\lnot !B\}$ sejam inseparáveis em
 $\Lang{L}_0$.
 
 Nosso objetivo é estender o par $(\{ !A \}, \{\lnot!B\})$ a um par
-maximalmente inseparável $(\Gamma^*, \Delta^*)$. Sejam $!A_0$, $!A_1$,
+maximamente inseparável $(\Gamma^*, \Delta^*)$. Sejam $!A_0$, $!A_1$,
 $!A_2$, \dots uma enumeração das !!{sentence}s de $\Lang{L}_1$, e
 $!B_0$, $!B_1$, $!B_2$, \dots uma enumeração das !!{sentence}s
 de~$\Lang{L}_2$. Definimos duas sequências crescentes de conjuntos de
@@ -49,15 +49,15 @@ $\Delta_{n+1}$ por:
 \begin{enumerate}
 \item Se $\Gamma_n \cup \{!A_n \}$ e $\Delta_n$ são inseparáveis em
   $\Lang{L}'_0$, coloque $!A_n$ em $\Gamma_{n+1}$. Além disso, se
-  $!A_n$ é uma !!{formula} existencial $\lexists[x][!S]$, escolha uma
-  nova !!{constant} $c$ que não ocorra em $\Gamma_n$, $\Delta_n$,
-  $!A_n$ nem em $!B_n$, e coloque $\Subst{!S}{c}{x}$ em
+  $!A_n$ é uma !!{formula} existencial $\lexists[x][!S]$, então escolha um
+  novo !!{constant} $c$ que não ocorra em $\Gamma_n$, $\Delta_n$,
+  $!A_n$ ou $!B_n$, e coloque $\Subst{!S}{c}{x}$ em
   $\Gamma_{n+1}$.
 \item Se $\Gamma_{n+1}$ e $\Delta_n \cup \{!B_n \}$ são inseparáveis
   em $\Lang{L}'_0$, coloque $!B_n$ em $\Delta_{n+1}$. Além disso, se
-  $!B_n$ é uma !!{formula} existencial $\lexists[x][!S]$, escolha uma
-  nova !!{constant} $c$ que não ocorra em $\Gamma_{n+1}$, $\Delta_n$,
-  $!A_n$ nem em $!B_n$, e coloque $\Subst{!S}{c}{x}$ em
+  $!B_n$ é uma !!{formula} existencial $\lexists[x][!S]$, então escolha um
+  novo !!{constant} $c$ que não ocorra em $\Gamma_{n+1}$, $\Delta_n$,
+  $!A_n$ ou $!B_n$, e coloque $\Subst{!S}{c}{x}$ em
   $\Delta_{n+1}$.
 \end{enumerate}
 Por fim, defina:
@@ -65,14 +65,14 @@ Por fim, defina:
   \Gamma^* & = \bigcup_{n\ge 0} \Gamma_n, & 
   \Delta^* & = \bigcup_{n\ge 0} \Delta_n.
 \end{align*}
-Por indução simultânea em $n$, podemos agora demonstrar:
+Por indução simultânea sobre $n$, podemos agora provar:
 \begin{enumerate}
 \item\ollabel{part-a} $\Gamma_n$ e $\Delta_n$ são inseparáveis em
   $\Lang{L}'_0$;
 \item\ollabel{part-b} $\Gamma_{n+1}$ e $\Delta_n$ são inseparáveis em
     $\Lang{L}'_0$.
 \end{enumerate}
-A base de \olref{part-a} é dada por \olref[sep]{lem:sep1}. Para a parte
+A base para \olref{part-a} é dada pelo \olref[sep]{lem:sep1}. Para a parte
 \olref{part-b}, precisamos distinguir três casos:
 \begin{enumerate}
 \item Se $\Gamma_0 \cup \{!A_0 \}$ e $\Delta_0$ são separáveis, então
@@ -80,36 +80,36 @@ A base de \olref{part-a} é dada por \olref[sep]{lem:sep1}. Para a parte
   \olref{part-a};
 \item Se $\Gamma_1 = \Gamma_0 \cup\{ !A_0\}$, então $\Gamma_1$ e
   $\Delta_0$ são inseparáveis por construção.
-\item Resta considerar o caso em que $!A_0$ é existencial, de modo que
-  $\Gamma_1 = \Gamma_0 \cup \{ \lexists[x][!S], \Subst{!S}{c}{x}
+\item Resta considerar o caso em que $!A_0$ é existencial, de modo
+  que $\Gamma_1 = \Gamma_0 \cup \{ \lexists[x][!S], \Subst{!S}{c}{x}
   \}$. Por construção, $\Gamma_0 \cup \{ \lexists[x][!S]\}$ e
-  $\Delta_0$ são inseparáveis; por \olref[sep]{lem:sep2}, portanto,
+  $\Delta_0$ são inseparáveis; pelo \olref[sep]{lem:sep2}, portanto,
   $\Gamma_0 \cup \{ \lexists[x][!S], \Subst{!S}{c}{x} \}$ e
   $\Delta_0$ também são inseparáveis.
 \end{enumerate}
 Isso completa a base da indução para \olref{part-a} e
-\olref{part-b}. Passemos ao passo indutivo. Para \olref{part-a}, se
+\olref{part-b} acima. Agora, o passo indutivo. Para \olref{part-a}, se
 $\Delta_{n+1} = \Delta_n \cup \{ !B_n \}$, então $\Gamma_{n+1}$ e
 $\Delta_{n+1}$ são inseparáveis por construção (mesmo quando $!B_n$ é
-existencial, por \olref[sep]{lem:sep2}); se
+existencial, pelo \olref[sep]{lem:sep2}); se
 $\Delta_{n+1} = \Delta_n$ (porque $\Gamma_{n+1}$ e
-$\Delta_n \cup \{!B_n\}$ são separáveis), usamos a hipótese de indução
-em \olref{part-b}. Para o passo indutivo de \olref{part-b}, se
+$\Delta_n \cup \{!B_n\}$ são separáveis), então usamos a hipótese de indução
+sobre \olref{part-b}. Para o passo indutivo para \olref{part-b}, se
 $\Gamma_{n+2} = \Gamma_{n+1} \cup \{!A_{n+1} \}$, então
 $\Gamma_{n+2}$ e $\Delta_{n+1}$ são inseparáveis por construção (mesmo
-quando $!A_{n+1}$ é existencial, por \olref[sep]{lem:sep2}); se
-$\Gamma_{n+2} = \Gamma_{n+1}$, usamos o caso indutivo de
-\olref{part-a} que acabamos de demonstrar. Isso conclui a indução em
+quando $!A_{n+1}$ é existencial, pelo \olref[sep]{lem:sep2}); e se
+$\Gamma_{n+2} = \Gamma_{n+1}$, então usamos o caso indutivo para
+\olref{part-a} que acabamos de provar. Isso conclui a indução sobre
 \olref{part-a} e \olref{part-b}.
 
 Segue-se que $\Gamma^*$ e $\Delta^*$ são inseparáveis; caso contrário,
-pela compacidade, existe $n \ge 0$ que separa $\Gamma_n$ e $\Delta_n$,
+por compacidade, existe $n \ge 0$ que separa $\Gamma_n$ e $\Delta_n$,
 contra \olref{part-a}. Em particular, $\Gamma^*$ e $\Delta^*$ são
 consistentes: pois, se o primeiro ou o segundo fosse inconsistente,
 eles seriam separados, respectivamente, por
 $\lexists[x][\eq/[x][x]]$ ou $\lforall[x][\eq[x][x]]$.
 
-Mostremos agora que $\Gamma^*$ é maximalmente consistente em
+Mostramos agora que $\Gamma^*$ é maximamente consistente em
 $\Lang{L}'_1$ e, de modo análogo, $\Delta^*$ em $\Lang{L}'_2$. Para o
 primeiro, suponha que $!A_n \notin \Gamma^*$ e
 $\lnot !A_n \notin \Gamma^*$ para algum $n \ge 0$. Se
@@ -130,37 +130,37 @@ $\Delta^* \Entails \lnot (!C \lor !C')$; logo, $!C \lor !C'$ separa
 $\Gamma^*$ e $\Delta^*$. Um argumento semelhante estabelece que
 $\Delta^*$ é maximal.
 
-Por fim, mostramos que $\Gamma^* \cap \Delta^*$ é maximalmente
-consistente em $\Lang{L}'_0$. É evidentemente consistente, pois é a
+Por fim, mostramos que $\Gamma^* \cap \Delta^*$ é maximamente
+consistente em $\Lang{L}'_0$. É obviamente consistente, pois é a
 interseção de conjuntos consistentes. Para mostrar a maximalidade, seja
-$!S \in \Lang{L}'_0$. $\Gamma^*$ é maximal em
+$!S \in \Lang{L}'_0$. Ora, $\Gamma^*$ é maximal em
 $\Lang{L'_1} \supseteq \Lang{L'_0}$, e, de modo análogo, $\Delta^*$ é
 maximal em $\Lang{L'_2} \supseteq \Lang{L'_0}$. Segue-se que ou
 $!S \in \Gamma^*$ ou $\lnot !S \in \Gamma^*$, e ou
 $!S \in \Delta^*$ ou $\lnot !S \in \Delta^*$. Se $!S \in \Gamma^*$ e
 $\lnot !S \in \Delta^*$, então $!S$ separaria $\Gamma^*$ e $\Delta^*$;
-se $\lnot !S \in \Gamma^*$ e $!S \in \Delta^*$, então $\Gamma^*$ e
+e se $\lnot !S \in \Gamma^*$ e $!S \in \Delta^*$, então $\Gamma^*$ e
 $\Delta^*$ seriam separados por $\lnot !S$. Portanto, ou
 $!S \in \Gamma^* \cap \Delta^*$ ou
 $\lnot !S \in \Gamma^* \cap \Delta^*$, e
 $\Gamma^* \cap \Delta^*$ é maximal.
 
-Como $\Gamma^*$ é maximalmente consistente, ele tem um modelo
+Como $\Gamma^*$ é maximamente consistente, ele tem um modelo
 $\Struct{M}'_1$ cujo !!{domain} $\Domain{M'_1}$ compreende todos e
-somente os elementos $\Assign{c}{M'_1}$ que interpretam as
-!!{constant}s---exatamente como na demonstração do teorema da
+somente os elementos $\Assign{c}{M'_1}$ que interpretam os
+!!{constant}s---exatamente como na prova do teorema da
 completude (\olref[fol][com][cth]{thm:completeness}). Do mesmo modo,
 $\Delta^*$ tem um modelo $\Struct{M}'_2$ cujo !!{domain}
-$\Domain{M'_2}$ é dado pelas interpretações $\Assign{c}{M'_2}$ das
+$\Domain{M'_2}$ é dado pelas interpretações $\Assign{c}{M'_2}$ dos
 !!{constant}s.
 
-Obtenha $\Struct{M_1}$ de $\Struct{M'_1}$ descartando as interpretações
-das !!{constant}s, !!{function}s e !!{predicate}s em
-$\Lang{L'_1} \setminus \Lang{L'_0}$, e proceda de modo análogo para
-$\Struct{M_2}$. Então a aplicação $h \colon M_1 \to M_2$ definida por
+Seja $\Struct{M_1}$ obtida de $\Struct{M'_1}$ descartando-se as interpretações
+dos !!{constant}s, !!{function}s e !!{predicate}s em
+$\Lang{L'_1} \setminus \Lang{L'_0}$, e de modo análogo para
+$\Struct{M_2}$. Então o mapa $h \colon M_1 \to M_2$ definido por
 $h(\Assign{c}{M'_1}) = \Assign{c}{M'_2}$ é um isomorfismo em
 $\Lang{L}'_0$, pois, como mostramos, $\Gamma^* \cap \Delta^*$ é
-maximalmente consistente em $\Lang{L}'_0$. Isso se segue porque toda
+maximamente consistente em $\Lang{L}'_0$. Isso se segue porque toda
 $\Lang{L}'_0$-!!{sentence} ou pertence a ambos $\Gamma^*$ e
 $\Delta^*$, ou não pertence a nenhum deles: assim,
 $\Assign{c}{M'_1} \in \Assign{P}{M'_1}$ se, e somente se,
@@ -172,34 +172,27 @@ satisfeitas por isomorfismos podem ser estabelecidas de modo análogo.
 Definamos agora um modelo $\Struct{M}$ para a !!{language}
 $\Lang{L_1} \cup \Lang{L_2}$ como segue:
 \begin{enumerate}
-\item O !!{domain} $\Domain{M}$ é simplesmente $\Domain{M_2}$, O.s.\@, o conjunto de todos os elementos $\Assign{c}{M'_2}$;
-\item Se !!a{predicate}~$P$ pertence a
-  $\Lang{L_2} \setminus \Lang{L_1}$, então
-  $\Assign{P}{M} = \Assign{P}{M'_2}$;
-\item Se um predicado $P$ pertence a
-  $\Lang{L}_1\setminus \Lang{L}_2$, então
-  $\Assign{P}{M} = h(\Assign{P}{M'_2})$, O.s.\@,
-  \[
-  \tuple{\Assign{c_1}{M'_2}, \dots, \Assign{c_n}{M'_2}} \in
-  \Assign{P}{M}
-  \]
-  se, e somente se,
-  \[
-  \tuple{\Assign{c_1}{M'_1}, \dots, \Assign{c_n}{M'_1}} \in
-  \Assign{P}{M'_1}.
-  \]
-\item Se !!a{predicate} $P$ pertence a $\Lang{L}_0$, então $\Assign{P}{M} =
-  \Assign{P}{M'_2} = h(\Assign{P}{M'_1})$. 
-\item As !!^{function}s de $\Lang{L}_1 \cup \Lang{L}_2$, inclusive as
-  !!{constant}s, são tratadas de modo análogo.
+\item O !!{domain} $\Domain{M}$ é simplesmente $\Domain{M_2}$, i.e., o
+  conjunto de todos os elementos $\Assign{c}{M'_2}$;
+\item Se !!a{predicate}~$P$ está em $\Lang{L_2} \setminus
+  \Lang{L_1}$, então $\Assign{P}{M} = \Assign{P}{M'_2}$;
+\item Se um predicado $P$ está em $\Lang{L}_1\setminus \Lang{L}_2$, então
+  $\Assign{P}{M} = h(\Assign{P}{M'_2})$, i.e.,
+  $\tuple{\Assign{c_1}{M'_2}, \dots, \Assign{c_n}{M'_2}} \in
+  \Assign{P}{M}$ se, e somente se, $\tuple{\Assign{c_1}{M'_1}, \dots,
+  \Assign{c_n}{M'_1}} \in \Assign{P}{M'_1}$.
+\item Se !!a{predicate} $P$ está em $\Lang{L}_0$, então $\Assign{P}{M} =
+  \Assign{P}{M'_2} = h(\Assign{P}{M'_1})$.
+\item !!^{function}s de $\Lang{L}_1 \cup \Lang{L}_2$, incluindo
+  !!{constant}s, são tratados de modo semelhante.
 \end{enumerate}
 
-Por fim, mostra-se por indução nas !!{formula}s que $\Struct{M}$
+Por fim, mostra-se por indução sobre as !!{formula}s que $\Struct{M}$
 concorda com $\Struct{M'_1}$ em todas as !!{formula}s de $\Lang{L'_1}$
 e com $\Struct{M'_2}$ em todas as !!{formula}s de $\Lang{L'_2}$. Em
 particular, $\Struct{M} \Entails \Gamma^* \cup \Delta^*$, donde
 $\Struct{M} \Entails !A$, $\Struct{M} \Entails \lnot!B$ e
-$\not\Entails !A \lif !B$. Isso conclui a demonstração do Teorema da
+$\not\Entails !A \lif !B$. Isso conclui a prova do Teorema da
 Interpolação de Craig.
 \end{proof}
 
