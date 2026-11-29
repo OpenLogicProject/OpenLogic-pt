@@ -11,10 +11,10 @@
 \olsection{Regras Admissíveis e Deriváveis}
 
 Muitos resultados da teoria da prova dizem respeito a---ou usam---resultados
-sobre se tudo o que pode ser derivado usando uma regra específica
-também pode ser derivado sem essa regra. O teorema da eliminação do corte
-é o exemplo mais conhecido. Ele mostra que todo sequente que pode ser derivado
-usando as regras de um sistema de sequentes com~\Cut{} também pode ser derivado
+sobre se tudo o que se !!{prove} usando uma regra específica
+também se !!{prove} sem essa regra. O teorema da eliminação do corte
+é o exemplo mais conhecido. Ele mostra que todo sequente que se !!{prove}
+usando as regras de um sistema de sequentes com~\Cut{} também se !!{prove}
 sem~\Cut. Como esse tipo de propriedade é tão importante, ele tem um
 nome.
 
@@ -26,9 +26,9 @@ puder ser provado sem~$R$.
 
 \begin{ex}\ollabel{ex:land-deriv}
 A regra $\LeftR{\land}$ apresenta formas diferentes em \Log{G1c} e
-\Log{G3c}. Em \Log{G1c}, há duas versões da regra: uma com a
-conjuntiva esquerda $!A$ da !!{formula} principal~$!A \land !B$ na
-premissa e outra com a conjuntiva direita~$!B$:
+\Log{G3c}. Em \Log{G1c}, há duas versões da regra: uma com o
+conjuntando esquerdo $!A$ da !!{formula} principal~$!A \land !B$ na
+premissa e outra com o conjuntando direito~$!B$:
 \[
 \Axiom$ !A, \Gamma \fCenter \Delta$
 \RightLabel{$\LeftR{\land}_1$}
@@ -97,7 +97,7 @@ deriváveis em~\Log{G1c}.
 
 \begin{proof}
   A prova para $\LeftR{\land}$ é dada no \olref{ex:land-deriv}. A
-  prova para $\RightR{\lor}$ fica como exercício.
+  prova para $\RightR{\lor}$ é deixada como exercício.
 \end{proof}
 
 \begin{prob}
@@ -159,7 +159,7 @@ $\Gamma \Sequent \Delta$ como sequente inicial. Em outras palavras,
 ela seria uma derivação esquemática de $\Gamma \Sequent
 \Delta, !A$ usando somente os axiomas e as regras de~\Log{G3c}, e teríamos
 mostrado que todo sequente dessa forma tem !!a{proof} em~\Log{G3c}.
-Mas isso é impossível, pois \Log{G3c} é correto e, portanto, só pode derivar
+Mas isso é impossível, pois \Log{G3c} é correto e, portanto, só !!{prove}
 sequentes que sejam verdadeiros em toda !!{structure}. Tomando $\Gamma = \Delta
 = \emptyset$ e $!A \ident \lfalse$, \Log{G3c} teria de derivar,
 p.ex., o sequente $\quad \Sequent \lfalse$, o que ele não faz.

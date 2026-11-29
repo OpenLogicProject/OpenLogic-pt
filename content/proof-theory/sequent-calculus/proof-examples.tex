@@ -54,7 +54,7 @@ Isso nos leva a
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-Usando a !!{formula} $!C \land !D$ no sequente no topo à esquerda como
+Usando a !!{formula} $!C \land !D$ no sequente mais acima à esquerda como
 principal e a regra $\RightR{\land}$, obtemos
 \[
 \Axiom$!D, !C \fCenter !E, !C$
@@ -79,7 +79,7 @@ eles ainda não são propriamente axiomas.
 Em \Log{G1c}, precisamos construir !!{proof}s dos sequentes mais acima a partir
 de axiomas da forma $!A \Sequent !A$. Isso é feito facilmente com as
 regras de enfraquecimento, p.ex., o sequente mais acima mais à esquerda $!D, !C \Sequent
-!E, !C$ pode ser derivado
+!E, !C$ se !!{prove}
 da seguinte maneira:
 \[
 \Axiom$!C \fCenter !C$
@@ -168,8 +168,8 @@ na qual todos os axiomas são atômicos.
   atômica, e $!A \Sequent !A$ já é uma !!{proof} em~\Log{G1c} da
   forma exigida. Se $\depth{!A} > 0$, $!A$ é construída a partir de
   !!{formula}s de menor profundidade, p.ex., $!A \ident \lnot !B$, $!A \ident
-  (!B \land !C)$ ou $!A \ident \lforall[x][A(x)]$. A hipótese de
-  indução é que, para toda $!D$ com $\depth{!D} < \depth{!A}$,
+  (!B \land !C)$ ou $!A \ident \lforall[x][A(x)]$. A hipótese
+  indutiva é que, para toda $!D$ com $\depth{!D} < \depth{!A}$,
   $\Log{G1c} \Proves !D \Sequent !D$ a partir de axiomas atômicos.
 
   Se $!A \ident \lnot !B$, então $\depth{!B} < \depth{!A}$ e, pela
@@ -293,11 +293,11 @@ precisamos ter cuidado com a hipótese indutiva. O caso em que $n =
 \depth{!A} = 0$ é novamente fácil. Se $n=0$, $!A$ é atômica, e $!A,
 \Gamma \Sequent \Delta, !A$ é um axioma de~\Log{G3c}.
 
-Agora, suponha $n>0$. Novamente distinguimos casos. A hipótese de
-indução é: para toda $D!$ com $\depth{!D} < n$, e todos os $\Pi$
+Agora, suponha $n>0$. Novamente distinguimos casos. A hipótese
+indutiva é: para toda $D!$ com $\depth{!D} < n$, e todos os $\Pi$
 e $\Lambda$, $\Log{G3c} \Proves !D, \Pi \Sequent \Lambda, !D$. Eis
-o caso de $!A \ident (!B \land !C)$. Usamos a hipótese de
-indução duas vezes: uma para $!D = !B$, $\Pi = !C, \Gamma$ e $\Lambda
+o caso de $!A \ident (!B \land !C)$. Usamos a hipótese
+indutiva duas vezes: uma para $!D = !B$, $\Pi = !C, \Gamma$ e $\Lambda
 = \Delta$, obtendo !!a{proof}~$\pi_1$ de $!B, !C, \Gamma \Sequent
 \Delta, !B$, e outra para $!D = !C$, $\Pi = !B, \Lambda$ e $\Lambda
 = \Delta$, obtendo !!a{proof}~$\pi_2$ de $!B, !C, \Gamma \Sequent
@@ -320,8 +320,8 @@ indução duas vezes: uma para $!D = !B$, $\Pi = !C, \Gamma$ e $\Lambda
 \]
 
 Para $!A \ident \lforall[x][!B(x)]$, escolha !!a{constant} que não ocorra
-em~$\lforall[x][!B(x)]$, $\Gamma$ nem~$\Delta$. Aplique a hipótese de
-indução a $!D = !B(c)$, $\Pi = \lforall[x][!B(x)], \Gamma$
+em~$\lforall[x][!B(x)]$, $\Gamma$ nem~$\Delta$. Aplique a hipótese
+indutiva a $!D = !B(c)$, $\Pi = \lforall[x][!B(x)], \Gamma$
 e $\Lambda = \Delta$. Isso fornece !!a{proof}~$\pi_1$ de $!B(c),
 \lforall[x][!B(x)], \Gamma \Sequent \Delta, !B(c)$, da qual
 obtemos:
