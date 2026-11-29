@@ -119,7 +119,7 @@ ou $\lfalse \in \Gamma$ (caso em que $\Gamma \Sequent \Delta$ novamente
 !!a{proof} de $\Gamma \Sequent \Delta, \lfalse$. Podemos transformá-la
 em !!a{proof} de~$\Gamma \Sequent \Delta$ apagando uma cópia
 de~$\lfalse$ do consequente de cada sequente em~$\pi_1$. (Exercício:
-verifique isso por indução em~$\pheight{\pi_1}$.)
+verifique isso por indução sobre~$\pheight{\pi_1}$.)
 
 Suponha agora que nem o caso~A nem o caso~B se aplique. Nos casos
 restantes, $\cheight{\pi} > 0$, i.e., pelo menos uma das premissas é a
@@ -634,7 +634,7 @@ $\Log{G3c} + \CutCS$ pode ser transformada em !!a{proof} em~\Log{G3c}.
 \end{thm}
 
 \begin{proof}
-  Por indução no número~$n$ de inferências \CutCS{} em~$\pi$. Se $n=0$,
+  Por indução sobre o número~$n$ de inferências \CutCS{} em~$\pi$. Se $n=0$,
   não há nada a fazer: $\pi$ já é !!a{proof} em~\Log{G3c}. Caso
   contrário, considere a sub-!!{proof}~$\pi'$ que termina em uma
   inferência \CutCS{} mais acima. Ela contém uma única regra \CutCS{} como
