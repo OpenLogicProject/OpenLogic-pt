@@ -11,14 +11,14 @@
 
 \begin{explain}
 Lembre-se de acompanhar as configurações da máquina par
-anteriormente. O mecanismo imaginário formado pela fita, pela cabeça de
-leitura-escrita e pelo programa da máquina de Turing é, na verdade, apenas
+anteriormente. O mecanismo imaginário formado pela fita, pelo cabeçote de
+leitura/escrita e pelo programa da máquina de Turing é, na verdade, apenas
 uma maneira intuitiva de visualizar o que é uma computação de máquina de
 Turing. Formalmente, podemos definir a computação de uma máquina de Turing
 em uma dada entrada como uma sequência de
 \emph{configurações}---e uma configuração, por sua vez, é uma sequência de
 símbolos (correspondendo ao conteúdo da fita em um dado ponto da
-computação), um número que indica a posição da cabeça de leitura-escrita
+computação), um número que indica a posição do cabeçote de leitura/escrita
 e um estado. Com isso, podemos definir o que a máquina de
 Turing~$M$ computa em uma dada entrada.
 \end{explain}
@@ -33,8 +33,8 @@ Uma \emph{configuração} da máquina de Turing $M = \tuple{Q, \Sigma, q_0,
 \end{enumerate}
 Intuitivamente, a sequência~$C$ é o conteúdo da fita (símbolos de
 todos os quadrados desde o quadrado mais à esquerda até o último não
-vazio ou previamente visitado), $m$~é o número do quadrado que a
-cabeça de leitura-escrita está examinando (começando com $0$ como o número do
+em branco ou previamente visitado), $m$~é o número do quadrado que o
+cabeçote de leitura/escrita está examinando (começando com $0$ como o número do
 quadrado mais à esquerda), e $q$ é o estado atual da máquina.
 \end{defn}
 
@@ -44,7 +44,7 @@ geralmente uma sequência que codifica um número de alguma forma. A
 configuração inicial da máquina de Turing é aquela configuração em que
 iniciamos a máquina de Turing para trabalhar sobre essa entrada: a fita contém o
 marcador de fim de fita imediatamente seguido da entrada escrita nos
-quadrados à direita, a cabeça de leitura-escrita está examinando o quadrado
+quadrados à direita, o cabeçote de leitura/escrita está examinando o quadrado
 mais à esquerda da entrada (i.e., o quadrado à direita do marcador de
 fim esquerdo), e o mecanismo está no estado inicial designado~$q_0$.
 \end{explain}
@@ -83,11 +83,11 @@ sse
 \end{defn}
 
 \begin{defn}\ollabel{defn:run-output}
-Uma \emph{execução de $M$ sobre a entrada~$I$} é uma sequência $C_i$ de configurações
+Uma \emph{execução de $M$ na entrada~$I$} é uma sequência $C_i$ de configurações
 de $M$, onde $C_0$ é a configuração inicial de $M$ para a entrada~$I$,
 e cada $C_i$ produz $C_{i+1}$ em um passo.
 
-Dizemos que $M$ \emph{para sobre a entrada $I$ após $k$ passos} se $C_k =
+Dizemos que $M$ \emph{para na entrada $I$ após $k$ passos} se $C_k =
 \tuple{C, m, q}$, o $m$-ésimo símbolo de~$C$ é~$\sigma$, e $\delta(q,
 \sigma)$ é indefinido. Nesse caso, a \emph{saída} de~$M$ para a
 entrada~$I$ é~$O$, onde $O$ é uma cadeia de símbolos que não termina

@@ -47,11 +47,11 @@ estado $q \in Q$, e as instruções de~$M'$ quando está em um estado~$q \in
 Q'$. Quando está em um estado $q \in Q$ e examina um símbolo~$\sigma$
 para o qual $M$ não tem transição (i.e., $M$ teria parado), ela
 entra no estado inicial de~$M'$ (e deixa o conteúdo da fita e a posição
-da cabeça como estão).
+do cabeçote como estão).
 
 Note que, a menos que a máquina~$M$ seja disciplinada, não sabemos onde
-está a cabeça da fita quando $M$~para, então a configuração de parada de~$M$
-não precisa ter a cabeça examinando o quadrado~$1$. Ao combinar máquinas,
+está o cabeçote da fita quando $M$~para, então a configuração de parada de~$M$
+não precisa ter o cabeçote examinando o quadrado~$1$. Ao combinar máquinas,
 é importante ter isso em mente.
 \end{explain}
 
@@ -81,7 +81,7 @@ desenhando um diagrama de estado para a máquina de adição.
 Em vez de parar no estado~$q_2$, queremos continuar a operação a fim
 de duplicar a saída. Lembre-se de que a máquina duplicadora apaga o
 primeiro traço da entrada e escreve dois traços em uma saída separada.
-Vamos adicionar uma instrução para garantir que a cabeça da fita esteja lendo o
+Vamos adicionar uma instrução para garantir que o cabeçote da fita esteja lendo o
 primeiro traço da saída da máquina de adição.
 \[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
@@ -157,7 +157,7 @@ diagrama final deve ter a aparência da \olref{fig:combined}.
 
 \begin{proof}
     Como $M$ é disciplinada, quando para com
-    saída~$f(n_1,\dots,n_k) = m$, a cabeça está examinando o quadrado~$1$. Se
+    saída~$f(n_1,\dots,n_k) = m$, o cabeçote está examinando o quadrado~$1$. Se
     agora entrarmos no estado inicial de~$M'$, a máquina parará com
     saída $f'(m)$, novamente examinando o quadrado~$1$. As demais condições da
     \olref[dis]{defn:disciplined} também são satisfeitas.

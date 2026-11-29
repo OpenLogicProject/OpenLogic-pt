@@ -74,7 +74,7 @@ No \olref[rep]{ex:doubler}, demos um exemplo de uma máquina de Turing
 que recebe como entrada uma sequência de~$\TMstroke$ e para com uma sequência
 de duas vezes mais~$\TMstroke$ na fita---a máquina duplicadora.
 No entanto, como a saída contém $\TMblank$ à esquerda do
-bloco duplicado de~$\TMstroke$, ela não computa de fato a
+bloco duplicado de~$\TMstroke$, ela na verdade não computa a
 função $f(x) = 2x$, como você poderia ter suposto. Descreveremos duas
 maneiras de corrigir isso.
 \end{explain}
@@ -134,7 +134,7 @@ duplicadora original, mas adicionar estados e instruções ao final que movam
 o bloco duplicado de traços para a extremidade esquerda da fita.  A máquina
 na \olref{fig:mover} faz exatamente esta última parte: iniciada em uma fita
 composta de um bloco de~$\TMblank$ seguido de um bloco
-de~$\TMstroke$ (e com a cabeça posicionada em qualquer lugar do bloco
+de~$\TMstroke$ (e com o cabeçote posicionado em qualquer lugar do bloco
 de~$\TMblank$), ela apaga os $\TMstroke$ um a um e os escreve
 no início da fita. Para conseguir saber quando ela
 termina, primeiro marca o fim do bloco de $\TMstroke$ com

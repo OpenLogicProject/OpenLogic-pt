@@ -28,7 +28,7 @@ apenas dois estados internos, $q_0$ e $q_1$, e uma instrução:
   \path (A) edge  node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (B);
 \end{tikzpicture}
 \]
-Lembre-se de que a máquina de Turing tem uma cabeça de leitura/escrita e uma fita com
+Lembre-se de que a máquina de Turing tem um cabeçote de leitura/escrita e uma fita com
 a entrada escrita nela. A instrução pode ser lida como \emph{se
 lendo um~$\TMblank$ no estado $q_0$, escreva um~$\TMstroke$, mova-se à direita,
 e vá para o estado $q_1$}. Isto é equivalente à função de
@@ -72,12 +72,12 @@ Daremos uma definição formal de configurações mais adiante. Por enquanto,
 podemos pensar intuitivamente nas configurações como uma série de diagramas que mostram o 
 estado da máquina em qualquer instante durante a operação.
 As configurações mostram o conteúdo da fita, o estado da máquina e a
-posição da cabeça de leitura/escrita.
+posição do cabeçote de leitura/escrita.
 
 Vamos rastrear as configurações da máquina par se ela for
 iniciada com uma entrada de quatro $\TMstroke$. Nesse caso, esperamos que a
-máquina pare.  Em seguida, executaremos a máquina com uma entrada de três
-$\TMstroke$, na qual a máquina rodará para sempre.
+máquina pare.  Em seguida, executaremos a máquina em uma entrada de três
+$\TMstroke$, na qual a máquina executará para sempre.
 
 A máquina inicia no estado~$q_0$, examinando o~$\TMstroke$ mais à esquerda.
 Podemos representar o estado inicial da máquina da seguinte forma:
@@ -139,7 +139,7 @@ a entrada.
 \end{explain}
 
 \begin{explain}
-É importante observar que nem todas as máquinas param. Se parar
+É importante notar que nem todas as máquinas param. Se parar
 significa que a máquina fica sem instruções a executar, então
 podemos criar uma máquina que nunca para, simplesmente garantindo que haja
 uma seta de saída para cada símbolo em cada estado. A máquina par pode

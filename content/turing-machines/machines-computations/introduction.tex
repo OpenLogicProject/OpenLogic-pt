@@ -29,7 +29,7 @@ mais passos do que há átomos no universo.
 \begin{explain}
 Talvez seja melhor pensar em uma máquina de Turing
 como um programa para um tipo especial de mecanismo imaginário. Esse
-mecanismo consiste em uma \emph{fita} e uma \emph{cabeça de leitura-escrita}. Na
+mecanismo consiste em uma \emph{fita} e um \emph{cabeçote de leitura-escrita}. Na
 nossa versão das máquinas de Turing, a fita é infinita em uma direção
 (à direita) e é dividida em \emph{quadrados}, cada um dos quais
 pode conter um símbolo de um \emph{alfabeto} finito. Esses alfabetos podem
@@ -39,7 +39,7 @@ mecanismo é iniciado, a fita está vazia (i.e., cada quadrado contém
 o símbolo $\TMblank$), exceto o quadrado mais à esquerda, que contém
 $\TMendtape$, e um número finito de quadrados que contêm a
 \emph{entrada}. A qualquer momento, o mecanismo está em um de um número finito de
-\emph{estados}. No início, a cabeça examina o quadrado mais à esquerda
+\emph{estados}. No início, o cabeçote examina o quadrado mais à esquerda
 e em um \emph{estado inicial} especificado. A cada passo da
 execução do mecanismo, o conteúdo do quadrado atualmente examinado, junto
 com o estado em que o mecanismo se encontra e o programa da máquina de Turing,
@@ -47,7 +47,7 @@ determinam o que acontece em seguida. O programa da máquina de Turing é dado p
 função parcial que recebe como entrada um estado~$q$ e um
 símbolo~$\sigma$ e produz uma tripla~$\tuple{q', \sigma',
   D}$. Sempre que o mecanismo está no estado $q$ e lê o símbolo
-$\sigma$, substitui o símbolo no quadrado atual por $\sigma'$, a cabeça move-se à esquerda, à direita ou permanece no lugar conforme $D$ seja
+$\sigma$, substitui o símbolo no quadrado atual por $\sigma'$, o cabeçote move-se à esquerda, à direita ou permanece no lugar conforme $D$ seja
 $\TMleft$, $\TMright$ ou $\TMstay$, e o mecanismo passa ao
 estado~$q'$.
 
@@ -59,17 +59,17 @@ Por exemplo, considere a situação na \olref{fig:tm}.
 \end{figure}
 A parte visível da fita da máquina de Turing contém o
 símbolo de fim de fita $\TMendtape$ no quadrado mais à esquerda, seguido de
-três $1$'s, um $0$ e mais quatro $1$'s. A
-cabeça está lendo o terceiro quadrado da esquerda, que contém
+três $1$'s, um $0$ e mais quatro $1$'s. O
+cabeçote está lendo o terceiro quadrado da esquerda, que contém
 um~$1$, e está no estado~$q_1$---dizemos que ``a máquina está lendo
 um $1$ no estado~$q_1$.'' Se o programa da máquina de Turing
 devolver, para a entrada $\tuple{q_1, 1}$, a tripla $\tuple{q_2,
 0, \TMstay}$, a máquina substituiria o~$1$ no
-terceiro quadrado por um~$0$, deixaria a cabeça de leitura/escrita onde está
+terceiro quadrado por um~$0$, deixaria o cabeçote de leitura/escrita onde está
 e passaria ao estado~$q_2$. Se então o programa devolver
 $\tuple{q_3, 0, \TMright}$ para a entrada $\tuple{q_2, 0}$,
 a máquina sobrescreveria o~$0$ com outro~$0$
-(efetivamente, deixando inalterado o conteúdo da fita sob a cabeça de leitura/escrita), moveria um quadrado à direita e entraria no estado~$q_3$.
+(efetivamente, deixando inalterado o conteúdo da fita sob o cabeçote de leitura/escrita), moveria um quadrado à direita e entraria no estado~$q_3$.
 E assim por diante.
 
 Dizemos que a máquina \emph{para} quando encontra algum estado,
@@ -87,7 +87,7 @@ apresenta não só uma definição formal, mas também um argumento de que a
 definição captura a noção intuitiva de computabilidade.
 Pela definição, deve ficar claro que toda função computável
 por uma máquina de Turing é computável no sentido intuitivo. Turing
-oferece três tipos de argumento de que o inverso é verdadeiro, i.e., que
+oferece três tipos de argumento de que a conversa é verdadeira, i.e., que
 toda função que naturalmente consideraríamos computável é
 computável por tal máquina. São eles (nas palavras de Turing):
 \begin{enumerate}

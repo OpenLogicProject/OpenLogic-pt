@@ -15,9 +15,9 @@ do que outras. Permitimos alfabetos finitos arbitrários; uma definição mais
 restrita poderia permitir apenas dois símbolos de fita, $\TMstroke$
 e~$\TMblank$.  Permitimos que a máquina escreva um símbolo na fita
 e se mova ao mesmo tempo; outras definições permitem escrever ou
-mover.  Permitimos a possibilidade de escrever sem mover a cabeça da fita;
+mover.  Permitimos a possibilidade de escrever sem mover o cabeçote da fita;
 outras definições omitem a ``instrução'' $\TMstay$.  Em outros aspectos,
-nossa definição é mais restritiva. Assumimos que a fita é infinita em apenas
+nossa definição é mais restritiva. Supusemos que a fita é infinita em apenas
 uma direção; outras definições permitem que a fita seja infinita tanto para a
 esquerda quanto para a direita. De fato, pode-se até mesmo permitir
 qualquer número de fitas separadas, ou até mesmo uma grade infinita de
@@ -28,7 +28,7 @@ que a máquina tem mais de uma instrução possível em qualquer situação dada
 Essa última flexibilização da definição é particularmente interessante.
 Em nossa definição, quando a máquina está no estado~$q$ lendo o
 símbolo~$\sigma$, $\delta(q, \sigma)$ determina qual é o novo símbolo, o
-novo estado e a nova posição da cabeça da fita.  Mas se permitirmos que o
+novo estado e a nova posição do cabeçote da fita.  Mas se permitirmos que o
 conjunto de instruções seja uma relação entre pares estado-símbolo atuais
 $\tuple{q, \sigma}$ e novas triplas estado-símbolo-direção
 $\tuple{q', \sigma', D}$, a ação da máquina de Turing pode não ser
@@ -73,10 +73,10 @@ Não entraremos nos detalhes de como verificar isso. Eis apenas um
 exemplo: não ganhamos nenhum poder computacional adicional ao permitir uma
 fita que é infinita em ambas as direções, ou múltiplas fitas. A razão é,
 aproximadamente, que uma máquina de Turing com uma única fita infinita
-unidirecional pode simular múltiplas fitas ou fitas infinitas bidirecionais.
+em uma direção pode simular múltiplas fitas ou fitas infinitas bidirecionais.
 P.ex., usando estados e instruções adicionais, podemos ``traduzir'' um
 programa para uma máquina com múltiplas fitas ou fita infinita bidirecional
-em um programa para uma máquina com uma única fita infinita unidirecional.
+em um programa para uma máquina com uma única fita infinita em uma direção.
 A máquina traduzida pode usar os quadrados pares para os quadrados da
 fita~$1$ (ou os quadrados ``positivos'' de uma fita infinita bidirecional) e
 os quadrados ímpares para os quadrados da fita~$2$ (ou os quadrados
