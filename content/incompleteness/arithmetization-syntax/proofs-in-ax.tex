@@ -7,12 +7,12 @@
 \begin{document}
 
 \olfileid[pt]{inc}{art}{pax}
-\olsection{\usetoken{P}{derivation} axiomáticas}
+\olsection{\usetoken{P}{derivation} Axiomáticas}
 
 \begin{explain}
 Para aritmetizar !!{derivation}s axiomáticas, precisamos representar
-!!{derivation}s como números. Como !!{derivation}s são simplesmente sequências de
-!!{formula}s, a abordagem evidente é codificar cada !!{derivation}
+!!{derivation}s como números. Como !!{derivation}s são simplesmente
+sequências de !!{formula}s, a abordagem evidente é codificar cada !!{derivation}
 como o código da sequência dos códigos das !!{formula}s nela contidas.
 \end{explain}
 
@@ -42,8 +42,8 @@ $!A_1$, \dots,~$!A_n$, então $\Gn{\delta}$ é
 
 \begin{explain}
 Depois de fixar uma representação de !!{derivation}s, também precisamos
-mostrar que podemos manipular tais !!{derivation}s de maneira recursiva
-primitiva e expressar assim suas propriedades e relações essenciais.
+mostrar que podemos manipular tais !!{derivation}s de modo recursivo
+primitivo e expressar assim suas propriedades e relações essenciais.
 Algumas operações são simples: p.ex., dado um número de
 G\"odel~$d$ de !!a{derivation}, $(d)_{\len{d}-1}$ nos dá o número de
 G\"odel de sua !!{formula} final. Algumas são muito mais difíceis.
@@ -70,9 +70,9 @@ recursivas primitivas.
 \begin{enumerate}
 \item Temos uma lista dada de esquemas de axiomas, e $!A$ é um axioma
   se tem a forma dada por um desses esquemas. Como a lista de esquemas
-  é finita, basta mostrar que podemos testar recursivamente de maneira
-  primitiva, para cada esquema de axiomas, se $!A$ tem essa forma. Por
-  exemplo, considere o esquema de axiomas
+  é finita, basta mostrar que podemos testar de modo recursivo
+  primitivo, para cada esquema de axiomas, se $!A$ tem essa forma.
+  Por exemplo, considere o esquema de axiomas
   \[
   !B \lif (!C \lif !B).
   \]
@@ -82,8 +82,8 @@ recursivas primitivas.
   Podemos testar a propriedade correspondente do número de G\"odel
   $n$ de~$!A$, pois a concatenação de sequências é recursiva primitiva
   e os números de G\"odel de $!B$ e $!C$ devem ser menores que o
-  número de G\"odel de~$!A$: quando a relação vale, tanto $!B$ quanto
-  $!C$ são sub-!!{formula}s de~$!A$. Portanto, podemos definir:
+  número de G\"odel de~$!A$, já que, quando a relação vale, tanto $!B$
+  quanto $!C$ são sub-!!{formula}s de~$!A$. Portanto, podemos definir:
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
     \bexists{c < n}{(\fn{Sent}(b) \land \fn{Sent}(c) \land {}}}\\ n =
@@ -106,8 +106,8 @@ recursivas primitivas.
   primitivas, isso define uma relação recursiva primitiva.
 \item Uma linha de $\delta$ é justificada por \QR{} se tem a forma
   $!B \lif \lforall[x][!A(x)]$, uma linha anterior é $!B \lif !A(c)$
-  para alguma !!{constant}~$c$, e $c$ não ocorre em~$!B$. Esse é o
-  caso sse
+  para algum !!{constant}~$c$, e $c$ não ocorre em~$!B$. Isso
+  ocorre sse
   \begin{enumerate}
   \item existe !!a{sentence}~$!B$ e
   \item !!a{formula}~$!A(x)$ com uma única variável~$x$ livre, tais que
@@ -116,7 +116,7 @@ recursivas primitivas.
     uma constante~$c$,
   \item que não ocorre em~$!B$.
   \end{enumerate}
-  Tudo isso pode ser testado recursivamente de maneira primitiva, pois
+  Tudo isso pode ser testado de modo recursivo primitivo, pois
   os números de G\"odel de $!B$, $!A(x)$ e $x$ são menores que o número
   de G\"odel da fórmula na linha~$i$, e o de $a$ é menor que o
   número de G\"odel da fórmula na linha~$j$:
@@ -133,8 +133,8 @@ recursivas primitivas.
       \len{b}}{(b)_k \neq (c)_0})
   \end{multline*}
   Aqui supomos que $c$ e $x$ são os números de G\"odel da variável e
-  da constante consideradas como termos (O.s.\@, não seus códigos de
-  símbolos). Testamos se $x$ é a única variável livre de~$!A(x)$
+  da constante consideradas como termos (i.e., não seus códigos de
+  símbolo). Testamos se $x$ é a única variável livre de~$!A(x)$
   testando se $\Subst{!A(x)}{c}{x}$ é !!a{sentence}, e asseguramos que
   $c$ não ocorre em $!B$ exigindo que todo símbolo de~$!B$ seja
   diferente de~$c$.
@@ -151,7 +151,7 @@ recursivas primitivas.
 \end{proof}
 
 \begin{prob}
-Defina as seguintes relações como em
+Defina as seguintes relações como na
 \olref[inc][art][pax]{prop:followsby}:
 \begin{enumerate}
 \item $\fn{IsAx}_{!A \lif (!B \lif (!A \land !B))}(n)$,
@@ -185,17 +185,17 @@ nossa definição para que leve $\Gamma$ diretamente em conta, mas é
 mais fácil usar $\fn{Deriv}$ e o teorema da dedução. $\Gamma \Proves
 !A$ sse existe alguma lista finita de !!{sentence}s $!B_1$, \dots,
 $!B_n \in \Gamma$ tal que $\{!B_1, \dots, !B_n\} \Proves !A$. E, pelo
-teorema da dedução, esse é o caso se $\Proves (!B_1 \lif (!B_2 \lif
-\cdots (!B_n \lif !A)\cdots))$. Pode-se testar recursivamente de
-maneira primitiva se !!a{sentence} com número de G\"odel~$z$ tem essa
+teorema da dedução, isso ocorre se $\Proves (!B_1 \lif (!B_2 \lif
+\cdots (!B_n \lif !A)\cdots))$. Pode-se testar de modo recursivo
+primitivo se !!a{sentence} com número de G\"odel~$z$ tem essa
 forma. Assim, em vez de considerar $x$ como o número de G\"odel de
 !!a{derivation} da !!{sentence} com número de G\"odel~$y$ \emph{a
 partir de $\Gamma$}, consideramos $x$ como o número de G\"odel de
-!!a{derivation} de uma condicional aninhada da forma acima a partir
+!!a{derivation} de um condicional aninhado da forma acima a partir
 de~$\emptyset$.
 
 Primeiro, se temos uma sequência de !!{sentence}s, podemos formar
-recursivamente de maneira primitiva a condicional que tem todas essas
+de modo recursivo primitivo o condicional que tem todas essas
 sentenças como antecedentes e uma dada !!{sentence} como consequente:
 \begin{align*}
   \fn{hCond}(s, y, 0) & = y \\
@@ -208,10 +208,10 @@ sentenças como antecedentes e uma dada !!{sentence} como consequente:
   &\qquad\bforall{i<\len{s}}{(s)_i \in \Gamma} \land {} \\
   &\qquad\fn{Deriv}(x)).
 \end{align*}
-O limite de~$s$ é dado pela observação de que cada $(s)_i$ é o número
+O limite para~$s$ é dado pela observação de que cada $(s)_i$ é o número
 de G\"odel de uma sub-!!{formula} da última linha da !!{derivation},
-O.s.\@, é menor que $(x)_{\len{x}-1}$. O número de antecedentes $!B
-\in \Gamma$, O.s.\@, o comprimento de~$s$, é menor que o comprimento
+i.e., é menor que $(x)_{\len{x}-1}$. O número de antecedentes $!B
+\in \Gamma$, i.e., o comprimento de~$s$, é menor que o comprimento
 da última linha de~$x$.
 \end{proof}
 

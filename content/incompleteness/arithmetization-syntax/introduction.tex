@@ -16,21 +16,21 @@ relações de uma forma que permita tratamento computacional. Podemos
 fazer isso diretamente, considerando funções e relações computáveis
 sobre símbolos, sequências de símbolos e outros objetos construídos a
 partir deles. Como os objetos da sintaxe lógica são todos finitos e
-construídos a partir de conjuntos !!a{enumerable} de símbolos, isso é
+construídos a partir de conjuntos !!{enumerable}s de símbolos, isso é
 possível para alguns modelos de computação. Outros modelos de
 computação---como as funções recursivas---restringem-se, porém, aos
 números, às suas relações e às suas funções. Além disso, em última
 análise também queremos poder tratar da sintaxe dentro de certas
 teorias, especificamente em teorias formuladas na linguagem da
 aritmética. Nesses casos, é necessário \emph{aritmetizar} a sintaxe,
-O.s.\@, representar objetos sintáticos, operações sobre eles e suas
+i.e., representar objetos sintáticos, operações sobre eles e suas
 relações, respectivamente, como números, funções aritméticas e relações
 aritméticas. A ideia, que remonta a Leibniz, é atribuir números aos
 objetos sintáticos.
 
 É relativamente simples atribuir números aos símbolos como seus
 ``códigos''. Alguns símbolos apresentam uma pequena dificuldade, pois,
-p.ex., há infinitas !!{variable}s e até infinitas !!{function}s
+p.ex., há infinitas !!{variable}s e até infinitos !!{function}s
 de cada aridade~$n$. Mas é claro que se podem atribuir números aos
 símbolos sistematicamente, de tal modo que, digamos, $\Obj v_2$ e
 $\Obj v_3$ recebam códigos diferentes. Sequências de símbolos (como
@@ -53,9 +53,11 @@ sequência são operações recursivas primitivas. Se o número que codifica
 a sequência for, p.ex., o número de G\"odel de !!a{formula}~$!A$,
 vemos imediatamente que o comprimento de !!a{formula} e o (código do)
 $i$-ésimo símbolo de !!a{formula} também podem ser computados a partir
-do número de G\"odel de~$!A$. É um pouco mais difícil provar que, p.ex., a propriedade de ser o número de G\"odel de um termo bem
-formado ou de uma !!{derivation} correta é recursiva primitiva. Ainda
-assim, isso é possível porque as sequências de interesse (termos,
+do número de G\"odel de~$!A$. É um pouco mais difícil provar que,
+p.ex., a propriedade de ser o número de G\"odel de um termo
+corretamente formado ou de uma !!{derivation} correta é recursiva
+primitiva. Ainda assim, isso é possível porque as sequências de
+interesse (termos,
 !!{formula}s, !!{derivation}s) são definidas indutivamente.
 
 Como exemplo, considere a operação de substituição. Se $!A$ é uma
@@ -79,9 +81,9 @@ que uma teoria nessa linguagem, como a aritmética de Peano, pode
 \emph{provar} acerca de sua própria linguagem (inclusive, p.ex.,
 se !!{sentence}s são demonstráveis ou verdadeiras). Isso nos leva aos
 famosos teoremas limitativos de G\"odel (sobre a indemonstrabilidade) e
-de Tarski (sobre a indefinibilidade da verdade). Mas o recurso de
+de Tarski (a indefinibilidade da verdade). Mas o truque de
 aritmetizar a sintaxe também é importante para provar alguns resultados
-fundamentais da teoria da computabilidade, p.ex., sobre o poder
+importantes da teoria da computabilidade, p.ex., sobre o poder
 computacional das teorias ou a relação entre diferentes modelos de
 computabilidade. A aritmetização da sintaxe serve de modelo para a
 aritmetização de outros objetos e propriedades. Por exemplo, é

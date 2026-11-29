@@ -11,12 +11,12 @@
 
 \begin{explain}
 Para aritmetizar !!{derivation}s, precisamos representar
-!!{derivation}s como
-números. Como !!{derivation}s são árvores de sequentes nas quais cada
-inferência também possui um rótulo, uma representação recursiva é a
-abordagem mais evidente: representamos !!a{derivation} como uma tupla
-cujos componentes são o sequente final, o rótulo e as representações
-das sub-!!{derivation}s que levam às premissas da última inferência.
+!!{derivation}s como números. Como !!{derivation}s são árvores de
+sequentes nas quais cada inferência também possui um rótulo, uma
+representação recursiva é a abordagem mais evidente: representamos
+!!a{derivation} como uma tupla cujos componentes são o sequente final,
+o rótulo e as representações das sub-!!{derivation}s que levam às
+premissas da última inferência.
 \end{explain}
 
 \begin{defn}
@@ -40,7 +40,7 @@ da seguinte maneira:
   \]
 \item Se $\pi$ termina em uma inferência com uma ou duas premissas, tem
   $\Gamma \Sequent \Delta$ como conclusão, e $\pi_1$ e $\pi_2$ são as
-  subprovas imediatas que terminam nas premissas da última inferência,
+  subderivações imediatas que terminam nas premissas da última inferência,
   então $\Gn{\pi}$ é
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ ou}\\ 
@@ -85,7 +85,7 @@ da seguinte maneira:
     conclusão~$!A \land !B \Sequent !A$, e $9$ é o número que codifica
     $\LeftR{\land}$). O número de G\"odel da !!{derivation} inteira é,
     então, $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$,
-    O.s.\@,
+    i.e.,
   \[
   \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A)}}, \Gn{!A \land !B \Sequent !A}, 9},
     \Gn{\Sequent (!A \land !B) \lif !A}, 14}.
@@ -94,8 +94,8 @@ da seguinte maneira:
 
 \begin{explain}
 Escolhida uma representação das !!{derivation}s, precisamos também
-mostrar que podemos manipular tais !!{derivation}s recursivamente de modo primitivo e
-expressar assim suas propriedades e relações essenciais. Algumas
+mostrar que podemos manipular tais !!{derivation}s de modo recursivo
+primitivo e expressar assim suas propriedades e relações essenciais. Algumas
 operações são simples: p.ex., dado um número de G\"odel~$p$ de
 !!a{derivation}, $\fn{EndSeq}(p) = (p)_{(p)_0+1}$ nos dá o número de
 G\"odel de seu sequente final, e $\fn{LastRule}(p) = (p)_{(p)_0+2}$, o
@@ -103,9 +103,9 @@ código de sua última regra. A propriedade $\fn{Sequent}(s)$ definida por
 \[
   \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
 \]
-vale de $s$ sse $s$ é o número de G\"odel de um sequente constituído de
-!!{sentence}s. Algumas propriedades são muito mais difíceis.
-Esboçaremos ao menos como tratá-las. O objetivo é mostrar que a relação
+vale para $s$ sse $s$ é o número de G\"odel de um sequente constituído de
+!!{sentence}s. Algumas são muito mais difíceis.
+Esboçaremos ao menos como fazer isso. O objetivo é mostrar que a relação
 ``$\pi$ é !!a{derivation} de~$!A$ a partir de~$\Gamma$'' é uma relação
 recursiva primitiva dos números de G\"odel de $\pi$ e~$!A$.
 \end{explain}
@@ -186,7 +186,9 @@ $\RightR\lexists$ sse existem sequências $\Gamma$ e $\Delta$,
 final de $\pi$ é $\Gamma \Sequent \Delta, \lexists[x][!A]$ e o
 sequente final de $\pi_1$ é
 $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$. Assim, em termos de números
-de G\"odel, temos $\fn{FollowsBy}_{\RightR\lexists}(p)$ sse
+de G\"odel, temos
+$\fn{FollowsBy}_{\RightR\lexists}(p)$
+sse
 \begin{align*}
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
   & \qquad \fn{EndSequent}(p) = 
@@ -215,7 +217,7 @@ que $p$ é apenas um sequente inicial.
 \end{proof}
 
 \begin{prob}
-  Defina as propriedades a seguir como em
+  Defina as propriedades a seguir como na
   \olref[inc][art][plk]{prop:followsby}:
   \begin{enumerate}
   \item $\fn{FollowsBy}_{\Cut}(p)$,
@@ -224,9 +226,9 @@ que $p$ é apenas um sequente inicial.
   \item $\fn{FollowsBy}_{\RightR{\lforall}}(p)$.
   \end{enumerate}
   Para a última, você também terá de mostrar que é possível testar
-  recursivamente de modo primitivo se a última inferência da
-  !!{derivation} com número de G\"odel~$p$ satisfaz a condição da
-  variável própria, O.s.\@, se a variável própria~$a$ de
+  de modo recursivo primitivo se a última inferência da
+  !!{derivation} com número de G\"odel~$p$ satisfaz a condição de
+  variável própria, i.e., se a variável própria~$a$ de
   $\RightR{\lforall}$ não ocorre no sequente final.
   \end{prob}
   
@@ -239,7 +241,7 @@ que $p$ é apenas um sequente inicial.
 
 \begin{proof}
   !!^a{derivation}~$\pi$ é correta se cada uma de suas inferências é
-  uma aplicação correta de uma regra, O.s.\@, se cada uma de suas
+  uma aplicação correta de uma regra, i.e., se cada uma de suas
   sub-!!{derivation}s termina em uma inferência correta. Assim,
   $\fn{Deriv}(d)$ sse
   \[

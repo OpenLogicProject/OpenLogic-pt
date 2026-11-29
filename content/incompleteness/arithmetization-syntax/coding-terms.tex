@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{inc}{art}{trm}
-\olsection{Codificação de termos}
+\olsection{Codificação de Termos}
 
 \begin{explain}
 Um termo é simplesmente certo tipo de sequência de símbolos: ele é
@@ -15,17 +15,17 @@ construído indutivamente a partir de constantes e variáveis, de acordo
 com as regras de formação de termos. Como sequências de símbolos podem
 ser codificadas como números---mediante um esquema de codificação dos
 símbolos e uma maneira de codificar sequências de números---não é
-difícil atribuir números de G\"odel aos termos. O desafio é mostrar que
-a propriedade que um número possui quando é o número de G\"odel de um
-termo corretamente formado é computável ou, na verdade, recursiva
-primitiva.
+difícil atribuir números de G\"odel aos termos. O desafio é, antes,
+mostrar que a propriedade que um número possui quando é o número de
+G\"odel de um termo corretamente formado é computável ou, de fato,
+recursiva primitiva.
 \end{explain}
 
 !!^{variable}s e !!{constant}s são os termos mais simples, e é fácil
 testar se $x$ é o número de G\"odel de um termo desse tipo:
 $\fn{Var}(x)$ vale se $x$ é $\Gn{\Obj v_i}$ para algum~$i$. Em outras
 palavras, $x$~é uma sequência de comprimento~$1$ e seu único elemento
-$(x)_0$ é o código de alguma !!{variable}~$\Obj v_i$, O.s.\@, $x$ é
+$(x)_0$ é o código de alguma !!{variable}~$\Obj v_i$, i.e., $x$ é
 $\tuple{\tuple{1, i}}$ para algum~$i$. De modo semelhante,
 $\fn{Const}(x)$ vale se $x$ é $\Gn{\Obj c_i}$ para algum~$i$. Ambas as
 relações são recursivas primitivas, pois, se tal $i$ existe, ele deve
@@ -46,9 +46,9 @@ são recursivas primitivas.
 Uma sequência de símbolos~$s$ é um termo sse existe uma sequência de
 termos~$s_0$, \dots, $s_{k-1} = s$ que registra como o termo~$s$ foi
 formado a partir de !!{constant}s e !!{variable}s segundo as regras de
-formação de termos. Para expressar que uma suposta sequência de
-formação segue essas regras, deve ocorrer, para cada $i < k$, uma das
-seguintes alternativas:
+formação de termos. Para expressar que tal suposta sequência de
+formação segue as regras de formação, deve ocorrer, para cada $i < k$,
+uma das seguintes alternativas:
 \begin{enumerate}
 \item $s_i$ é !!a{variable}~$\Obj v_j$, ou
 \item $s_i$ é !!a{constant}~$\Obj c_j$, ou
@@ -57,12 +57,12 @@ seguintes alternativas:
   lugares~$\Obj f^n_j$.
 \end{enumerate}
 Para mostrar que a relação correspondente sobre números de G\"odel é
-recursiva primitiva, precisamos expressar essa condição recursivamente
-de modo primitivo, O.s.\@, usando funções e relações recursivas
+recursiva primitiva, precisamos expressar essa condição de modo
+recursivo primitivo, i.e., usando funções e relações recursivas
 primitivas e quantificação limitada.
 
 Suponha que $y$ seja o número que codifica a sequência $s_0$, \dots,
-$s_{k-1}$, O.s.\@, $y = \tuple{\Gn{s_0}, \dots, \Gn{s_{k-1}}}$. Ele
+$s_{k-1}$, i.e., $y = \tuple{\Gn{s_0}, \dots, \Gn{s_{k-1}}}$. Ele
 codifica uma sequência de formação para o termo com número de
 G\"odel~$x$ sse, para todo $i < k$:
 \begin{enumerate}

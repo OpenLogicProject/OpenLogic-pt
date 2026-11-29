@@ -7,20 +7,20 @@
 \begin{document}
 
 \olfileid[pt]{inc}{art}{cod}
-\olsection{Codificação de símbolos}
+\olsection{Codificação de Símbolos}
 
 A linguagem básica~$\Lang L$ da lógica de primeira ordem utiliza os símbolos
 \[
 \lfalse \quad \lnot \quad \lor \quad \land \quad \lif \quad \lforall
 \quad \lexists \quad \eq \quad ( \quad ) \quad ,
 \]
-juntamente com conjuntos !!{enumerable} de variáveis e !!{constant}s e
-com conjuntos !!{enumerable} de !!{function}s e !!{predicate}s de
+juntamente com conjuntos !!{enumerable}s de variáveis e !!{constant}s e
+com conjuntos !!{enumerable}s de !!{function}s e !!{predicate}s de
 aridade arbitrária. Podemos atribuir \emph{códigos} a cada um desses
 símbolos de tal maneira que cada símbolo receba um único número como
 código e dois símbolos diferentes nunca recebam o mesmo número. Sabemos
 que isso é possível porque o conjunto de todos os símbolos é
-!!{enumerable}; portanto, existe !!a{bijection} entre ele e o conjunto
+!!{enumerable} e, portanto, existe !!a{bijection} entre ele e o conjunto
 dos números naturais. Mas queremos garantir que seja possível recuperar
 o símbolo (bem como alguma informação sobre ele, p.ex., a aridade
 de !!a{function}) a partir de seu código de maneira computável. Há,
@@ -30,8 +30,8 @@ $\tuple{n_0, \dots, n_k}$ é o número que codifica a sequência de
 números $n_0$, \dots, $n_k$.)
 
 \begin{defn}
-Se $s$ é um símbolo de~$\Lang L$, defina o \emph{código do
-  símbolo}~$\scode s$ da seguinte maneira:
+Se $s$ é um símbolo de~$\Lang L$, seja o \emph{código de
+  símbolo}~$\scode s$ definido da seguinte maneira:
 \begin{enumerate}
 \item Se $s$ está entre os símbolos lógicos, $\scode s$ é dado pela
   tabela a seguir:
@@ -47,9 +47,9 @@ Se $s$ é um símbolo de~$\Lang L$, defina o \emph{código do
 \]
 \item Se $s$ é a $i$-ésima variável $\Obj v_i$, então
   $\scode s = \tuple{1, i}$.
-\item Se $s$ é a $i$-ésima !!{constant}~$\Obj c_i$, então
+\item Se $s$ é o $i$-ésimo !!{constant}~$\Obj c_i$, então
   $\scode s = \tuple{2, i}$.
-\item Se $s$ é a $i$-ésima !!{function} $n$-ária~$\Obj f_i^n$, então
+\item Se $s$ é o $i$-ésimo !!{function} $n$-ário~$\Obj f_i^n$, então
   $\scode s = \tuple{3, n, i}$.
 \item Se $s$ é o $i$-ésimo !!{predicate} $n$-ário~$\Obj P_i^n$, então
   $\scode s = \tuple{4, n, i}$.
@@ -60,9 +60,9 @@ Se $s$ é um símbolo de~$\Lang L$, defina o \emph{código do
 As relações a seguir são recursivas primitivas:
 \begin{enumerate}
 \item $\fn{Fn}(x, n)$ sse $x$ é o código de $\Obj f^n_i$ para algum~$i$,
-  O.s.\@, $x$ é o código de !!a{function} $n$-ária.
+  i.e., $x$ é o código de !!a{function} $n$-ário.
 \item $\fn{Pred}(x, n)$ sse $x$ é o código de $\Obj P^n_i$ para
-  algum~$i$, ou $x$ é o código de $\eq$ e $n = 2$, O.s.\@, $x$ é o
+  algum~$i$, ou $x$ é o código de $\eq$ e $n = 2$, i.e., $x$ é o
   código de !!a{predicate} $n$-ário.
 \end{enumerate}
 \end{prop}
@@ -73,7 +73,7 @@ Se $s_0, \dots, s_{n-1}$ é uma sequência de símbolos, seu \emph{número
 \end{defn}
 
 \begin{explain}
-Observe que \emph{códigos} e \emph{números de G\"odel} são coisas
+Note que \emph{códigos} e \emph{números de G\"odel} são coisas
 diferentes. Por exemplo, a variável~$\Obj v_5$ tem o código~$\scode{\Obj
   v_5} = \tuple{1, 5} = 2^2\cdot 3^6$. Mas a variável~$\Obj v_5$,
 considerada como termo, também é uma sequência de símbolos (de
@@ -89,8 +89,8 @@ codificação por potências de primos é
 \[
 2^{k_0+1}\cdot3^{k_1+1}\cdot \dots \cdot p_{n-1}^{k_{n-1}+1},
 \]
-em que $p_i$ é o $i$-ésimo primo (começando com $p_0 = 2$). Assim, por
-exemplo, a fórmula $\eq[\Obj v_0][\Obj 0]$, ou, mais explicitamente,
+em que $p_i$ é o $i$-ésimo primo (começando com $p_0 = 2$). Assim,
+por exemplo, a fórmula $\eq[\Obj v_0][\Obj 0]$, ou, mais explicitamente,
 ${\eq}(\Obj v_0,\Obj c_0)$, tem o número de G\"odel
 \[
 \tuple{\scode{\eq},\scode{(},\scode{\Obj v_0},\scode{,}, \scode{\Obj

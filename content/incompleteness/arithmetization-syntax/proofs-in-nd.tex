@@ -7,18 +7,18 @@
 \begin{document}
 
 \olfileid[pt]{inc}{art}{pnd}
-\olsection{\usetoken{P}{derivation} em dedução natural}
+\olsection{\usetoken{P}{derivation} em Dedução Natural}
 
 \begin{explain}
 Para aritmetizar !!{derivation}s, precisamos representar
-!!{derivation}s como
-números. Como !!{derivation}s são árvores de !!{formula}s nas quais
-cada inferência possui um ou dois rótulos, uma representação recursiva
-é a abordagem mais evidente: representamos !!a{derivation} como uma
-tupla cujos componentes são o número de sub-!!{derivation}s imediatas
-que levam às premissas da última inferência, as representações dessas
-sub-!!{derivation}s, a !!{formula} final, o rótulo de descarga da última
-inferência e um número que indica o tipo da última inferência.
+!!{derivation}s como números. Como !!{derivation}s são árvores de
+!!{formula}s nas quais cada inferência possui um ou dois rótulos, uma
+representação recursiva é a abordagem mais evidente: representamos
+!!a{derivation} como uma tupla cujos componentes são o número de
+sub-!!{derivation}s imediatas que levam às premissas da última
+inferência, as representações dessas sub-!!{derivation}s, a
+!!{formula} final, o rótulo de descarga da última inferência e um
+número que indica o tipo da última inferência.
 \end{explain}
 
 \begin{defn}
@@ -40,7 +40,7 @@ inferência e um número que indica o tipo da última inferência.
         k},
     \end{align*}
     respectivamente. Aqui, $\delta_1$, $\delta_2$, $\delta_3$ são as
-    sub-!!{derivation}s que terminam nas premissas da última inferência
+    sub-!!{derivation}s que terminam na(s) premissa(s) da última inferência
     em $\delta$, $!A$ é a conclusão da última inferência em~$\delta$,
     $n$ é o rótulo de descarga da última inferência ($0$ se a inferência
     não descarrega nenhuma hipótese), e $k$~é dado pela tabela a seguir,
@@ -76,7 +76,7 @@ inferência e um número que indica o tipo da última inferência.
   descarregada, e $2$ é o número que codifica $\Elim{\land}$). O número
   de G\"odel da !!{derivation} inteira é, então,
   $\tuple{1, d_1, \Gn{((!A \land !B) \lif
-      !A)}, 1, 5}$, O.s.\@,
+      !A)}, 1, 5}$, i.e.,
   \[
   \tuple{1, \tuple{1, \tuple{0, \Gn{(!A \land !B)}, 1}, \Gn{!A}, 0, 2},
     \Gn{((!A \land !B) \lif !A)}, 1, 5}.
@@ -85,15 +85,15 @@ inferência e um número que indica o tipo da última inferência.
 
 \begin{explain}
 Escolhida uma representação das !!{derivation}s, precisamos também
-mostrar que podemos manipular recursivamente de modo primitivo os
-números de G\"odel dessas !!{derivation}s e expressar suas propriedades
+mostrar que podemos manipular de modo recursivo primitivo os
+números de G\"odel de tais !!{derivation}s e expressar suas propriedades
 e relações essenciais. Algumas operações são simples: p.ex.,
 dado um número de G\"odel~$d$ de !!a{derivation},
 $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ nos dá o número de G\"odel de sua
 !!{formula} final, $\fn{DischargeLabel}(d) = (d)_{(d)_0 + 2}$ nos dá o
 rótulo de descarga, e $\fn{LastRule}(d) = (d)_{(d)_0 + 3}$, o número
-que indica o tipo da última inferência. Algumas propriedades são muito
-mais difíceis. Esboçaremos ao menos como tratá-las. O objetivo é mostrar
+que indica o tipo da última inferência. Algumas são muito
+mais difíceis. Esboçaremos ao menos como fazer isso. O objetivo é mostrar
 que a relação ``$\delta$ é !!a{derivation} de~$!A$ a partir
 de~$\Gamma$'' é uma relação recursiva primitiva dos números de G\"odel
 de $\delta$ e~$!A$.
@@ -104,7 +104,7 @@ de $\delta$ e~$!A$.
   \begin{enumerate}
   \item $!A$ ocorre como hipótese em~$\delta$ com rótulo~$n$.
   \item Todas as hipóteses em $\delta$ com rótulo~$n$ têm a forma~$!A$
-    (O.s.\@, podemos !!{discharge} a hipótese~$!A$ usando o rótulo~$n$
+    (i.e., podemos descarregar a hipótese~$!A$ usando o rótulo~$n$
     em~$\delta$).
   \end{enumerate}
 \end{prop}
@@ -118,9 +118,9 @@ de $\delta$ e~$!A$.
     o número de G\"odel de uma hipótese da !!{derivation} com número de
     G\"odel~$d$ rotulada por~$n$, é recursiva primitiva. Isso ocorre se
     a !!{derivation} com número de G\"odel~$\tuple{0, x, n}$ é uma
-    sub-!!{derivation} de~$d$. Observe que a maneira como codificamos
+    sub-!!{derivation} de~$d$. Note que a maneira como codificamos
     !!{derivation}s é um caso especial da codificação de árvores
-    introduzida em \olref[cmp][rec][tre]{sec}; portanto, a função
+    introduzida na \olref[cmp][rec][tre]{sec}; portanto, a função
     recursiva primitiva $\fn{SubtreeSeq}(d)$ fornece uma sequência de
     números de G\"odel de todas as sub-!!{derivation}s de~$d$ (de
     comprimento no máximo $d$). Assim, podemos definir
@@ -178,7 +178,7 @@ de $\delta$ e~$!A$.
 
   Outro exemplo simples é a regra $\Intro\eq$. Ela não tem premissas,
   de modo que $(d)_0 = 0$, como as hipóteses. Também não tem rótulo de
-  descarga, O.s.\@, $n=0$. Contudo, $!A$ deve ter a forma $\eq[t][t]$
+  descarga, i.e., $n=0$. Contudo, $!A$ deve ter a forma $\eq[t][t]$
   para um termo fechado~$t$. Aqui, uma definição recursiva primitiva é
   \begin{multline*}
     (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
@@ -191,7 +191,7 @@ de $\delta$ e~$!A$.
   vale sse a !!{formula} final de~$\delta$ tem a forma $(!A \lif !B)$,
   em que a !!{formula} final de $\delta_1$ é~$!B$ e toda hipótese
   em~$\delta$ rotulada por~$n$ tem a forma~$!A$. Podemos expressar isso
-  recursivamente de modo primitivo por
+  de modo recursivo primitivo por
   \begin{multline*}
     (d)_0 = 1 \land {}\\
     \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
@@ -228,7 +228,7 @@ de $\delta$ e~$!A$.
 \end{proof}
 
 \begin{prob}
-  Defina as propriedades a seguir como em
+  Defina as propriedades a seguir como na
   \olref[inc][art][pnd]{prop:followsby}:
   \begin{enumerate}
   \item $\fn{FollowsBy}_{\Elim{\lif}}(d)$,
@@ -237,12 +237,12 @@ de $\delta$ e~$!A$.
   \item $\fn{FollowsBy}_{\Intro{\lforall}}(d)$.
   \end{enumerate}
   Para a última, você também terá de mostrar que é possível testar
-  recursivamente de modo primitivo se a última inferência da
-  !!{derivation} com número de G\"odel~$d$ satisfaz a condição da
-  variável própria, O.s.\@, se a variável própria~$a$ da inferência
+  de modo recursivo primitivo se a última inferência da
+  !!{derivation} com número de G\"odel~$d$ satisfaz a condição de
+  variável própria, i.e., se a variável própria~$a$ da inferência
   $\Intro{\lforall}$ não ocorre nem na !!{formula} final de~$d$ nem em
   uma hipótese aberta de~$d$. Você pode usar o predicado recursivo
-  primitivo $\fn{OpenAssum}$ de
+  primitivo $\fn{OpenAssum}$ da
   \olref[inc][art][pnd]{prop:openassum} para isso.
 \end{prob}
 
@@ -254,7 +254,7 @@ de $\delta$ e~$!A$.
 
 \begin{proof}
   !!^a{derivation}~$\delta$ é correta se cada uma de suas inferências
-  é uma aplicação correta de uma regra, O.s.\@, se cada uma de suas
+  é uma aplicação correta de uma regra, i.e., se cada uma de suas
   sub-!!{derivation}s termina em uma inferência correta. Assim,
   $\fn{Deriv}(d)$ sse
   \[
@@ -264,7 +264,7 @@ de $\delta$ e~$!A$.
 
 \begin{prop}
   \ollabel{prop:openassum} A relação $\fn{OpenAssum}(z, d)$, que vale
-  se $z$ é o número de G\"odel de !!a{undischarged} hipótese~$!A$ da
+  se $z$ é o número de G\"odel de uma hipótese !!{undischarged}~$!A$ da
   !!{derivation}~$\delta$ com número de G\"odel~$d$, é recursiva
   primitiva.
 \end{prop}
@@ -272,18 +272,18 @@ de $\delta$ e~$!A$.
 \begin{proof}
   Uma ocorrência de uma hipótese é !!{discharged} se ocorre com
   rótulo~$n$ em uma sub-!!{derivation} de~$\delta$ que termina em uma
-  regra com rótulo de descarga~$n$. Assim, $!A$ é !!a{undischarged}
-  hipótese de~$\delta$ se ao menos uma de suas ocorrências não é
+  regra com rótulo de descarga~$n$. Assim, $!A$ é uma hipótese
+  !!{undischarged} de~$\delta$ se ao menos uma de suas ocorrências não é
   !!{discharged} em~$\delta$. Precisamos ter cuidado: $\delta$ pode
-  conter ocorrências de~$!A$ tanto !!{discharged} quanto
-  !!{undischarged}.
+  conter ocorrências de~$!A$ tanto !!{discharged}s quanto
+  !!{undischarged}s.
 
   Considere uma sequência $\delta_0$, \dots, $\delta_k$ na qual
   $\delta_0 = \delta$, $\delta_k$ é a hipótese $\Discharge{!A}{n}$
   (para algum~$n$) e $\delta_{i+1}$ é uma sub-!!{derivation} imediata
   de~$\delta_i$. Se existe uma sequência assim na qual nenhum
   $\delta_i$ termina em uma inferência com rótulo de descarga~$n$,
-  então $!A$ é !!a{undischarged} hipótese de~$\delta$.
+  então $!A$ é uma hipótese !!{undischarged} de~$\delta$.
 
   A função recursiva primitiva $\fn{SubtreeSeq}(d)$ nos fornece uma
   sequência de números de G\"odel de todas as sub-!!{derivation}s
@@ -309,7 +309,7 @@ de $\delta$ e~$!A$.
   Suponha que $\Gamma$ seja um conjunto recursivo primitivo de
   !!{sentence}s. Então a relação $\Prf[\Gamma](x, y)$ que expressa
   ``$x$ é o código de !!a{derivation}~$\delta$ de $!A$ a partir de
-  hipóteses !!{undischarged} em~$\Gamma$, e $y$ é o número de G\"odel
+  hipóteses !!{undischarged}s em~$\Gamma$ e $y$ é o número de G\"odel
   de~$!A$'' é recursiva primitiva.
 \end{prop}
 
@@ -319,9 +319,9 @@ de $\delta$ e~$!A$.
   $\Prf[\Gamma](x, y)$, que vale sse $y$ é o número de G\"odel de uma
   sentença~$!A$ e $x$~é o código de uma !!{derivation} em dedução
   natural com !!{formula} final~$!A$ e todas as hipóteses
-  !!{undischarged} em~$\Gamma$, é recursiva primitiva.
+  !!{undischarged}s em~$\Gamma$, é recursiva primitiva.
 
-  Por \olref{prop:deriv}, a propriedade $\fn{Deriv}(x)$, que vale sse
+  Pela \olref{prop:deriv}, a propriedade $\fn{Deriv}(x)$, que vale sse
   $x$ é o número de G\"odel de !!a{derivation} correta~$\delta$ em
   dedução natural, é recursiva primitiva. Assim, podemos definir
   $\Prf[\Gamma](x, y)$ por
