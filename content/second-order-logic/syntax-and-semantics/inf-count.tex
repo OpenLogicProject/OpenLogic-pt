@@ -18,7 +18,7 @@ com $\ran{f} \neq M$. Na lógica de primeira ordem, podemos considerar um
 a ele em !!a{structure}~$\Struct{M}$ é !!{injective} e
 $\ran{f} \neq \Domain{M}$:
 \[
-\lforall[x][\lforall[y][(\eq[f(x)][f(y)] \to \eq[x][y])]] \land
+\lforall[x][\lforall[y][(\eq[f(x)][f(y)] \lif \eq[x][y])]] \land
 \lexists[y][\lforall[x][\eq/[y][f(x)]]].
 \]
 Se $\Struct{M}$ satisfaz essa !!{sentence}, então

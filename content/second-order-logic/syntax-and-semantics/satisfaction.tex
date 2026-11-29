@@ -25,7 +25,7 @@ Uma \emph{atribuição de variáveis}~$s$ para !!a{structure}~$\Struct{M}$ é
 uma função que mapeia cada
 \begin{enumerate}
 \item !!{variable} de objeto~$\Obj{v_i}$ para um elemento de~$\Domain M$,
-  i.e., $s(\Obj{v_i}) \in \Domain{M}$
+  i.e., $s(\Obj{v_i}) \in \Domain{M}$;
 \item variável de relação de $n$ lugares~$\Obj{V_i^n}$ para uma relação de
   $n$ lugares sobre~$\Domain{M}$, i.e.,
   $s(\Obj{V_i^n}) \subseteq \Domain{M}^n$;
@@ -68,21 +68,21 @@ $s'$ é uma $x$-variante de $s$ escrevemos $\varAssign{s'}{s}{x}$.
   Se $s$ é uma atribuição de !!{variable}s para !!a{structure}~$\Struct M$ e
   $m \in \Domain{M}$, então a atribuição~$\Subst{s}{m}{x}$ é a atribuição
   de !!{variable}s definida por
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{se } y \ident x\\
     s(y) & \text{caso contrário},
   \end{cases}\]
   Se $X$ é uma !!{variable} de relação de $n$ lugares e $M \subseteq
   \Domain{M}^n$, então $\Subst{s}{M}{X}$ é a atribuição de !!{variable}s
   definida por
-  \[\Subst{s}{M}{y} = \begin{cases}
+  \[\Subst{s}{M}{X}(y) = \begin{cases}
     M & \text{se } y \ident X\\
     s(y) & \text{caso contrário}. 
   \end{cases}\]
   Se $u$ é uma !!{variable} de função de $n$ lugares e
   $f\colon \Domain{M}^n \to \Domain{M}$, então $\Subst{s}{f}{u}$ é a
   atribuição de !!{variable}s definida por
-  \[\Subst{s}{f}{y} = \begin{cases}
+  \[\Subst{s}{f}{u}(y) = \begin{cases}
     f & \text{se } y \ident u\\
     s(y) & \text{caso contrário}.
   \end{cases}\]
