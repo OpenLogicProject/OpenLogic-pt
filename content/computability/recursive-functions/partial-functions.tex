@@ -7,11 +7,11 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{par}
-\olsection{Funções recursivas parciais}
+\olsection{Funções Recursivas Parciais}
 
 
-Para motivar a definição das funções recursivas, observe que nossa
-demonstração de que existem funções computáveis que não são recursivas
+Para motivar a definição das funções recursivas, note que nossa
+prova de que existem funções computáveis que não são recursivas
 primitivas estabelece, na verdade, muito mais. O argumento foi simples:
 tudo o que usamos foi o fato de ser possível enumerar funções
 $f_0,f_1,\dots$ de tal modo que, como função de $x$ e $y$, $f_x(y)$
@@ -22,8 +22,8 @@ computáveis; mas nenhuma descrição explícita de uma coleção de funções
 computáveis pode ser exaustiva!
 
 A saída é permitir que funções \emph{parciais} entrem em cena. Veremos
-que \emph{é} possível enumerar as funções computáveis
-parciais.\iftag{TMs}{ Na verdade, praticamente já sabemos que esse é o
+que \emph{é} possível enumerar as funções parciais
+computáveis.\iftag{TMs}{ De fato, praticamente já sabemos que esse é o
   caso, pois é possível enumerar máquinas de Turing de maneira
   sistemática.}{} Voltaremos mais tarde a nosso argumento diagonal e
 investigaremos por que ele não funciona quando funções parciais são
@@ -39,23 +39,23 @@ Precisamos fazer duas coisas:
   parciais sejam incluídas.
 \end{enumerate}
 
-A primeira tarefa é fácil. Como antes, começaremos com zero, sucessor e
+A primeira é fácil. Como antes, começaremos com zero, sucessor e
 projeções, e fecharemos o conjunto sob composição e recursão primitiva.
 A única diferença é que temos de modificar as definições de composição
 e recursão primitiva para admitir a possibilidade de que alguns dos
 termos na definição não estejam definidos. Se $f$ e $g$ são funções
 parciais, escreveremos $f(x) \fdefined$ para indicar que $f$ está
-definida em $x$, O.s.\@, que $x$ pertence ao domínio de $f$; e
-$f(x) \fundefined$ para indicar o contrário, O.s.\@, que $f$ não está
+definida em $x$, i.e., que $x$ pertence ao domínio de $f$; e
+$f(x) \fundefined$ para indicar o contrário, i.e., que $f$ não está
 definida em~$x$. Usaremos $f(x) \simeq g(x)$ para indicar que ou
-$f(x)$ e $g(x)$ são ambas indefinidas, ou ambas estão definidas e são
+$f(x)$ e $g(x)$ são ambos indefinidos, ou são ambos definidos e
 iguais. Usaremos essas notações também para termos mais complicados.
 Adotaremos a convenção de que, se $h$ e $g_0$, \dots,~$g_k$ são todas
 funções parciais, então
 \[
 h(g_0(\vec x),\dots,g_k(\vec x))
 \]
-está definida se, e somente se, cada $g_i$ está definida em $\vec x$ e
+está definido se, e somente se, cada $g_i$ está definida em $\vec x$ e
 $h$ está definida em $g_0(\vec x)$, \dots,~$g_k(\vec x)$. Com esse
 entendimento, as definições de composição e recursão primitiva para
 funções parciais são exatamente as anteriores, exceto por termos de
@@ -73,17 +73,17 @@ entendendo-se que $\mu x \; f(x,\vec z)$ é indefinido caso contrário.
 Isso define $\mu x \; f(x,\vec z)$ de maneira única.
 
 \begin{explain}
-Observe que nossa definição não faz referência a\iftag{TMs}{ máquinas
+Note que nossa definição não faz referência a\iftag{TMs}{ máquinas
   de Turing, nem a}{} algoritmos ou a qualquer modelo computacional
 específico. Mas, assim como ocorre com a composição e a recursão
 primitiva, existe uma intuição operacional e computacional por trás da
 busca ilimitada. Quando se trata da computabilidade de uma função
 parcial, os argumentos nos quais a função é indefinida correspondem a
 entradas para as quais a computação não para. O procedimento para
-calcular $\mu x \; f(x,\vec z)$ será o seguinte: calcule
-$f(0,\vec z), f(1,\vec z), f(2,\vec z)$ até que seja devolvido o valor
-0. Se, porém, algum dos cálculos intermediários não parar, o cálculo de
-$\mu x \; f(x,\vec z)$ tampouco parará.
+computar $\mu x \; f(x,\vec z)$ equivalerá ao seguinte: compute
+$f(0,\vec z), f(1,\vec z), f(2,\vec z)$ até que um valor 0 seja
+devolvido. Se, porém, alguma das computações intermediárias não parar, a
+computação de $\mu x \; f(x,\vec z)$ tampouco para.
 \end{explain}
 
 Se $R(x,\vec z)$ é uma relação qualquer, define-se
@@ -91,9 +91,9 @@ $\mu x \; R(x,\vec z)$ como $\mu x \; (1 \tsub \Char{R}(x,\vec z))$.
 Em outras palavras, $\mu x \; R(x,\vec z)$ devolve o menor valor de $x$
 tal que $R(x,\vec z)$ vale. Assim, se $f(x,\vec z)$ é uma função total,
 $\mu x \; f(x,\vec z)$ é o mesmo que $\mu x \; (f(x,\vec z) = 0)$.
-Observe, contudo, que nossa definição original é mais geral, pois
+Mas note que nossa definição original é mais geral, pois
 admite a possibilidade de que $f(x,\vec z)$ não esteja definida em
-todos os pontos (ao passo que, em contraste, a função característica
+toda parte (ao passo que, em contraste, a função característica
 de uma relação é sempre total).
 
 \begin{defn}
@@ -103,8 +103,8 @@ diversas aridades) que contém zero, sucessor e projeções e é fechado sob
 composição, recursão primitiva e busca ilimitada.
 \end{defn}
 
-Naturalmente, algumas das funções recursivas parciais serão totais,
-O.s.\@, definidas para todo argumento.
+Naturalmente, algumas das funções recursivas parciais serão, por acaso,
+totais, i.e., definidas para todo argumento.
 
 \begin{defn}
 \ollabel{defn:recursive-fn}

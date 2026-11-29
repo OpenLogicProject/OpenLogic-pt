@@ -7,12 +7,12 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{npr}
-\olsection{Funções que não são recursivas primitivas}
+\olsection{Funções que Não são Recursivas Primitivas}
 
 As funções recursivas primitivas não esgotam as funções intuitivamente
 computáveis. Deve ser intuitivamente claro que podemos fazer uma lista
 de todas as funções recursivas primitivas unárias,
-$f_0$, $f_1$, $f_2$,~\dots, de modo que possamos calcular efetivamente
+$f_0$, $f_1$, $f_2$,~\dots, de modo que possamos computar efetivamente
 o valor de $f_x$ na entrada $y$; em outras palavras, a função $g(x,y)$,
 definida por
 \[
@@ -36,11 +36,11 @@ uma sequência $g_0,g_1,\dots$ de funções por
 g_0(x) & = & x+1 \\
 g_{n + 1}(x) & = & g_n^x(x)
 \end{eqnarray*}
-Você pode verificar que cada função $g_n$ é recursiva primitiva.
+Você pode confirmar que cada função $g_n$ é recursiva primitiva.
 Cada função sucessiva cresce muito mais depressa do que a anterior;
 $g_1(x)$ é igual a $2x$, $g_2(x)$ é igual a $2^x \cdot x$, e
 $g_3(x)$ cresce aproximadamente como uma torre exponencial de $x$
-algarismos $2$. A função de Ackermann--P\'eter é essencialmente a
+ocorrências de $2$. A função de Ackermann--P\'eter é essencialmente a
 função $G(x) = g_x(x)$, e pode-se mostrar que ela cresce mais depressa
 do que qualquer função recursiva primitiva.
 
@@ -66,7 +66,7 @@ notação tem código $i$, se $i$ codificar tal notação, e como a função
 constante de valor $0$ caso contrário. O resultado final é um modo
 explícito de enumerar as funções recursivas primitivas unárias.
 
-(Na verdade, algumas funções, como a função constante zero, aparecerão
+(De fato, algumas funções, como a função constante zero, aparecerão
 mais de uma vez na lista. Isso não é apenas um artefato de nossa
 codificação, mas também decorre do fato de que a função constante zero
 tem mais de uma notação. Veremos mais adiante que não se pode evitar
@@ -77,20 +77,20 @@ constante zero.)
 Podemos agora tomar a função $g(x,y)$ como sendo dada por $f_x(y)$,
 em que $f_x$ se refere à enumeração que acabamos de descrever. Como
 sabemos que $g(x,y)$ é computável? Intuitivamente, isso é claro: para
-calcular $g(x,y)$, primeiro ``desempacote'' $x$ e verifique se ele é
-uma notação para uma função unária. Se for, calcule o valor dessa função
+computar $g(x,y)$, primeiro ``desempacote'' $x$ e veja se ele é
+uma notação para uma função unária. Se for, compute o valor dessa função
 na entrada~$y$.
 
 \begin{tagblock}{TMs}
 \begin{digress}
 Talvez você já esteja convencido de que (com algum trabalho!) é possível
 escrever um programa (digamos, em Java ou C++) que faça isso; e agora
-podemos apelar à tese de Church--Turing, segundo a qual tudo o que é
-intuitivamente computável pode ser computado por uma máquina de Turing.
+podemos apelar à tese de Church--Turing, que diz que tudo o que,
+intuitivamente, é computável pode ser computado por uma máquina de Turing.
 
 Naturalmente, uma maneira mais direta de mostrar que $g(x,y)$ é
-computável seria descrever explicitamente uma máquina de Turing que a
-calcule. Isso evitaria, em particular, a tese de Church--Turing e os
+computável é descrever explicitamente uma máquina de Turing que a
+compute. Isso evitaria, em particular, a tese de Church--Turing e os
 apelos à intuição. Em breve teremos desenvolvido recursos suficientes
 para mostrar que $g(x,y)$ é computável recorrendo a um modelo de
 computação que pode ser \emph{simulado} em uma máquina de Turing:

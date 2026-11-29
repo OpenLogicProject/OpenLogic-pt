@@ -7,14 +7,14 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{hlt}
-\olsection{O problema da parada}
+\olsection{O Problema da Parada}
 
 O \emph{problema da parada}, em geral, é o problema de decidir, dada a
-especificação~$e$ (p.ex., um programa) de uma função computável e
-um número~$n$, se a computação da função na entrada~$n$ para, O.s.\@,
-se produz um resultado. Alan Turing demonstrou, em um resultado célebre,
+especificação~$e$ (p.ex., programa) de uma função computável e
+um número~$n$, se a computação da função na entrada~$n$ para, i.e.,
+produz um resultado. Alan Turing provou, em um resultado célebre,
 que esse próprio problema não pode ser resolvido por uma função
-computável, O.s.\@, a função
+computável, i.e., a função
 \[
 h(e, n) =
 \begin{cases}
@@ -35,8 +35,8 @@ que
 \]
 é recursiva parcial e, para toda função recursiva parcial $f\colon \Nat
 \to \Nat$, existe um $e \in \Nat$ tal que $\cfind{e}(x) \simeq
-f(x)$ para todo~$x \in \Nat$. Na verdade, para cada função~$f$ assim
-há não apenas um, mas infinitos~$e$ com essa propriedade. A
+f(x)$ para todo~$x \in \Nat$. De fato, para cada $f$ assim
+há não apenas um, mas infinitos~$e$ desse tipo. A
 \emph{função de parada}~$h$ é definida por
 \[
 h(e, x) =
@@ -45,8 +45,8 @@ h(e, x) =
 0 & \text{caso contrário.}
 \end{cases}
 \]
-Observe que $h(e, x) = 0$ se $\cfind{e}(x) \fundefined$, mas também
-quando~$e$ não é índice de nenhuma função recursiva parcial.
+Note que $h(e, x) = 0$ se $\cfind{e}(x) \fundefined$, mas também
+quando~$e$ nem sequer é o índice de uma função recursiva parcial.
 
 \begin{thm}
 \ollabel{thm:halting-problem}
@@ -64,29 +64,29 @@ d(y) =
 \end{cases}
 \]
 Como nenhum número $x$ satisfaz $x \neq x$, não existe
-$\umin{x}{x \neq x}$; portanto, $d(y) \fundefined$ se, e somente se,
+$\umin{x}{x \neq x}$, e assim $d(y) \fundefined$ sse
 $h(y,y) \neq 0$. Dessa definição segue que
 \begin{enumerate}
-\item $d(y) \fdefined$ se, e somente se, $\cfind{y}(y) \fundefined$
-  ou $y$ não é índice de uma função recursiva parcial.
-\item $d(y) \fundefined$ se, e somente se, $\cfind{y}(y) \fdefined$.
+\item $d(y) \fdefined$ sse $\cfind{y}(y) \fundefined$
+  ou $y$ não é o índice de uma função recursiva parcial.
+\item $d(y) \fundefined$ sse $\cfind{y}(y) \fdefined$.
 \end{enumerate}
 Se $h$ fosse recursiva parcial, então $d$ também seria recursiva
-parcial. Assim, pelo teorema da forma normal de Kleene, ela teria um
+parcial. Assim, pelo teorema da forma normal de Kleene, ela tem um
 índice~$e_d$. Considere o valor de $h(e_d, e_d)$. Há dois casos
 possíveis, $0$ e~$1$.
 \begin{enumerate}
 \item Se $h(e_d, e_d) = 1$, então $\cfind{e_d}(e_d) \fdefined$. Mas
-  $\cfind{e_d} \simeq d$, e $d(e_d)$ está definida se, e somente se,
+  $\cfind{e_d} \simeq d$, e $d(e_d)$ está definido sse
   $h(e_d, e_d) = 0$. Logo, $h(e_d, e_d) \neq 1$.
-\item Se $h(e_d, e_d) = 0$, então ou $e_d$ não é índice de uma função
+\item Se $h(e_d, e_d) = 0$, então ou $e_d$ não é o índice de uma função
   recursiva parcial, ou ele é e $\cfind{e_d}(e_d) \fundefined$. Mas,
-  novamente, $\cfind{e_d} \simeq d$, e $d(e_d)$ é indefinida se, e
-  somente se, $\cfind{e_d}(e_d) \fdefined$.
+  novamente, $\cfind{e_d} \simeq d$, e $d(e_d)$ é indefinido
+  sse $\cfind{e_d}(e_d) \fdefined$.
 \end{enumerate}
 O resultado é que $e_d$ não pode, afinal, ser o índice de uma função
 recursiva parcial. Mas, se $h$ fosse recursiva parcial, $d$ também
-seria, e nossa definição de $e_d$ como um índice dela seria
+seria, e assim nossa definição de $e_d$ como um índice dela seria
 admissível. Devemos concluir que $h$ não pode ser recursiva parcial.
 \end{proof}
 

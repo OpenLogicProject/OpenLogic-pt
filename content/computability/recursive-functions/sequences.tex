@@ -30,10 +30,10 @@ ser escrito de uma, e apenas uma, maneira na forma
 \[
 n = p_0^{a_0} \cdot p_1^{a_1} \cdot \dots \cdot p_k^{a_k}
 \]
-com $a_k \ge 1$. Isso garante que a aplicação $\tuple{}(a_0,
-\dots, a_k) = \tuple{a_0, \dots, a_k}$ é injetora: sequências
-diferentes são associadas a números diferentes; a cada número
-corresponde, no máximo, uma sequência.
+com $a_k \ge 1$. Isso garante que o mapeamento $\tuple{}(a_0,
+\dots, a_k) = \tuple{a_0, \dots, a_k}$ é injetor: sequências
+diferentes são mapeadas para números diferentes; a cada número
+corresponde, no máximo, uma única sequência.
 
 Mostraremos agora que as operações de determinar o comprimento de uma
 sequência, determinar seu $i$-ésimo elemento, acrescentar um elemento a
@@ -47,17 +47,17 @@ uma sequência e concatenar duas sequências são todas recursivas primitivas.
 \begin{proof}
   Seja $R(i, s)$ a relação definida por
   \[
-  R(i, s) \text{ se, e somente se, }
+  R(i, s) \text{ sse }
   p_i \mid s \land p_{i+1} \nmid s.
   \]
   $R$ é claramente recursiva primitiva. Sempre que $s$ é o código de
-  uma sequência não vazia, O.s.\@,
+  uma sequência não vazia, i.e.,
   \[
   s = p_0^{a_0+1} \cdot \dots \cdot p_{k}^{a_{k}+1},
   \]
   $R(i,s)$ vale se $p_i$ é o maior primo tal que
-  $p_i \mid s$, O.s.\@, $i = k$. Assim, o comprimento de $s$ é $i+1$
-  se, e somente se, $p_i$ é o maior primo que divide~$s$; portanto,
+  $p_i \mid s$, i.e., $i = k$. Assim, o comprimento de $s$ é $i+1$
+  sse $p_i$ é o maior primo que divide~$s$; portanto,
   podemos definir
   \[
   \len{s} =
@@ -67,7 +67,7 @@ uma sequência e concatenar duas sequências são todas recursivas primitivas.
   \end{cases}
   \]
   Podemos usar aqui a minimização limitada, pois há apenas um $i$ que
-  satisfaz $R(i,s)$ quando $s$~é o código de uma sequência e, se $i$
+  satisfaz $R(i,s)$ quando $s$~é um código de uma sequência e, se $i$
   existe, ele é menor do que o próprio~$s$.
 \end{proof}
 
@@ -94,8 +94,8 @@ uma sequência e concatenar duas sequências são todas recursivas primitivas.
 \end{prop}
 
 \begin{proof}
-Observe que $a$ é o $i$-ésimo elemento de~$s$ se, e somente se,
-$p_i^{a+1}$ é a maior potência de~$p_i$ que divide~$s$, O.s.\@,
+Note que $a$ é o $i$-ésimo elemento de~$s$ sse
+$p_i^{a+1}$ é a maior potência de~$p_i$ que divide~$s$, i.e.,
 $p_i^{a+1} \mid s$ mas $p_i^{a+2} \nmid s$. Portanto:
   \[
   \fn{element}(s,i) =
@@ -113,7 +113,7 @@ $\fn{element}(s,i)$, e $\tuple{s_0, \dots, s_k}$ como abreviação de
 \fn{append}(\fn{append}(\dots \fn{append}(\emptyseq,s_0)
 \dots),s_k).
 \]
-Observe que, se $s$ tem comprimento~$k$, os elementos de $s$ são
+Note que, se $s$ tem comprimento~$k$, os elementos de $s$ são
 $(s)_0$, \dots,~$(s)_{k-1}$.
 
 \begin{prop}
@@ -150,17 +150,15 @@ $x+1$ na fatoração prima de~$s$. Em outras palavras, se definirmos
 \[
 \fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
 \]
-então o código numérico da sequência~$s$ descrita acima é, no máximo,
-\[
-\fn{sequenceBound}(x,k).
-\]
+então o código numérico da sequência~$s$ descrita acima é, no
+máximo,~$\fn{sequenceBound}(x,k)$.
 
 Dispor de tal limite para sequências nos oferece uma maneira de definir
-novas funções por meio de busca limitada. Por exemplo, podemos definir
+novas funções usando busca limitada. Por exemplo, podemos definir
 $\fn{concat}$ usando busca limitada. Tudo o que precisamos fazer é
-escrever uma \emph{especificação} recursiva primitiva do objeto (o número
-da sequência concatenada) que procuramos, além de um limite até onde
-procurar. A seguinte definição funciona:
+escrever uma \emph{especificação} recursiva primitiva do objeto (número
+da sequência concatenada) que procuramos e um limite de até onde
+procurar. O seguinte funciona:
 \begin{align*}
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
@@ -198,7 +196,7 @@ com a propriedade de que
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[cmp][rec][seq]{prop:subseq}.
+  Prove a \olref[cmp][rec][seq]{prop:subseq}.
 \end{prob}
   
 \end{document}

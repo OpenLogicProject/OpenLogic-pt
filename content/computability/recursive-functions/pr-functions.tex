@@ -7,16 +7,16 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{prf}
-\olsection{Funções recursivas primitivas}
+\olsection{Funções Recursivas Primitivas}
 
 Registremos novamente como podemos definir novas funções a partir de funções
 existentes usando recursão primitiva e composição.
 
 \begin{defn}
   \ollabel{defn:primitive-recursion} Suponha que $f$ seja uma função de
-  $k$ argumentos ($k\ge 1$) e que $g$ seja uma função de $(k+2)$ argumentos.
+  $k$ lugares ($k\ge 1$) e que $g$ seja uma função de $(k+2)$ lugares.
   A função definida por \emph{recursão primitiva a partir de $f$ e $g$} é a
-  função de $(k+1)$ argumentos~$h$ definida pelas equações
+  função~$h$ de $(k+1)$ lugares definida pelas equações
   \begin{align*}
     h(x_0,\dots,x_{k-1},0) & =  f(x_0,\dots,x_{k-1}) \\
     h(x_0,\dots,x_{k-1},y+1) & = g(x_0,\dots,x_{k-1}, y, h(x_0,\dots,x_{k-1}, y))
@@ -24,10 +24,10 @@ existentes usando recursão primitiva e composição.
 \end{defn}
 
 \begin{defn}
-  \ollabel{defn:composition} Suponha que $f$ seja uma função de $k$ argumentos
-  e que $g_0$, \dots, $g_{k-1}$ sejam $k$ funções, todas de $n$ argumentos.
+  \ollabel{defn:composition} Suponha que $f$ seja uma função de $k$ lugares
+  e que $g_0$, \dots, $g_{k-1}$ sejam $k$ funções, todas de $n$ lugares.
   A função definida por \emph{composição a partir de $f$ e de $g_0$,
-    \dots,~$g_{k-1}$} é a função de $n$ argumentos~$h$ definida por
+    \dots,~$g_{k-1}$} é a função~$h$ de $n$ lugares definida por
   \[
   h(x_0, \dots, x_{n-1}) =
   f(g_0(x_0, \dots, x_{n-1}), \dots, g_{k-1}(x_0, \dots, x_{n-1})).
@@ -48,12 +48,12 @@ recursivas primitivas a função~$\Zero(x) = 0$.
   \item $\Zero$ é recursiva primitiva.
   \item $\Succ$ é recursiva primitiva.
   \item Cada função de projeção $\Proj{n}{i}$ é recursiva primitiva.
-  \item Se $f$ é uma função recursiva primitiva de $k$ argumentos e $g_0$,
-    \dots,~$g_{k-1}$ são funções recursivas primitivas de $n$ argumentos,
+  \item Se $f$ é uma função recursiva primitiva de $k$ lugares e $g_0$,
+    \dots,~$g_{k-1}$ são funções recursivas primitivas de $n$ lugares,
     então a composição de $f$ com $g_0$, \dots,~$g_{k-1}$ é recursiva
     primitiva.
-  \item Se $f$ é uma função recursiva primitiva de $k$ argumentos e $g$ é
-    uma função recursiva primitiva de $k+2$ argumentos, então a função
+  \item Se $f$ é uma função recursiva primitiva de $k$ lugares e $g$ é
+    uma função recursiva primitiva de $k+2$ lugares, então a função
     definida por recursão primitiva a partir de $f$ e $g$ é recursiva
     primitiva.
 \end{enumerate}
@@ -68,8 +68,8 @@ Outra maneira de descrever o conjunto das funções recursivas primitivas é
 defini-lo em termos de ``estágios''. Seja $S_0$ o conjunto das funções
 iniciais: $\Zero$, $\Succ$ e as projeções. Essas são as funções recursivas
 primitivas do estágio~$0$. Uma vez definido um estágio $S_i$, seja $S_{i+1}$
-o conjunto de todas as funções obtidas pela aplicação de uma única instância
-de composição ou de recursão primitiva a funções que já pertencem a~$S_i$.
+o conjunto de todas as funções que você obtém aplicando uma única instância
+de composição ou de recursão primitiva a funções que já estão em~$S_i$.
 Então
 \[
 S = \bigcup_{i \in \Nat} S_i
@@ -84,8 +84,8 @@ Verifiquemos que $\Add$ é uma função recursiva primitiva.
 \end{prop}
 
 \begin{proof}
-Já temos uma definição por recursão primitiva de $\Add$ em termos de duas
-funções $f$ e~$g$ que corresponde ao formato de
+Já temos uma definição recursiva primitiva de $\Add$ em termos de duas
+funções $f$ e~$g$ que corresponde ao formato da
 \olref{defn:primitive-recursion}:
 \begin{align*}
   \Add(x_0, 0) & = f(x_0) = x_0\\
@@ -95,13 +95,13 @@ funções $f$ e~$g$ que corresponde ao formato de
 Assim, $\Add$ é recursiva primitiva desde que $f$ e $g$ também o sejam.
 $f(x_0) = x_0 = \Proj{1}{0}(x_0)$, e as funções de projeção contam como
 recursivas primitivas; logo, $f$ é recursiva primitiva. A função $g$ é a
-função de três argumentos $g(x_0, y, z)$ definida por
+função de três lugares $g(x_0, y, z)$ definida por
 \[
 g(x_0, y, z) = \Succ(z).
 \]
-Isso ainda não mostra que $g$ seja recursiva primitiva, pois $g$ e $\Succ$
-não são exatamente a mesma função: $\Succ$ é unária, e $g$ precisa ter três
-argumentos. Mas podemos definir $g$ ``oficialmente'' por composição como
+Isso ainda não nos diz que $g$ é recursiva primitiva, pois $g$ e $\Succ$
+não são exatamente a mesma função: $\Succ$ é de um lugar, e $g$ tem de ser de
+três lugares. Mas podemos definir $g$ ``oficialmente'' por composição como
 \[
 g(x_0, y, z) = \Succ(\Proj{3}{2}(x_0, y, z))
 \]
@@ -120,19 +120,19 @@ recursivas primitivas.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[cmp][rec][prf]{prop:mult-pr} mostrando que a definição por
-  recursão primitiva de $\Mult$ pode ser posta na forma exigida por
-  \olref[cmp][rec][prf]{defn:primitive-recursion} e que as funções
+  Prove a \olref[cmp][rec][prf]{prop:mult-pr} mostrando que a definição
+  recursiva primitiva de $\Mult$ pode ser posta na forma exigida pela
+  \olref[cmp][rec][prf]{defn:primitive-recursion} e mostrando que as funções
   correspondentes $f$ e~$g$ são recursivas primitivas.
 \end{prob}
 
 \begin{ex}
-Eis nosso primeiro exemplo de uma definição por recursão primitiva:
+Eis nosso primeiríssimo exemplo de uma definição recursiva primitiva:
 \begin{align*}
 h(0) & =  1 \\
 h(y+1) & =  2 \cdot h(y).
 \end{align*}
-Essa função não pode se ajustar à forma exigida por
+Essa função não pode se ajustar à forma exigida pela
 \olref{defn:primitive-recursion}, pois $k=0$. A definição também envolve as
 constantes $1$ e $2$. Para contornar o primeiro problema, introduzamos um
 argumento fictício e definamos a função~$h'$:

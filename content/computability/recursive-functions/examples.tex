@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{exa}
-\olsection{Exemplos de funções recursivas primitivas}
+\olsection{Exemplos de Funções Recursivas Primitivas}
 
 
 Já temos alguns exemplos de funções recursivas primitivas: as funções adição
@@ -19,19 +19,19 @@ queremos usar constantes em definições recursivas primitivas; p.ex., se
 queremos definir a função $f(x) = 2 \cdot x$, podemos obtê-la por composição a
 partir de $\fn{const}_n(x)$ e da multiplicação, tomando
 $f(x) = \Mult(\fn{const}_2(x), \Proj{1}{0}(x))$. Daqui em diante, usaremos
-esse recurso.
+esse truque.
 
 \begin{prop}
   A função exponenciação $\fn{exp}(x, y) = x^y$ é recursiva primitiva.
 \end{prop}
 
 \begin{proof}
-  Podemos definir $\fn{exp}$ por recursão primitiva como
+  Podemos definir $\fn{exp}$ de modo recursivo primitivo como
   \begin{align*}
     \fn{exp}(x, 0) & = 1\\
     \fn{exp}(x, y+1) & = \Mult(x, \fn{exp}(x,y)).
     \intertext{Estritamente falando, essa não é uma definição recursiva a
-      partir de funções recursivas primitivas. Formalmente, porém, temos:}
+      partir de funções recursivas primitivas. Oficialmente, porém, temos:}
     \fn{exp}(x, 0) & = f(x)\\
     \fn{exp}(x, y+1) & = g(x, y, \fn{exp}(x,y)).
     \intertext{onde}
@@ -43,7 +43,7 @@ esse recurso.
 \end{proof}
 
 \begin{prop}
-  A função predecessor $\fn{pred}(y)$ definida por
+  A função predecessora $\fn{pred}(y)$ definida por
   \[
   \fn{pred}(y) = \begin{cases}
     0 & \text{se $y=0$}\\
@@ -54,15 +54,15 @@ esse recurso.
 \end{prop}
 
 \begin{proof}
- Observe que
+ Note que
  \begin{align*}
    \fn{pred}(0) & = 0 \text{ e}\\
    \fn{pred}(y+1) & = y.
  \end{align*}
- Isso é quase uma definição por recursão primitiva. Estritamente falando, não
+ Isso é quase uma definição recursiva primitiva. Estritamente falando, não
  se ajusta ao padrão de definição por recursão primitiva, pois esse padrão
- exige pelo menos um argumento adicional~$x$. Também é peculiar porque não
- usa de fato $\fn{pred}(y)$ na definição de $\fn{pred}(y+1)$. Mas podemos
+ exige pelo menos um argumento adicional~$x$. Também é peculiar porque, na
+ verdade, não usa $\fn{pred}(y)$ na definição de $\fn{pred}(y+1)$. Mas podemos
  definir primeiro $\fn{pred}'(x, y)$ por
  \begin{align*}
    \fn{pred}'(x, 0) & = \Zero(x) = 0,\\
@@ -82,15 +82,15 @@ $\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$.
   \begin{align*}
     \fn{fac}(0) &= 1\\
     \fn{fac}(y+1) & = \fn{fac}(y) \cdot (y+1).
-    \intertext{Formalmente, temos primeiro de definir uma função $h$ de dois argumentos}
+    \intertext{Oficialmente, temos primeiro de definir uma função $h$ de dois lugares}
     h(x, 0) & = \fn{const}_1(x)\\
     h(x, y+1) & = g(x, y, h(x, y))
     \intertext{onde $g(x, y, z) = \Mult(\Proj{3}{2}(x, y, z),
-      \Succ(\Proj{3}{1}(x, y, z)))$; depois, tomamos}
+      \Succ(\Proj{3}{1}(x, y, z)))$, e então tomar}
     \fn{fac}(y) & = h(\Proj{1}{0}(y), \Proj{1}{0}(y)) = h(y,y).
   \end{align*}
-  Daqui em diante, seremos um pouco menos formais e não forneceremos as
-  definições completas por composição e recursão primitiva.
+  Daqui em diante, seremos um pouco mais laissez-faire e não daremos as
+  definições oficiais por composição e recursão primitiva.
 \end{proof}
 
 \begin{prop}
@@ -131,7 +131,7 @@ $\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$.
   \[
   \fn{max}(x,y) \defis x + (y \tsub x).
   \]
-  Se $x$ é o máximo, O.s.\@, $x \ge y$, então $y \tsub x = 0$, de modo que
+  Se $x$ é o máximo, i.e., $x \ge y$, então $y \tsub x = 0$, de modo que
   $x + (y \tsub x) = x + 0 = x$. Se $y$ é o máximo, então
   $y \tsub x = y - x$ e, portanto,
   $x + (y \tsub x) = x + (y - x) = y$.
@@ -147,7 +147,7 @@ $\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$.
 \end{proof}
 
 \begin{prob}
-  Demonstre \olref[cmp][rec][exa]{prop:min-pr}.
+  Prove a \olref[cmp][rec][exa]{prop:min-pr}.
 \end{prob}
 
 \begin{prob}
@@ -158,8 +158,8 @@ f(x, y) =
 \end{prob}
 
 \begin{prob}
-Mostre que a divisão inteira $d(x, y) = \lfloor x/y \rfloor$ (O.s.\@, a
-divisão na qual se despreza tudo o que vem depois da vírgula decimal) é
+Mostre que a divisão inteira $d(x, y) = \lfloor x/y \rfloor$ (i.e., a
+divisão em que você despreza tudo o que vem depois da vírgula decimal) é
 recursiva primitiva. Quando $y = 0$, estipulamos $d(x, y) = 0$. Dê uma
 definição explícita de~$d$ usando recursão primitiva e composição.
 \end{prob}

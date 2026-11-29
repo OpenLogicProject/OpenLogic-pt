@@ -10,11 +10,11 @@
 \olsection{Árvores}
 
 Às vezes é útil representar árvores como números naturais, assim como
-podemos representar sequências por números, e suas propriedades e
-operações por relações e funções recursivas primitivas sobre seus
+podemos representar sequências por números, e propriedades delas e
+operações sobre elas por relações e funções recursivas primitivas sobre seus
 códigos. Usaremos sequências e seus códigos para isso. Uma árvore pode
-ser um único nó (possivelmente com um rótulo) ou um nó (possivelmente
-com um rótulo) ligado a várias subárvores. O nó é chamado de
+ser um único nó (possivelmente com um rótulo) ou então um nó (possivelmente
+com um rótulo) ligado a um certo número de subárvores. O nó é chamado de
 \emph{raiz} da árvore, e as subárvores às quais ele está ligado são
 suas \emph{subárvores imediatas}.
 
@@ -24,7 +24,7 @@ imediatas e $d_1$, \dots,~$d_k$ são os códigos das subárvores imediatas.
 Se os nós tiverem rótulos, estes podem ser incluídos depois das
 subárvores imediatas. Assim, uma árvore formada apenas por um único nó
 com rótulo~$l$ seria codificada por $\tuple{0,l}$, e uma árvore formada
-por uma raiz (rotulada~$l_1$) ligada a dois nós isolados (rotulados
+por uma raiz (rotulada~$l_1$) ligada a dois nós simples (rotulados
 $l_2$, $l_3$) seria codificada por $\tuple{2,
   \tuple{0, l_2}, \tuple{0, l_3}, l_1}$.
 
@@ -36,17 +36,17 @@ $l_2$, $l_3$) seria codificada por $\tuple{2,
 \end{prop}
 
 \begin{proof}
-  Observe primeiro que $\fn{ISubtrees}(t) = \fn{subseq}(t, 1, (t)_0)$
+  Primeiro, note que $\fn{ISubtrees}(t) = \fn{subseq}(t, 1, (t)_0)$
   é recursiva primitiva e devolve os códigos das subárvores imediatas
   de uma árvore~$t$. Agora podemos definir uma função auxiliar
-  $\fn{hSubtreeSeq}(t,n)$ que calcula a sequência de todas as subárvores
+  $\fn{hSubtreeSeq}(t,n)$ que computa a sequência de todas as subárvores
   que estão a $n$ nós de distância da raiz. A sequência das subárvores
-  de~$t$ que estão a $0$ nós de distância da raiz---em outras palavras,
+  de~$t$ que está a $0$ nós de distância da raiz---em outras palavras,
   que começa na raiz de~$t$---é a sequência formada apenas por~$t$.
   Para obter uma sequência de todas as subárvores de nível~$n+1$ de
   $t$, concatenamos as subárvores de nível $n$ com uma sequência formada
   por todas as subárvores imediatas das subárvores de nível $n$. Para
-  obter uma lista de todas elas, observe que, se $f(x)$ é uma função
+  obter uma lista de todas elas, note que, se $f(x)$ é uma função
   recursiva primitiva que devolve códigos de sequências, então
   $g_f(s, k) = f((s)_0) \concat \dots \concat f((s)_k)$ também é
   recursiva primitiva:
@@ -64,17 +64,17 @@ $l_2$, $l_3$) seria codificada por $\tuple{2,
       h(\fn{hSubtreeSeq}(t, n)).
     \end{align*}
     O nível máximo das subárvores em uma árvore codificada por~$t$,
-    O.s.\@, a distância máxima entre a raiz e um nó folha, é limitado
+    i.e., a distância máxima entre a raiz e um nó folha, é limitado
     pelo código~$t$. Logo, uma sequência dos códigos de todas as
     subárvores da árvore codificada por~$t$ é dada por
     $\fn{hSubtreeSeq}(t, t)$.
 \end{proof}
 
 \begin{prob}
-  A definição de $\fn{hSubtreeSeq}$ na demonstração de
+  A definição de $\fn{hSubtreeSeq}$ na prova da
   \olref[cmp][rec][tre]{prop:subtreeseq} inclui, em geral,
   repetições. Dê uma definição alternativa que garanta que o código
-  de uma subárvore apareça apenas uma vez na lista resultante.
+  de uma subárvore ocorra apenas uma vez na lista resultante.
 \end{prob}
 
 \end{document}

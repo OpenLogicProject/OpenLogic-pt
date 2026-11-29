@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{prr}
-\olsection{Relações recursivas primitivas}
+\olsection{Relações Recursivas Primitivas}
 
 
 \begin{defn}
@@ -29,7 +29,7 @@ $R(\vec x)$, faz-se referência a uma relação da forma
 $\Char{R}(\vec x) = 1$, onde $\Char{R}$ é uma função recursiva primitiva que,
 para qualquer entrada, devolve 1 ou 0. Por exemplo, a relação
 $\fn{IsZero}(x)$, que vale se, e somente se, $x = 0$, corresponde à função
-$\Char{\fn{IsZero}}$, definida por recursão primitiva mediante
+$\Char{\fn{IsZero}}$, definida usando recursão primitiva por
 \begin{align*}
 \Char{\fn{IsZero}}(0) & = 1,\\
 \Char{\fn{IsZero}}(x+1) & = 0.
@@ -38,10 +38,10 @@ $\Char{\fn{IsZero}}$, definida por recursão primitiva mediante
 Deve estar claro que se podem compor relações com outras funções recursivas
 primitivas. Portanto, também são recursivas primitivas:
 \begin{enumerate}
-\item A relação de igualdade, $x = y$, definida por
-  $\fn{IsZero}(\left|x-y\right|)$.
-\item A relação menor ou igual, $x \leq y$, definida por
-  $\fn{IsZero}(x \tsub y)$.
+\item A relação de igualdade, $x = y$, definida por $\fn{IsZero}(\left|x -
+  y\right|)$
+\item A relação menor-que, $x \leq y$, definida por $\fn{IsZero}(x
+  \tsub y)$
 \end{enumerate}
 
 
@@ -58,10 +58,10 @@ primitivas. Portanto, também são recursivas primitivas:
 \end{prop}
 
 \begin{proof}
-  Suponha que $P(\vec x)$ e $Q(\vec x)$ sejam recursivas primitivas, O.s.\@,
+  Suponha que $P(\vec x)$ e $Q(\vec x)$ sejam recursivas primitivas, i.e.,
   que suas funções características $\Char{P}$ e $\Char{Q}$ o sejam. Precisamos
-  mostrar que as funções características de $\lnot P(\vec x)$ etc. também são
-  recursivas primitivas.
+  mostrar que as funções características de $\lnot P(\vec x)$, etc., também
+  são recursivas primitivas.
   \[
   \Char{\lnot P}(\vec x) = \begin{cases}
     0 & \text{se $\Char{P}(\vec x) = 1$}\\
@@ -87,7 +87,7 @@ primitivas. Portanto, também são recursivas primitivas:
 
 \begin{prop}
   O conjunto das relações recursivas primitivas é fechado sob quantificação
-  limitada; O.s.\@, se $R(\vec x, z)$ é uma relação recursiva primitiva,
+  limitada; i.e., se $R(\vec x, z)$ é uma relação recursiva primitiva,
   então também o são as relações
   \begin{align*}
     & \bforall{z < y}{R(\vec x, z)} \text{ e}\\
@@ -102,7 +102,7 @@ primitivas. Portanto, também são recursivas primitivas:
   Por convenção, tomamos $\bforall{z < 0}{R(\vec x, z)}$ como verdadeiro
   (pela razão trivial de que não há $z$ menor que~$0$) e
   $\bexists{z < 0}{R(\vec x, z)}$ como falso. Um quantificador universal
-  limitado funciona como um produto finito ou um mínimo iterado; O.s.\@, se
+  limitado funciona como um produto finito ou um mínimo iterado; i.e., se
   $P(\vec x, y) \defiff \bforall{z < y}{R(\vec x, z)}$, então
   $\Char{P}(\vec x, y)$ pode ser definida por
   \begin{align*}
@@ -112,19 +112,18 @@ primitivas. Portanto, também são recursivas primitivas:
   \end{align*}
   A quantificação existencial limitada pode ser definida analogamente usando
   $\fn{max}$. Alternativamente, pode ser definida a partir da quantificação
-  universal limitada mediante a equivalência
-  $\bexists{z < y}{R(\vec x, z)} \liff
-  \lnot \bforall{z < y}{\lnot R(\vec x, z)}$. Observe, por exemplo, que um
-  quantificador limitado da forma $\bexists{x \leq y}{\dots x\dots}$ é
-  equivalente a $\bexists{x < y+1}{\dots x \dots}$.
+  universal limitada, usando a equivalência $\bexists{z < y}{R(\vec x, z)}
+  \liff \lnot \bforall{z < y}{\lnot R(\vec x, z)}$. Note que,
+  por exemplo, um quantificador limitado da forma $\bexists{x \leq y}{\dots
+  x\dots}$ é equivalente a $\bexists{x < y+1}{\dots x \dots}$.
 \end{proof}
 
 \begin{prob}
-  Mostre que a relação ternária $x \equiv y \mod n$ (congruência módulo~$n$)
-  é recursiva primitiva.
+  Mostre que a relação de três lugares $x \equiv y \mod n$ (congruência
+  módulo~$n$) é recursiva primitiva.
 \end{prob}
 
-Outra função recursiva primitiva útil é a função condicional
+Outra função recursiva primitiva útil é a função condicional,
 $\fn{cond}(x,y,z)$, definida por
 \begin{align*}
   \fn{cond}(x,y,z) & = \begin{cases}
@@ -135,7 +134,7 @@ $\fn{cond}(x,y,z)$, definida por
 \fn{cond}(0,y,z) & = y,\\
 \fn{cond}(x+1,y,z) & = z.
 \end{align*}
-Podemos usá-la para justificar definições por casos de funções recursivas
+Pode-se usá-la para justificar definições por casos de funções recursivas
 primitivas a partir de relações recursivas primitivas:
 
 \begin{prop}

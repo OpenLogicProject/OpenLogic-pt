@@ -7,19 +7,19 @@
 \begin{document}
 
 \olfileid[pt]{cmp}{rec}{bmi}
-\olsection{Minimização limitada}
+\olsection{Minimização Limitada}
 
 \begin{explain}
 Muitas vezes é útil definir uma função como o menor número que satisfaz certa
-propriedade ou relação~$P$. Se $P$ é decidível, podemos calcular essa função
+propriedade ou relação~$P$. Se $P$ é decidível, podemos computar essa função
 simplesmente testando todos os números possíveis, $0$, $1$, $2$, \dots, até
 encontrarmos o menor que satisfaz~$P$. Esse tipo de busca ilimitada nos leva
 para fora do âmbito das funções recursivas primitivas. Contudo, se estamos
 interessados apenas no menor número \emph{menor que algum limite dado
 independentemente}, permanecemos no âmbito recursivo primitivo. Em outras
 palavras, e de modo um pouco mais geral, suponha que tenhamos uma relação
-recursiva primitiva~$R(x,z)$. Considere a função que leva $x$ e~$y$ ao menor
-$z < y$ tal que $R(x, z)$. Ela também pode ser calculada, testando-se
+recursiva primitiva~$R(x,z)$. Considere a função que mapeia $x$ e~$y$ para o
+menor $z < y$ tal que $R(x, z)$. Ela também pode ser computada, testando-se se
 $R(x, 0)$, $R(x, 1)$, \dots, $R(x, y-1)$. Mas por que ela é recursiva
 primitiva?
 \end{explain}
@@ -35,8 +35,8 @@ Escreveremos a função~$m_R$ como
 \end{prop}
 
 \begin{proof}
-Observe que não pode haver~$z < 0$ tal que $R(\vec{x}, z)$, pois não há
-nenhum $z < 0$. Logo, $m_R(\vec x, 0) = 0$.
+Note que não pode haver~$z < 0$ tal que $R(\vec{x}, z)$, pois não há
+absolutamente nenhum $z < 0$. Logo, $m_R(\vec x, 0) = 0$.
 
 Quando o limite tem a forma $y + 1$, temos três casos:
 \begin{enumerate}
@@ -57,7 +57,7 @@ y & \text{se $m_R(\vec x, y) = y$ e $R(\vec{x}, y)$}\\
 y+1 & \text{caso contrário.}
 \end{cases}
 \end{align*}
-Observe que existe $z<y$ tal que $R(\vec x, z)$ se, e somente se,
+Note que existe $z<y$ tal que $R(\vec x, z)$ sse
 $m_R(\vec x, y) \neq y$.
 \end{proof}
 
