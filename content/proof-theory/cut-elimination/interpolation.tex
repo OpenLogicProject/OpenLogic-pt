@@ -8,52 +8,51 @@
 
 \olfileid[pt]{pt}{cut}{itp}
 
-\olsection{Lema de Maehara e teorema da interpolação de Craig}
+\olsection{Lema de Maehara e Teorema da Interpolação de Craig}
 
 O teorema da interpolação, devido a William Craig, afirma que, se $!A
 \Entails !B$, então existe !!a{sentence}~$!C$ (o \emph{interpolante}) tal
-que $!A \Entails !C$ e $!C \Entails !B$. É importante que o
-interpolante~$!C$ possa ser escolhido de modo que todas as !!{constant}s
-e todos os !!{predicate}s que ocorrem em~$!C$ ocorram tanto em~$!A$
-quanto em~$!B$. (Supomos que não haja !!{function}s envolvidas.) Sem
-essa restrição, $!A$ e $!B$ poderiam servir trivialmente como
+que $!A \Entails !C$ e $!C \Entails !B$. O importante é que o
+interpolante~$!C$ pode ser escolhido de modo que os !!{constant}s
+e os !!{predicate}s que ocorrem em~$!C$ ocorram todos tanto em~$!A$
+quanto em~$!B$. (Supomos que não haja !!{function}s envolvidos.) Sem
+essa restrição, $!A$~e $!B$ poderiam servir trivialmente como
 interpolantes.
 
 O teorema da interpolação vale para a lógica clássica de primeira ordem
-e já foi chamado de ``a última propriedade importante da lógica de
+e já foi chamado de ``última propriedade importante da lógica de
 primeira ordem'' a ser descoberta. Ele tem aplicações importantes na
-teoria de modelos e no raciocínio automatizado. Sua motivação e aplicação
+teoria dos modelos e no raciocínio automatizado. Sua motivação e aplicação
 originais estavam na filosofia da ciência, pois ele pode ser usado para
-estudar os conceitos primitivos mediante os quais uma teoria pode ou não
+estudar os primitivos pelos quais uma teoria pode ou não
 ser axiomatizada. Ele também implica o teorema da definibilidade de Beth,
 segundo o qual, se uma teoria pode definir implicitamente um conceito,
-também pode defini-lo explicitamente.
+ela pode defini-lo explicitamente.
 
 Como muitos resultados da lógica matemática, o teorema da interpolação
-pode ser demonstrado tanto pelos métodos da teoria de modelos quanto
+pode ser provado tanto pelos métodos da teoria dos modelos quanto
 pelos da teoria da prova. A vantagem dos métodos da teoria da prova é
 que eles não apenas mostram a existência de um interpolante, mas também
-fornecem um algoritmo que o calcula a partir de !!a{proof} de que $!A
-\Entails !B$, p.ex., !!a{proof} em~\Log{G3c} de $!A \Sequent !B$.
+fornecem um algoritmo que computa o interpolante a partir de !!a{proof} de
+que $!A \Entails !B$, p.ex., !!a{proof} em~\Log{G3c} de $!A \Sequent !B$.
 
-Seja $\Lang L(!A)$ o conjunto das !!{constant}s e dos !!{predicate}s
-em~$!A$, e seja $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
+Seja $\Lang L(!A)$ o conjunto dos !!{constant}s e !!{predicate}s
+em~$!A$ e $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
 \Gamma}$. Ao longo desta seção, supomos que estamos tratando de
 !!{formula}s sem !!{function}s.
 
-\begin{thm}[Teorema da interpolação de Craig]\ollabel{thm:interpolation}
-Seja a !!{language} de~$!A$ igual a $\Lang L(!A)$, e a de $!B$, igual a
-$\Lang L(!B)$.
+\begin{thm}[Teorema da Interpolação de Craig]\ollabel{thm:interpolation}
+Seja $\Lang L(!A)$ a !!{language} de~$!A$ e $\Lang L(!B)$ a de $!B$.
 Se $\Log{G3c} \Proves !A \Sequent !B$, então existe !!a{formula}~$!C$ na
 !!{language}~$\Lang L(!C) \subseteq \Lang L(!A) \cap \Lang L(!B)$ tal
 que $\Log{G3c} \Proves !A \Sequent !C$ e $\Log{G3c} \Proves !C
 \Sequent !B$.
 \end{thm}
 
-Demonstramos uma generalização do teorema da interpolação para aproveitar
+Provamos uma generalização do teorema da interpolação para aproveitar
 a estrutura das !!{proof}s em~\Log{G3c}. Para esse fim, imagine que o
-antecedente e o sucedente de cada sequente estejam separados em duas
-partes. Escrevemos $\maeh{\Gamma_1}{\Gamma_2} \Sequent
+antecedente e o sucedente dos sequentes estejam separados em duas
+partes cada um. Escrevemos $\maeh{\Gamma_1}{\Gamma_2} \Sequent
 \maeh{\Delta_1}{\Delta_2}$ para indicar que $\Gamma_1$ e $\Delta_1$
 pertencem à primeira parte, e $\Gamma_2$ e $\Delta_2$, à segunda. O
 teorema da interpolação decorre então imediatamente do lema seguinte.
@@ -69,7 +68,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
 
 \begin{proof}
   Suponha que $\pi \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
-  \maeh{\Delta_1}{\Delta_2}$. Demonstramos a afirmação por indução em
+  \maeh{\Delta_1}{\Delta_2}$. Provamos a afirmação por indução em
   $n=\pheight{\pi}$.
 
   Se $n=0$, então $\maeh{\Gamma_1}{\Gamma_2} \Sequent
@@ -78,11 +77,11 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
   \Delta_2$. Há quatro casos, conforme $!A$ pertença à primeira ou à
   segunda parte à esquerda, e à primeira ou à segunda parte à direita.
   \begin{enumerate}
-    \item $!A \in \Gamma_1$ e $!A \in \Delta_1$. Queremos um~$!C$ tal
+    \item $!A \in \Gamma_1$ e $!A \in \Delta_1$. Queremos uma~$!C$ tal
     que tanto $\Gamma_1 \Sequent \Delta_1, !C$ quanto $!C, \Gamma_2
-    \Sequent \Delta_2$ sejam !!{provable}. O primeiro já é um axioma,
-    qualquer que seja a escolha de~$!C$, pois $!A$ ocorre à esquerda e à
-    direita. Nossa única opção para garantir que $!C, \Gamma_2 \Sequent
+    \Sequent \Delta_2$ sejam !!{provable}s. O primeiro já é um axioma,
+    qualquer que seja a escolha de~$!C$, pois $!A$ ocorre tanto à esquerda
+    quanto à direita. Nossa única opção para garantir que $!C, \Gamma_2 \Sequent
     \Delta_2$ seja !!{provable} é tomar $!C \ident \lfalse$.
     \item $!A \in \Gamma_1$ e $!A \in \Delta_2$. Então $\Gamma_1
     \Sequent \Delta_1, !A$ e $!A, \Gamma_2 \Sequent \Delta_2$ são ambos
@@ -91,7 +90,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \Sequent \Delta_1$ e $\Gamma_2 \Sequent \Delta_2, !A$ seriam
     axiomas, mas têm~$!A$ nos lados errados. Portanto, $!A$ não é o
     interpolante. Contudo, usando $\RightR{\lnot}$ e $\LeftR{\lnot}$,
-    podemos !!{prove} $\Gamma_1 \Sequent \Delta_1, \lnot!A$ e $\lnot
+    podemos derivar $\Gamma_1 \Sequent \Delta_1, \lnot!A$ e $\lnot
     !A, \Gamma_2 \Sequent \Delta_2$.
     \item $!A \in \Gamma_2$ e $!A \in \Delta_2$. Exercício.
   \end{enumerate}
@@ -130,21 +129,21 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
       \maeh{\Delta_1}{\Delta_2, \lnot !A}$
     \DisplayProof
     \]
-    Observe que, se a !!{formula} principal~$\lnot !A$ pertence à
+    Note que, se a !!{formula} principal~$\lnot !A$ pertence à
     primeira parte, atribuímos a !!{formula} ativa~$!A$ também à
-    primeira parte da premissa. Essa escolha está a nosso alcance. A
+    primeira parte da premissa. Essa é uma escolha que nos cabe fazer. A
     hipótese de indução também se aplicaria se atribuíssemos a fórmula
     ativa à outra parte, mas então não conseguiríamos encontrar um
-    interpolante (exercício: tente fazê-lo).
+    interpolante (exercício: tente).
 
-    Considere primeiro a situação em que $\lnot !A$ pertence à primeira
-    parte. Pela hipótese de indução, há um interpolante do sequente final
-    de~$\pi_1$, O.s.\@, !!a{formula}~$!C_1$ tal que ambos
+    Considere primeiro a primeira situação, em que $\lnot !A$~pertence à
+    primeira parte. Pela hipótese de indução, há um interpolante do sequente
+    final de~$\pi_1$, i.e., !!a{formula}~$!C_1$ tal que ambos
     \begin{align*}
     !A, \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{e} &
     !C_1, \Gamma_2 & \Sequent \Delta_2
     \intertext{são demonstráveis. Precisamos de !!a{formula}~$!C$ tal que
-    os dois sequentes seguintes sejam !!{provable}:}
+    os dois sequentes seguintes sejam !!{provable}s:}
     \Gamma_1 & \Sequent \Delta_1, \lnot !A, !C &&\text{e} &
     !C, \Gamma_2 & \Sequent \Delta_2
     \end{align*}
@@ -168,7 +167,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     !C_1, \Gamma_2 & \Sequent \Delta_2, \lnot !A
     \end{align*}
     Esses são novamente exatamente os sequentes que queremos que sejam
-    !!{provable} se $!C_1$ for um interpolante; tomamos de novo $!C
+    !!{provable}s se $!C_1$ for um interpolante; tomamos de novo $!C
     \ident !C_1$. Como antes, $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1,
     \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2, \lnot !A)$.
     \item $\pi$ termina em $\RightR{\lif}$ com !!{formula} principal~$!A
@@ -200,7 +199,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     aplicamos a hipótese de indução e obtemos !!{proof}s de
     \begin{align*}
     !A, \Gamma_1 & \Sequent \Delta_1, !B, !C_1 &&\text{e} & !C_1, \Gamma_2 & \Sequent \Delta_2
-    \intertext{O sequente à esquerda é uma premissa adequada para \RightR{\lif}. Assim, temos os seguintes sequentes !!{provable}:}
+    \intertext{O sequente à esquerda é uma premissa adequada para \RightR{\lif}. Assim, temos os seguintes sequentes !!{provable}s:}
     \Gamma_1 & \Sequent \Delta_1, !A \lif !B, !C_1 &&\text{e} & !C_1, \Gamma_2 & \Sequent \Delta_2
     \end{align*}
     Isso significa que $!C_1$ também é um interpolante para o sequente
@@ -223,7 +222,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
       \maeh{\Delta_1}{\Delta_2}$
     \DisplayProof
     \]
-    A hipótese de indução nos dá agora quatro sequentes !!{provable},
+    A hipótese de indução nos dá agora quatro sequentes !!{provable}s,
     dois para o interpolante $!C_1$ da premissa esquerda e dois para o
     interpolante $!C_2$ da segunda premissa:
     \begin{align*}
@@ -249,7 +248,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     !A \lif !B, \Gamma_1 \fCenter \Delta_1, !C_1 \lor !C_2
     \]
     Isso sugere que $!C_1 \lor !C_2$ pode ser nosso interpolante neste
-    caso. De fato, podemos !!{prove} o outro sequente exigido a partir
+    caso. E, de fato, podemos derivar o outro sequente exigido a partir
     dos sequentes restantes (2) e~(4):
     \[
     \AxiomC{}
@@ -279,11 +278,11 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \Lang L(!C_1) \cup \Lang L(!C_2) & \subseteq
     \Lang L(\Gamma_1, \Delta_1, !A \lif !B) \cap \Lang L(\Gamma_2, \Delta_2),
     \end{align*}
-    como exigido.
+    como requerido.
 
     No caso em que $!A \lif !B$ pertence à segunda parte, a situação é
     diferente, mas é tratada de modo semelhante. A hipótese de indução
-    nos dá novamente quatro sequentes !!{provable}:
+    nos dá novamente quatro sequentes !!{provable}s:
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{(1)} &
     !C_1, \Gamma_2 & \Sequent \Delta_2, !A && \text{(2)}\\
@@ -306,7 +305,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     vez precisamos dela no antecedente (pois agora estamos tratando da
     segunda parte). Aplicar $\LeftR{\land}$ resolve o problema; devemos
     tomar $!C \ident (!C_1 \land !C_2)$ como interpolante. Felizmente,
-    podemos usar os sequentes restantes (1) e (3) para !!{prove} o
+    podemos usar os sequentes restantes (1) e (3) para derivar o
     sequente correspondente para a outra parte:
     \[
     \AxiomC{}
@@ -354,8 +353,8 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \subseteq \Lang L(\Gamma_1, \Delta_1, \lforall[x][!A(x)]) \cap
     \Lang L(\Gamma_2, \Delta_2)$. Pela hipótese de indução, temos $\Lang
     L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1, !A(c)) \cap \Lang
-    L(\Gamma_2, \Delta_2)$. Precisamos, portanto, nos preocupar com~$c$:
-    $c$ pode ocorrer em~$!C_1$? Não pode. Se $c$ ocorresse em $!C_1$,
+    L(\Gamma_2, \Delta_2)$. Portanto, temos de nos preocupar com~$c$---$c$
+    pode ocorrer em~$!C_1$? Não pode. Se $c$ ocorresse em $!C_1$,
     teríamos tanto $c \in \Lang L(\Gamma_1, \Delta_1, !A(c))$ (o que é
     verdade) quanto $c \in \Lang L(\Gamma_2, \Delta_2)$. Mas então $c$
     ocorreria na conclusão da inferência $\RightR{\lforall}$ em~$\pi$,
@@ -390,7 +389,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     L(\Gamma_1, \Delta_1, \lexists[x][!A(x)], !A(t)) \cap \Lang
     L(\Gamma_2, \Delta_2)$. Lembre-se agora de que supusemos não haver
     !!{function}s. Isso significa que o termo~$t$ só pode ser
-    !!a{constant}, O.s.\@, $t \ident b$. Se $b \notin \Lang L(!C_1)$ ou
+    !!a{constant}, i.e., $t \ident b$. Se $b \notin \Lang L(!C_1)$ ou
     $b \in \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)]) \cap \Lang
     L(\Gamma_2, \Delta_2)$, não há motivo para preocupação: podemos
     tomar $!C_1$ como interpolante. Mas e se $b \in \Lang L(!C_1)$ e $b
@@ -421,7 +420,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \UnaryInf$\lforall[y][!C_1'(y)], \Gamma_2 \fCenter \Delta_2$
     \DisplayProof
     \]
-    As !!{proof}s dos sequentes superiores vêm da hipótese de indução
+    As !!{proof}s dos sequentes no topo vêm da hipótese de indução
     (na segunda, aplicamos a admissibilidade do enfraquecimento com
     $\lforall[y][!C_1'(y)]$ no antecedente). A condição de variável
     própria de \RightR{\lforall} na primeira !!{proof} é satisfeita
@@ -455,7 +454,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     !!{proof} é satisfeita porque $b \notin \Lang L(\Gamma_2,
     \Delta_2)$, e $!C_1'$ foi definida de modo a não conter~$b$.
   \end{enumerate}
-  Os outros casos são semelhantes; deixamo-los como exercícios.
+  Os outros casos são semelhantes; nós os deixamos como exercícios.
 \end{proof}
 
 \begin{prob}
@@ -472,40 +471,40 @@ Suponha que tivéssemos um conectivo $\lnand$ com as regras
 \UnaryInf$\Gamma \fCenter \Delta, !A \lnand !B$
 \DisplayProof
 \]
-Mostre que o lema de Maehara continua válido resolvendo os casos da
-demonstração de \olref{lem:maehara} em que $\pi$ termina em uma dessas
+Mostre que o Lema de Maehara continua válido tratando os casos da
+prova do \olref{lem:maehara} em que $\pi$ termina em uma dessas
 regras.
 \end{prob}
 
-Uma vez estabelecido o lema de Maehara, podemos usá-lo para demonstrar o
-teorema da interpolação de Craig.
+Uma vez estabelecido o Lema de Maehara, podemos usá-lo para provar o
+Teorema da Interpolação de Craig.
 
-\begin{proof}[Prova de \olref{thm:interpolation}]
+\begin{proof}[Prova do \olref{thm:interpolation}]
   Suponha que $!A \Sequent !B$ seja !!{provable}. Aplique
   \olref{lem:maehara} a $\maeh{!A}{\ } \Sequent \maeh{\ }{!B}$ para
   obter o interpolante~$!C$. Temos $\Proves !A \Sequent !C$ e $\Proves
   !C \Sequent !B$.
 \end{proof}
 
-Suponha que $\Gamma$ seja uma teoria (um conjunto de !!{sentence}s) em
-!!a{language}~$\Lang L$ que contenha um {predicate} $n$-ário~$R$.
-Dizemos que $\Gamma$ \emph{define implicitamente}~$R$ se, e somente se,
+Suponha que $\Gamma$ seja uma teoria (conjunto de !!{sentence}s) em
+!!a{language}~$\Lang L$ que contenha um predicado de $n$ lugares~$R$.
+Dizemos que $\Gamma$ \emph{define implicitamente}~$R$, sse
 \begin{align*}
 \Gamma, \Gamma'
 & \Entails \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff
 R'(x_1, \dots, x_n))]],
 \intertext{onde $\Gamma'$ é $\Gamma$ com todas as ocorrências de~$R$
 substituídas por~$R' \notin \Lang L$. $\Gamma$ \emph{define
-explicitamente}~$R$ se, e somente se, existe algum~$!A(x_1, \dots, x_n)$
+explicitamente}~$R$ sse existe alguma~$!A(x_1, \dots, x_n)$
 que não contém~$R$ tal que}
 \Gamma &\Entails
 \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1,
 \dots, x_n))]].
 \end{align*}
-É claro que, se $\Gamma$ define explicitamente $R$, então também define
+É claro que, se $\Gamma$ define explicitamente $R$, ela define
 implicitamente~$R$. A recíproca não é óbvia, mas ainda assim vale:
 
-\begin{lem}[Teorema da definibilidade de Beth]
+\begin{lem}[Teorema da Definibilidade de Beth]
   Se $\Gamma$ define implicitamente~$R$, então também o define
   explicitamente.
 \end{lem}
@@ -520,10 +519,10 @@ implicitamente~$R$. A recíproca não é óbvia, mas ainda assim vale:
     \liff R'(x_1, \dots, x_n))]]
   \intertext{Sejam $c_1$, \dots,~$c_n$ !!{constant}s que não ocorrem em~$\Gamma$. Pelo lema da invertibilidade, temos}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
-  \intertext{Aplique o lema de Maehara a}
+  \intertext{Aplique o Lema de Maehara a}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{para encontrar~$!A \ident !A(x_1, \dots, x_n)$ tal que}
+  \intertext{para encontrar uma~$!A \ident !A(x_1, \dots, x_n)$ tal que}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
   \intertext{tenham !!{proof}s. Como $\Lang L(!A) = \Lang L_1 \cap
@@ -541,7 +540,7 @@ implicitamente~$R$. A recíproca não é óbvia, mas ainda assim vale:
 \end{proof}
 
 Um terceiro resultado equivalente à interpolação (e que, como ela, pode
-ser demonstrado usando o lema de Maehara) é o seguinte teorema: se duas
+ser provado usando o Lema de Maehara) é o seguinte teorema: se duas
 teorias consistentes~$\Gamma_1$, $\Gamma_2$ contêm uma teoria completa
 $\Gamma$ na linguagem~$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1)
 \cap \Lang L(\Gamma_2)$, então $\Gamma_1 \cup \Gamma_2$ é consistente.
@@ -560,15 +559,15 @@ tornando $\Gamma_1$ inconsistente. Portanto, $\Gamma \Entails !A$ e,
 como $\Gamma \subseteq \Gamma_2$, $\Gamma_2 \Entails !A$. Logo, $\Gamma
 \Entails/ \lnot !A$; caso contrário, $\Gamma_2$ seria inconsistente.
 
-A inexistência de !!a{sentence}~$!A$ na !!{language} comum~$\Lang
-L(\Gamma_1) \cap \Lang L(\Gamma_2)$ tal que $\Gamma_1 \Entails !A$ e
-$\Gamma_2 \Entails \lnot !A$ é tudo o que se exige para a demonstração,
-que apresentamos aqui por métodos da teoria da prova usando o lema de
+A inexistência de !!a{sentence}~$!A$ na !!{language} conjunta~$\Lang
+L(\Gamma_1) \cap \Lang L(\Gamma_2)$ com $\Gamma_1 \Entails !A$ e
+$\Gamma_2 \Entails \lnot !A$ é tudo o que é necessário para a prova,
+que apresentamos aqui por métodos da teoria da prova usando o Lema de
 Maehara.
 
-\begin{thm}[Teorema da consistência conjunta de Robinson]
+\begin{thm}[Teorema da Consistência Conjunta de Robinson]
 Suponha que $\Gamma_1$, $\Gamma_2$ sejam teorias consistentes e que, para
-nenhum~$!A$ na !!{language} $\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$,
+nenhuma~$!A$ na !!{language} $\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$,
 tenhamos $\Gamma_1 \Entails !A$ e $\Gamma_2 \Entails \lnot !A$. Então
 $\Gamma_1 \cup \Gamma_2$ é consistente.
 \end{thm}
@@ -576,7 +575,7 @@ $\Gamma_1 \cup \Gamma_2$ é consistente.
 \begin{proof}
   Suponha, por absurdo, que $\Gamma_1 \cup \Gamma_2$ seja inconsistente.
   Então o sequente $\Gamma_1, \Gamma_2 \Sequent \ $ tem !!a{proof}.
-  Aplique o lema de Maehara a $\maeh{\Gamma_1}{\Gamma_2} \Sequent
+  Aplique o Lema de Maehara a $\maeh{\Gamma_1}{\Gamma_2} \Sequent
   \maeh{\ }{\ }$ para obter !!a{sentence}~$!A$ na !!{language}~$\Lang
   L(\Gamma_1) \cap \Lang L(\Gamma_2)$ tal que $\Proves \Gamma_1
   \Sequent !A$ e $\Proves !A, \Gamma_2 \Sequent \quad$. Desta última,

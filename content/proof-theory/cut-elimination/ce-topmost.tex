@@ -8,7 +8,7 @@
 
 \olfileid[pt]{pt}{cut}{top}
 
-\olsection{Eliminação de cortes superiores}
+\olsection{Removendo os Cortes Mais Acima}
 
 \begin{defn}
 Considere !!a{proof}~$\pi$ que termina em uma regra \CutCS{},
@@ -30,13 +30,13 @@ de~$\pi$ é $\cheight{\pi} = \pheight{\pi_1} + \pheight{\pi_2}$. O
 
 \begin{lem}\ollabel{lem:cut-adm-G3c}
 A regra \CutCS{} é admissível em~\Log{G3c}. Em outras palavras, se $\pi$
-é !!a{proof} que termina em uma única~\CutCS{} e, fora isso, usa apenas
+é !!a{proof} que termina em um único~\CutCS{} e, fora isso, usa apenas
 regras de~$\Log{G3c}$, então existe !!a{proof}~$\pi'$ do mesmo sequente final
 em~\Log{G3c}.
 \end{lem}
 
 \begin{proof}
-A demonstração é feita por indução dupla na !!{height} e no posto do
+A prova é por indução dupla na !!{height} e no posto de
 corte. A !!{proof}~$\pi$ termina em:
 \[
 \AxiomC{}
@@ -62,23 +62,23 @@ Distinguiremos agora vários casos possíveis conforme $\pi_1$ e $\pi_2$
 sejam axiomas ou terminem em uma inferência, e conforme $!A$ seja ou não
 principal nessa inferência. Os casos A e~B cobrem a base da indução. No
 passo indutivo, supomos $\cheight{\pi} > 0$ ou $\cutrank{\pi} > 0$ (ou
-ambos). Podemos usar a hipótese de indução: a última~\CutCS{} pode ser
-eliminada de qualquer !!{proof} que termine em uma única~\CutCS{} e que
-tenha posto de corte $= \cutrank{\pi}$ e !!{height} de corte $<
-\cheight{\pi}$, ou tenha posto de corte~$< \cutrank{\pi}$. O caso em que
+ambos). Podemos usar a hipótese de indução, a saber, que o último~\CutCS{}
+pode ser removido de qualquer !!{proof} que termine em um único~\CutCS{} que
+ou tem posto de corte $= \cutrank{\pi}$ e !!{height} de corte $<
+\cheight{\pi}$, ou tem posto de corte~$< \cutrank{\pi}$. O caso em que
 $\cheight{\pi} = 0$ (ambas as premissas são axiomas) é coberto pelos
 casos~A e~B. Os casos em que $\cheight{\pi} > 0$ são cobertos pelos casos
 C--D.
 
 \paragraph{Caso A:}
-Algum $!B$ ocorre tanto em $\Gamma$ quanto em~$\Delta$.
-Então $\Gamma \Sequent \Delta$ é um axioma (se $!B$~for atômica), ou
-tem !!a{proof}~$\pi'$ em \Log{G3c} sem \CutCS{} por
+Alguma $!B$ ocorre tanto em $\Gamma$ quanto em~$\Delta$.
+Então $\Gamma \Sequent \Delta$ é um axioma (se $!B$~é atômica), ou
+tem !!a{proof}~$\pi'$ em \Log{G3c} sem \CutCS{} pela
 \olref[seq][ex]{prop:G3c-axioms}. Isso cobre o caso~(a) da base da
 indução, pois, se $!A$ não é principal em $\Gamma \Sequent \Delta, !A$
 ou não é principal em $!A, \Gamma \Sequent \Delta$, e esses sequentes
-são axiomas, então alguma outra fórmula atômica~$!B$ deve ocorrer tanto
-em $\Gamma$ quanto em~$\Delta$. Também cobre o passo indutivo quando uma
+são axiomas, então alguma outra~$!B$ atômica deve ocorrer tanto
+em $\Gamma$ quanto em~$\Delta$. Também cobre o passo indutivo se uma
 das premissas é um axioma no qual $!A$ não é principal (mesmo que a outra
 premissa seja a conclusão de uma regra).
 
@@ -88,11 +88,11 @@ e, portanto, atômica. Considere a premissa esquerda, $\Gamma \Sequent
 contrário, $\Gamma \Sequent \Delta, !A$ não seria um axioma). Do mesmo
 modo, $!A$ deve ocorrer em $\Delta$; caso contrário, $!A, \Gamma
 \Sequent \Delta$ não seria um axioma. Assim, $!A$ é atômica e ocorre
-tanto em $\Gamma$ quanto em $\Delta$, O.s.\@, $\Gamma \Sequent \Delta$
+tanto em $\Gamma$ quanto em $\Delta$, i.e., $\Gamma \Sequent \Delta$
 é um axioma. Isso cobre o caso~(b) da base da indução.
 
 \begin{center}
-Versões alternativas dos casos A e B
+Casos alternativos A e B
 \end{center}
 
 \paragraph{Caso A:} Uma das premissas do corte é um axioma da forma
@@ -110,23 +110,23 @@ e $\Delta = \Delta', !A$. No primeiro caso, $\pi_2$ é !!a{proof} de $!A,
 de \RightR{\Contraction}, obtemos !!a{proof} de $\Gamma \Sequent
 \Delta$.
 
-\paragraph{Caso B:} Uma das premissas é um axioma da forma
-$\lfalse, \Gamma' \Sequent \Delta'$. Se a premissa esquerda é um axioma
+\paragraph{Caso B:} Uma das premissas é um axioma da
+forma~$\lfalse, \Gamma' \Sequent \Delta'$. Se a premissa esquerda é um axioma
 desse tipo, então $\lfalse \in \Gamma$ e $\Gamma \Sequent \Delta$
 também é um axioma. Se a premissa direita é um axioma desse tipo, então
 ou $\lfalse \in \Gamma$ (caso em que $\Gamma \Sequent \Delta$ novamente
 é um axioma), ou $!A \ident \lfalse$. Neste último caso, $\pi_1$ é
 !!a{proof} de $\Gamma \Sequent \Delta, \lfalse$. Podemos transformá-la
-em !!a{proof} de~$\Gamma \Sequent \Delta$ eliminando uma ocorrência de
-$\lfalse$ do consequente de cada sequente em~$\pi_1$. (Exercício:
+em !!a{proof} de~$\Gamma \Sequent \Delta$ apagando uma cópia
+de~$\lfalse$ do consequente de cada sequente em~$\pi_1$. (Exercício:
 verifique isso por indução em~$\pheight{\pi_1}$.)
 
 Suponha agora que nem o caso~A nem o caso~B se aplique. Nos casos
-restantes, $\cheight{\pi} > 0$, O.s.\@, pelo menos uma das premissas é a
+restantes, $\cheight{\pi} > 0$, i.e., pelo menos uma das premissas é a
 conclusão de uma inferência.
 
-\paragraph{Casos C e D: permutação de cortes.}
-As possibilidades consideradas nos casos~C e~D têm um padrão comum.
+\paragraph{Casos C e D: Permutando cortes.}
+As possibilidades consideradas nos casos~C e~D têm todas um padrão comum.
 Começamos com !!a{proof} que termina em~\CutCS{}, na qual uma premissa é
 obtida por uma regra~$R$ em que a !!{formula} de corte~$!A$ não é
 principal (alguma outra !!{formula}~$!D$ o é). Nessa !!{proof}, \CutCS{}
@@ -145,11 +145,11 @@ vem depois da regra~$R$ e, esquematicamente, tem a seguinte forma:
 \BinaryInf$\Gamma \fCenter \Delta', !D$
 \DisplayProof
 \]
-Isso cobre apenas o caso em que $R$ é uma regra direita com uma premissa,
-$A$ não é a !!{formula} principal de~$R$, e a !!{formula}~$!D$ que
+Isso cobre apenas o caso em que $R$~é uma regra à direita com uma premissa,
+$A$~não é a !!{formula} principal de~$R$, e a !!{formula}~$!D$ que
 \emph{é} principal ocorre no sucedente da premissa direita de~\CutCS.
-Se $!D$ ocorre no antecedente (O.s.\@, se $R$ é uma regra esquerda) ou
-na premissa esquerda de~\CutCS, a forma é diferente, naturalmente. As
+Se $!D$~ocorre no antecedente (i.e., $R$ é uma regra à esquerda) ou
+na premissa esquerda de~\CutCS, a forma seria diferente, é claro. As
 !!{formula}s em $\Pi$ e~$\Lambda$ representam as !!{formula}s ativas da
 regra~$R$.
 
@@ -168,18 +168,18 @@ de~\CutCS{}:
 \UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
-Usamos enfraquecimento que preserva a !!{height} para obter $\pi_1'$ e
+Usamos enfraquecimento com preservação de !!{height} para obter $\pi_1'$ e
 $\pi_3'$ a partir de $\pi_1$ e $\pi_3$, respectivamente.
 
-Como trocamos a ordem de \CutCS{} e~$R$, dizemos que estamos
-``permutando um corte para cima através de~$R$''. Isso diminui a altura
+Como trocamos a ordem de \CutCS{} e~$R$, isso é chamado de
+``permutar um corte para cima através de~$R$''. Fazer isso diminui a altura
 da !!{proof} que termina na premissa direita de~\CutCS{} e, portanto,
 diminui a !!{height} de corte. Isto é, podemos supor que as
-sub-!!{proof}s que terminam na nova \CutCS{} têm !!{height} não maior que
+sub-!!{proof}s que terminam no novo \CutCS{} têm !!{height} não maior que
 as de $\pi_1$ e $\pi_3$; assim, a !!{height} de corte é reduzida
-(eliminamos uma inferência à direita). A hipótese de indução agora se
-aplica e nos diz que a inferência \CutCS{} pode ser eliminada. Por fim,
-eliminamos a ocorrência adicional de~$!D$ usando a admissibilidade
+(removemos uma inferência à direita). A hipótese de indução agora se
+aplica e nos diz que a inferência \CutCS{} pode ser removida. Por fim,
+removemos a cópia extra de~$!D$ usando a admissibilidade
 de~$\RightR{\Contraction}$.
 
 \paragraph{Caso C:}
@@ -208,8 +208,8 @@ Suponha que $\pi$ termine em:
 \BinaryInf$\Gamma \fCenter \Delta', !B \lif !C$
 \DisplayProof
 \]
-onde $\Delta = \Delta', !B \lif !C$. Aplicamos o enfraquecimento que
-preserva a !!{height} (\olref[seq][adm]{prop:weak-G3c-adm}) a $\pi_1$
+onde $\Delta = \Delta', !B \lif !C$. Aplicamos enfraquecimento com
+preservação de !!{height} (\olref[seq][adm]{prop:weak-G3c-adm}) a $\pi_1$
 para obter !!a{proof} $\pi_1'$ de
 $!B, \Gamma \fCenter \Delta', !B \lif !C, !C, !A$ (enfraquecemos com
 $!B$ à esquerda e $!C$ à direita). De modo semelhante, aplicamos
@@ -241,7 +241,7 @@ e !!{height} de corte menor que~$\pi$. Isso nos dá !!a{proof}~$\pi_4$ em
 \UnaryInf$\Gamma \fCenter \Delta', !B \lif !C, !B \lif !C$
 \DisplayProof
 \]
-Para obter !!a{proof}~$\pi'$ de $\Gamma \Sequent \Delta$, O.s.\@,
+Para obter !!a{proof}~$\pi'$ de $\Gamma \Sequent \Delta$, i.e.,
 $\Gamma \fCenter \Delta', !B \lif !C$, aplique
 \olref[seq][inv]{prop:G3c-cont-adm} (a admissibilidade da contração).
 
@@ -274,7 +274,7 @@ Aplicamos novamente a hipótese de indução a
 \UnaryInf$\lexists[x][!B(x)], \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
-Observe que a condição de variável própria é satisfeita, pois a condição
+Note que a condição de variável própria é satisfeita, pois a condição
 de variável própria de~\LeftR{\lexists} em~$\pi_2$ garante que $c$ não
 ocorre em $\lexists[x][!B(x)]$, $\Gamma'$ nem~$\Delta$. Por fim, aplique
 \olref[seq][inv]{prop:G3c-cont-adm}.
@@ -329,16 +329,16 @@ e
 \DisplayProof
 \]
 Aqui, as !!{proof}s de \Log{G3c} $\pi_1'$ e $\pi_1''$ são obtidas por
-enfraquecimento que preserva a !!{height}
-(\olref[seq][adm]{prop:weak-G3c-adm}) de~$\pi_1$ (uma vez enfraquecendo à direita
-com $!B$, e outra com $!C$). As !!{proof}s $\pi_3'$ e~$\pi_4'$ são
-obtidas de $\pi_3$ e~$\pi_4$, também por enfraquecimento que preserva a
+enfraquecimento com preservação de !!{height}
+(\olref[seq][adm]{prop:weak-G3c-adm}) a partir de~$\pi_1$ (uma vez enfraquecendo
+à direita com $!B$, e outra com $!C$). As !!{proof}s $\pi_3'$ e~$\pi_4'$ são
+obtidas de $\pi_3$ e~$\pi_4$, também por enfraquecimento com preservação de
 !!{height}, a partir de $\pi_3$ e~$\pi_4$, respectivamente
 (enfraquecendo com $!B \land !C$ à direita).
 
 A hipótese de indução nos dá !!{proof}s~$\pi_5$ e~$\pi_6$ em \Log{G3c}
 de $\Gamma \fCenter \Delta', !B \land !C, !B$ e de $\Gamma \fCenter
-\Delta', !B \land !C, !C$. Combinamo-las em !!a{proof} de $\Gamma
+\Delta', !B \land !C, !C$. Combinamos estas em !!a{proof} de $\Gamma
 \Sequent \Delta', !B \land !C, !B \land !C$ usando a
 regra~$\RightR{\land}$:
 \[
@@ -352,16 +352,16 @@ regra~$\RightR{\land}$:
 \BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
-Para obter !!a{proof} de $\Gamma \Sequent \Delta$, O.s.\@, $\Gamma
+Para obter !!a{proof} de $\Gamma \Sequent \Delta$, i.e., $\Gamma
 \fCenter \Delta', !B \land !C$, aplique
 \olref[seq][inv]{prop:G3c-cont-adm} (a admissibilidade da contração).
 
-\paragraph{Caso E: redução de cortes.}
+\paragraph{Caso E: Reduzindo cortes.}
 O último caso diz respeito à situação em que tanto $\pi_1$ quanto
 $\pi_2$ terminam em inferências nas quais $!A$ é principal. Há seis
 casos, um para cada possível !!{main operator} de~$!A$.
 
-Em cada caso, transformamos uma \CutCS{} com !!{formula} de corte~$!A$ em
+Em cada caso, transformamos um \CutCS{} com !!{formula} de corte~$!A$ em
 um ou mais cortes sobre sub-!!{formula}s de~$!A$, a saber, sobre as
 !!{formula}s ativas das inferências das quais~$!A$ é a !!{formula}
 principal. Por isso, esses casos são frequentemente chamados de
@@ -386,7 +386,7 @@ principal. Por isso, esses casos são frequentemente chamados de
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-Pela hipótese de indução, \CutCS{} pode ser eliminada de
+Pela hipótese de indução, \CutCS{} pode ser eliminado de
 \[
 \AxiomC{}
 \RightLabel{$\pi_2'$}
@@ -433,8 +433,8 @@ Considere a !!{proof} que termina em \CutCS,
 \BinaryInf$\Gamma \fCenter \Delta, !B$
 \DisplayProof
 \]
-onde $\pi_2'''$ é obtida de $\pi_2''$ por enfraquecimento que preserva a
-!!{height}. Ela tem posto de corte $< \cutr{\pi}$, pois $\depth{!C} <
+onde $\pi_2'''$ é obtida de $\pi_2''$ por enfraquecimento com preservação
+de !!{height}. Ela tem posto de corte $< \cutr{\pi}$, pois $\depth{!C} <
 \depth{!B \lor !C}$; assim, a hipótese de indução fornece, em
 \Log{G3c}, !!a{proof}~$\pi_1''$ de $\Gamma \fCenter \Delta, !B$. A !!{proof} que
 termina em \CutCS,
@@ -503,7 +503,7 @@ tem posto de corte menor que~$\pi$. A hipótese de indução fornece
 \DisplayProof
 \]
 Seu posto de corte também é menor que o posto de corte de~$\pi$; assim,
-a hipótese de indução fornece, em \Log{G3c}, uma !!{proof}~$\pi'$ de
+a hipótese de indução fornece uma \Log{G3c}-!!{proof}~$\pi'$ de
 $\Gamma \fCenter \Delta$.
 \item Se $!A \ident \lforall[x][!B(x)]$, então $\pi$ termina em
 \[
@@ -523,7 +523,7 @@ $\Gamma \fCenter \Delta$.
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-Pela hipótese de indução, \CutCS{} pode ser eliminada de
+Pela hipótese de indução, \CutCS{} pode ser eliminado de
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -536,7 +536,7 @@ Pela hipótese de indução, \CutCS{} pode ser eliminada de
 \DisplayProof
 \]
 onde $\pi_1''$ é obtida de $\pi_1$ (não de~$\pi_1'$!) por
-enfraquecimento que preserva a !!{height}. (A !!{proof} tem o mesmo posto
+enfraquecimento com preservação de !!{height}. (A !!{proof} tem o mesmo posto
 de corte, mas !!{height} de corte menor.) Isso nos dá !!a{proof}
 $\pi_2''$ de $!B(t), \Gamma \fCenter \Delta$.
 
@@ -545,9 +545,9 @@ A !!{proof}~$\pi_1'$ tem sequente final $\Gamma \Sequent \Delta,
 $\RightR{\lforall}$. Logo, $c$ não ocorre em~$!B(x)$, $\Gamma$ nem
 $\Delta$. Supomos que a !!{proof}~$\pi$ seja regular; portanto, $c$ é a
 variável própria apenas da inferência $\RightR{\lforall}$ seguinte e só
-ocorre acima dela, O.s.\@, ocorre apenas em~$\pi_1'$ e não é variável
+ocorre acima dela, i.e., ocorre apenas em~$\pi_1'$ e não é variável
 própria de nenhuma inferência em~$\pi_1'$. Como $c$ não ocorre em
-$\pi_2$, não pode ocorrer em~$t$. Por
+$\pi_2$, não pode ocorrer em~$t$. Pelo
 \olref[seq][qua]{lem:subst-regular}, a
 !!{proof}~$\Subst{\pi_1'}{t}{c}$ é !!a{proof} de $\Gamma \Sequent
 \Delta, !B(t)$. Aplicamos agora a hipótese de indução à !!{proof}
@@ -569,31 +569,32 @@ assim, a !!{proof} tem posto de corte menor que~$\pi$.)
 \end{proof}
 
 \begin{prob}
-Verifique o subcaso do caso~D na demonstração de
+Verifique o subcaso do caso~D na prova do
 \olref{lem:cut-adm-G3c} em que $!A$ não é principal na última inferência
-de~$\pi_1$, que termina em~$\LeftR{\lif}$. (Observação: parte deste
-exercício consiste em enunciar claramente o que deve ser provado, O.s.\@, qual forma $\pi$ tem nesse caso.)
+de~$\pi_1$, que termina em~$\LeftR{\lif}$. (Nota: parte deste
+exercício é enunciar claramente o que você tem de provar, i.e., que
+forma $\pi$ tem nesse caso.)
 \end{prob}
 
 \begin{prob}
-Verifique o subcaso do caso~D na demonstração de
+Verifique o subcaso do caso~D na prova do
 \olref{lem:cut-adm-G3c} em que $!A$ não é principal na última inferência
 de~$\pi_1$, que termina em~$\LeftR{\lforall}$.
 \end{prob}
 
 \begin{prob}
-Verifique o subcaso do caso~E na demonstração de
+Verifique o subcaso do caso~E na prova do
 \olref{lem:cut-adm-G3c} em que $!A$ é principal nas últimas inferências
 de $\pi_1$ e $\pi_2$, e $!A \ident (!B \land !C)$.
 \end{prob}
 
 \begin{prob}
-Verifique o subcaso do caso~E na demonstração de
+Verifique o subcaso do caso~E na prova do
 \olref{lem:cut-adm-G3c} em que $!A$ é principal nas últimas inferências
 de $\pi_1$ e $\pi_2$, e $!A \ident \lexists[x][!B(x)]$.
 \end{prob}
 
-Observe que, no caso~E, a !!{height} de corte da !!{proof} que termina
+Note que, no caso~E, a !!{height} de corte da !!{proof} que termina
 em \CutCS{} e à qual aplicamos a hipótese de indução pode ser maior que
 a !!{height} de corte da prova original. P.ex., no caso em que
 $!A \ident (!B \lif !C)$, transformamos $\pi$ em !!a{proof} que envolve
@@ -615,18 +616,18 @@ duas inferências \CutCS{},
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
-A \CutCS{} superior entre $\pi_1'$ e $\pi_2''$ tem tanto posto de corte
+O \CutCS{} de cima, entre $\pi_1'$ e $\pi_2''$, tem tanto posto de corte
 quanto !!{height} de corte menores que os de~$\pi$. Mas a
-!!{proof}~$\pi_1''$---resultado da aplicação da hipótese de indução---já
+!!{proof}~$\pi_1''$---o resultado da aplicação da hipótese de indução---já
 não tem !!{height} de corte menor que~$\pi$. Contudo, como a !!{formula}
-de corte da \CutCS{} inferior é $!B$, seu \emph{posto} de corte é menor
+de corte do \CutCS{} de baixo é $!B$, seu \emph{posto} de corte é menor
 que o posto de corte de~$\pi$.
 
-\olref{lem:cut-adm-G3c} estabelece que podemos eliminar uma única
-inferência \CutCS{} superior de !!a{proof}. Podemos mostrar que é possível
+\olref{lem:cut-adm-G3c} estabelece que podemos eliminar de !!a{proof} uma
+única inferência \CutCS{} mais acima. Podemos mostrar que podemos
 eliminar qualquer número de inferências \CutCS{} de !!a{proof}
-aplicando-o sucessivamente às sub-!!{proof}s superiores que terminam
-em~\CutCS{}.
+aplicando-o sucessivamente às sub-!!{proof}s mais acima que terminam
+em~\CutCS.
 
 \begin{thm}\ollabel{thm:cut-elim-G3c-topmost} Toda !!{proof} $\pi$ em
 $\Log{G3c} + \CutCS$ pode ser transformada em !!a{proof} em~\Log{G3c}.
@@ -636,9 +637,9 @@ $\Log{G3c} + \CutCS$ pode ser transformada em !!a{proof} em~\Log{G3c}.
   Por indução no número~$n$ de inferências \CutCS{} em~$\pi$. Se $n=0$,
   não há nada a fazer: $\pi$ já é !!a{proof} em~\Log{G3c}. Caso
   contrário, considere a sub-!!{proof}~$\pi'$ que termina em uma
-  inferência \CutCS{} superior. Ela contém uma única regra \CutCS{} como
+  inferência \CutCS{} mais acima. Ela contém uma única regra \CutCS{} como
   última inferência. Aplique \olref{lem:cut-adm-G3c} para transformá-la
-  em uma prova sem \CutCS{}~$\pi''$ e substitua a sub-!!{proof}~$\pi'$
+  em uma prova~$\pi''$ sem \CutCS{} e substitua a sub-!!{proof}~$\pi'$
   por~$\pi''$. O resultado é !!a{proof} que contém $n-1$ inferências
   \CutCS{}, e a hipótese de indução se aplica.
 \end{proof}

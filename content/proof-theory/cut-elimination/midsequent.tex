@@ -20,10 +20,10 @@ inferências de quantificadores. (!!^a{formula}~$!A$ é \emph{prenexa} (ou está
 \emph{forma prenexa}) se tem a forma
 \[\mathsf{Q}_1x_1\dots\mathsf{Q}_nx_n\,!B(x_1,\dots,x_n)\] em que cada
 $\mathsf{Q}_i$ é $\lforall$ ou~$\lexists$.) Uma consequência importante
-do teorema do sequente médio é o Teorema de Herbrand. Seu
+do teorema do sequente médio é o teorema de Herbrand. Seu
 caso geral é um pouco difícil de descrever, mas, em termos muito gerais, tem
-a forma seguinte: para toda !!{provable} !!{sentence}~$!A$ da lógica de primeira
-ordem, existe uma tautologia proposicional~$!A'$ a partir da qual $!A$ pode ser !!{prove}d. Eis a versão para
+a forma seguinte: para toda !!{sentence} !!{provable}~$!A$ da lógica de primeira
+ordem, existe uma tautologia proposicional~$!A'$ a partir da qual $!A$ pode ser derivada. Eis a versão para
 !!{sentence}s da forma~$\lexists[x][!B(x)]$, em que $!B$ é
 sem quantificadores:
 
@@ -41,10 +41,10 @@ por !!a{proof} que usa apenas inferências proposicionais. Logo, é
 uma tautologia.
 
 A parte difícil do Teorema de Herbrand é mostrar que existe uma disjunção de
-Herbrand para toda !!{provable}
-!!{formula}~$\lexists[x][!B(x)]$. A recíproca, O.s.\@, que, se
+Herbrand para toda !!{formula}
+!!{provable}~$\lexists[x][!B(x)]$. A recíproca, i.e., que, se
 $\lexists[x][!B(x)]$ tem uma disjunção de Herbrand, então é demonstrável,
-é fácil. De fato, a disjunção de Herbrand implica $\lexists[x][!B(x)]$.
+é fácil. De fato, $\lexists[x][!B(x)]$ é consequência da disjunção de Herbrand.
 P.ex., eis !!a{proof} em~$\Log{G3c}$ para o caso em que $n=2$:
 \[
 \Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
@@ -87,7 +87,7 @@ Herbrand~$\Sequent !B(t_1) \lor \dots \lor !B(t_n)$.
 O problema é que não podemos supor que nem mesmo uma !!{proof} sem corte de
 $\Sequent \lexists[x][!B(x)]$ tenha todas as suas inferências \RightR{\lexists}
 em um único bloco no final. Pode haver inferências entre essas
-inferências \RightR{\lexists} nas quais algum $!B(t_i)$ seja principal.
+inferências \RightR{\lexists} nas quais alguma $!B(t_i)$ seja principal.
 Daí a necessidade do teorema do sequente médio.
 
 \begin{thm}[Teorema do Sequente Médio]\ollabel{thm:midsequent} Se existe uma
@@ -104,18 +104,18 @@ Daí a necessidade do teorema do sequente médio.
   de $\pi$ como a soma das ordens de todas as suas inferências de quantificadores.
   Se $o(\pi) = 0$, então nenhuma inferência de quantificador tem uma inferência
   proposicional abaixo dela, e terminamos: como todas as inferências de quantificadores
-  têm uma premissa, existe uma única inferência de quantificador mais alta.
+  têm uma premissa, existe uma única inferência de quantificador mais acima.
   Sua premissa é o sequente médio.
 
-  Se $o(\pi) > 0$, escolha a inferência de quantificador mais baixa entre as de ordem
-  $>0$. Como sua ordem é $>0$, deve haver uma inferência proposicional
-  abaixo dela. Como ela é a mais baixa, sua conclusão
+  Se $o(\pi) > 0$, escolha uma inferência de quantificador mais abaixo com ordem
+  $>0$. Como ela tem ordem $>0$, deve haver uma inferência proposicional
+  abaixo dela. Como ela é uma das mais abaixo, sua conclusão
   não pode ser a premissa de uma inferência de quantificador: caso contrário, essa segunda
   inferência de quantificador, mais baixa, também teria uma inferência proposicional abaixo
   dela. Distinguimos (muitos!) casos segundo qual inferência de quantificador
   temos e qual é a inferência proposicional abaixo dela.
   Como o sequente final consiste apenas em fórmulas prenexas, a
-  fórmula principal da inferência de quantificador não pode estar ativa na
+  fórmula principal da inferência de quantificador não pode ser ativa na
   inferência proposicional seguinte. Caso contrário, a fórmula principal
   dessa inferência teria um quantificador no escopo de um
   conectivo proposicional. Pela propriedade da sub-!!{formula}, ela teria
@@ -167,9 +167,9 @@ ocorre em~$!B \lif !C$.
 
 Invocamos a admissibilidade da contração para
 obter !!a{proof}~$\pi_1''$ de $!B \lif !C, \Gamma' \fCenter \Delta',
-\lforall[x][!A(x)]$. A demonstração da admissibilidade de
-$\RightR{\Contraction}$ para $\lforall[x][!A(x)]$ e a demonstração da
-invertibilidade de $\RightR{\lforall}$ usada nessa demonstração não alteraram
+\lforall[x][!A(x)]$. A prova da admissibilidade de
+$\RightR{\Contraction}$ para $\lforall[x][!A(x)]$ e a prova da
+invertibilidade de $\RightR{\lforall}$ usada nessa prova não alteraram
 a ordem de nenhuma inferência: no máximo, apagaram inferências. Assim,
 não há mais inferências de quantificadores em~$\pi_1''$ do que em~$\pi_1$,
 e cada inferência de quantificador em~$\pi_1''$ tem o mesmo número de
@@ -223,21 +223,21 @@ hipótese de indução.
 \end{proof}
 
 \begin{prob}
-Descreva os casos da demonstração de \olref{thm:midsequent} em que
+Descreva os casos da prova do \olref{thm:midsequent} em que
 \LeftR{\lexists} termina na premissa de~\RightR{\lif}, e em que
 \LeftR{\lforall} termina na premissa esquerda de~\LeftR{\lor}.
 \end{prob}
 
-\begin{proof}[Prova do teorema de Herbrand]
-Suponha que $\pi$ termine em $\Sequent \lexists[x][!A(x)]$. Por
+\begin{proof}[Prova do Teorema de Herbrand]
+Suponha que $\pi$ termine em $\Sequent \lexists[x][!A(x)]$. Pelo
 \olref{thm:midsequent}, podemos transformar $\pi$ em !!a{proof}~$\pi'$
 com um sequente médio~$S$, que deve ter a forma \[\Sequent
 \lexists[x][!A(x)], !A(t_1), \dots, !A(t_n).\] Como todas as inferências
 acima de $S$ são proposicionais, $\lexists[x][!A(x)]$ não pode ser principal
 em uma inferência acima de~$S$. Como não é atômica, não pode ser
 principal em um axioma. Como $\lexists[x][!A(x)]$ não pode ser uma subfórmula
-própria de $!A(t_1)$ (lembre que $!A(x)$ é sem quantificadores), também
-não pode estar ativa acima de~$S$. Portanto, apagar $\lexists[x][!A(x)]$ da
+própria de $!A(t_1)$ (lembre-se de que $!A(x)$ é sem quantificadores), também
+não pode ser ativa acima de~$S$. Portanto, apagar $\lexists[x][!A(x)]$ da
 sub-!!{proof} que termina em~$S$ produz uma !!{proof} correta
 de $\Sequent !A(t_1), \dots, !A(t_n)$, da qual se pode obter !!a{proof} de
 $\Sequent !A(t_1) \lor \dots \lor !A(t_n)$ por meio de $n-1$
