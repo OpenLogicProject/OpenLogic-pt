@@ -78,7 +78,7 @@ termos indutivamente, da seguinte forma:
 Intuitivamente, $\Obj{R}_{st}$ denota a função definida recursivamente por
 \begin{align*}
 \Obj{R}_{st}(0) & = s \\
-\Obj{R}_{st}(x+1) & = t(x, R_{st}(x)),
+\Obj{R}_{st}(x+1) & = t(x, \Obj{R}_{st}(x)),
 \end{align*}
 $\tuple{s, t}$ denota o par cuja primeira componente é~$s$ e cuja
 segunda componente é~$t$, e $p_1(s)$ e~$p_2(s)$ denotam o primeiro
@@ -87,7 +87,7 @@ denota a função~$f$ definida por
 \[
 f(x) = s
 \]
-para qualquer~$x$ de tipo~$\sigma$; assim o item (6) nos dá uma forma de
+para qualquer~$x$ de tipo~$\tau$; assim o item (6) nos dá uma forma de
 compreensão, permitindo-nos definir funções usando
 termos. As !!{formula}s são construídas a partir de afirmações de
 !!{identity} $\eq[s][t]$ entre termos do mesmo tipo, dos conectivos

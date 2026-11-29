@@ -53,7 +53,7 @@ Mais geralmente, podemos querer permitir inferências da forma
 \]
 onde $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$ denota o resultado
 de substituir cada !!{formula} atômica da forma
-$\Obj{R}{t_1,\dots,t_k}$ em~$!A$ por $!B(t_1, \dots, t_k)$. Esta última
+$\Atom{R}{t_1,\dots,t_k}$ em~$!A$ por $!B(t_1, \dots, t_k)$. Esta última
 regra é equivalente a ter um {\em esquema de compreensão}, i.e., um
 axioma da forma
 \[
@@ -138,7 +138,7 @@ Se se toma a linguagem da aritmética com os símbolos $\Obj 0, \Obj \prime, +,
 comportamento:
 \begin{enumerate}
 \item $\lforall[x][\lnot x' = \Obj 0]$
-\item $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$
+\item $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$
 \item $\lforall[x][(x + \Obj 0) = x]$
 \item $\lforall[x][\lforall[y][(x + y') = (x + y)']]$
 \item $\lforall[x][(x \times \Obj 0) = \Obj 0]$
