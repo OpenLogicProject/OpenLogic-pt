@@ -15,8 +15,8 @@ Uma atribuição de variáveis~$s$ fornece um valor para \emph{toda}
 variável---e há infinitas delas. Isso, é claro,
 não é necessário. Exigimos que as atribuições de variáveis atribuam valores a
 todas as !!{variable}s simplesmente porque isso torna as coisas muito mais fáceis.  O
-valor de um termo~$t$, e se !!a{formula}~$!A$ é
-satisfeita em !!a{structure} com respeito a~$s$, dependem apenas das
+valor de um termo~$t$ e o fato de !!a{formula}~$!A$ ser ou não
+satisfeita em !!a{structure} com respeito a~$s$ dependem apenas das
 atribuições que~$s$ faz às !!{variable}s em~$t$ e às
 !!{variable}s livres de~$!A$.  Esse é o conteúdo das próximas duas
 proposições.  Para tornar precisa a ideia de ``depende de'', mostramos
@@ -202,8 +202,8 @@ Complete a prova da \olref[fol][syn][ass]{prop:satindep}.
 \begin{explain}
 !!^{sentence}s não têm variáveis livres, então quaisquer duas atribuições de variáveis
 atribuem as mesmas coisas a todas as (zero) variáveis livres de qualquer
-sentença. A proposição que acabamos de provar significa, então, que se
-!!a{sentence} é satisfeita ou não em uma estrutura relativamente a uma atribuição
+sentença. A proposição que acabamos de provar significa, então, que o fato de
+!!a{sentence} ser ou não satisfeita em uma estrutura relativamente a uma atribuição
 de variáveis é completamente independente da atribuição. Registraremos
 esse fato. Ele justifica a definição de satisfação de
 !!a{sentence} em !!a{structure} (sem mencionar uma atribuição de
@@ -220,8 +220,8 @@ variáveis~$s'$.
 \begin{proof}
   Seja $s'$ uma atribuição de variáveis qualquer. Como $!A$ é !!a{sentence}, ela
   não tem variáveis livres, e assim toda atribuição de variáveis~$s'$
-  trivialmente atribui as mesmas coisas a todas as variáveis livres de~$!A$ que
-  faz~$s$. Então a condição da \olref{prop:satindep} é satisfeita,
+  trivialmente atribui a todas as variáveis livres de~$!A$ as mesmas coisas
+  que~$s$. Então a condição da \olref{prop:satindep} é satisfeita,
   e temos $\Sat{M}{!A}[s]$ sse $\Sat{M}{!A}[s']$.
 \end{proof}
 
