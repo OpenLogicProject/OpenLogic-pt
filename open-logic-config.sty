@@ -251,17 +251,13 @@
 % ----------------------------------------------------------------------
 %
 % \definentrad{chave}{texto} guarda o texto de uma nota (acrescenta
-% «(N. do T.)»); \ntrad{chave} imprime-a em rodapé no máximo uma vez por
-% parte do livro (e uma vez antes do corpo principal, se o termo aparecer
-% no prefácio). O contador de cada nota volta a zero no início de cada
-% \part (com ou sem asterisco; \olpart usa \part) e em \mainmatter.
+% «(N. do T.)»); \ntrad{chave} imprime-a em rodapé uma só vez por livro:
+% na primeira chamada do documento, e nunca mais. Se o termo aparecer no
+% prefácio, é aí que a nota sai.
 
-\newcommand{\olntchaves}{}
-\newcommand{\olntrepor}[1]{\expandafter\gdef\csname olnt:feita:#1\endcsname{0}}
 \newcommand{\definentrad}[2]{%
   \expandafter\gdef\csname olnt:texto:#1\endcsname{#2 (N.~do~T.)}%
-  \olntrepor{#1}%
-  \expandafter\gdef\expandafter\olntchaves\expandafter{\olntchaves\olntrepor{#1}}}
+  \expandafter\gdef\csname olnt:feita:#1\endcsname{0}}
 \newcommand{\ntrad}[1]{%
   \ifcsname olnt:texto:#1\endcsname
     \ifnum\csname olnt:feita:#1\endcsname=0
@@ -269,8 +265,6 @@
       \footnote{\csname olnt:texto:#1\endcsname}%
     \fi
   \fi}
-\AddToHook{cmd/part/before}{\olntchaves}
-\AddToHook{cmd/mainmatter/before}{\olntchaves}
 
 \definentrad{eventualmente}{Neste texto, ``eventualmente'' traduz o inglês
   \emph{eventually}: em algum momento, mais cedo ou mais tarde. Não
