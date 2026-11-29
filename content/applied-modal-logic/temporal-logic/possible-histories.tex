@@ -8,30 +8,31 @@
 
 \olfileid[pt]{aml}{tl}{poss}
 
-\olsection{Histórias possíveis}
+\olsection{Histórias Possíveis}
 
 Os modelos relacionais de lógica temporal que temos usado são
 extremamente flexíveis, pois não precisamos impor restrição alguma à
 relação de acessibilidade. Isso significa que os modelos temporais
 podem ramificar-se no passado e no futuro, mas talvez queiramos
 considerar uma concepção mais ``modal'' de ramificação, na qual
-sequências de acontecimentos são tratadas como histórias possíveis.
-Isso não exige necessariamente uma mudança de linguagem, embora
-também possamos acrescentar os operadores modais ``usuais'' $\Box$
-e~$\Diamond$, bem como relações de acessibilidade epistêmica para
-representar mudanças no conhecimento dos agentes ao longo do tempo.
+consideramos sequências de eventos como histórias possíveis.
+Isso não exige necessariamente mudar nossa linguagem, embora
+também possamos acrescentar nossos operadores modais ``ordinários'' $\Box$
+e~$\Diamond$, e poderíamos também considerar o acréscimo de relações de
+acessibilidade epistêmica para representar mudanças no conhecimento dos
+agentes ao longo do tempo.
 
 \begin{defn}
   Um \emph{modelo de histórias possíveis} para a linguagem temporal é uma tripla
   $\mModel{M} = \tuple{T, C, V}$, em que
   \begin{enumerate}
-    \item $T$ é um conjunto não vazio, interpretado como estados temporais.
-    \item $C$ é um conjunto de trajetórias computacionais, ou
+    \item $T$ é um conjunto não vazio, interpretado como estados no tempo.
+    \item $C$ é um conjunto de caminhos computacionais, ou
       \emph{histórias possíveis}, de um sistema. Em outras palavras,
       $C$~é um conjunto de sequências~$\sigma$ de estados $s_1$,
       $s_2$,~$s_3$, \dots, em que todo $s_i \in T$.
     \item $V$ é uma função que atribui a cada !!{propositional
-      variable}~$p$ um conjunto~$V(p)$ de instantes temporais.
+      variable}~$p$ um conjunto~$V(p)$ de pontos no tempo.
   \end{enumerate}
   Para simplificar, em geral também suporemos que, quando uma história
   pertence a~$C$, todos os seus sufixos também pertencem. Por exemplo,
@@ -43,14 +44,14 @@ representar mudanças no conhecimento dos agentes ao longo do tempo.
 \end{defn}
 
 A única mudança relevante é que, ao avaliarmos a verdade de
-!!a{formula} em um instante~$t$ de um modelo~$\mModel M$, fazemos isso
-em relação a uma história~$\sigma$, na qual $t$ aparece como estado.
-Não precisamos, contudo, mudar a semântica das !!{propositional
-variable}s nem a dos conectivos vero-funcionais. Elas permanecem
-exatamente como em \olref[sem]{defn:tmodels}, pois nenhuma faz
-referência a~$\sigma$. Agora, porém, redefinimos o operador de
-futuro~$\Ftemp$ e acrescentamos o operador~$\Diamond$ em relação a
-essas histórias. 
+!!a{formula} em um ponto no tempo~$t$ em um modelo~$\mModel M$, fazemos
+isso relativamente a uma história~$\sigma$, na qual $t$ aparece como um
+estado. Não precisamos, contudo, mudar nada na semântica das
+!!{propositional variable}s nem na dos conectivos verofuncionais. Tudo
+isso é exatamente como era na \olref[sem]{defn:tmodels}, pois nada disso
+fará referência a~$\sigma$. Agora, porém, redefinimos nosso operador de
+futuro~$\Ftemp$ e acrescentamos nosso operador~$\Diamond$ com respeito a
+essas histórias.
 
 \begin{defn}\ollabel{defn:phmodels}
   A \emph{verdade de !!a{formula}~$!A$ em~$t, \sigma$} em~$\mModel M$, em símbolos:
@@ -69,7 +70,7 @@ Outros operadores temporais e modais podem ser definidos de maneira
 semelhante. Agora, porém, podemos representar afirmações que combinam
 tempo verbal e modalidade. Por exemplo, podemos simbolizar
 ``$p$~não ocorrerá, mas poderia ter ocorrido'' pela fórmula
-$\lnot \Ftemp p \land \Diamond \Ftemp p$. Ela valeria em um instante e
+$\lnot \Ftemp p \land \Diamond \Ftemp p$. Ela valeria em um ponto e
 uma história nos quais $p$ não se torna verdadeira em um estado
 sucessor, mas existe uma história alternativa na qual $p$ se tornará
 verdadeira. 

@@ -8,14 +8,14 @@
 
 \olfileid[pt]{aml}{tl}{sem}
 
-\olsection{Semântica da lógica temporal}
+\olsection{Semântica para a Lógica Temporal}
 
 \begin{defn}
-A linguagem básica da lógica temporal contém:
+A linguagem básica da lógica temporal contém
 \begin{enumerate}
-  \tagitem{prvFalse}{A constante proposicional de !!{falsity}~$\lfalse$.}{}
-  \tagitem{prvTrue}{A constante proposicional de !!{truth}~$\ltrue$.}{}
-  \item Um conjunto de elementos !!{denumerable}s, as !!{propositional variable}s: $\Obj
+  \tagitem{prvFalse}{A constante proposicional para !!{falsity}~$\lfalse$.}{}
+  \tagitem{prvTrue}{A constante proposicional para !!{truth}~$\ltrue$.}{}
+  \item Um conjunto !!{denumerable} de !!{propositional variable}s: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item Os conectivos proposicionais: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (negação)}{}%
@@ -23,8 +23,8 @@ A linguagem básica da lógica temporal contém:
   \iftag{prvOr}{\ycomma $\lor$ (disjunção)}{}%
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}.
-  \item Os operadores de passado $\Ptemp$ e $\Htemp$.
-  \item Os operadores de futuro $\Ftemp$ e $\Gtemp$.
+  \item Operadores de passado $\Ptemp$ e $\Htemp$.
+  \item Operadores de futuro $\Ftemp$ e $\Gtemp$.
 \end{enumerate}
 \end{defn}
 
@@ -68,29 +68,29 @@ A semântica das lógicas temporais é dada em termos de modelos relacionais, co
   Um \emph{modelo} para a linguagem temporal é uma tripla
   $\mModel{M} = \tuple{T, \prec, V}$, em que
   \begin{enumerate}
-  \item $T$ é um conjunto não vazio, interpretado como instantes temporais.
+  \item $T$ é um conjunto não vazio, interpretado como pontos no tempo.
   \item $\prec$ é uma relação binária sobre $T$.
   \item $V$ é uma função que atribui a cada !!{propositional
-    variable}~$p$ um conjunto $V(p)$ de instantes temporais.
+    variable}~$p$ um conjunto $V(p)$ de pontos no tempo.
   \end{enumerate}
-  Quando $t \prec t'$, dizemos que $t$ \emph{precede}~$t'$. 
+  Quando vale $t \prec t'$, dizemos que $t$ \emph{precede}~$t'$.
   Quando $t \in V(p)$, dizemos que $p$ é \emph{verdadeira em}~$t$.
 \end{defn}
 
-Por enquanto, não impomos nenhuma condição à relação de precedência $\prec$.
-Isso significa que, neste momento, não há restrições à estrutura de nossos
-modelos temporais: podemos ter modelos nos quais o tempo seja linear,
-ramificado, circular ou possua qualquer outra estrutura. 
+Por enquanto, você notará que não impomos nenhuma condição à nossa relação de precedência $\prec$.
+Isso significa que, no momento, não há restrições à estrutura de nossos
+modelos temporais, de modo que poderíamos ter modelos nos quais o tempo é
+linear, ramificado, circular ou tem uma estrutura qualquer.
 
 Assim como na lógica modal normal, todo modelo temporal determina quais
-!!{formula}s são verdadeiras em quais de seus instantes. Usamos a mesma
+!!{formula}s contam como verdadeiras em quais de seus pontos. Usamos a mesma
 notação ``o modelo $\mModel{M}$ torna a !!{formula}~$!A$ verdadeira no
-instante~$t$'' para a noção básica da semântica relacional. A relação é
+ponto~$t$'' para a noção básica da semântica relacional. A relação é
 definida indutivamente e, para todos os operadores não modais, é idêntica
 à do caso modal normal.
 
 \begin{defn}\ollabel{defn:tmodels}
-  A \emph{verdade de !!a{formula}~$!A$ em~$t$} em um~$\mModel M$, em símbolos
+  A \emph{verdade de !!a{formula}~$!A$ em~$t$} em um~$\mModel M$, em símbolos:
   $\mSat{M}{!A}[t]$, é definida indutivamente da seguinte maneira:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Nunca $\mSat{M}{\lfalse}[t]$}.}{}
@@ -122,7 +122,7 @@ definida indutivamente e, para todos os operadores não modais, é idêntica
   \end{enumerate} 
 \end{defn}
 
-Com base na semântica, pode-se observar que os operadores $\Ptemp$ e~$\Htemp$ são duais, assim como os
-operadores $\Ftemp$ e $\Gtemp$; portanto, poderíamos definir $\Htemp  !A$ como $\lnot \Ptemp \lnot !A$, e fazer o mesmo com $\Gtemp$ e~$\Ftemp$.
+Com base na semântica, você talvez consiga ver que os operadores $\Ptemp$ e~$\Htemp$ são duais, assim como os
+operadores $\Ftemp$ e $\Gtemp$, de modo que poderíamos definir $\Htemp  !A$ como $\lnot \Ptemp \lnot !A$, e o mesmo com $\Gtemp$ e~$\Ftemp$.
 
 \end{document}
