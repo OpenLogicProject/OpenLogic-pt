@@ -95,7 +95,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   \end{prooftree}
   Pela hipótese indutiva, $!A \land !B$ segue das
   hipóteses !!{undischarged}s~$\Gamma$ de~$\delta_1$. Considere
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}. Precisamos
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Suponha
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Pela nossa hipótese
@@ -204,13 +204,13 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   
 \item A última inferência é \Intro{\lexists}: Exercício.
 
-\item A última inferência é \Elim{\forall}: Exercício.
+\item A última inferência é \Elim{\lforall}: Exercício.
 }{}
 \end{enumerate}
 
 Agora consideremos as possíveis inferências com várias premissas:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} e
-  \Elim{\lexists}}{e \Elim{\lif}}.
+\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, \Elim{\lnot} e
+  \Elim{\lexists}}{\Elim{\lif} e \Elim{\lnot}}.
 \begin{enumerate}
 
 \item A última inferência é \Intro{\land}. $!A \land !B$ é inferida

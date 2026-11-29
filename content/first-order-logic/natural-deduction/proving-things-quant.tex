@@ -36,7 +36,7 @@ Como não há uma regra óbvia para aplicar a $\lnot \lforall[x][!A(x)]$,
 prosseguiremos montando a !!{derivation} de modo que possamos usar a
 regra \Elim{\lexists}. Aqui devemos prestar atenção à condição de
 variável própria e escolher uma constante que não apareça em
-$\lexists[x][!A(x)]$ nem em quaisquer hipóteses das quais esta
+$\lexists[x][\lnot !A(x)]$ nem em quaisquer hipóteses das quais esta
 dependa. (Como, no entanto, nenhum !!{constant} aparece, qualquer
 escolha servirá.)
 \begin{prooftree}
@@ -89,7 +89,7 @@ continuar usando~$a$ para chegarmos a uma contradição.
 É importante, especialmente ao lidar com quantificadores, verificar com
 cuidado neste ponto que a condição de variável própria não foi
 violada. Como a única regra que aplicamos sujeita à condição de
-variável própria foi \Elim{\exists}, e a variável própria~$a$ não
+variável própria foi \Elim{\lexists}, e a variável própria~$a$ não
 ocorre em nenhuma hipótese da qual dependa, esta é uma
 !!{derivation} correta.
 \end{ex}
@@ -124,7 +124,7 @@ aplicaremos essa regra primeiro. Obtemos o seguinte:
 As duas hipóteses com as quais estamos trabalhando compartilham~$!B$.
 Pode ser útil neste ponto aplicar \Elim{\land} para separar~$!B(a)$.
 \begin{prooftree}
-\AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}
+\AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) 
 \land !B(a)}{1}$}
 \RightLabel{\Elim{\land}}

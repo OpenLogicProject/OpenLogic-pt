@@ -81,7 +81,7 @@ existencial, usamos \Elim{\lexists} para derivar a conclusão
 intermediária $\eq[a][b]$.
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]$}
-\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$}
+\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c])]}{2}$}
 \noLine
 \UnaryInfC{$\Discharge{!A(a) \land !A(b)}{1}$}
 \DeduceC{$\eq[a][b]$}
@@ -99,7 +99,7 @@ hipóteses para mostrar que $\eq[a][c]$ e $\eq[b][c]$. Isso requer duas
 !!{derivation}s separadas. A !!{derivation} para $\eq[a][c]$ é a
 seguinte:
 \begin{prooftree}
-\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$}
+\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c])]}{2}$}
 \RightLabel{\Elim{\lforall}}
 \UnaryInfC{$!A(a) \lif \eq[a][c]$}
 \AxiomC{$\Discharge{!A(a) \land !A(b)}{1}$}
