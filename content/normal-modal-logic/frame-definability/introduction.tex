@@ -41,18 +41,18 @@ acessível a partir de~$w$, e $w$ é o único mundo no qual~$p$ é falsa). Por
 outro lado, $p$ é falsa em $w$, de modo que $\Box p \lif p$ é falsa em~$w$.
 
 Isso sugere que devemos introduzir uma notação para estruturas de modelos sem
-uma valoração: nós as chamamos de \emph{frames}. Um frame $\mModel{F}$ é
+uma valoração: nós as chamamos de \emph{quadros}. Um quadro $\mModel{F}$ é
 simplesmente um par $\tuple{W, R}$ formado por um conjunto de mundos com uma
 relação de acessibilidade. Dizemos, então, que todo modelo $\tuple{W, R, V}$
-é \emph{baseado no} frame $\tuple{W, R}$. Reciprocamente, um frame determina
-a classe de modelos nele baseados; e uma classe de frames determina a classe
-de modelos baseados em algum frame da classe. E podemos definir
+é \emph{baseado no} quadro $\tuple{W, R}$. Reciprocamente, um quadro determina
+a classe de modelos nele baseados; e uma classe de quadros determina a classe
+de modelos baseados em algum quadro da classe. E podemos definir
 $\mModel{F} \Entails !A$, a noção de !!a{formula} ser \emph{válida} em um
-frame, da seguinte maneira: $\mSat{M}{!A}$ para todo $\mModel{M}$ baseado
+quadro, da seguinte maneira: $\mSat{M}{!A}$ para todo $\mModel{M}$ baseado
 em~$\mModel{F}$.
 
 Com essa notação, podemos estabelecer relações de correspondência entre
-!!{formula}s e classes de frames: p.ex.,
+!!{formula}s e classes de quadros: p.ex.,
 $\mModel{F} \Entails \Box p \lif p$ se, e somente se, $\mModel{F}$ é
 reflexivo.
 

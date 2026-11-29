@@ -11,12 +11,12 @@
 \olsection{Relações de Equivalência e \Log{S5}}
 
 A lógica modal \Log{S5} é caracterizada como o conjunto de !!{formula}s
-válidas em todos os frames universais, i.e., todo mundo é acessível a partir
+válidas em todos os quadros universais, i.e., todo mundo é acessível a partir
 de todo mundo, inclusive de si mesmo. Nesse cenário, $\Box$ corresponde à
 necessidade e $\Diamond$ à possibilidade: $\Box !A$ é verdadeira se $!A$ é
 verdadeira em \emph{todo} mundo, e $\Diamond !A$ é verdadeira se $!A$ é
 verdadeira em \emph{algum} mundo. Ocorre que \Log{S5} também pode ser
-caracterizada como as !!{formula}s válidas em todos os frames reflexivos,
+caracterizada como as !!{formula}s válidas em todos os quadros reflexivos,
 simétricos e transitivos, i.e., em todas as \emph{relações de equivalência}.
 
 \begin{defn}
@@ -25,8 +25,8 @@ simétricos e transitivos, i.e., em todas as \emph{relações de equivalência}.
   \emph{universal} se, e somente se, $Ruv$ para todos $u,v \in W$.
 \end{defn}
 
-Como \Ax{T}, \Ax{B} e \Ax{4} caracterizam os frames
-reflexivos, simétricos e transitivos, os frames nos quais a relação de
+Como \Ax{T}, \Ax{B} e \Ax{4} caracterizam os quadros
+reflexivos, simétricos e transitivos, os quadros nos quais a relação de
 acessibilidade é uma relação de equivalência são exatamente aqueles nos quais
 as três !!{formula}s são válidas. Ocorre que as relações de equivalência
 também podem ser caracterizadas por outras combinações de !!{formula}s, pois
@@ -62,7 +62,7 @@ equivalentes a combinações de outras condições conhecidas sobre~$R$.
 
 \olref{prop:equivalences} é a contraparte semântica da
 \olref[prf][prs]{prop:S5}, pois fornece uma caracterização equivalente da
-lógica modal dos frames sobre os quais $R$ é uma relação de equivalência (a
+lógica modal dos quadros sobre os quais $R$ é uma relação de equivalência (a
 lógica tradicionalmente chamada de \Log{S5}).
 
 Qual é a relação entre relações universais e relações de equivalência? Embora
@@ -84,20 +84,20 @@ relações de equivalência.
 \end{prop}
 
 \begin{prop}\ollabel{prop:S5=univ}
-  !!^a{formula}~$!A$ é válida em todos os frames
+  !!^a{formula}~$!A$ é válida em todos os quadros
   $\mModel{F} =\tuple{W,R}$ nos quais $R$ é uma relação de equivalência se, e
-  somente se, é válida em todos os frames $\mModel{F} =\tuple{W,R}$ nos quais
-  $R$ é universal. Portanto, a lógica dos frames universais é simplesmente
+  somente se, é válida em todos os quadros $\mModel{F} =\tuple{W,R}$ nos quais
+  $R$ é universal. Portanto, a lógica dos quadros universais é simplesmente
   \Log{S5}.
 \end{prop}
 
 \begin{proof}
   É imediato verificar que uma relação universal~$R$ sobre~$W$ é uma relação
-  de equivalência. Portanto, se $!A$ é válida em todos os frames nos quais
-  $R$ é uma relação de equivalência, então é válida em todos os frames
+  de equivalência. Portanto, se $!A$ é válida em todos os quadros nos quais
+  $R$ é uma relação de equivalência, então é válida em todos os quadros
   universais. Para a outra direção, argumentamos contrapositivamente: suponha
   que $!B$ seja !!a{formula} que falha em um mundo $w$ de um modelo
-  $\mModel{M} = \tuple{W, R, V}$ baseado em um frame $\tuple{W,R}$, no qual
+  $\mModel{M} = \tuple{W, R, V}$ baseado em um quadro $\tuple{W,R}$, no qual
   $R$ é uma relação de equivalência sobre $W$. Assim,
   $\mSat/{M}{!B}[w]$. Defina um modelo
   $\mModel{M}' = \tuple{W', R', V'}$ da seguinte maneira:
@@ -112,7 +112,7 @@ relações de equivalência.
   que, para todo $w' \in W'$: $\mSat{M'}{!A}[w']$ se, e somente se,
   $\mSat{M}{!A}[w']$ para cada $!A$ (isso faz sentido, pois $W' \subseteq W$).
   Em particular, $\mSat/{M'}{!B}[w]$, e $!B$ falha em um modelo baseado em um
-  frame universal.
+  quadro universal.
 \end{proof}
 
 \begin{figure}[t]

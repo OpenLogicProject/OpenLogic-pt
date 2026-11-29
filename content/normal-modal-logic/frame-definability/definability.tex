@@ -8,28 +8,28 @@
 
 \olfileid[pt]{nml}{frd}{def}
 
-\olsection{Definibilidade de Frames}
+\olsection{Definibilidade de Quadros}
 
 Embora as implicações recíprocas do \olref[acc]{thm:soundschemas} falhem,
-elas valem se substituirmos ``modelo'' por ``frame'': para as propriedades
+elas valem se substituirmos ``modelo'' por ``quadro'': para as propriedades
 consideradas no \olref[acc]{thm:soundschemas}, \emph{é} verdade que, se
-!!a{formula} é válida em um \emph{frame}, então a relação de acessibilidade
-desse frame possui a propriedade correspondente. Assim, as !!{formula}s
-consideradas \emph{definem} as classes de frames que possuem a propriedade
+!!a{formula} é válida em um \emph{quadro}, então a relação de acessibilidade
+desse quadro possui a propriedade correspondente. Assim, as !!{formula}s
+consideradas \emph{definem} as classes de quadros que possuem a propriedade
 correspondente.
 
 \begin{defn}
-  Se $\mClass{F}$ é uma classe de frames, dizemos que $!A$
+  Se $\mClass{F}$ é uma classe de quadros, dizemos que $!A$
   \emph{define}~$\mClass{F}$ sse $\mModel{F} \Entails !A$ para todos e
-  somente os frames~$\mModel{F} \in \mClass{F}$.
+  somente os quadros~$\mModel{F} \in \mClass{F}$.
 \end{defn}
 
 Passamos agora a estabelecer os resultados completos de definibilidade para
-frames.
+quadros.
 
 \begin{thm}\ollabel{thm:fullCorrespondence}
 Se a !!{formula} no lado direito da \olref[acc]{tab:five} é válida em um
-frame~$\mModel{F}$, então $\mModel{F}$ possui a propriedade do lado esquerdo.
+quadro~$\mModel{F}$, então $\mModel{F}$ possui a propriedade do lado esquerdo.
 \end{thm}
 
 \begin{proof}
@@ -76,7 +76,7 @@ frame~$\mModel{F}$, então $\mModel{F}$ possui a propriedade do lado esquerdo.
     $\mSat{M}{\Box \Box p}[u]$. Como $Ruv$ e $Rvw$, temos
     $\mSat{M}{p}[w]$; pela definição de~$V$, porém, isso só é possível se
     $Ruw$, como desejado.
-  \item Procedemos contrapositivamente, supondo que o frame
+  \item Procedemos contrapositivamente, supondo que o quadro
     $\mModel{F} = \tuple{W, R}$ não seja euclidiano, e mostramos que ele
     falsifica~\Ax{5}, i.e.,
     $\mModel{F} \Entails/ \Diamond p \lif \Box\Diamond p$. Suponha que existam
@@ -94,7 +94,7 @@ frame~$\mModel{F}$, então $\mModel{F}$ possui a propriedade do lado esquerdo.
 Você perceberá uma diferença entre a prova para \Ax{D} e os demais
 casos: não se fez menção à valoração~$V$. Na prática, provamos que, se
 $\mSat{M}{\Ax{D}}$, então $\mModel{M}$ é serial. Assim, \Ax{D} define a classe
-dos \emph{modelos} seriais, não apenas dos frames.
+dos \emph{modelos} seriais, não apenas dos quadros.
 
 \begin{cor}\ollabel{prop:D-serial}
   Todo modelo no qual \Ax{D} é verdadeira é serial.
@@ -102,13 +102,13 @@ dos \emph{modelos} seriais, não apenas dos frames.
 
 \begin{cor}
 Cada !!{formula} no lado direito da \olref[acc]{tab:five} define a classe de
-frames que possuem a propriedade do lado esquerdo.
+quadros que possuem a propriedade do lado esquerdo.
 \end{cor}
 
 \begin{proof}
   No \olref[acc]{thm:soundschemas}, provamos que, se um modelo possui a
   propriedade da esquerda, a !!{formula} da direita é verdadeira nele.
-  Portanto, se um frame~$\mModel{F}$ possui a propriedade da esquerda, a
+  Portanto, se um quadro~$\mModel{F}$ possui a propriedade da esquerda, a
   !!{formula} da direita é válida em~$\mModel{F}$. No
   \olref{thm:fullCorrespondence}, provamos as implicações recíprocas: se
   !!a{formula} da direita é válida em~$\mModel{F}$, então $\mModel{F}$ possui
@@ -117,28 +117,28 @@ frames que possuem a propriedade do lado esquerdo.
 
 \begin{prob}
 Mostre que, se a !!{formula} no lado direito da
-\olref[nml][frd][acc]{tab:anotherfive} é válida em um frame~$\mModel{F}$,
+\olref[nml][frd][acc]{tab:anotherfive} é válida em um quadro~$\mModel{F}$,
 então $\mModel{F}$ possui a propriedade do lado esquerdo. Para isso, considere
-um frame que \emph{não} satisfaça a propriedade da esquerda e defina uma~$V$
+um quadro que \emph{não} satisfaça a propriedade da esquerda e defina uma~$V$
 adequada, de modo que a !!{formula} da direita seja falsa em algum mundo.
 \end{prob}
 
 \olref{thm:fullCorrespondence} também mostra que as propriedades podem ser
 combinadas: por exemplo, se tanto \Ax{B} como \Ax{4} são válidas
-em~$\mModel{F}$, então o frame é simétrico e transitivo, etc. Muitas lógicas
+em~$\mModel{F}$, então o quadro é simétrico e transitivo, etc. Muitas lógicas
 modais importantes são caracterizadas como o conjunto de !!{formula}s válidas
-em todos os frames que combinam certas propriedades de frames; portanto,
+em todos os quadros que combinam certas propriedades de quadros; portanto,
 podemos caracterizá-las como o conjunto de !!{formula}s válidas em todos os
-frames nos quais são válidas as !!{formula}s definidoras correspondentes. Por
+quadros nos quais são válidas as !!{formula}s definidoras correspondentes. Por
 exemplo, o sistema clássico \Log{S4} é o conjunto de todas as !!{formula}s
-válidas em todos os frames reflexivos e transitivos, i.e., em todos aqueles
+válidas em todos os quadros reflexivos e transitivos, i.e., em todos aqueles
 nos quais tanto \Ax{T} como~\Ax{4} são válidas. \Log{S5} é o conjunto de todas
-as fórmulas válidas em todos os frames reflexivos, simétricos e euclidianos,
+as fórmulas válidas em todos os quadros reflexivos, simétricos e euclidianos,
 i.e., em todos aqueles nos quais \Ax{T}, \Ax{B} e \Ax{5} são válidas.
 
 Relações lógicas entre propriedades de $R$ em geral correspondem a relações
 entre as !!{formula}s definidoras correspondentes. Por exemplo, toda relação
-reflexiva é serial; portanto, sempre que \Ax{T} é válida em um frame, \Ax{D}
+reflexiva é serial; portanto, sempre que \Ax{T} é válida em um quadro, \Ax{D}
 também é. (Note que essa relação \emph{não} é a de consequência.
 Não ocorre que, sempre que $\mSat{M}{\Ax{T}}[w]$, então
 $\mSat{M}{\Ax{D}}[w]$.) Registramos algumas relações desse tipo.
