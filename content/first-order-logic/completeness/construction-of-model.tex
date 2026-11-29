@@ -13,7 +13,7 @@
 \olsection{Construção de um Modelo}
 
 \begin{explain}
-\iftag{FOL}{Por ora, não nos preocupamos com $\eq$, isto é, queremos apenas
+\iftag{FOL}{Por ora, não nos preocupamos com $\eq$, i.e., queremos apenas
   mostrar que um conjunto consistente~$\Gamma$ de !!{sentence}s que não
   contém~$\eq$ é satisfatível. Primeiro estendemos~$\Gamma$ a um conjunto
   consistente, !!{complete} e saturado~$\Gamma^*$.  Nesse
@@ -22,7 +22,7 @@
   cada !!{constant} a si mesmo e nos asseguramos de que, mais geralmente, para
   todo termo fechado~$t$, $\Value{t}{M(\Gamma^*)} = t$.  Aos
   !!{predicate}s são atribuídas extensões de tal forma que uma !!{sentence}
-  atômica é verdadeira em $\Struct{M(\Gamma^*)}$ se e somente se está
+  atômica é verdadeira em $\Struct{M(\Gamma^*)}$ sse está
   em~$\Gamma^*$.  Isso obviamente tornará verdadeiras em $\Struct{M(\Gamma^*)}$ todas as
   !!{sentence}s atômicas em~$\Gamma^*$. As demais
   são verdadeiras desde que o $\Gamma^*$ com que começamos seja consistente,
@@ -54,7 +54,7 @@ definida como segue:
 \item Se $R$ é um !!{predicate} de $n$ lugares, então
   \[
   \tuple{t_1, \dots,
-  t_n} \in \Assign{R}{M(\Gamma^*)} \text{ se e somente se } \Atom{R}{t_1, \dots,
+  t_n} \in \Assign{R}{M(\Gamma^*)} \text{ sse } \Atom{R}{t_1, \dots,
     t_n} \in \Gamma^*.
   \]
 \end{enumerate}
@@ -77,7 +77,7 @@ Verificaremos agora que de fato temos $\Value{t}{M(\Gamma^*)} = t$.
 
 \begin{lem} 
 \ollabel{lem:val-in-termmodel} Seja $\Struct M(\Gamma^*)$ o modelo de termos
-de \olref{defn:termmodel}; então $\Value{t}{M(\Gamma^*)} = t$.
+da \olref{defn:termmodel}; então $\Value{t}{M(\Gamma^*)} = t$.
 \end{lem}
 \begin{proof} 
  A prova é por indução sobre $t$, onde o caso base, quando $t$
@@ -115,11 +115,11 @@ e, assim, por indução, isto vale para todo termo fechado~$t$.
 
 \begin{prop}
 \ollabel{prop:quant-termmodel}
-Seja $\Struct M(\Gamma^*)$ o modelo de termos de \olref{defn:termmodel}.
+Seja $\Struct M(\Gamma^*)$ o modelo de termos da \olref{defn:termmodel}.
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{$\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ se e somente se
+\tagitem{prvEx}{$\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ sse
   $\Sat{M(\Gamma^*)}{!A(t)}$ para pelo menos um termo fechado~$t$.}{}
-\tagitem{prvAll}{$\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ se e somente se
+\tagitem{prvAll}{$\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ sse
   $\Sat{M(\Gamma^*)}{!A(t)}$ para todo termo fechado~$t$.}{}
 \end{tagenumerate}
 \end{prop}
@@ -127,28 +127,28 @@ Seja $\Struct M(\Gamma^*)$ o modelo de termos de \olref{defn:termmodel}.
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{%
-  \iftag{probEx}{Exercício.}{Por \olref[syn][ass]{prop:sat-quant},
-    $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ se e somente se, para pelo menos uma
+  \iftag{probEx}{Exercício.}{Pela \olref[syn][ass]{prop:sat-quant},
+    $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ sse para pelo menos uma
     atribuição de variáveis~$s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Como
     $\Domain{M(\Gamma^*)}$ consiste nos termos fechados de~$\Lang{L}$,
-    este é o caso se e somente se há pelo menos um termo fechado~$t$ tal
-    que $s(x) = t$ e $\Sat{M(\Gamma^*)}{!A(x)}[s]$.  Por
+    este é o caso sse há pelo menos um termo fechado~$t$ tal
+    que $s(x) = t$ e $\Sat{M(\Gamma^*)}{!A(x)}[s]$.  Pela
     \olref[fol][syn][ext]{prop:ext-formulas},
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ se e somente se $\Sat{M(\Gamma^*)}{!A(t)}[s]$,
-    onde $s(x) = t$.  Por \olref[fol][syn][ass]{prop:sentence-sat-true},
-    $\Sat{M(\Gamma^*)}{!A(t)}[s]$ se e somente se $\Sat{M(\Gamma^*)}{!A(t)}$,
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ sse $\Sat{M(\Gamma^*)}{!A(t)}[s]$,
+    onde $s(x) = t$.  Pela \olref[fol][syn][ass]{prop:sentence-sat-true},
+    $\Sat{M(\Gamma^*)}{!A(t)}[s]$ sse $\Sat{M(\Gamma^*)}{!A(t)}$,
     já que $!A(t)$ é uma sentença.}}{}
 \tagitem{prvAll}{%
-  \iftag{probAll}{Exercício.}{Por \olref[syn][ass]{prop:sat-quant},
-    $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ se e somente se, para toda
+  \iftag{probAll}{Exercício.}{Pela \olref[syn][ass]{prop:sat-quant},
+    $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ sse para toda
     atribuição de variáveis $s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Lembre que
     $\Domain{M(\Gamma^*)}$ consiste nos termos fechados de~$\Lang{L}$,
     de modo que, para todo termo fechado~$t$, $s(x) = t$ é uma tal atribuição de
     variáveis, e, para qualquer atribuição de variáveis, $s(x)$ é algum termo
-    fechado~$t$.  Por \olref[fol][syn][ext]{prop:ext-formulas},
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ se e somente se $\Sat{M(\Gamma^*)}{!A(t)}[s]$,
-    onde $s(x) = t$.  Por \olref[fol][syn][ass]{prop:sentence-sat-true},
-    $\Sat{M(\Gamma^*)}{!A(t)}[s]$ se e somente se $\Sat{M(\Gamma^*)}{!A(t)}$,
+    fechado~$t$.  Pela \olref[fol][syn][ext]{prop:ext-formulas},
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ sse $\Sat{M(\Gamma^*)}{!A(t)}[s]$,
+    onde $s(x) = t$.  Pela \olref[fol][syn][ass]{prop:sentence-sat-true},
+    $\Sat{M(\Gamma^*)}{!A(t)}[s]$ sse $\Sat{M(\Gamma^*)}{!A(t)}$,
     já que $!A(t)$ é uma sentença.}}{}
 \end{tagenumerate}
 \end{proof}
@@ -156,13 +156,13 @@ Seja $\Struct M(\Gamma^*)$ o modelo de termos de \olref{defn:termmodel}.
 
 \tagprob[FOL]{probEx,probAll}
 \begin{prob}
-Complete a prova de \olref[fol][com][mod]{prop:quant-termmodel}.
+Complete a prova da \olref[fol][com][mod]{prop:quant-termmodel}.
 \end{prob}
 \tagendprob
 
 \begin{lem}[Lema da Verdade]
 \ollabel{lem:truth} \iftag{FOL}{Suponha que $!A$ não contenha~$\eq$. Então}{}
-$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ se e somente se $!A \in \Gamma^*$.
+$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ sse $!A \in \Gamma^*$.
 \end{lem}
 
 \begin{proof}
@@ -180,48 +180,48 @@ Provamos ambas as direções simultaneamente e por indução sobre $!A$.
     $\Gamma^* \Proves \ltrue$.}}{}
 
 \tagitem{FOL}{\indcase{!A}{R(t_1, \dots, t_n)}
-  {$\Sat{M(\Gamma^*)}{\Atom{R}{t_1, \dots, t_n}}$ se e somente se $\tuple{t_1,
+  {$\Sat{M(\Gamma^*)}{\Atom{R}{t_1, \dots, t_n}}$ sse $\tuple{t_1,
       \dots, t_n} \in \Assign{R}{M(\Gamma^*)}$ (pela definição de
-    satisfação) se e somente se $R(t_1, \dots, t_n) \in \Gamma^*$ (pela
+    satisfação) sse $R(t_1, \dots, t_n) \in \Gamma^*$ (pela
     construção de $\Struct
-    M(\Gamma^*)$).}}{\indcase{!A}{p}{$\pSat{v(\Gamma^*)}{p}$ se e somente se
+    M(\Gamma^*)$).}}{\indcase{!A}{p}{$\pSat{v(\Gamma^*)}{p}$ sse
     $\pAssign v(\Gamma^*)(p) = \True$ (pela definição de
-    satisfação) se e somente se $p \in \Gamma^*$ (pela construção de
+    satisfação) sse $p \in \Gamma^*$ (pela construção de
     $\pAssign v(\Gamma^*)$).}}
 
 \tagitem{prvNot}{%
   \indcase{!A}{\lnot !B}
-    {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$ se e somente se
+    {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$ sse
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$ (por
     definição de satisfação). Por hipótese de indução,
-    $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$ se e somente se
+    $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$ sse
     $!B \notin \Gamma^*$. Como $\Gamma^*$ é consistente e
     !!{complete}, $!B
-    \notin \Gamma^*$ se e somente se $\lnot !B \in \Gamma^*$.}}{}
+    \notin \Gamma^*$ sse $\lnot !B \in \Gamma^*$.}}{}
 
 \tagitem{prvAnd}{%
 \iftag{probAnd}{%
   \indcase!{!A}{!B \land !C}{}}{%
   \indcase{!A}{!B \land
     !C}{$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$
-    se e somente se temos ambos
+    sse temos ambos
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ e
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ (por
-    definição de satisfação) se e somente se $!B \in \Gamma^*$ e $!C \in
-    \Gamma^*$ (pela hipótese de indução). Por
+    definição de satisfação) sse $!B \in \Gamma^*$ e $!C \in
+    \Gamma^*$ (pela hipótese de indução). Pela
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-and}, este é o caso
-    se e somente se $(!B \land !C) \in \Gamma^*$.}}}{}
+    sse $(!B \land !C) \in \Gamma^*$.}}}{}
 
 \tagitem{prvOr}{%
 \iftag{probOr}{%
   \indcase!{!A}{!B \lor !C}{}}{%
   \indcase{!A}{!B \lor !C}
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$
-    se e somente se $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ ou
+    sse $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ ou
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ (por
-    definição de satisfação) se e somente se $!B \in \Gamma^*$ ou $!C \in
-    \Gamma^*$ (por hipótese de indução). Este é o caso se e somente se $(!B
-    \lor !C) \in \Gamma^*$ (por
+    definição de satisfação) sse $!B \in \Gamma^*$ ou $!C \in
+    \Gamma^*$ (por hipótese de indução). Este é o caso sse $(!B
+    \lor !C) \in \Gamma^*$ (pela
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-or}).}}}{}
   
 \tagitem{prvIf}{%
@@ -229,32 +229,32 @@ Provamos ambas as direções simultaneamente e por indução sobre $!A$.
   \indcase!{!A}{!B \lif !C}{}}{%
   \indcase{!A}{!B \lif !C}
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$
-    se e somente se $\iftag{FOL}{\Sat/{M(\Gamma^*)}}{\pSat/{v(\Gamma^*)}}{!B}$ ou $\iftag{FOL}{\Sat{M (\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ (por
-    definição de satisfação) se e somente se $!B \notin \Gamma^*$ ou $!C \in
-    \Gamma^*$ (por hipótese de indução). Este é o caso se e somente se $(!B
-    \lif !C) \in \Gamma^*$ (por
+    sse $\iftag{FOL}{\Sat/{M(\Gamma^*)}}{\pSat/{v(\Gamma^*)}}{!B}$ ou $\iftag{FOL}{\Sat{M (\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ (por
+    definição de satisfação) sse $!B \notin \Gamma^*$ ou $!C \in
+    \Gamma^*$ (por hipótese de indução). Este é o caso sse $(!B
+    \lif !C) \in \Gamma^*$ (pela
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}).}}}{}
 
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
-    \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ se e somente se
+    \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ sse
       $\Sat{M(\Gamma^*)}{!B(t)}$ para todos os termos~$t$
       (\olref{prop:quant-termmodel}).  Por hipótese de indução, este
-      é o caso se e somente se $!B(t) \in \Gamma^*$ para todos os termos~$t$; por
+      é o caso sse $!B(t) \in \Gamma^*$ para todos os termos~$t$; pela
       \olref[hen]{prop:saturated-instances}, isto, por sua vez, é o caso
-      se e somente se $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}
+      sse $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
-    \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ se e somente se
+    \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ sse
       $\Sat{M(\Gamma^*)}{!B(t)}$ para pelo menos um termo~$t$
       (\olref{prop:quant-termmodel}).  Por hipótese de indução, este
-      é o caso se e somente se $!B(t) \in \Gamma^*$ para pelo menos um termo~$t$.
-      Por \olref[hen]{prop:saturated-instances}, isto, por sua vez, é o
-      caso se e somente se $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
+      é o caso sse $!B(t) \in \Gamma^*$ para pelo menos um termo~$t$.
+      Pela \olref[hen]{prop:saturated-instances}, isto, por sua vez, é o
+      caso sse $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}
 \end{enumerate}
 \end{proof}
@@ -263,7 +263,7 @@ Provamos ambas as direções simultaneamente e por indução sobre $!A$.
 \tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
 
 \begin{prob}
-Complete a prova de \olref[fol][com][mod]{lem:truth}.
+Complete a prova do \olref[fol][com][mod]{lem:truth}.
 \end{prob}
 
 \tagendprob
@@ -271,7 +271,7 @@ Complete a prova de \olref[fol][com][mod]{lem:truth}.
 \tagprob[notFOL]{probOr,probAnd,probIf}
 
 \begin{prob}
-Complete a prova de \olref[pl][com][mod]{lem:truth}.
+Complete a prova do \olref[pl][com][mod]{lem:truth}.
 \end{prob}
 
 \tagendprob

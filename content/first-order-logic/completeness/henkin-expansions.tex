@@ -38,7 +38,7 @@ $\Obj d_1$, \dots, então $\Gamma$ é consistente em~$\Lang L'$.
 
 \begin{defn}[Conjunto saturado]
 Um conjunto $\Gamma$ de !!{formula}s de uma linguagem $\Lang {L}$ é
-\emph{saturado} se e somente se, para cada !!{formula}~$!A(x) \in \Frm[L]$ com uma
+\emph{saturado} sse para cada !!{formula}~$!A(x) \in \Frm[L]$ com uma
 !!{variable} livre~$x$, existe !!a{constant}~$c \in \Lang{L}$ tal
 que
 \iftag{prvEx}
@@ -50,7 +50,7 @@ A definição a seguir será usada na prova do próximo teorema.
 
 \begin{defn}
 \ollabel{defn:henkin-exp}
-Seja $\Lang L'$ como em \olref{prop:lang-exp}.  Fixe uma enumeração
+Seja $\Lang L'$ como na \olref{prop:lang-exp}.  Fixe uma enumeração
 $!A_0(x_0)$, $!A_1(x_1)$, \dots de todas as !!{formula}s~$!A_i(x_i)$
 de~$\Lang L'$ nas quais uma variável ($x_i$) ocorre livre.  Definimos
 as !!{sentence}s~$!D_n$ por indução sobre~$n$.
@@ -76,14 +76,14 @@ consistente~$\Gamma'$.
 \begin{proof}
 Dado um conjunto consistente de sentenças~$\Gamma$ em uma linguagem~$\Lang{L}$,
 expanda a linguagem adicionando um conjunto !!{denumerable} de novos
-!!{constant}s para formar~$\Lang{L'}$.  Por \olref{prop:lang-exp}, $\Gamma$
+!!{constant}s para formar~$\Lang{L'}$.  Pela \olref{prop:lang-exp}, $\Gamma$
 ainda é consistente na linguagem mais rica.  Além disso, seja $!D_i$ como
-em \olref{defn:henkin-exp}.  Seja
+na \olref{defn:henkin-exp}.  Seja
 \begin{align*}
 \Gamma_0 & = \Gamma \\
 \Gamma_{n+1} & = \Gamma_n \cup \{!D_n \}
 \end{align*}
-isto é, $\Gamma_{n+1} = \Gamma \cup \{ !D_0, \dots, !D_n \}$, e seja
+i.e., $\Gamma_{n+1} = \Gamma \cup \{ !D_0, \dots, !D_n \}$, e seja
 $\Gamma' = \bigcup_{n} \Gamma_n$.  $\Gamma'$ é claramente saturado.
 
 Se $\Gamma'$ fosse inconsistente, então, para algum $n$, $\Gamma_n$ seria
@@ -149,9 +149,9 @@ $\Gamma_n \cup \{ !D_n\}$ é consistente.
 \begin{explain}
 Mostraremos agora que conjuntos \emph{completos}, consistentes que são
 saturados têm a propriedade de que \iftag{prvAll}{contêm uma
-  !!{sentence} universalmente quantificada se e somente se contêm todas as suas
+  !!{sentence} universalmente quantificada sse contêm todas as suas
   instâncias}{}\iftag{defAll,defEx}{}{ e }\iftag{prvAll}{contêm uma
-  !!{sentence} existencialmente quantificada se e somente se contêm pelo menos uma
+  !!{sentence} existencialmente quantificada sse contêm pelo menos uma
   instância}{}. Usaremos isso para mostrar que a !!{structure} que
 geraremos a partir de um conjunto completo, consistente, saturado torna todas as suas
 sentenças quantificadas verdadeiras.
@@ -160,9 +160,9 @@ sentenças quantificadas verdadeiras.
 \begin{prop}\ollabel{prop:saturated-instances}
 Suponha que $\Gamma$ seja completo, consistente e saturado.
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ se e somente se $!A(t) \in \Gamma$
+\tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ sse $!A(t) \in \Gamma$
   para pelo menos um termo fechado~$t$.}{}
-\tagitem{prvAll}{$\lforall[x][!A(x)] \in \Gamma$ se e somente se $!A(t) \in \Gamma$
+\tagitem{prvAll}{$\lforall[x][!A(x)] \in \Gamma$ sse $!A(t) \in \Gamma$
   para todo termo fechado~$t$.}{}
 \end{tagenumerate}
 \end{prop}
@@ -180,7 +180,7 @@ Suponha que $\Gamma$ seja completo, consistente e saturado.
 
     Para a outra direção, a saturação não é necessária: Suponha
     $!A(t) \in \Gamma$. Então $\Gamma \Proves \lexists[x][!A(x)]$ por
-      \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}}, item~(1). Por
+      \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}}, item~(1). Pela
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in},
     $\lexists[x][!A(x)] \in \Gamma$.}}{}
   \tagitem{prvAll}{%
@@ -205,7 +205,7 @@ Suponha que $\Gamma$ seja completo, consistente e saturado.
       $\lforall[x][!A(x)] \in \Gamma$.  Então $\Gamma \Proves !A(t)$
       por
       \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}},
-      item~(2). Obtemos $!A(t) \in \Gamma$ por
+      item~(2). Obtemos $!A(t) \in \Gamma$ pela
       \olref[ccs]{prop:ccs}.}}{}
   \end{tagenumerate}
 \end{proof}

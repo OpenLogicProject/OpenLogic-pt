@@ -16,10 +16,10 @@ Podemos provar o Teorema da Compacidade diretamente, sem apelar ao
 Teorema da Completude, usando as mesmas ideias da prova do
 teorema da completude.  Na prova do Teorema da Completude,
 começamos com um conjunto~$\Gamma$ consistente de !!{sentence}s,
-expandimos-o para um conjunto~$\Gamma^*$ de !!{sentence}s consistente\iftag{FOL}{, saturado,}{} e
-!!{complete}, e então mostramos que no
-\iftag{FOL}{modelo de termos~$\Struct{M(\Gamma^*)}$}{!!{valuation}~$\pAssign{v(\Gamma^*)}$}
-construído a partir de $\Gamma^*$, todas as !!{sentence}s de~$\Gamma$ são verdadeiras,
+expandimo-lo para um conjunto~$\Gamma^*$ de !!{sentence}s consistente\iftag{FOL}{, saturado,}{} e
+!!{complete}, e então mostramos que
+\iftag{FOL}{no modelo de termos~$\Struct{M(\Gamma^*)}$ construído}{na !!{valuation}~$\pAssign{v(\Gamma^*)}$ construída}
+a partir de $\Gamma^*$, todas as !!{sentence}s de~$\Gamma$ são verdadeiras,
 de modo que $\Gamma$ é satisfatível.
 
 Podemos usar o mesmo método para mostrar que um conjunto finitamente
@@ -32,12 +32,12 @@ substituindo ``consistente'' por ``finitamente satisfatível''.
 Suponha que $\Gamma$ é !!{complete} e finitamente satisfatível. Então:
 \begin{enumerate}
 \tagitem{prvAnd}{$(!A \land !B) \in \Gamma$
-  se, e somente se, tanto $!A \in \Gamma$ quanto $!B \in \Gamma$.}{}
+  sse tanto $!A \in \Gamma$ quanto $!B \in \Gamma$.}{}
 
-\tagitem{prvOr}{$(!A \lor !B) \in \Gamma$ se, e somente se,
+\tagitem{prvOr}{$(!A \lor !B) \in \Gamma$ sse
   $!A \in \Gamma$ ou $!B \in \Gamma$.}{}
 
-\tagitem{prvIf}{$(!A \lif !B) \in \Gamma$ se, e somente se,
+\tagitem{prvIf}{$(!A \lif !B) \in \Gamma$ sse
   $!A \notin \Gamma$ ou $!B \in \Gamma$.}{}
 \end{enumerate}
 \end{prop}
@@ -73,9 +73,9 @@ Prove \olref[fol][com][cpd]{lem:fsat-henkin}. (Dica: o passo crucial
 \begin{prop}\ollabel{prop:fsat-instances}
 Suponha que $\Gamma$ é completo, finitamente satisfatível e saturado.
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ se, e somente se, $!A(t) \in \Gamma$
+\tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ sse $!A(t) \in \Gamma$
   para pelo menos um termo fechado~$t$.}{}
-\tagitem{prvAll}{$\lforall[x][!A(x)] \in \Gamma$ se, e somente se, $!A(t) \in \Gamma$
+\tagitem{prvAll}{$\lforall[x][!A(x)] \in \Gamma$ sse $!A(t) \in \Gamma$
   para todos os termos fechados~$t$.}{}
 \end{tagenumerate}
 \end{prop}
@@ -89,8 +89,8 @@ Prove \olref[fol][com][cpd]{prop:fsat-instances}.
 
 \begin{lem}
 \ollabel{lem:fsat-lindenbaum} Todo conjunto finitamente satisfatível~$\Gamma$
-pode ser estendido a um conjunto !!{complete} e finitamente satisfatível
-~$\Gamma^*$.
+pode ser estendido a um conjunto !!{complete} e finitamente
+satisfatível~$\Gamma^*$.
 \end{lem}
 
 \tagprob{FOL}
@@ -124,14 +124,14 @@ tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para todo $!A \in \Gamma$.
 satisfaz todo subconjunto finito de~$\Gamma$, de modo que $\Gamma$ é finitamente
 satisfatível.
 
-Agora suponha que $\Gamma$ é finitamente satisfatível.\iftag{FOL}{ Por
+Agora suponha que $\Gamma$ é finitamente satisfatível.\iftag{FOL}{ Pelo
   \olref{lem:fsat-henkin}, há um conjunto finitamente satisfatível e saturado
-  $\Gamma' \supseteq \Gamma$.}{} Por \olref{lem:fsat-lindenbaum},
+  $\Gamma' \supseteq \Gamma$.}{} Pelo \olref{lem:fsat-lindenbaum},
 $\iftag{FOL}{\Gamma'}{\Gamma}$ pode ser estendido a um conjunto !!{complete} e
 finitamente satisfatível~$\Gamma^*$\iftag{FOL}{, e $\Gamma^*$ ainda é
-  saturado}{}. Construa o \iftag{FOL}{modelo de termos
-  ~$\Struct{M(\Gamma^*)}$}{!!{valuation}~$\pAssign{v(\Gamma^*)}$}
-como em \olref[mod]{defn:termmodel}.\iftag{FOL}{ Note que
+  saturado}{}. Construa \iftag{FOL}{o modelo de
+  termos~$\Struct{M(\Gamma^*)}$}{a !!{valuation}~$\pAssign{v(\Gamma^*)}$}
+como na \olref[mod]{defn:termmodel}.\iftag{FOL}{ Note que
 \olref[mod]{prop:quant-termmodel} não dependeu do fato de que
 $\Gamma^*$ é consistente (ou !!{complete} ou saturado, aliás), mas apenas do fato de que $\Struct{M(\Gamma^*)}$ é coberta.}{}
 A prova do Lema da Verdade (\olref[mod]{lem:truth}) funciona se
@@ -144,7 +144,7 @@ substituirmos referências a \olref[ccs]{prop:ccs}\iftag{FOL}{ e
 \begin{prob}
 Escreva a prova completa do Lema da Verdade
 (\olref[fol][com][mod]{lem:truth}) na versão necessária para a
-prova de \olref[fol][com][cpd]{thm:compactness-direct}.
+prova do \olref[fol][com][cpd]{thm:compactness-direct}.
 \end{prob}
 \tagendprob
 
@@ -152,7 +152,7 @@ prova de \olref[fol][com][cpd]{thm:compactness-direct}.
 \begin{prob}
 Escreva a prova completa do Lema da Verdade
 (\olref[pl][com][mod]{lem:truth}) na versão necessária para a
-prova de \olref[pl][com][cpd]{thm:compactness-direct}.
+prova do \olref[pl][com][cpd]{thm:compactness-direct}.
 \end{prob}
 \tagendprob
 

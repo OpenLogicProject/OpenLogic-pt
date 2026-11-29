@@ -15,7 +15,7 @@
 
 \begin{defn}[Conjunto maximamente consistente]
 \ollabel{mcs}
-Um conjunto~$\Gamma$ de !!{sentence}s é \emph{maximamente consistente} se e somente se
+Um conjunto~$\Gamma$ de !!{sentence}s é \emph{maximamente consistente} sse
 \begin{enumerate}
 \item $\Gamma$ é consistente, e
 \item se $\Gamma \subsetneq \Gamma'$, então $\Gamma'$ é inconsistente.
@@ -24,7 +24,7 @@ Um conjunto~$\Gamma$ de !!{sentence}s é \emph{maximamente consistente} se e som
 
 \begin{explain}
 Uma definição alternativa, equivalente à anterior, é: um conjunto $\Gamma$ de
-sentenças é \emph{maximamente consistente} se e somente se
+sentenças é \emph{maximamente consistente} sse
 \begin{enumerate}
 \item $\Gamma$ é consistente, e
 \item Se $\Gamma \cup \{ !A \}$ é consistente, então $!A \in \Gamma$.
@@ -46,7 +46,7 @@ interpretação dos !!{predicate}s é definida de acordo com quais !!{sentence}s
 atômicas estão em~$\Gamma^*$. Pode-se então mostrar que esta !!{structure}
 torna verdadeiras todas as !!{sentence}s em~$\Gamma^*$ (e, portanto, também em $\Gamma$).
 A prova deste último fato requer que $\lnot !A \in
-\Gamma^*$ se e somente se $!A \notin \Gamma^*$, $(!A \lor !B) \in \Gamma^*$ se e somente se $!A
+\Gamma^*$ sse $!A \notin \Gamma^*$, $(!A \lor !B) \in \Gamma^*$ sse $!A
 \in \Gamma^*$ ou $!B \in \Gamma^*$, etc.
 \end{explain}
 
@@ -61,12 +61,12 @@ Suponha que $\Gamma$ seja maximamente consistente. Então:
   \Gamma$ ou $\lnot !A \in \Gamma$.
 
 \tagitem{prvAnd}{\ollabel{prop:mcs-and} $(!A \land !B) \in \Gamma$
-  se e somente se $!A \in \Gamma$ e $!B \in \Gamma$.}{}
+  sse $!A \in \Gamma$ e $!B \in \Gamma$.}{}
 
-\tagitem{prvOr}{\ollabel{prop:mcs-or} $(!A \lor !B) \in \Gamma$ se e somente se
+\tagitem{prvOr}{\ollabel{prop:mcs-or} $(!A \lor !B) \in \Gamma$ sse
   $!A \in \Gamma$ ou $!B \in \Gamma$.}{}
 
-\tagitem{prvIf}{\ollabel{prop:mcs-if} $(!A \lif !B) \in \Gamma$ se e somente se
+\tagitem{prvIf}{\ollabel{prop:mcs-if} $(!A \lif !B) \in \Gamma$ sse
   $!A \notin \Gamma$ ou $!B \in \Gamma$.}{}
 \end{enumerate}
 \end{prop}
@@ -88,36 +88,36 @@ $\Gamma$ é consistente. Logo, não pode ser o caso que $!A \notin
 
 \item Para qualquer $!A$, ou $!A \in \Gamma$ ou $\lnot !A \in \Gamma$.
 
-Suponha, ao contrário, que para algum~$!A$ ambos $!A \notin \Gamma$ e
+Suponha, ao contrário, que para algum~$!A$ tanto $!A \notin \Gamma$ quanto
 $\lnot !A \notin \Gamma$. Como $\Gamma$ é maximamente consistente,
 $\Gamma \cup \{!A\}$ e $\Gamma \cup \{\lnot !A\}$ são ambos
 inconsistentes, logo $\Gamma \cup \{!A\} \Proves \lfalse$ e $\Gamma \cup
 \{\lnot !A\} \Proves \lfalse$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-exhaustive},prfND/{fol:ntd:prv:prop:provability-exhaustive}},
-$\Gamma$ é inconsistente, uma contradição. Logo, não pode haver tal
-!!a{sentence}~$!A$ e, para todo $!A$, $!A \in \Gamma$ ou $\lnot !A
+$\Gamma$ é inconsistente, uma contradição. Logo, não pode haver
+!!a{sentence}~$!A$ assim e, para todo $!A$, $!A \in \Gamma$ ou $\lnot !A
 \in \Gamma$.
 
 \tagitem{defAnd}{}{%
 \iftag{probAnd}{Exercício.}{%
-$(!A \land !B) \in \Gamma$ se e somente se $!A \in \Gamma$ e $!B \in \Gamma$:
+$(!A \land !B) \in \Gamma$ sse $!A \in \Gamma$ e $!B \in \Gamma$:
 
 Para a direção direta, suponha $(!A \land !B) \in \Gamma$. Então
 $\Gamma \Proves !A \land !B$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-land-left},prfND/{fol:ntd:prv:prop:provability-land-left}},
-$\Gamma \Proves !A$ e $\Gamma \Proves !B$. Por
+$\Gamma \Proves !A$ e $\Gamma \Proves !B$. Pela
 \olref{prop:mcs-prov-in}, $!A \in \Gamma$ e $!B \in \Gamma$, como
 requerido.
 
 Para a direção reversa, sejam $!A \in \Gamma$ e $!B \in
 \Gamma$. Então $\Gamma \Proves !A$ e $\Gamma \Proves !B$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}},
-$\Gamma \Proves !A \land !B$. Por \olref{prop:mcs-prov-in}, $(!A \land
+$\Gamma \Proves !A \land !B$. Pela \olref{prop:mcs-prov-in}, $(!A \land
 !B) \in \Gamma$.}}
 
 \tagitem{defOr}{}{%
 \iftag{probOr}{Exercício.}{%
-$(!A \lor !B) \in \Gamma$ se e somente se $!A \in \Gamma$ ou $!B \in \Gamma$.
+$(!A \lor !B) \in \Gamma$ sse $!A \in \Gamma$ ou $!B \in \Gamma$.
 
 Para a contrapositiva da direção direta, suponha que $!A
 \notin \Gamma$ e $!B \notin \Gamma$. Queremos mostrar que $(!A \lor
@@ -131,37 +131,37 @@ $\Gamma \cup \{(!A \lor !B)\}$ é inconsistente. Logo, $(!A \lor !B)
 Para a direção reversa, suponha que $!A \in \Gamma$ ou $!B \in
 \Gamma$. Então $\Gamma \Proves !A$ ou $\Gamma \Proves !B$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}},
-$\Gamma \Proves !A \lor !B$. Por \olref{prop:mcs-prov-in}, $(!A \lor
+$\Gamma \Proves !A \lor !B$. Pela \olref{prop:mcs-prov-in}, $(!A \lor
 !B) \in \Gamma$, como requerido.}}
 
 \tagitem{defIf}{}{%
 \iftag{probIf}{Exercício.}{%
-$(!A \lif !B) \in \Gamma$ se e somente se $!A \notin \Gamma$ ou $!B \in \Gamma$:
+$(!A \lif !B) \in \Gamma$ sse $!A \notin \Gamma$ ou $!B \in \Gamma$:
 
 Para a direção direta, seja $(!A \lif !B) \in \Gamma$ e suponha,
 ao contrário, que $!A \in \Gamma$ e $!B \notin \Gamma$. Sob essas
 suposições, $\Gamma \Proves !A \lif !B$ e $\Gamma \Proves !A$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}},
-$\Gamma \Proves !B$. Mas então, por \olref{prop:mcs-prov-in}, $!B \in
+$\Gamma \Proves !B$. Mas então, pela \olref{prop:mcs-prov-in}, $!B \in
 \Gamma$, contradizendo a suposição de que $!B \notin \Gamma$.
 
 Para a direção reversa, considere primeiro o caso em que $!A \notin
-\Gamma$. Por \olref{prop:mcs-either-or}, $\lnot !A \in \Gamma$ e
+\Gamma$. Pela \olref{prop:mcs-either-or}, $\lnot !A \in \Gamma$ e
 portanto $\Gamma \Proves \lnot !A$. Por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
-$\Gamma \Proves !A \lif !B$. Novamente por \olref{prop:mcs-prov-in}, obtemos
+$\Gamma \Proves !A \lif !B$. Novamente pela \olref{prop:mcs-prov-in}, obtemos
 que $(!A \lif !B) \in \Gamma$, como requerido.
 
 Agora considere o caso em que $!B \in \Gamma$. Então $\Gamma \Proves !B$
 e por
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
-$\Gamma \Proves !A \lif !B$. Por \olref{prop:mcs-prov-in}, $(!A \lif
+$\Gamma \Proves !A \lif !B$. Pela \olref{prop:mcs-prov-in}, $(!A \lif
 !B) \in \Gamma$.}}
 \end{enumerate}
 \end{proof}
 
 \begin{prob}
-Complete a prova de \olref[fol][com][mcs]{prop:mcs}.
+Complete a prova da \olref[fol][com][mcs]{prop:mcs}.
 \end{prob}
 
 \end{document}

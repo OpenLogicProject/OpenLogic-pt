@@ -23,20 +23,20 @@ surge, por assim dizer, do número infinito.  O teorema da compacidade
 diz que tal cenário pode ser descartado: não existem
 conjuntos infinitos insatisfatíveis de !!{sentence}s tais que cada subconjunto finito
 deles seja satisfatível. Como o teorema da completude, ele tem uma versão
-relacionada à consequência lógica: se um conjunto infinito de !!{sentence}s implica
-algo, então já um subconjunto finito o implica.
+relacionada à consequência lógica: se algo é consequência de um conjunto infinito de
+!!{sentence}s, então já é consequência de um subconjunto finito.
 
 \begin{defn}
-  Um conjunto $\Gamma$ de !!{formula}s é \emph{finitamente satisfatível} se e somente se todo $\Gamma_0 \subseteq \Gamma$ finito é satisfatível.
+  Um conjunto $\Gamma$ de !!{formula}s é \emph{finitamente satisfatível} sse todo $\Gamma_0 \subseteq \Gamma$ finito é satisfatível.
 \end{defn}
 
 \begin{thm}[Teorema da Compacidade]
 \ollabel{thm:compactness}
 O seguinte vale para quaisquer sentenças $\Gamma$ e $!A$:
 \begin{enumerate}
-  \item $\Gamma \Entails !A$ se e somente se existe um $\Gamma_0
+  \item $\Gamma \Entails !A$ sse existe um $\Gamma_0
     \subseteq \Gamma$ finito tal que $\Gamma_0 \Entails !A$.
-  \item $\Gamma$ é satisfatível se e somente se é finitamente
+  \item $\Gamma$ é satisfatível sse é finitamente
     satisfatível.
 \end{enumerate}
 \end{thm}
@@ -77,13 +77,13 @@ consistente, ele é satisfatível.
 
 \tagprob{FOL}
 \begin{prob}
-Prove (1) de \olref[fol][com][com]{thm:compactness}.
+Prove (1) do \olref[fol][com][com]{thm:compactness}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Prove (1) de \olref[pl][com][com]{thm:compactness}.
+Prove (1) do \olref[pl][com][com]{thm:compactness}.
 \end{prob}
 \tagendprob
 
@@ -98,13 +98,13 @@ não é o caso se $\Gamma$ tem modelos infinitos. Eis como ver
 isso: Seja $\Struct{M}$ um modelo infinito de~$\Gamma$, e seja $c$
 !!a{constant} que não está na linguagem de~$\Gamma$. Seja $\Delta$ o
 conjunto de todas as sentenças $\eq/[c][t]$ para $t$ um termo na
-linguagem~$\Lang{L}$ de~$\Gamma$, isto é,
+linguagem~$\Lang{L}$ de~$\Gamma$, i.e.,
   \[
   \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
   \]
 Um subconjunto finito de $\Gamma \cup \Delta$ pode ser escrito como $\Gamma'
 \cup \Delta'$, com $\Gamma' \subseteq \Gamma$ e $\Delta' \subseteq
-\Delta$. Como $\Delta'$ é finito, ele pode conter apenas finitos
+\Delta$. Como $\Delta'$ é finito, ele pode conter apenas um número finito de
 termos. Seja $a \in \Domain{M}$ !!a{element} de $\Domain{M}$ que não é
 designado por nenhum deles, e seja $\Struct{M'}$ a !!{structure}
 que é exatamente como $\Struct{M}$, mas com $\Assign{c}{M'} = a$ também. Como
@@ -133,8 +133,8 @@ existisse, seria um \emph{infinitesimal:} não nulo, mas infinitamente
 pequeno.  O teorema da compacidade pode ser usado para mostrar que há
 modelos de~$\Gamma$ nos quais infinitesimais existem. Não temos
 !!a{function} para a divisão em nossa linguagem (a divisão por zero é
-indefinida, e !!{function}s têm de ser interpretadas por funções totais).
-Contudo, ainda podemos expressar que $r < 1/k$, já que isso ocorre se e somente se
+indefinida, e !!{function}s têm de ser interpretados por funções totais).
+Contudo, ainda podemos expressar que $r < 1/k$, já que isso ocorre sse
 $r \cdot k < 1$. Agora seja $c$ !!a{constant} nova e seja $\Delta$
 \[
 \{\Obj{0} < c\}

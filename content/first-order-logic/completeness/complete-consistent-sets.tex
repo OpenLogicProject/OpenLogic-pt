@@ -18,7 +18,7 @@
 
 \begin{defn}[Conjunto completo]
 \ollabel{def:complete-set} Um conjunto~$\Gamma$ de !!{sentence}s é
-\emph{!!{complete}} se e somente se, para qualquer !!{sentence}~$!A$, ou $!A \in
+\emph{!!{complete}} sse para qualquer !!{sentence}~$!A$, ou $!A \in
 \Gamma$ ou $\lnot !A \in \Gamma$.
 \end{defn}
 
@@ -33,23 +33,23 @@ axiomatizável, por exemplo, é sempre decidível.
 \begin{explain}
 Conjuntos consistentes !!{complete}s são importantes na prova de completude
 já que podemos garantir que todo conjunto consistente de
-!!{sentence}s~$\Gamma$ está contido em um conjunto consistente !!{complete}
-~$\Gamma^*$.  Um conjunto consistente !!{complete} contém, para cada
+!!{sentence}s~$\Gamma$ está contido em um conjunto consistente
+!!{complete}~$\Gamma^*$.  Um conjunto consistente !!{complete} contém, para cada
 !!{sentence}~$!A$, ou $!A$ ou sua negação $\lnot !A$, mas não
 ambas. Isso é verdade em particular para \iftag{FOL}{!!{sentence}s
 atômicas}{variáveis proposicionais}, de modo que, a partir de um conjunto consistente
 !!{complete}\iftag{FOL}{ em uma linguagem adequadamente expandida por
 !!{constant}s}{}, podemos construir
-\iftag{FOL}{!!a{structure}}{!!a{valuation}} onde a
-\iftag{FOL}{interpretação dos !!{predicate}s}{valor de verdade atribuído às
-variáveis proposicionais} é definida de acordo com quais
+\iftag{FOL}{!!a{structure}}{!!a{valuation}} onde
+\iftag{FOL}{a interpretação dos !!{predicate}s é definida}{o valor de verdade atribuído às
+variáveis proposicionais é definido} de acordo com quais
 \iftag{FOL}{!!{sentence}s atômicas}{!!{propositional variable}s} estão
 em~$\Gamma^*$. Pode-se então mostrar que esta
 \iftag{FOL}{!!{structure}}{!!{valuation}} torna verdadeiras todas as
 !!{sentence}s em~$\Gamma^*$ (e, portanto, também todas
 aquelas em~$\Gamma$). A prova deste último fato requer que
-$\lnot !A \in \Gamma^*$ se e somente se $!A \notin \Gamma^*$, $(!A \lor !B) \in
-\Gamma^*$ se e somente se $!A \in \Gamma^*$ ou $!B \in \Gamma^*$, etc.
+$\lnot !A \in \Gamma^*$ sse $!A \notin \Gamma^*$, $(!A \lor !B) \in
+\Gamma^*$ sse $!A \in \Gamma^*$ ou $!B \in \Gamma^*$, etc.
 \end{explain}
 
 No que se segue, usaremos com frequência, de modo tácito, as propriedades de
@@ -66,12 +66,12 @@ Suponha que $\Gamma$ seja !!{complete} e consistente. Então:
   \Gamma$.
 
 \tagitem{prvAnd}{\ollabel{prop:ccs-and} $!A \land !B \in \Gamma$
-  se e somente se $!A \in \Gamma$ e $!B \in \Gamma$.}{}
+  sse $!A \in \Gamma$ e $!B \in \Gamma$.}{}
 
-\tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$ se e somente se
+\tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$ sse
   $!A \in \Gamma$ ou $!B \in \Gamma$.}{}
 
-\tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ se e somente se
+\tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ sse
   $!A \notin \Gamma$ ou $!B \in \Gamma$.}{}
 \end{enumerate}
 \end{prop}
@@ -100,7 +100,7 @@ $\Gamma$ é consistente. Logo, não pode ser o caso que $!A \notin
 
 \tagitem{defAnd}{}{%
 \iftag{probAnd}{Exercício.}{%
-$!A \land !B \in \Gamma$ se e somente se $!A \in \Gamma$ e $!B \in \Gamma$:
+$!A \land !B \in \Gamma$ sse $!A \in \Gamma$ e $!B \in \Gamma$:
 
 Para a direção direta, suponha $!A \land !B \in \Gamma$. Então
 por
@@ -211,13 +211,13 @@ item (2) novamente, $\Gamma \Proves !A \lif !B$. Por
 
 \tagprob{FOL}
 \begin{prob}
-Complete a prova de \olref[fol][com][ccs]{prop:ccs}.
+Complete a prova da \olref[fol][com][ccs]{prop:ccs}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Complete a prova de \olref[pl][com][ccs]{prop:ccs}.
+Complete a prova da \olref[pl][com][ccs]{prop:ccs}.
 \end{prob}
 \tagendprob
 
