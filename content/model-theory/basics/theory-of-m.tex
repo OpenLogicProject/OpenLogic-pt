@@ -12,13 +12,13 @@
 
 Cada !!{structure}~$\Struct{M}$ torna algumas !!{sentence}s verdadeiras e
 outras falsas. O conjunto de todas as !!{sentence}s que ela torna verdadeiras é chamado
-de sua \emph{teoria}. Esse conjunto é de fato uma teoria, pois tudo o que ele
-implica deve ser verdadeiro em todos os seus modelos, inclusive~$\Struct{M}$.
+de sua \emph{teoria}. Esse conjunto é de fato uma teoria, pois tudo o que é
+consequência dele deve ser verdadeiro em todos os seus modelos, inclusive~$\Struct{M}$.
 
 \begin{defn}
   Dada !!a{structure}~$\Struct M$, a \emph{teoria} de
   $\Struct{M}$ é o conjunto $\Theory{M}$ das !!{sentence}s
-  verdadeiras em $\Struct{M}$, O.s.\@, $\Theory{M} =
+  verdadeiras em $\Struct{M}$, i.e., $\Theory{M} =
   \Setabs{!A}{\Sat{M}{!A}}$.
 \end{defn}
 
@@ -51,13 +51,13 @@ $\Struct{M} \elemequiv \Struct{N}$.
 \begin{rem}\ollabel{remark:R}
   Considere $\Struct{R} = \langle\Real, <\rangle$, a !!{structure}
   cujo domínio é o conjunto $\Real$ dos números reais, na !!{language}
-  que contém apenas um !!{predicate} binário interpretado como a relação $<$
+  que contém apenas um !!{predicate} de 2 lugares interpretado como a relação $<$
   sobre os reais. Claramente, $\Struct{R}$ é !!{nonenumerable};
   entretanto, como $\Theory{R}$ é obviamente consistente, pelo teorema de
-  L\"owenheim--Skolem ela tem !!a{enumerable} modelo, digamos
-  $\Struct{S}$, e, por \olref{prop:equiv}, $\Struct{R}
+  L\"owenheim--Skolem ela tem um modelo !!{enumerable}, digamos
+  $\Struct{S}$, e, pela \olref{prop:equiv}, $\Struct{R}
   \equiv \Struct{S}$. Além disso, como $\Struct{R}$ e $\Struct{S}$
-  não são isomorfas, isso mostra que a recíproca de
+  não são isomorfas, isso mostra que a recíproca do
   \olref[iso]{thm:isom} falha em geral.
 \end{rem}
 
