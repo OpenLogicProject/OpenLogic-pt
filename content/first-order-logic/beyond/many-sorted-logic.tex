@@ -46,16 +46,16 @@ maneira natural, reunindo todos os objetos dos !!{domain}s polissortidos
 em um único !!{domain} de primeira ordem, usando !!{predicate}s unários para acompanhar
 as sortes e relativizando quantificadores. Por exemplo, a linguagem de primeira ordem
 correspondente ao exemplo acima teria !!{predicate}s unários
-``$\Obj{Alemao}$'' e ``$\Obj{Frances}$'', além das outras relações
+``$\Obj{Alem\tilde{a}o}$'' e ``$\Obj{Franc\hat{e}s}$'', além das outras relações
 descritas, com os requisitos de sorte eliminados. Um quantificador sortido $\lforall[x][!A]$, onde $x$ é !!a{variable} da sorte alemã, traduz-se para
 \[
-\lforall[x][(\Atom{\Obj{Alemao}}{x} \lif !A)].
+\lforall[x][(\Atom{\Obj{Alem\tilde{a}o}}{x} \lif !A)].
 \]
 Precisamos adicionar axiomas que garantam que as sortes sejam separadas---p.ex.,
-$\lforall[x][\lnot (\Atom{\Obj{Alemao}}{x} \land
-  \Atom{\Obj{Frances}}{x})]$---, bem como axiomas que garantam que
+$\lforall[x][\lnot (\Atom{\Obj{Alem\tilde{a}o}}{x} \land
+  \Atom{\Obj{Franc\hat{e}s}}{x})]$---, bem como axiomas que garantam que
 ``bebe vinho'' só vale de objetos que satisfazem o predicado
-$\Atom{\Obj{Frances}}{x}$, etc. Com essas convenções e axiomas, não
+$\Atom{\Obj{Franc\hat{e}s}}{x}$, etc. Com essas convenções e axiomas, não
 é difícil mostrar que !!{sentence}s polissortidas traduzem-se em
 !!{sentence}s de primeira ordem, e !!{derivation}s polissortidas traduzem-se
 em !!{derivation}s de primeira ordem. Além disso, !!{structure}s polissortidas
