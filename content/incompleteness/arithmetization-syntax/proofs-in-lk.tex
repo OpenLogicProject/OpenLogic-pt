@@ -84,10 +84,10 @@ da seguinte maneira:
     $\LeftR{\land}$ tem uma premissa, o número de G\"odel da
     conclusão~$!A \land !B \Sequent !A$, e $9$ é o número que codifica
     $\LeftR{\land}$). O número de G\"odel da !!{derivation} inteira é,
-    então, $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$,
+    então, $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$,
     i.e.,
   \[
-  \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A)}}, \Gn{!A \land !B \Sequent !A}, 9},
+  \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
     \Gn{\Sequent (!A \land !B) \lif !A}, 14}.
   \]
 \end{ex}
@@ -97,7 +97,7 @@ Escolhida uma representação das !!{derivation}s, precisamos também
 mostrar que podemos manipular tais !!{derivation}s de modo recursivo
 primitivo e expressar assim suas propriedades e relações essenciais. Algumas
 operações são simples: p.ex., dado um número de G\"odel~$p$ de
-!!a{derivation}, $\fn{EndSeq}(p) = (p)_{(p)_0+1}$ nos dá o número de
+!!a{derivation}, $\fn{EndSequent}(p) = (p)_{(p)_0+1}$ nos dá o número de
 G\"odel de seu sequente final, e $\fn{LastRule}(p) = (p)_{(p)_0+2}$, o
 código de sua última regra. A propriedade $\fn{Sequent}(s)$ definida por
 \[
@@ -209,9 +209,9 @@ Definimos então $\fn{Correct}(p)$ como
   [(\fn{LastRule}(p) = 1 \land 
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
-  (p)_0 = 0 \land \fn{InitialSeq}(\fn{EndSequent}(p))]
+  (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-A primeira linha garante que o sequente final de~$d$ é de fato um
+A primeira linha garante que o sequente final de~$p$ é de fato um
 sequente constituído de !!{sentence}s. A última linha cobre o caso em
 que $p$ é apenas um sequente inicial.
 \end{proof}
@@ -243,9 +243,9 @@ que $p$ é apenas um sequente inicial.
   !!^a{derivation}~$\pi$ é correta se cada uma de suas inferências é
   uma aplicação correta de uma regra, i.e., se cada uma de suas
   sub-!!{derivation}s termina em uma inferência correta. Assim,
-  $\fn{Deriv}(d)$ sse
+  $\fn{Deriv}(p)$ sse
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i}.
+  \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
   \]
 \end{proof}
 
@@ -273,7 +273,7 @@ $(\fn{EndSequent}(x))_0$ é o código do lado esquerdo do sequente final,
 e $(\fn{EndSequent}(x))_1$, o do lado direito. Assim, podemos expressar
 ``o lado direito do sequente final de~$\pi$ é~$!A$'' como
 $\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 =
-x$. O lado esquerdo do sequente final de $\pi$ é, naturalmente,
+y$. O lado esquerdo do sequente final de $\pi$ é, naturalmente,
 automaticamente finito; só precisamos expressar que toda sentença nele
 pertence a~$\Gamma$. Assim, podemos definir $\Prf[\Gamma](x, y)$ por
 \begin{align*}

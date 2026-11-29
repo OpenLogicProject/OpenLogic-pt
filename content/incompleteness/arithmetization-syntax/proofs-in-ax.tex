@@ -118,11 +118,11 @@ recursivas primitivas.
   \end{enumerate}
   Tudo isso pode ser testado de modo recursivo primitivo, pois
   os números de G\"odel de $!B$, $!A(x)$ e $x$ são menores que o número
-  de G\"odel da fórmula na linha~$i$, e o de $a$ é menor que o
+  de G\"odel da fórmula na linha~$i$, e o de $c$ é menor que o
   número de G\"odel da fórmula na linha~$j$:
   \begin{multline*}
-    \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}
+    \fn{QR}_1(d, i) \defiff \bexists{j < i}{\bexists{b < (d)_i}{\bexists{x <
+        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}}
     \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
@@ -132,8 +132,8 @@ recursivas primitivas.
     \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {} \bforall{k <
       \len{b}}{(b)_k \neq (c)_0})
   \end{multline*}
-  Aqui supomos que $c$ e $x$ são os números de G\"odel da variável e
-  da constante consideradas como termos (i.e., não seus códigos de
+  Aqui supomos que $c$ e $x$ são os números de G\"odel da constante e
+  da variável consideradas como termos (i.e., não seus códigos de
   símbolo). Testamos se $x$ é a única variável livre de~$!A(x)$
   testando se $\Subst{!A(x)}{c}{x}$ é !!a{sentence}, e asseguramos que
   $c$ não ocorre em $!B$ exigindo que todo símbolo de~$!B$ seja
@@ -200,7 +200,7 @@ sentenças como antecedentes e uma dada !!{sentence} como consequente:
 \begin{align*}
   \fn{hCond}(s, y, 0) & = y \\
   \fn{hCond}(s, y, n+1) & = \Gn{(} \concat (s)_{n} \concat \Gn{\lif}
-  \concat \fn{Cond}(s, y, n) \concat \Gn{)}\\
+  \concat \fn{hCond}(s, y, n) \concat \Gn{)}\\
   \fn{Cond}(s, y) & = \fn{hCond}(s, y, \len{s})\\
   \intertext{Assim, podemos definir $\Prf[\Gamma](x, y)$ por}
   \Prf[\Gamma](x, y) & \defiff \bexists{s < \fn{sequenceBound}(x,x)}{(} \\
