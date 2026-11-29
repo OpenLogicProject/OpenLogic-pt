@@ -297,7 +297,7 @@ que uma fórmula pode conter parâmetros.)
 
 No capítulo anterior, consideramos a concepção iterativa de conjunto.
 Neste capítulo, tentaremos extrair a maior parte dos axiomas da teoria de
-conjuntos de Zermelo, isto é,~$\Z$. A abordagem é \emph{inteiramente}
+conjuntos de Zermelo, i.e.,~$\Z$. A abordagem é \emph{inteiramente}
 inspirada em \citet{Boolos1971}, \citet{Scott1974} e
 \citet{Shoenfield:AST}. 
 
@@ -341,21 +341,26 @@ filosoficamente densas.
 
 % Cada biografia abre com uma fotografia em wrapfigure; se a seção
 % começasse nas últimas linhas da página, a fotografia saltava para a
-% página seguinte e sobrepunha-se ao texto. \needspace garante espaço
-% para a fotografia inteira.
-\newcommand{\olbiografia}[1]{%
-  \needspace{.42\textheight}%
-  \olimport*[history/biographies]{#1}}
+% página seguinte e sobrepunha-se ao texto. \Needspace (teste exacto
+% de \pagegoal-\pagetotal) só muda de página quando não cabe o título +
+% fotografia + legenda. Argumento opcional: razão altura/largura da
+% fotografia (assets/photos/*/*-small.png); 0 = não reservar (1.ª, logo
+% a seguir ao título do capítulo).
+\newcommand{\olbiografia}[2][0]{%
+  \ifdim #1pt>0pt
+    \Needspace{\dimexpr #1\olphotowidth + 5\baselineskip\relax}%
+  \fi
+  \olimport*[history/biographies]{#2}}
 
 \olbiografia{georg-cantor}
 
-\olbiografia{kurt-goedel}
+\olbiografia[1.507]{kurt-goedel}
 
-\olbiografia{bertrand-russell}
+\olbiografia[1.473]{bertrand-russell}
 
-\olbiografia{alfred-tarski}
+\olbiografia[1.430]{alfred-tarski}
 
-\olbiografia{ernst-zermelo}
+\olbiografia[1.457]{ernst-zermelo}
 
 \backmatter
 
