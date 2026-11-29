@@ -14,8 +14,8 @@ conjunto de recursos para mostrar que funções e relações naturais são
 recursivas primitivas. Por exemplo, considere a relação ``$x$ divide
 $y$'', escrita $x \mid y$. A relação $x \mid y$ vale se a divisão de
 $y$ por~$x$ é possível sem resto, i.e., se $y$ é um múltiplo inteiro
-de~$x$. (Se ela não vale, i.e., o resto da divisão de $x$
-por $y$ é $> 0$, escrevemos $x \nmid y$.) Em outras palavras, $x \mid y$
+de~$x$. (Se ela não vale, i.e., o resto da divisão de $y$
+por $x$ é $> 0$, escrevemos $x \nmid y$.) Em outras palavras, $x \mid y$
 sse para algum~$z$, $x \cdot z = y$. Obviamente, qualquer
 $z$ desse tipo, se existir, deve ser $\leq y$. Assim, temos que $x \mid y$
 sse para algum $z \le y$, $x \cdot z = y$. Podemos definir a relação
@@ -42,10 +42,10 @@ e, portanto, é recursiva primitiva.
 Os números primos são $2$, $3$, $5$, $7$, $11$, etc. Considere a função
 $p(x)$ que devolve o $x$-ésimo primo dessa sequência, i.e., $p(0) =
 2$, $p(1) = 3$, $p(2) = 5$, etc. (Por conveniência, muitas vezes
-escreveremos $p(x)$ como $p_x$ ($p_0=2$, $p_1=3$, etc.)
+escreveremos $p(x)$ como $p_x$ ($p_0=2$, $p_1=3$, etc.).)
 
 Se tivéssemos uma função
-$\fn{nextPrime(x)}$ que devolvesse o primeiro número primo maior
+$\fn{nextPrime}(x)$ que devolvesse o primeiro número primo maior
 que~$x$, seria fácil definir~$p$ usando recursão primitiva:
 \begin{align*}
   p(0) & = 2\\
@@ -56,7 +56,7 @@ ela pode ser facilmente computada por busca ilimitada. Mas também pode
 ser definida por minimização limitada, graças a um resultado devido a
 Euclides: sempre existe um número primo entre $x$ e $\fact{x}+1$.
 \[
-  \fn{nextPrime(x)} =
+  \fn{nextPrime}(x) =
   \bmin{y \leq \fact{x}+1}{(y > x \land \fn{Prime}(y))}.
 \]
 Isso mostra que $\fn{nextPrime}(x)$ e, portanto, $p(x)$ são (não apenas

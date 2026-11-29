@@ -30,7 +30,7 @@ $m_R(\vec{x}, y)$ que devolve o menor~$z$ menor que~$y$ tal que
 $R(\vec x, z)$ vale, se houver algum, e devolve $y$ caso contrário.
 Escreveremos a função~$m_R$ como
 \[
-\bmin{z < y}{R(\vec{x}, z)},
+\bmin{z < y}{R(\vec{x}, z)}.
 \]
 \end{prop}
 
@@ -45,9 +45,9 @@ $m_R(\vec{x}, y+1) = m_R(\vec{x}, y)$.
 \item Não existe tal~$z<y$, mas $R(\vec{x}, y)$ vale; então,
 $m_R(\vec{x}, y+1) = y$.
 \item Não existe $z < y+1$ tal que $R(\vec{x}, z)$; então,
-$m_R(\vec{z}, y+1) = y+1$.
+$m_R(\vec{x}, y+1) = y+1$.
 \end{enumerate}
-Assim, podemos definir $m_R(\vec x, 0)$ por recursão primitiva como segue:
+Assim, podemos definir $m_R(\vec x, y)$ por recursão primitiva como segue:
 \begin{align*}
 m_R(\vec{x}, 0) & = 0\\
 m_R(\vec{x}, y+1) & =

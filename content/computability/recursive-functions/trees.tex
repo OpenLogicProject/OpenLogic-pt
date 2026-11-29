@@ -51,8 +51,8 @@ $l_2$, $l_3$) seria codificada por $\tuple{2,
   $g_f(s, k) = f((s)_0) \concat \dots \concat f((s)_k)$ também é
   recursiva primitiva:
     \begin{align*}
-      g(s, 0) & = f((s)_0)\\
-      g(s, k+1) & = g(s, k) \concat f((s)_{k+1})
+      g_f(s, 0) & = f((s)_0)\\
+      g_f(s, k+1) & = g_f(s, k) \concat f((s)_{k+1})
     \end{align*}
     Por exemplo, se $s$ é uma sequência de árvores, então
     $h(s) = g_{\fn{ISubtrees}}(s, \len{s})$ fornece a sequência das

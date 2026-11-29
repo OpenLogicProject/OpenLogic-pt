@@ -66,7 +66,7 @@ esse truque.
  definir primeiro $\fn{pred}'(x, y)$ por
  \begin{align*}
    \fn{pred}'(x, 0) & = \Zero(x) = 0,\\
-   \fn{pred}'(x, y+1) & = \Proj{3}{1}(x, y, \fn{pred'}(x, y)) = y.
+   \fn{pred}'(x, y+1) & = \Proj{3}{1}(x, y, \fn{pred}'(x, y)) = y.
  \end{align*}
 e então definir $\fn{pred}$ a partir dela por composição, p.ex., como
 $\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$.

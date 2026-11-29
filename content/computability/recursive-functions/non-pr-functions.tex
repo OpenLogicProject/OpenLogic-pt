@@ -50,8 +50,8 @@ primitiva; portanto, basta enumerar as notações. Podemos atribuir um
 número natural $\#(F)$ a cada notação $F$, recursivamente, da seguinte
 maneira:
 \begin{eqnarray*}
-\#(0) & = & \langle 0 \rangle \\
-\#(S) & = & \langle 1 \rangle \\
+\#(\Zero) & = & \langle 0 \rangle \\
+\#(\Succ) & = & \langle 1 \rangle \\
 \#(\Proj{n}{i}) & = & \langle 2, n, i \rangle \\
 \#(\fn{Comp}_{k,l}[H,G_0,\dots,G_{k-1}]) & = & \langle
 3,k,l,\#(H),\#(G_0),\dots,\#(G_{k-1}) \rangle \\
@@ -59,7 +59,7 @@ maneira:
 \end{eqnarray*}
 Aqui usamos o fato de que toda sequência de números pode ser vista como
 um número natural, por meio dos códigos da seção anterior. O resultado
-é que cada código recebe um número natural. Naturalmente, algumas
+é que cada notação recebe um número natural. Naturalmente, algumas
 sequências (e, portanto, alguns números) não correspondem a notações;
 mas podemos tomar $f_i$ como a função recursiva primitiva unária cuja
 notação tem código $i$, se $i$ codificar tal notação, e como a função
