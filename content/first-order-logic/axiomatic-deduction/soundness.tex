@@ -14,7 +14,7 @@
 
 \begin{explain}
 Um sistema de !!{derivation}, como a dedução axiomática, é \emph{correto}
-se não pode derivar coisas que na verdade não valem. A correção é
+se não pode derivar coisas que não valem de fato. A correção é
 assim uma espécie de propriedade de segurança garantida para sistemas de
 !!{derivation}. Dependendo de qual propriedade prova-teorética está em
 questão, gostaríamos de saber, por exemplo, que
@@ -41,7 +41,7 @@ sistema de !!{derivation} é da maior importância.
 \begin{proof}
 \iftag{FOL}{Temos que verificar que todos os axiomas são válidos. Por
   exemplo, aqui está o caso da \olref[qua]{ax:q1}: suponha que $t$ é
-  !!{free for} $x$ em $!A$, e assuma
+  !!{free for} $x$ em $!A$, e suponha
   $\Sat{M}{\lforall[x][!A]}[s]$. Então, por definição de satisfação,
   para cada $\varAssign{s'}{s}{x}$, também $\Sat{M}{!A}[s']$ e, em
   particular, isso vale quando $s'(x) = \Value{t}{M}[s]$. Pela
