@@ -11,14 +11,14 @@
 \olsection{Introdução}
 
 \begin{explain}
-A indução é uma técnica de demonstração muito usada na matemática e na lógica.
-Talvez você já a conheça da matemática, na qual se faz indução sobre os
-números naturais. Na verdade, há muitos tipos diferentes de conjuntos de
-objetos matemáticos e lógicos aos quais a indução se aplica.
+A indução é uma técnica de prova da matemática comumente usada em lógica.
+Talvez você já a conheça da matemática, na qual você faz indução sobre
+números naturais. Acontece que há muitos tipos diferentes de conjuntos
+matemáticos e lógicos de objetos que se prestam à indução.
 
-Em geral, a indução permite demonstrar uma afirmação universal, isto é,
+Em geral, a indução permite provar uma afirmação universal, isto é,
 mostrar que todo objeto de certo tipo tem alguma propriedade. Em particular,
-a indução costuma ser útil quando um método de demonstração por ``introdução
+a indução costuma ser útil quando um método de prova por ``introdução
 universal'' é complicado demais. A indução só funciona sobre objetos
 matemáticos construídos de maneiras especiais: se cada elemento do conjunto
 é básico ou é construído a partir de elementos básicos, podemos usar indução
@@ -26,14 +26,14 @@ sobre ele. Mais precisamente:
 \end{explain}
 
 \begin{defn}
-Um conjunto $S$ é \emph{fechado} sob uma função $f$ se, e somente se,
+Um conjunto $S$ é \emph{fechado} sob uma função $f$ sse
 sempre que $x \in S$, então $f(x) \in S$.
 \end{defn}
 
 \begin{explain}
 Por exemplo, os números naturais ($\mathbb{N}$) são fechados sob a função
-sucessor $f(x) = x+1$. Se $x$ é um número natural, $x+1$ também é. No
-entanto, os números naturais não são fechados sob a função predecessor
+sucessora $f(x) = x+1$. Se $x$ é um número natural, $x+1$ também é. No
+entanto, os números naturais não são fechados sob a função predecessora
 $f(x) = x-1$, pois $0$ é um número natural, mas $-1$ não é.
 \end{explain}
 
@@ -46,18 +46,18 @@ $P(f(a))$ (se $a$ tem a propriedade $P$, então $f(a)$ também a tem).
 \begin{explain}
 A propriedade de ``ser um número par'' é preservada pela função
 $f(x) = x+2$, pois, se $x$ é par, $x+2$ também é. A propriedade de ser
-um número par não é preservada pela função sucessor, pois, se $x$ é par,
+um número par não é preservada pela função sucessora, pois, se $x$ é par,
 $x+1$ é ímpar.
 
 A indução funciona sobre os números naturais porque todo número natural
-pode ser alcançado a partir de 0 aplicando-se a função sucessor um número
-finito de vezes. Essa é uma característica de qualquer conjunto sobre o
+pode ser alcançado a partir de 0 aplicando-se a função sucessora um número
+finito de vezes. Isso é característico de qualquer conjunto sobre o
 qual podemos fazer indução.
 \end{explain}
 
 \begin{defn}[Indução sobre $\Nat$]
 Se 0 tem alguma propriedade $P$, e se $P$ é preservada pela função
-sucessor, então todo número natural tem a propriedade $P$.
+sucessora, então todo número natural tem a propriedade $P$.
 \end{defn}
 
 \begin{ex} A soma dos primeiros $n$ números naturais é $\frac{n(n+1)}{2}$. \\
@@ -69,49 +69,49 @@ sucessor, então todo número natural tem a propriedade $P$.
 Mostraremos que ela vale para $k+1$. Em outras palavras, suponha que
 $P(k)$ valha, isto é,
 \[ 0 + 1 + \ldots + k = \frac{k(k+1)}{2} \]
-Mostraremos que $P(k+1)$ vale, O.s.\@, que
+Mostraremos que $P(k+1)$ vale, i.e.\ que
 \[ 0 + 1 + \ldots + k + (k+1) = \frac{(k+1)(k+2)}{2} \]
-usando a hipótese de que $P(k)$.
+usando a suposição de que $P(k)$.
 
 \begin{align*}
-0 + 1 + \ldots + k &= \frac{k(k+1)}{2} \tag{Hipótese} \\
+0 + 1 + \ldots + k &= \frac{k(k+1)}{2} \tag{Suposição} \\
 0 + 1 + \ldots + k + (k+1) &= \frac{k(k+1)}{2} + (k+1)
 \tag{Somar $k+1$ aos dois lados} \\
 &= \frac{k(k+1) + 2(k+1)}{2} \\
 &= \frac{2k + k + 2k +2}{2} \\
 &=\frac{(k+1)(k+2)}{2}
 \end{align*}
-Portanto, o passo indutivo é válido, e demonstramos a afirmação.
+Portanto, o passo indutivo funciona, e provamos a afirmação.
 \end{ex}
 
 \begin{explain}
 Para !!{formula}s, os elementos básicos são as !!{formula}s atômicas.
-As !!{formula}s mais complexas são obtidas reunindo-se !!{formula}s menos
-complexas por meio de operadores. Pode-se considerar que cada operador
+As !!{formula}s mais complexas são obtidas juntando-se !!{formula}s menos
+complicadas por meio de operadores. Pode-se considerar que cada operador
 corresponde a uma função de !!{formula}s que devolve uma nova !!{formula},
-reunindo as duas com o operador em questão. Por exemplo, a função que reúne
+juntando essas duas com o operador em questão. Por exemplo, a função que junta
 duas !!{formula}s $!A$ e $!B$ em uma conjunção pode ser escrita como
 $\mathcal E _\land (!A, !B) = !A \land !B$. Podemos chamá-las de
 \emph{funções de construção de fórmulas}. O conjunto das !!{formula}s é
 fechado sob essas funções: sempre que $!A$ e $!B$ são !!{formula}s,
-$\lnot !A$, $!A \land !B$ etc. também são.
+também o são $\lnot !A$, $!A \land !B$, etc.
 \end{explain}
 
 \begin{defn}[Indução sobre !!{formula}s]
-Se toda !!{formula} atômica tem a propriedade $P$, e se $P$ é preservada
-pelas funções construtoras de !!{formula}, então toda !!{formula} tem
+Se toda !!{formula} atômica tem a propriedade $P$ e $P$ é preservada
+pelas funções de construção de !!{formula}s, então toda !!{formula} tem
 a propriedade $P$.
 \end{defn}
 
 \begin{explain}
-Essa definição sugere uma ``receita'' para demonstrações indutivas sobre
+Essa definição sugere uma ``receita'' para provas indutivas sobre
 !!{formula}s. Se nos pedirem que mostremos que toda !!{formula} tem a
 propriedade $P$, seguimos os seguintes passos:\\
 
 \textbf{Caso base.} Seja $!A$ uma !!{formula} atômica. [\ldots]
 Portanto, $!A$ tem a propriedade $P$.
 
-\textbf{Passo indutivo.} Sejam $!A$ e $!B$ !!{formula}s que têm a
+\textbf{Passo indutivo.} Sejam $!A$ e $!B$ !!{formula}s, ambas com a
 propriedade $P$.
 
 Caso $\lnot$: [\ldots] Portanto, $\lnot !A$ tem a propriedade $P$.
