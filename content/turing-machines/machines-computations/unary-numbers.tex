@@ -23,7 +23,7 @@ sequência composta de exatamente $n$ $\TMstroke$.
 
 \begin{defn}[Computação]
 Uma máquina de Turing~$M$ \emph{computa} a função $f\colon \Nat^k \to \Nat$ sse
-$M$~para com a entrada
+$M$~para na entrada
 \[
 \TMstroke^{n_1} \TMblank \TMstroke^{n_2} \TMblank \dots \TMblank \TMstroke^{n_k}
 \]
@@ -189,7 +189,7 @@ No \olref[tur][mac][una]{ex:mover} descrevemos uma máquina composta
 de uma combinação da máquina duplicadora da
 \olref[tur][mac][una]{fig:doubler-disc} e da máquina movedora da
 \olref[tur][mac][una]{fig:mover}. O que acontece se você inicia essa
-máquina combinada com a entrada~$x=0$, i.e., em uma fita vazia?  Como você
+máquina combinada na entrada~$x=0$, i.e., em uma fita vazia?  Como você
 corrigiria a máquina de modo que, nesse caso, ela parasse com
 saída~$2x=0$? (Você deve conseguir fazer isso adicionando um estado e
 uma transição.)
@@ -227,7 +227,7 @@ $\min(3,5)=3$, $\min(20,16)=16$, e $\min(4,4)=4$, e assim por diante.
   Uma máquina de Turing~$M$ computa a função parcial $f\colon \Nat^k
   \pto \Nat$ sse, 
   \begin{enumerate}
-    \item $M$ para com a entrada $\TMstroke^{n_1}\concat\TMblank\concat
+    \item $M$ para na entrada $\TMstroke^{n_1}\concat\TMblank\concat
     \dots \concat\TMblank\concat\TMstroke^{n_k}$ produzindo a saída $\TMstroke^{m}$ se $f(n_1, \dots, n_k) = m$.
     \item $M$ não para de modo algum, ou para com uma saída que não é um
     único bloco de~$\TMstroke$ se $f(n_1, \dots, n_k)$ é indefinida.
