@@ -11,11 +11,11 @@
 \olsection{Expansão de Henkin}
 
 \begin{explain}
-Parte do desafio em provar o teorema da completude é que o
+Parte do desafio de provar o teorema da completude é que o
 modelo que construímos a partir de um conjunto consistente completo~$\Gamma$ deve tornar
 verdadeiras todas as !!{formula}s quantificadas em~$\Gamma$.  Para
 garantir isso, usamos um truque devido a Leon Henkin.  Em essência, o
-truque consiste em expandir a linguagem por infinitos !!{constant}s
+truque consiste em expandir a linguagem com infinitos !!{constant}s
 e adicionar, para cada !!{formula} com uma !!{variable} livre $!A(x)$, uma
 fórmula da forma
 \iftag{prvEx}
@@ -104,7 +104,7 @@ variável~$x_n$ livre. Pela maneira como escolhemos os~$c_n$ (ver a
 em~$\Gamma_n$.
 
 Se $\Gamma_n \cup \{!D_n\}$ é inconsistente, então $\Gamma_n
-\Proves \lnot !D_n$ e, portanto, ambos os seguintes valem:
+\Proves \lnot !D_n$ e, portanto, valem as duas afirmações seguintes:
 \iftag{prvEx}{
 \[
 \Gamma_n \Proves \lexists[x_n][!A_n(x_n)]
@@ -127,11 +127,11 @@ obtemos
 \iftag{prvEx}
 {$\Gamma_n \Proves \lforall[x_n][\lnot !A_n(x_n)]$}
 {$\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$}.
-Assim, temos que ambos
+Assim, temos que tanto
 \iftag{prvEx}
-{$\Gamma_n \Proves \lexists[x_n][!A_n(x_n)]$ e
+{$\Gamma_n \Proves \lexists[x_n][!A_n(x_n)]$ quanto
 $\Gamma_n \Proves \lforall[x_n][\lnot !A_n(x_n)]$}
-{$\Gamma_n \Proves \lnot\lforall[x_n][!A_n(x_n)]$ e
+{$\Gamma_n \Proves \lnot\lforall[x_n][!A_n(x_n)]$ quanto
 $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$},
 de modo que o próprio $\Gamma_n$ é inconsistente.
 \iftag{prvEx}
@@ -148,7 +148,7 @@ $\Gamma_n \cup \{ !D_n\}$ é consistente.
 \end{proof}
 
 \begin{explain}
-Mostraremos agora que conjuntos \emph{completos}, consistentes que são
+Mostraremos agora que conjuntos \emph{completos} e consistentes que são
 saturados têm a propriedade de que \iftag{prvAll}{contêm uma
   !!{sentence} universalmente quantificada sse contêm todas as suas
   instâncias}{}\iftag{defAll,defEx}{}{ e }\iftag{prvEx}{contêm uma
