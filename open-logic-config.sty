@@ -266,6 +266,43 @@
     \fi
   \fi}
 
+% \ntradmarca{chave} e \ntradtexto{chave} dividem a nota em duas partes,
+% para termos que aparecem dentro de uma caixa (definições, teoremas):
+% \ntradmarca põe só a marca (\footnotemark) e deixa o texto pendente;
+% \ntradtexto, escrito depois do fim da caixa, põe o texto
+% (\footnotetext) com o mesmo número e dá a nota por feita. A marca usa
+% sempre o contador footnote, mesmo dentro da caixa. Se a nota já saiu
+% neste documento, nenhuma das duas faz nada; \ntrad também não a
+% imprime depois. Entre parágrafos, \ntradtexto conserva o espaço
+% vertical que vem do fim da caixa.
+
+\newskip\olntsalto
+\newcommand{\ntradmarca}[1]{%
+  \ifcsname olnt:texto:#1\endcsname
+    \ifnum\csname olnt:feita:#1\endcsname=0
+      \expandafter\gdef\csname olnt:feita:#1\endcsname{2}%
+      \stepcounter{footnote}%
+      \expandafter\xdef\csname olnt:num:#1\endcsname{\the\value{footnote}}%
+      \footnotemark[\csname olnt:num:#1\endcsname]%
+    \fi
+  \fi}
+\newcommand{\ntradtexto}[1]{%
+  \ifcsname olnt:texto:#1\endcsname
+    \ifnum\csname olnt:feita:#1\endcsname=2
+      \expandafter\gdef\csname olnt:feita:#1\endcsname{1}%
+      \ifvmode
+        \global\olntsalto\lastskip
+        \ifdim\olntsalto=0pt\else\unskip\fi
+        \footnotetext[\csname olnt:num:#1\endcsname]%
+          {\csname olnt:texto:#1\endcsname}%
+        \ifdim\olntsalto=0pt\else\vskip\olntsalto\fi
+      \else
+        \footnotetext[\csname olnt:num:#1\endcsname]%
+          {\csname olnt:texto:#1\endcsname}%
+      \fi
+    \fi
+  \fi}
+
 \definentrad{eventualmente}{Neste texto, ``eventualmente'' traduz o inglês
   \emph{eventually}: em algum momento, mais cedo ou mais tarde. Não
   significa ``possivelmente'' nem ``ocasionalmente''.}
