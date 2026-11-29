@@ -95,7 +95,7 @@ Nossa !!{derivation} ficará, então, assim:
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
 
-Em cada um dos dois ramos à direita, queremos derivar $!A
+Em cada um dos dois ramos à direita, queremos !!{derivar} $!A
 \lif !B$, o que é melhor feito usando \Intro{\lif}.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -150,7 +150,7 @@ Vejamos agora o ramo mais à direita.  Aqui é importante
 perceber que a definição de !!{derivation} \emph{permite que hipóteses
   sejam descarregadas} mas \emph{não exige} que o sejam.  Em outras
 palavras, se pudermos derivar $!B$ a partir de uma das hipóteses $!A$ e $!B$
-sem usar a outra, tudo bem.  E derivar $!B$ a partir de~$!B$
+sem usar a outra, tudo bem.  E !!{derivar} $!B$ a partir de~$!B$
 é trivial: $!B$ por si só é uma tal !!{derivation}, e nenhuma inferência
 é necessária.  Portanto, podemos simplesmente eliminar a hipótese~$!A$.
 \begin{prooftree}
@@ -183,9 +183,9 @@ De fato, a regra \FalseInt{} é um caso especial da
 regra \FalseCl{}---existe uma lógica chamada ``lógica intuicionista'' na
 qual apenas \FalseInt{} é permitida.  A regra \FalseCl{} é um último
 recurso quando nada mais funciona.  Por exemplo, suponha que queiramos
-derivar $!A \lor \lnot !A$. Nossa estratégia usual seria tentar
-derivar $!A \lor \lnot !A$ usando $\Intro{\lor}$. Mas isso
-exigiria derivar $!A$ ou $\lnot !A$ a partir de nenhuma
+!!{derivar} $!A \lor \lnot !A$. Nossa estratégia usual seria tentar
+!!{derivar} $!A \lor \lnot !A$ usando $\Intro{\lor}$. Mas isso
+exigiria !!{derivar} $!A$ ou $\lnot !A$ a partir de nenhuma
 hipótese, e isso não pode ser feito. \FalseCl{} ao resgate!
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}

@@ -75,8 +75,8 @@
 % -- Derivações. Como no inglês, `proof`, `prove`, etc. valem por
 %    omissão o mesmo que `derivation`, `derive`, etc.
 %    Tokens verbais: !!{derive} é a forma do singular («deriva») e
-%    !!{derive}s a do plural («derivam»). Onde a frase pede infinitivo,
-%    escreve-se «derivar» por extenso na fonte.
+%    !!{derive}s a do plural («derivam»). As outras formas do verbo têm
+%    tokens próprios (ver «Formas conjugadas de derivar», mais abaixo).
 
 \settexttoken{derivation}{derivação}{derivações}
 \definetoken{a}{derivation}{uma}\definetoken{A}{derivation}{Uma}
@@ -95,6 +95,24 @@
 \definetoken{a}{provability}{uma}\definetoken{A}{provability}{Uma}
 \settexttoken{nonprovability}{não derivabilidade}{não derivabilidades}
 \definetoken{a}{nonprovability}{uma}\definetoken{A}{nonprovability}{Uma}
+
+% -- Formas conjugadas de derivar. Onde o inglês cola um sufixo ao token
+%    (!!{derive}d, !!{prove}d) ou o usa no infinitivo («to !!{derive}»),
+%    o português precisa de uma forma que !!{derive} não dá. Cada forma
+%    é um token próprio desta edição; a chave é a palavra que o token
+%    imprime por omissão e o segundo valor é o plural (!!{derivada}s
+%    imprime «derivadas»). Os livros cujo original troca `derive` e
+%    `prove` trocam também estes (p.ex., o spt-config.sty põe «provar»,
+%    «provou», «provada»).
+
+\settexttoken{derivar}{derivar}{derivar}
+\settexttoken{derivou}{derivou}{derivaram}
+\settexttoken{derivamos}{derivamos}{derivamos}
+\settexttoken{derivaria}{derivaria}{derivariam}
+\settexttoken{derivada}{derivada}{derivadas}
+\settexttoken{derivá-la}{derivá-la}{derivá-las}
+\settexttoken{derivá-lo}{derivá-lo}{derivá-los}
+
 \settexttoken{introduction}{introdução}{introduções}
 \definetoken{a}{introduction}{uma}\definetoken{A}{introduction}{Uma}
 \settexttoken{elimination}{eliminação}{eliminações}
