@@ -11,7 +11,7 @@
 \olsection{Tradução de \Log{N2} para \Log{G2}}
 
 \begin{prop}\ollabel{prop:N2-to-G2} Se $\Log{N2c}\ (\Log{N2i}) \Proves
-\Gamma \Sequent !A$, então $\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
+\Gamma \Sequent !A$, então $\Log{G2c}\ (\Log{G2i}) + \Cut \Proves \Gamma'
 \Sequent \Delta$, em que $\Gamma'$ é o multiconjunto de !!{formula}s
 obtido de $\Gamma$ removendo os rótulos, e $\Delta = \{!A\}$ se $!A$
 não é~$\lfalse$, e $\Delta = \emptyset$ caso seja.
@@ -23,7 +23,7 @@ A prova é novamente por indução sobre a altura da
 $x:!A \Sequent !A$, então $\pi$ é o axioma correspondente $!A \Sequent !A$
 ou $\lfalse \Sequent \ $, caso $!A \ident \lfalse$.
 
-Se $\delta$ termina em uma regra de inferência, distinguimos os casos:
+Se $\delta$ termina em uma regra de inferência~$R$, distinguimos os casos:
 \begin{enumerate}
   \item Se $R$ é \Intro{\lif}, com fórmula principal $!B \lif !C$, e
   $x:!B$ está presente no contexto da premissa, mas não no da
@@ -110,7 +110,7 @@ Se $\delta$ termina em uma regra de inferência, distinguimos os casos:
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$x: \lnot !A, \Gamma' \fCenter $
+  \Deduce$\lnot !A, \Gamma' \fCenter $
   \RightLabel{\Cut}
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof

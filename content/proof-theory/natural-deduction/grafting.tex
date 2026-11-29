@@ -22,7 +22,7 @@ $!B \lif !A$ com a !!{proof} de~$!B$ para obter
 \AxiomC{$\Discharge{!B}{x}$}
 \DeduceC{$!A$}
 \DischargeRule{\Intro{\lif}}{x}
-\UnaryInfC{$!B \lif !C$}
+\UnaryInfC{$!B \lif !A$}
 \AxiomC{}
 \DeduceC{$!B$}
 \RightLabel{\Elim{\lif}}
@@ -63,7 +63,7 @@ Uma definição correspondente se aplica a \Log{N2c} e~\Log{N2i}.
 \begin{defn}
 Se $\delta_1$ é uma \Log{N2c}-!!{proof} (ou \Log{N2i}-!!{proof})
 de~$x:!B, \Gamma_1 \Sequent !A$, e $\delta_2$ é uma
-\Log{N1c}-!!{proof} (\Log{N1i}-!!{proof}) de~$\Gamma_2 \Sequent !B$,
+\Log{N2c}-!!{proof} (\Log{N2i}-!!{proof}) de~$\Gamma_2 \Sequent !B$,
 então $\Subst{\delta_1}{\delta_2}{x:!B}$ é o resultado de substituir
 todo axioma $x:!B \Sequent !B$ em~$\delta_1$ por~$\delta_2$ e acrescentar
 $\Gamma_2$ ao contexto de todo sequente abaixo de tais axiomas.
@@ -78,7 +78,7 @@ $\Subst{\delta_1}{\delta_2}{x:!B} \Proves \Gamma_1, \Gamma_2 \Sequent
 
 
 \begin{proof}
-  Por indução sobre $\pheight{\delta}$.
+  Por indução sobre $\pheight{\delta_1}$.
 \end{proof}
 
 \end{document}

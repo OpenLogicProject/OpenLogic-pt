@@ -111,16 +111,19 @@ $\Subst{!A}{t}{c}^x$ é uma hipótese aberta de~$\Subst{\delta}{t}{c}$.
     \]
     Pela hipótese de indução, $\Subst{\delta_1'}{t}{c}$ e
     $\Subst{\delta_2'}{t}{c}$ são !!{proof}s regulares de
-    $\lexists[x][!A(x,c)]$ e de $!C$ a partir da hipótese
+    $\lexists[x][!A(x,t)]$ e de $!C$ a partir da hipótese
     aberta~$!A(a,t)$. Como $a$ é uma variável própria de~$\delta$,
     $a$~não ocorre em~$t$. Portanto, a última inferência em
     $\Subst{\delta}{t}{c}$,
     \[
     \AxiomC{}
-    \RightLabel{$\Subst{\delta'}{t}{c}$}
-    \DeduceC{$!A(a,t)$}
-    \RightLabel{\Intro{\lforall}}
-    \UnaryInfC{$\lforall[x][!A(x,t)]$}
+    \RightLabel{$\Subst{\delta_1'}{t}{c}$}
+    \DeduceC{$\lexists[x][!A(x,t)]$}
+    \AxiomC{$\Discharge{!A(a,t)}{x}$}
+    \RightLabel{$\Subst{\delta_2'}{t}{c}$}
+    \DeduceC{$\Subst{!C}{t}{c}$}
+    \DischargeRule{\Elim{\lexists}}{x}
+    \BinaryInfC{$\Subst{!C}{t}{c}$}
     \DisplayProof
     \]
     está correta: $\Subst{!A(x,t)}{a}{x} \ident

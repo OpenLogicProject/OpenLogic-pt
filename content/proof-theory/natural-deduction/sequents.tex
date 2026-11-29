@@ -10,7 +10,7 @@
 
 \olsection{Dedução Natural com Sequentes: \Log{N2c} e~\Log{N2i}}
 
-!!^a{proof}~$\delta$ em \Log{G1c} ou \Log{G1i} mostra que sua
+!!^a{proof}~$\delta$ em \Log{N1c} ou \Log{N1i} mostra que sua
 !!{formula} final~$!A$ segue de suas hipóteses abertas. Se $\Gamma$ é
 o conjunto das !!{formula}s~$!B$ para as quais $!B^x$ ocorre como
 hipótese aberta em~$\delta$, podemos escrever isso como $\delta \Proves
@@ -82,7 +82,7 @@ $!B^x$ é uma hipótese aberta de~$\delta$.
   \[
   \AxiomC{}
   \RightLabel{$\delta_1'$}
-  \Deduce$x:B, \Gamma \fCenter !C$
+  \Deduce$x:!B, \Gamma \fCenter !C$
   \RightLabel{\Intro{\lif}}
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
@@ -136,14 +136,14 @@ todo $x:!B \in \Gamma$.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  Pela hipótese indutiva, existe !!a{proof} de~$!C$ em~\Log{N1c}
+  Pela hipótese indutiva, existe !!a{proof}~$\delta_1'$ de~$!C$ em~\Log{N1c}
   (\Log{N1i}). No primeiro caso, $!B^x$ é uma hipótese aberta
-  de~$\delta'$; no segundo, não é. Podemos tomar a !!{proof}~$\delta'$
+  de~$\delta_1'$; no segundo, não é. Podemos tomar a !!{proof}~$\delta'$
   como
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1'$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -151,7 +151,7 @@ todo $x:!B \in \Gamma$.
   \quad\text{ ou }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1'$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}

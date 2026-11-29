@@ -28,7 +28,7 @@ a~$\Gamma$.
 
 \begin{proof}
   Mostramos que, se $\pi$ é !!a{proof} de $\Gamma \Sequent \Delta$ em
-  \Log{G2ci}, então existe um~$\Gamma'$ correspondente a~$\Gamma$ e
+  \Log{G2i} + \Cut, então existe um~$\Gamma'$ correspondente a~$\Gamma$ e
   !!a{proof}~$\delta$ de~$\Gamma' \Sequent !C$ em~\Log{N2i}. Fazemos
   isso por indução sobre $n = \pheight{\pi}$.
 
@@ -39,7 +39,7 @@ a~$\Gamma$.
   
   Se $n>0$, $\pi$ termina em uma regra~$R$. A hipótese indutiva
   garante que há !!{proof}s de sequentes correspondentes às premissas
-  dessa regra em~\Log{N2c}. Podemos supor que todos os rótulos de
+  dessa regra em~\Log{N2i}. Podemos supor que todos os rótulos de
   descarga nessas provas são distintos e que um rótulo $x$ ocorre
   apenas acima de uma inferência que o descarrega, caso seja de fato
   descarregado (trocando rótulos, se necessário). Mostramos então como
@@ -64,7 +64,7 @@ a~$\Gamma$.
     \AxiomC{}
     \RightLabel{$\pi_1$}
     \Deduce$\Gamma \fCenter \Delta$
-    \RightLabel{\RightR{\Weakening}}
+    \RightLabel{\LeftR{\Weakening}}
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
@@ -83,13 +83,13 @@ a~$\Gamma$.
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
-    A hipótese de indução aplicada a $\pi_1$ fornece !!a{proof}
+    A hipótese de indução aplicada a $\pi_1$ fornece !!a{proof}~$\delta_1$
     de~$\Pi, \Gamma' \Sequent !C$, onde $\Pi \subseteq \{x : !A,
     y:!A\}$. Se $\Pi = \{x : !A, y:!A\}$, substitua todas as
-    !!{formula}s rotuladas $y:!A$ em~$\pi_1$ por $x:!A$. Como $x$~ocorre
-    no contexto do sequente final de~$\pi_1$, podemos supor que nenhuma
-    inferência em~$\pi_1$ descarrega !!a{formula} da forma~$x:!B$,
-    i.e., que nenhum $x:!B$ no lado esquerdo de um sequente em~$\pi_1$ está
+    !!{formula}s rotuladas $y:!A$ em~$\delta_1$ por $x:!A$. Como $x$~ocorre
+    no contexto do sequente final de~$\delta_1$, podemos supor que nenhuma
+    inferência em~$\delta_1$ descarrega !!a{formula} da forma~$x:!B$,
+    i.e., que nenhum $x:!B$ no lado esquerdo de um sequente em~$\delta_1$ está
     ativo. Consequentemente, o resultado ainda é !!a{proof} em~\Log{N2i}.
     \item Se $R$ é $\RightR{\lif}$, $\pi$ termina em
     \[
@@ -102,7 +102,7 @@ a~$\Gamma$.
     \]
     Pela hipótese indutiva, existe !!a{proof}~$\delta_1$ de $x:
     !A, \Gamma' \Sequent !B$ ou $\Gamma' \Sequent !B$, onde $\Gamma'$
-    corresponde a~$\Gamma$. Podemos tomar $\delta_1$ como $\delta$
+    corresponde a~$\Gamma$. Podemos tomar $\delta$ como $\delta_1$
     acrescida de uma aplicação de \Intro{\lif}.
     \item Se $R$ é \LeftR{\lif}, $\pi$ termina em
     \[
@@ -120,7 +120,7 @@ a~$\Gamma$.
     \Sequent !A$ e $\delta_2$ de $x: !B, \Gamma_2' \Sequent !C$ ou de
     $\Gamma_2' \Sequent !C$. Se $\delta_2$ tem a segunda forma,
     $\delta_2$ pode servir como~$\delta$. Caso contrário, podemos
-    trocar os rótulos de todas as fórmulas e todos os rótulos de descarga em~$\pi_1$
+    trocar os rótulos de todas as fórmulas e todos os rótulos de descarga em~$\delta_1$
     para garantir que nenhum rótulo ocorra tanto em $\delta_1$ quanto
     em~$\delta_2$. Então $\Gamma_1' \cup \Gamma_2'$ corresponde a
     $\Gamma_1 \cup \Gamma_2$. Como $x:!B$ ocorre no sequente final
@@ -133,7 +133,7 @@ a~$\Gamma$.
     \RightLabel{$\delta_1$}
     \Deduce$\Gamma_1' \fCenter !A$
     \RightLabel{\Elim{\lif}}
-    \BinaryInf$x: !A \lif !B \fCenter !B$
+    \BinaryInf$x: !A \lif !B, \Gamma_1' \fCenter !B$
     \DisplayProof
     \]
     e toda ocorrência de $x:!B$ em~$\delta_2$ por $x:!A \lif !B$.
@@ -152,8 +152,8 @@ a~$\Gamma$.
     \DisplayProof
     \]
     A hipótese indutiva fornece provas $\delta_1$ de $\Gamma_1'
-    \Sequent !A$ e $\delta_2$ de $\Gamma_2' \Sequent !A$. Trocando
-    os rótulos de todas as fórmulas e todos os rótulos de descarga em~$\pi_2$,
+    \Sequent !A$ e $\delta_2$ de $\Gamma_2' \Sequent !B$. Trocando
+    os rótulos de todas as fórmulas e todos os rótulos de descarga em~$\delta_2$,
     podemos garantir que nenhum rótulo ocorra tanto em $\delta_1$ quanto
     em $\delta_2$. Então $\Gamma_1' \cup \Gamma_2'$ corresponde a
     $\Gamma_1 \cup \Gamma_2$. Obtemos !!a{proof}~$\delta$ aplicando
@@ -169,8 +169,8 @@ a~$\Gamma$.
     \]
     Pela hipótese indutiva, existe !!a{proof}~$\delta_1$ de $x:
     !A, \Gamma' \Sequent !C$ ou $\Gamma' \Sequent !C$, onde $\Gamma'$
-    corresponde a~$\Gamma$. No segundo caso, podemos tomar $\delta_1$
-    como $\delta$. No primeiro caso, observe que, como $x:!A$ ocorre no
+    corresponde a~$\Gamma$. No segundo caso, podemos tomar $\delta$
+    como $\delta_1$. No primeiro caso, observe que, como $x:!A$ ocorre no
     sequente final, $x:!A$ não está ativo em nenhuma inferência com
     rótulo de descarga~$x$ em~$\delta_1$. Substitua todo axioma $x:!A
     \Sequent !A$ pela !!{proof}~$\delta_2$

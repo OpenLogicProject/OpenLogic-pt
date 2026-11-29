@@ -128,7 +128,7 @@ devem usar o mesmo~$c$. Essa constante é chamada de
 $!A(c)$, que é descarregada, não ocorre em~$!B$ e não ocorre
 em~$!A$. Isso é chamado de \emph{condição de variável própria}.
 
-!!^{proof}s em \Log{N1c} e~\Log{N1i} são árvores finitas de sequentes
+!!^{proof}s em \Log{N1c} e~\Log{N1i} são árvores finitas de !!{formula}s
 geradas indutivamente a partir de axiomas mediante as regras de
 inferência. Cada folha é uma hipótese, possivelmente marcada com um
 rótulo de descarga, e toda outra !!{formula} segue das
@@ -175,7 +175,7 @@ ela é chamada de \emph{aberta} (na inferência).
   \DeduceC{$!A_2$}
   \AxiomC{}
   \RightLabel{$\delta_3$}
-  \DeduceC{$!A_2$}
+  \DeduceC{$!A_3$}
   \RightLabel{$R$}
   \TrinaryInfC{$!A$}
   \DisplayProof
@@ -200,7 +200,7 @@ ela é chamada de \emph{aberta} (na inferência).
 As !!{proof}s usadas na construção indutiva de !!a{proof} são chamadas
 de suas \emph{sub-!!{proof}s}. As sub-!!{proof}s que terminam nas
 premissas de uma inferência são chamadas de \emph{sub-!!{proof}s
-imediatas} da inferência. As regras de \Log{N2c} e \Log{N2i} são
+imediatas} da inferência. As regras de \Log{N1c} e \Log{N1i} são
 apresentadas na \olref{tab:N1}.
 
 \subfile{rules-N1}
@@ -245,7 +245,7 @@ aplicando uma das duas versões de~\Elim{\land}:
 As sub-!!{proof}s imediatas da última inferência em~$\delta_2$ e
 em~$\delta_3$ são iguais: $!A \land !B$. Ambas as !!{proof}s têm a
 ocorrência de $!A\land !B$ como hipótese aberta. Temos
-$\pheight{\delta_1} = \pheight{\delta_2} = 1$.
+$\pheight{\delta_2} = \pheight{\delta_3} = 1$.
 
 A regra \Intro{\land} exige duas premissas da forma $!B$ e $!A$
 para justificar uma conclusão da forma~$!B \land !A$. Assim, a seguinte
