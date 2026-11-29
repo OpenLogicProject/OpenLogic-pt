@@ -63,11 +63,11 @@ linguagem~$\Lang L_M$ consiste em:
 \item Um !!{predicate} de dois lugares $\Obj Q_q(x, y)$ para todo
   estado~$q \in Q$.  Intuitivamente, $\Obj Q_q(\num{m}, \num{n})$
   exprime ``após $n$ passos, $M$ está no estado~$q$ examinando o
-  $m$-ésimo quadrado.''
+  $m$-ésimo quadrado''.
 \item Um !!{predicate} de dois lugares $\Obj S_\sigma(x, y)$ para todo
   símbolo~$\sigma\in \Sigma$.  Intuitivamente, $\Obj S_\sigma(\num{m},
   \num{n})$ exprime ``após $n$ passos, o $m$-ésimo quadrado contém o
-  símbolo~$\sigma$.''
+  símbolo~$\sigma$''.
 \item Um !!{constant} $\Obj 0$
 \item Um !!{function} de um lugar $\prime$
 \item Um !!{predicate} de dois lugares $<$
@@ -121,7 +121,7 @@ Para o que segue, seja $!A(x, y)$ a conjunção de todas as
 \]
 em que $\sigma \in \Sigma$.  Usamos $!A(\num{m},\num{n})$ para exprimir
 ``exceto no quadrado~$m$, a fita após $n+1$ passos é a mesma que após
-$n$ passos.''
+$n$ passos''.
 \begin{enumerate}
 \item \ollabel{rep-right} Para toda instrução $\delta(q_i, \sigma) =
   \tuple{q_j, \sigma', \TMright}$, a !!{sentence}:
@@ -181,7 +181,7 @@ máquina de Turing~$M$ e a entrada~$w$.
 
 A fim de exprimir que~$M$ eventualmente para, temos de encontrar uma
 !!{sentence} que diga ``após algum número de passos, a função de
-transição será indefinida.''  Seja $X$~o conjunto de todos os pares
+transição será indefinida''.  Seja $X$~o conjunto de todos os pares
 $\tuple{q, \sigma}$ tais que~$\delta(q, \sigma)$ é indefinida.  Seja
 então $!E(M, w)$ a !!{sentence}
 \[
@@ -206,7 +206,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[tur][und][rep]{prop:mlessk}.
+Prove a \olref[tur][und][rep]{prop:mlessk}.
 (Dica: use indução sobre $k-m$).
 \end{prob}
 
