@@ -20,7 +20,7 @@ Quando escrevemos $\lambd[x][M]$, declaramos explicitamente que $x$ é o
 parâmetro da função, de modo que possamos usar $x$ em $M$ para nos referirmos
 a esse parâmetro. No índice de De Bruijn, contudo, os parâmetros não têm nome,
 e a referência a eles no corpo da função é denotada por um número que denota
-os níveis de abstração entre eles. Por exemplo, considere o exemplo de
+os níveis de abstração entre eles. Por exemplo, considere
 $\lambd[x][\lambd[y][y x]]$: a abstração externa liga a variável~$x$; a
 abstração interna liga a variável~$y$; o subtermo $y x$ está no escopo da
 abstração interna: não há abstração entre $y$ e sua abstração~$\lambd[y]$,
