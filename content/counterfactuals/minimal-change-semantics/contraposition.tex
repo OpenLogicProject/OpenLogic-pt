@@ -27,7 +27,7 @@ vivo e, portanto, não poderia ter morrido em 1832.
   \cif q \Entails/ \lnot q \cif \lnot p$. Interprete $p$ como ``Goethe
   não morreu em 1832'' e $q$ como ``Goethe está morto agora''. Podemos
   capturar isso em um modelo $\mModel{M_1} = \tuple{W, O, V}$ com $W =
-  \{w, w_1, w_2\}$, $O = \{\{w\}, \{w, w_1\}, \{w, w_1, w_2\}\}$,
+  \{w, w_1, w_2\}$, $O_w = \{\{w\}, \{w, w_1\}, \{w, w_1, w_2\}\}$,
   $V(p) = \{w_1, w_2\}$ e $V(q) = \{w, w_1\}$. Assim, $w$ é o mundo
   atual em que Goethe morreu em 1832 e continua morto; $w_1$ é o
   mundo (próximo) em que Goethe morreu, digamos, em 1833, e continua morto;
@@ -55,10 +55,10 @@ vivo e, portanto, não poderia ter morrido em 1832.
 \end{center}
 \end{figure}
 Existe uma esfera que admite $p$, $S =
-\{w, w_1\}$, e $p \lif q$ é verdadeiro em todos os mundos nela, portanto $\mSat{M}{p
+\{w, w_1\}$, e $p \lif q$ é verdadeiro em todos os mundos nela, portanto $\mSat{M_1}{p
   \cif q}[w]$. Contudo, a esfera que admite $\lnot q$, $\{w, w_1,
 w_2\}$, contém um mundo, a saber,~$w_2$, em que $q$ é falsa e $p$ é
-verdadeira, portanto $\mSat/{M}{\lnot q \lif \lnot p}[w_2]$.
+verdadeira, portanto $\mSat/{M_1}{\lnot q \lif \lnot p}[w_2]$.
 \end{ex}
 
 \end{document}
