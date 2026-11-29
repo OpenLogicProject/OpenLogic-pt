@@ -94,7 +94,7 @@ resultado vale nesse caso, pois $\pheight{\pi_1} < \pheight{\pi}$.
 
 Se $!A \land !B$ não for principal, alguma outra !!{formula} será, e $!A
 \land !B$ pertence ao contexto da última inferência. Então a
-hipótese de indução se aplica às sub-!!{proof}s imediatas da
+hipótese indutiva se aplica às sub-!!{proof}s imediatas da
 última regra~$R$, produzindo !!a{proof}~$\pi_1'$ ou duas
 !!{proof}s~$\pi_1'$ e~$\pi_2'$ de !!{height} não maior que a(s)
 altura(s) das sub-!!{proof}s imediatas de~$\pi$. Os sequentes finais
@@ -114,7 +114,7 @@ prova~$\pi'$. Por exemplo, suponha que $\pi$ termine em~\LeftR{\lif}:
 \]
 Aqui, $!C \lif !D$ à esquerda é principal, e o contexto à
 esquerda é $!A \land !B, \Gamma'$ (i.e., $\Gamma = \Gamma', !C \lif !D$).
-A hipótese de indução produz !!{proof}s $\pi_1'$ e $\pi_2'$ de
+A hipótese indutiva produz !!{proof}s $\pi_1'$ e $\pi_2'$ de
 $!A \land !B, \Gamma' \Sequent \Delta, !C$ e $!A \land !B, \Gamma',
 !D \Sequent \Delta$, respectivamente. Esses dois sequentes podem novamente
 servir como premissas da regra \LeftR{\lif} para obter~$\pi'$:
@@ -191,7 +191,7 @@ ou $\lexists[x][!A(x)]$, respectivamente.
 \]
 em que $\Delta = \Delta', !B \land !C$. Seja $c$ !!a{constant} que
 não aparece em $\Delta$; então é claro que também não ocorre em
-$\Delta', !B$ nem em $\Delta', !C$. Assim, a hipótese de indução se aplica
+$\Delta', !B$ nem em $\Delta', !C$. Assim, a hipótese indutiva se aplica
 a $\pi_1$ e~$\pi_2$; temos !!{proof}s~$\pi_1'$ e $\pi_2'$ com
 $\pheight{\pi_1'} \le \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
 \pheight{\pi_2}$. A !!{proof} exigida~$\pi'$ de $\Gamma \Sequent
@@ -237,13 +237,13 @@ se aplica se o sequente final for $!A, !A, \Gamma \Sequent
 
 Se $n>0$, $\pi$ termina em alguma regra~$R$. Se $!A$ não for principal nessa
 última inferência, podemos obter !!a{proof}~$\pi'$ como na prova
-do \olref{lem:G3c-invert}, aplicando a hipótese de indução às
+do \olref{lem:G3c-invert}, aplicando a hipótese indutiva às
 sub-!!{proof}s imediatas de~$\pi$ e aplicando a mesma regra~$R$ à
-!!{proof} ou !!{proof}s resultantes. A hipótese de indução é que, se existe
+!!{proof} ou !!{proof}s resultantes. A hipótese indutiva é que, se existe
 !!a{proof} de !!{height}~$k<n$ de $\Pi \Sequent \Lambda, !D,
 !D$ ou de $!D, !D, \Pi \Sequent \Lambda$, então existe !!a{proof} de
 !!{height}~$\le k$ de $\Pi \Sequent \Lambda, !D$ ou $!D, \Pi \Sequent
-\Lambda$, respectivamente. (Note que a hipótese de indução se aplica se
+\Lambda$, respectivamente. (Note que a hipótese indutiva se aplica se
 os contextos ou a !!{formula} contraída forem diferentes de $\Gamma$,
 $\Delta$ ou~$!A$!)
 
@@ -260,7 +260,7 @@ e que $\pi$ termine em
 \BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !A, !A$
 \DisplayProof
 \]
-em que $\Delta = \Delta', !B \land !C$. A hipótese de indução produz
+em que $\Delta = \Delta', !B \land !C$. A hipótese indutiva produz
 !!{proof}s $\pi_1'$ e $\pi_2'$ de $\Gamma \fCenter \Delta', !B, !A$
 e $\Gamma \fCenter \Delta', !C, !A$, respectivamente, com
 $\pheight{\pi_1'} \le  \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
@@ -279,7 +279,7 @@ $\pheight{\pi_1'} \le  \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
 
 Se $!A$ for principal na última inferência, aplicamos o lema de
 inversão (\olref{lem:G3c-invert}) às sub-!!{proof}s imediatas
-de~$\pi$, depois a hipótese de indução e, por fim, novamente a regra~$R$. Por
+de~$\pi$, depois a hipótese indutiva e, por fim, novamente a regra~$R$. Por
 exemplo, suponha que $\pi$ prove $\Gamma \Sequent \Delta, !A, !A$, que $!A
 \ident (!B \land !C)$ e que seja principal na última inferência. Então $\pi$
 tem a seguinte forma:
@@ -302,7 +302,7 @@ aplicando \olref{lem:G3c-invert} a~$\pi_2$, obtemos
 inversão de \RightR{\land} preserva a !!{height},
 $\pheight{\pi_1'} \le  \pheight{\pi_1} < \pheight{\pi}$ e
 $\pheight{\pi_2'} \le  \pheight{\pi_2} < \pheight{\pi}$. Portanto, a
-hipótese de indução se aplica a $\pi_1'$ e $\pi_2'$: existem
+hipótese indutiva se aplica a $\pi_1'$ e $\pi_2'$: existem
 !!{proof}s~$\pi_1''$ e $\pi_2''$ de $\Gamma \Sequent \Delta, !B$ e
 $\Gamma \Sequent \Delta, !C$, respectivamente, com $\pheight{\pi_1''}
 \le \pheight{\pi_1'} \le \pheight{\pi_1}$ e $\pheight{\pi_2''} \le
@@ -362,7 +362,7 @@ seja principal à direita. Então $\pi$ tem a seguinte forma:
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)]$
 \DisplayProof
 \]
-A hipótese de indução se aplica a~$\pi_1$ e existe
+A hipótese indutiva se aplica a~$\pi_1$ e existe
 !!a{proof}~$\pi_1'$ de $\Gamma \Sequent \Delta, \lexists[x][!B(x)],
 !B(t)$. (Note que nenhum lema de inversão é necessário aqui!) A
 !!{proof}~$\pi'$ é então:

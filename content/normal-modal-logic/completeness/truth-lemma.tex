@@ -48,7 +48,7 @@ invocamos os resultados da \olref[mod]{sec}).
         \iftag{probNot}{Exercício.}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
           sse $\mSat/{M^\Sigma}{!B}[\Delta]$
           (\olref[syn][trw]{defn:mmodels}) sse $!B \notin \Delta$ (pela
-          hipótese de indução) sse $\lnot !B \in \Delta$ (pela
+          hipótese indutiva) sse $\lnot !B \in \Delta$ (pela
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}).}}}{}
 
     \tagitem{prvAnd}{\indcase{!A}{!B \land !C}{%
@@ -56,7 +56,7 @@ invocamos os resultados da \olref[mod]{sec}).
             !C}[\Delta]$ sse $\mSat{M^\Sigma}{!B}[\Delta]$ e
           $\mSat{M^\Sigma}{!C}[\Delta]$ (pela
           \olref[syn][trw]{defn:mmodels}) sse $!B \in \Delta$ e $!C
-          \in \Delta$ (pela hipótese de indução) sse $!B \land !C \in
+          \in \Delta$ (pela hipótese indutiva) sse $!B \land !C \in
           \Delta$ (pela
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-land}).}}}{}
 
@@ -65,7 +65,7 @@ invocamos os resultados da \olref[mod]{sec}).
             !C}[\Delta]$ sse $\mSat{M^\Sigma}{!B}[\Delta]$ ou
           $\mSat{M^\Sigma}{!C}[\Delta]$ (pela
           \olref[syn][trw]{defn:mmodels}) sse $!B \in \Delta$ ou $!C
-          \in \Delta$ (pela hipótese de indução) sse $!B \lor !C \in
+          \in \Delta$ (pela hipótese indutiva) sse $!B \lor !C \in
           \Delta$ (pela
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lor}).}}}{}
 
@@ -74,7 +74,7 @@ invocamos os resultados da \olref[mod]{sec}).
             !C}[\Delta]$ sse $\mSat/{M^\Sigma}{!B}[\Delta]$ ou
           $\mSat{M^\Sigma}{!C}[\Delta]$ (pela
           \olref[syn][trw]{defn:mmodels}) sse $!B \notin \Delta$ ou
-          $!C \in \Delta$ (pela hipótese de indução) sse $!B \lif !C
+          $!C \in \Delta$ (pela hipótese indutiva) sse $!B \lif !C
           \in \Delta$ (pela
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lif}).}}}{}
 
@@ -86,7 +86,7 @@ invocamos os resultados da \olref[mod]{sec}).
           $\mSat/{M^\Sigma}{!C}[\Delta]$ (pela
           \olref[syn][trw]{defn:mmodels}) sse ou $!B \in \Delta$
           e $!C \in \Delta$ ou $!B \notin \Delta$ e $!C \notin
-          \Delta$ (pela hipótese de indução) sse $!B \liff !C \in
+          \Delta$ (pela hipótese indutiva) sse $!B \liff !C \in
           \Delta$ (pela
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-liff}).}}}{}
 
@@ -95,7 +95,7 @@ invocamos os resultados da \olref[mod]{sec}).
           $\mSat{M^\Sigma}{\Box !B}[\Delta]$. Pela
           \olref[syn][trw]{defn:mmodels}, para todo $\Delta'$ tal
           que $R^\Sigma \Delta\Delta'$,
-          $\mSat{M^\Sigma}{!B}[\Delta']$. Pela hipótese de indução, para
+          $\mSat{M^\Sigma}{!B}[\Delta']$. Pela hipótese indutiva, para
           todo $\Delta'$ tal que $R^\Sigma \Delta\Delta'$, $!B \in
           \Delta'$. Pela definição de $R^\Sigma$, para todo $\Delta'$
           tal que $\Box^{-1} \Delta \subseteq \Delta'$, $!B \in
@@ -106,7 +106,7 @@ invocamos os resultados da \olref[mod]{sec}).
           $\Delta' \in W^\Sigma$ tal que $R^\Sigma \Delta\Delta'$,
           i.e., $\Box^{-1}\Delta \subseteq \Delta'$. Como
           $\Box !B \in \Delta$, $!B \in \Box^{-1} \Delta$.
-          Consequentemente, $!B \in \Delta'$. Pela hipótese de indução,
+          Consequentemente, $!B \in \Delta'$. Pela hipótese indutiva,
           $\mSat{M^\Sigma}{!B}[\Delta']$. Como $\Delta'$ é arbitrário
           com $R^\Sigma \Delta\Delta'$, para todo
           $\Delta' \in W^\Sigma$ tal que $R^\Sigma \Delta\Delta'$,
@@ -119,7 +119,7 @@ invocamos os resultados da \olref[mod]{sec}).
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$. Pela
           \olref[syn][trw]{defn:mmodels}, para algum $\Delta'$ tal que
           $R^\Sigma \Delta\Delta'$, $\mSat{M^\Sigma}{!B}[\Delta']$.
-          Pela hipótese de indução, para algum $\Delta'$ tal que
+          Pela hipótese indutiva, para algum $\Delta'$ tal que
           $R^\Sigma \Delta\Delta'$, $!B \in \Delta'$. Pela definição de
           $R^\Sigma$,\iftag{prvBox}{ para algum $\Delta'$ tal que
             $\Box^{-1} \Delta \subseteq \Delta'$, $!B \in \Delta'$.

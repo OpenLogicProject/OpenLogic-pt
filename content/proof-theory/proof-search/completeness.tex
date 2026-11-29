@@ -121,7 +121,7 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   $n$, $\Pi_n = \Pi_n', (!B \land !C)^i$. $\Pi_{n+1} \Sequent
   \Lambda_{n+1}$ é a premissa correspondente de~\LeftR{\land}, i.e.,
   $\Pi_{n+1} = \Pi_n', !B^k, !C^{k+1}$. Consequentemente, $!B, !C \in
-  \Theta$. Pela hipótese de indução, $\Sat{M}{!B}$ e $\Sat{M}{!C}$.
+  \Theta$. Pela hipótese indutiva, $\Sat{M}{!B}$ e $\Sat{M}{!C}$.
   Pela definição de $\Sat{M}{}$, temos $\Sat{M}{!B \land !C}$.
 
   \item $!A \in \Xi$ e $!A \ident !B \land !C$. Então, para algum $n$,
@@ -130,7 +130,7 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   conclusão $\Pi_n \Sequent \Lambda'_n, !B \land !C$, i.e.,
   $\Lambda_{n+1} = \Lambda_n', !B^k$ ou $\Lambda_{n+1} = \Lambda_n',
   !C^k$. Consequentemente, ou $!B \in \Xi$, ou $!C \in \Xi$. Pela
-  hipótese de indução, ou $\Sat/{M}{!B}$, ou $\Sat/{M}{!C}$. Pela
+  hipótese indutiva, ou $\Sat/{M}{!B}$, ou $\Sat/{M}{!C}$. Pela
   definição de $\Sat{M}{}$, temos $\Sat/{M}{!B \land !C}$.
   
   \item Os casos em que $!A \ident \lnot !B$, $!A \ident !B \lor !C$
@@ -141,7 +141,7 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   \Sequent \Lambda_{n+1}$ é a premissa correspondente
   de~\LeftR{\lexists}, i.e., $\Pi_{n+1} = \Pi_n', !B(c)^k$ para
   algum~$c$. Consequentemente, $!B(c) \in \Theta$ e~$c \in C$. Pela
-  hipótese de indução, $\Sat{M}{!B(c)}$. Pela definição de
+  hipótese indutiva, $\Sat{M}{!B(c)}$. Pela definição de
   $\Sat{M}{}$, temos $\Sat{M}{\lexists[x][!B(x)]}$.
 
   \item $!A \in \Xi$ e $!A \ident \lexists[x][!B(x)]$. Então, para algum
@@ -154,7 +154,7 @@ menor índice. E, se $!A \in \Xi$, então, para algum $n$, $\Lambda_n =
   não usado em uma redução de $\lexists[x][!B(x)]$ à direita'' em um
   ramo de falha. Portanto, para todo $t \in \Domain{M}$, $!B(t) \in
   \Lambda_n$ para algum~$n$ e, consequentemente, $!B(t) \in \Xi$.
-  Pela hipótese de indução, $\Sat/{M}{!B(t)}$ para todo $t \in
+  Pela hipótese indutiva, $\Sat/{M}{!B(t)}$ para todo $t \in
   \Domain{M}$. Pela definição de $\Sat{M}{}$, temos
   $\Sat/{M}{\lexists[x][!B(x)]}$.
 

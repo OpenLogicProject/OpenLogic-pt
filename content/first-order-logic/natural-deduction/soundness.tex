@@ -71,7 +71,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \DischargeRule{\Intro{\lnot}}{n}
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
-  Pela hipótese de indução, $\lfalse$ segue das hipóteses
+  Pela hipótese indutiva, $\lfalse$ segue das hipóteses
   !!{undischarged}s $\Gamma \cup \{!A\}$ de~$\delta_1$. Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
@@ -80,7 +80,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, i.e.,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Isto significaria que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$. Isto é
-  contrário à nossa hipótese de indução. Logo,
+  contrário à nossa hipótese indutiva. Logo,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$.
 
 \item A última inferência é \Elim{\land}: há duas variantes: $!A$
@@ -116,14 +116,14 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \RightLabel{\Intro{\lor}}
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
-  Pela hipótese de indução, $!A$ segue das hipóteses
+  Pela hipótese indutiva, $!A$ segue das hipóteses
   !!{undischarged}s~$\Gamma$ de~$\delta_1$.  Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$. Suponha
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$; então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, pois $\Gamma \Entails !A$ (a
-  hipótese de indução). Logo também deve ser o caso que
+  hipótese indutiva). Logo também deve ser o caso que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$.  (O caso em que $!A
   \lor !B$ é inferido de~$!B$ é tratado de forma similar.)
   
@@ -136,7 +136,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \DischargeRule{\Intro{\lif}}{n}
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
-  Pela hipótese de indução, $!B$ segue das hipóteses
+  Pela hipótese indutiva, $!B$ segue das hipóteses
   !!{undischarged}s de~$\delta_1$, i.e., $\Gamma \cup \{!A\} \Entails
   !B$. Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. As

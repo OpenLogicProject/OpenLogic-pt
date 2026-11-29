@@ -173,7 +173,7 @@ na qual todos os axiomas são atômicos.
   $\Log{G1c} \Proves !D \Sequent !D$ a partir de axiomas atômicos.
 
   Se $!A \ident \lnot !B$, então $\depth{!B} < \depth{!A}$ e, pela
-  hipótese de indução, existe !!a{proof}~$\pi_1$ em \Log{G1c}, a partir de
+  hipótese indutiva, existe !!a{proof}~$\pi_1$ em \Log{G1c}, a partir de
   axiomas atômicos, de
   $!B \Sequent !B$. Podemos estendê-la a !!a{proof}
   de $\lnot !B \Sequent \lnot !B$ da seguinte maneira:
@@ -189,7 +189,7 @@ na qual todos os axiomas são atômicos.
 \]
 
   Se $!A \ident (!B \land !C)$, então $\depth{!B} < \depth{!A}$ e
-  $\depth{!C} < \depth{!A}$. Pela hipótese de indução, existem
+  $\depth{!C} < \depth{!A}$. Pela hipótese indutiva, existem
   !!{proof}s~$\pi_1$ e~$\pi_2$ em \Log{G1c}, a partir de axiomas atômicos, de $!B
   \Sequent !B$ e $!C \Sequent !C$. Podemos estendê-las
   a !!a{proof} de $!B \land !C \Sequent !B \land !C$
@@ -222,7 +222,7 @@ na qual todos os axiomas são atômicos.
 
   Agora, suponha $!A \ident \lforall[x][B(x)]$. Tome !!a{constant}~$c$
   que não ocorra em $\lforall[x][B(x)]$. Então $\depth{B(c)} =
-  \depth{!B(x)} < \depth{!A}$ e, pela hipótese de indução, existe
+  \depth{!B(x)} < \depth{!A}$ e, pela hipótese indutiva, existe
   !!a{proof}~$\pi_1$ em \Log{G1c}, a partir de axiomas atômicos, de $!B(c)
   \Sequent !B(c)$. Podemos estendê-la a !!a{proof} de
   $\lforall[x][B(x)] \Sequent \lforall[x][B(x)]$ da
@@ -289,7 +289,7 @@ demonstrável em~\Log{G3c}.
 
 \begin{proof}
 A prova é muito semelhante à da \olref{prop:G1c-axioms}, mas
-precisamos ter cuidado com a hipótese de indução. O caso em que $n =
+precisamos ter cuidado com a hipótese indutiva. O caso em que $n =
 \depth{!A} = 0$ é novamente fácil. Se $n=0$, $!A$ é atômica, e $!A,
 \Gamma \Sequent \Delta, !A$ é um axioma de~\Log{G3c}.
 

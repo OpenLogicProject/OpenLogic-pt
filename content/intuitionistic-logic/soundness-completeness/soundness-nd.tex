@@ -59,7 +59,7 @@ do conjunto de hipóteses.
     \iftag{probOr}{Exercício.}{Suponha que a premissa seja $!B$ e que
       as hipóteses !!{undischarged}s da !!{derivation} que termina
       em~$!B$ sejam $\Gamma$. Então temos $\Gamma \Proves !B$ e, pela
-      hipótese de indução, $\Gamma \Entails !B$. Precisamos mostrar que
+      hipótese indutiva, $\Gamma \Entails !B$. Precisamos mostrar que
       $\Gamma \Entails !B \lor !C$. Suponha $\mSat{M}{\Gamma}[w]$.
       Como $\Gamma \Entails !B$, $\mSat{M}{!B}[w]$. Mas então também
       $\mSat{M}{!B \lor !C}[w]$. De modo semelhante, se a premissa
@@ -111,7 +111,7 @@ do conjunto de hipóteses.
     conclusão~$!C$. As premissas são $!B \lif !C$ e $!B$, com
     !!{derivation}s a partir das hipóteses !!{undischarged}s $\Gamma$,
     $\Delta$. Portanto, temos $\Gamma \Proves !B \lif !C$ e
-    $\Delta \Proves !B$. Pela hipótese de indução,
+    $\Delta \Proves !B$. Pela hipótese indutiva,
     $\Gamma \Entails !B \lif !C$ e $\Delta \Entails !B$. Precisamos
     mostrar que $\Gamma \cup \Delta \Entails !C$.
 
@@ -129,7 +129,7 @@ do conjunto de hipóteses.
     premissa é $\lfalse$, e as hipóteses !!{undischarged}s da
     !!{derivation} da premissa são~$\Gamma$. Então
     $\Gamma \Proves \lfalse$.
-    Pela hipótese de indução, $\Gamma \Entails \lfalse$. Precisamos
+    Pela hipótese indutiva, $\Gamma \Entails \lfalse$. Precisamos
     mostrar $\Gamma \Entails !A$.
 
     Procedemos indiretamente. Se $\Gamma \Entails/ !A$, existe um

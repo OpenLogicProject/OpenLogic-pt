@@ -56,13 +56,13 @@ $\cheight{\pi} = \pheight{\pi_1} + \pheight{\pi_2} = 0$, tanto $\Gamma
 Há dois casos: (a)~$!A$ não é principal em um deles, ou (b)~$!A$ é
 principal em ambos. Nos dois casos mostraremos abaixo que $\Gamma
 \Sequent \Delta$ deve ser um axioma (e, para isso, não precisamos da
-hipótese de indução).
+hipótese indutiva).
 
 Distinguiremos agora vários casos possíveis conforme $\pi_1$ e $\pi_2$
 sejam axiomas ou terminem em uma inferência, e conforme $!A$ seja ou não
 principal nessa inferência. Os casos A e~B cobrem a base da indução. No
 passo indutivo, supomos $\cheight{\pi} > 0$ ou $\cutrank{\pi} > 0$ (ou
-ambos). Podemos usar a hipótese de indução, a saber, que o último~\CutCS{}
+ambos). Podemos usar a hipótese indutiva, a saber, que o último~\CutCS{}
 pode ser removido de qualquer !!{proof} que termine em um único~\CutCS{} que
 ou tem posto de corte $= \cutrank{\pi}$ e !!{height} de corte $<
 \cheight{\pi}$, ou tem posto de corte~$< \cutrank{\pi}$. O caso em que
@@ -260,7 +260,7 @@ Suponha agora que $\pi$ termine em:
 \BinaryInf$\Gamma' \fCenter \Delta$
 \DisplayProof
 \]
-Aplicamos novamente a hipótese de indução a
+Aplicamos novamente a hipótese indutiva a
 \[
 \AxiomC{}
 \RightLabel{$\pi_1[!B(c) \Sequent {}]$}
@@ -304,7 +304,7 @@ Suponha que $\pi$ termine em:
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-A hipótese de indução se aplica às !!{proof}s
+A hipótese indutiva se aplica às !!{proof}s
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -336,7 +336,7 @@ obtidas de $\pi_3$ e~$\pi_4$, também por enfraquecimento com preservação de
 !!{height}, a partir de $\pi_3$ e~$\pi_4$, respectivamente
 (enfraquecendo com $!B \land !C$ à direita).
 
-A hipótese de indução nos dá !!{proof}s~$\pi_5$ e~$\pi_6$ em \Log{G3c}
+A hipótese indutiva nos dá !!{proof}s~$\pi_5$ e~$\pi_6$ em \Log{G3c}
 de $\Gamma \fCenter \Delta', !B \land !C, !B$ e de $\Gamma \fCenter
 \Delta', !B \land !C, !C$. Combinamos estas em !!a{proof} de $\Gamma
 \Sequent \Delta', !B \land !C, !B \land !C$ usando a
@@ -386,7 +386,7 @@ principal. Por isso, esses casos são frequentemente chamados de
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-Pela hipótese de indução, \CutCS{} pode ser eliminado de
+Pela hipótese indutiva, \CutCS{} pode ser eliminado de
 \[
 \AxiomC{}
 \RightLabel{$\pi_2'$}
@@ -550,7 +550,7 @@ própria de nenhuma inferência em~$\pi_1'$. Como $c$ não ocorre em
 $\pi_2$, não pode ocorrer em~$t$. Pelo
 \olref[seq][qua]{lem:subst-regular}, a
 !!{proof}~$\Subst{\pi_1'}{t}{c}$ é !!a{proof} de $\Gamma \Sequent
-\Delta, !B(t)$. Aplicamos agora a hipótese de indução à !!{proof}
+\Delta, !B(t)$. Aplicamos agora a hipótese indutiva à !!{proof}
 \[
 \AxiomC{}
 \RightLabel{$\Subst{\pi_1'}{t}{c}$}
