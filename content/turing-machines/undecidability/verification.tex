@@ -13,7 +13,7 @@
 A fim de verificar que nossa representação funciona, temos de provar
 duas coisas. Primeiro, temos de mostrar que se $M$ para na entrada~$w$,
 então $!T(M, w) \lif !E(M, w)$ é válida. Em seguida, temos de mostrar a
-recíproca, i.e., que se $!T(M, w) \lif !E(M, w)$ é válida, então $M$
+conversa, i.e., que se $!T(M, w) \lif !E(M, w)$ é válida, então $M$
 de fato eventualmente para quando executada na entrada~$w$.
 
 A estratégia para prová-las é bem diferente. Para o primeiro
@@ -41,7 +41,7 @@ descreve uma configuração de parada, e como nesse caso $!C(M, w, n)
 \Entails !E(M, w)$, obtemos que $T(M, w) \Entails !E(M, w)$, i.e.,
 que $\Entails !T(M, w) \lif !E(M, w)$.
 
-A estratégia para a recíproca é bem diferente. Aqui supomos que
+A estratégia para a conversa é bem diferente. Aqui supomos que
 $\Entails !T(M, w) \lif !E(M, w)$ e temos de provar que $M$ para na
 entrada~$w$. Da hipótese obtemos que $!T(M, w) \Entails !E(M, w)$, i.e.,
 $!E(M, w)$ é verdadeira em toda !!{structure} em que $!T(M, w)$ é

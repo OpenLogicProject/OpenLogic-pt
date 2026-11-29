@@ -57,13 +57,13 @@ Por indução transfinita. Evidentemente $V_\emptyset \notin V_\emptyset$.
 Se $V_{\ordsucc{\alpha}} \in V_{\ordsucc{\alpha}} = \Pow{V_\alpha}$,
 então $V_{\ordsucc{\alpha}} \subseteq V_\alpha$; e como $V_\alpha
 \in V_{\ordsucc{\alpha}}$ pelo \olref{Valphabasicprops}, temos
-$V_\alpha \in V_\alpha$. Reciprocamente: se $V_\alpha \notin V_\alpha$
+$V_\alpha \in V_\alpha$. Conversamente: se $V_\alpha \notin V_\alpha$
 então $V_{\ordsucc{\alpha}} \notin V_{\ordsucc{\alpha}}$
 
 Se $\alpha$ é um limite e $V_\alpha \in V_\alpha = \bigcup_{\beta \in
 \alpha}V_\beta$, então $V_\alpha \in V_\beta$ para algum $\beta \in
 \alpha$; mas então também $V_\beta \in V_\alpha$, de modo que $V_\beta \in
-V_\beta$ pelo \olref{Valphabasicprops} (duas vezes). Reciprocamente, se $V_\beta
+V_\beta$ pelo \olref{Valphabasicprops} (duas vezes). Conversamente, se $V_\beta
 \notin V_\beta$ para todo $\beta \in \alpha$, então $V_\alpha \notin
 V_\alpha$.
 \end{proof}
@@ -73,7 +73,7 @@ Para quaisquer ordinais $\alpha, \beta$: $\alpha \in \beta$ sse $V_\alpha \in V_
 \end{cor}
 
 \begin{proof}
-\Olref{Valphabasicprops} dá uma direção. Reciprocamente, suponha que $V_\alpha \in V_\beta$. Então $\alpha \neq \beta$ pelo \olref{Valphanotref}; e $\beta \notin \alpha$, pois caso contrário teríamos $V_\beta \in V_\alpha$ e portanto $V_\beta \in V_\beta$ pelo \olref{Valphabasicprops} (duas vezes), contradizendo \olref{Valphanotref}. Logo, $\alpha \in \beta$ pela Tricotomia.
+\Olref{Valphabasicprops} dá uma direção. Conversamente, suponha que $V_\alpha \in V_\beta$. Então $\alpha \neq \beta$ pelo \olref{Valphanotref}; e $\beta \notin \alpha$, pois caso contrário teríamos $V_\beta \in V_\alpha$ e portanto $V_\beta \in V_\beta$ pelo \olref{Valphabasicprops} (duas vezes), contradizendo \olref{Valphanotref}. Logo, $\alpha \in \beta$ pela Tricotomia.
 \end{proof}
 \noindent
 Tudo isso nos permite pensar em cada $V_\alpha$ como o $\alpha$-ésimo

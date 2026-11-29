@@ -39,18 +39,18 @@ Um contraexemplo para a primeira afirmação é dado pela fórmula de L\"ob:
 \begin{equation}
 \Box(\Box p \lif p) \lif \Box p. \tag{\Ax{W}}
 \end{equation}
-\Ax{W} define a classe dos quadros transitivos e inversamente bem fundados.
+\Ax{W} define a classe dos quadros transitivos e conversamente bem fundados.
 Uma relação é bem fundada se não existe uma sequência infinita $w_1$, $w_2$,
 \dots{} tal que $Rw_2w_1$, $Rw_3w_2$, \dots. Por exemplo, a relação $<$
 sobre~$\Nat$ é bem fundada, enquanto a relação $<$ sobre~$\Int$ não é. Uma
-relação é inversamente bem fundada sse sua inversa é bem fundada.
-Assim, as relações inversamente bem fundadas são aquelas nas quais não existe
+relação é conversamente bem fundada sse sua conversa é bem fundada.
+Assim, as relações conversamente bem fundadas são aquelas nas quais não existe
 uma sequência infinita $w_1$, $w_2$, \dots{} tal que $Rw_1w_2$, $Rw_2w_3$,
 \dots.
 
 Contudo, não existe !!{formula} de primeira ordem que defina as relações
-transitivas e inversamente bem fundadas. Pois suponha que~$\Sat{M}{!F}$
-sse $R = \Assign{Q}{M}$ é transitiva e inversamente bem fundada.
+transitivas e conversamente bem fundadas. Pois suponha que~$\Sat{M}{!F}$
+sse $R = \Assign{Q}{M}$ é transitiva e conversamente bem fundada.
 Seja $!A_n$ a !!{formula}
 \[
 (\Atom{Q}{a_1,a_2} \land \dots \land
@@ -64,13 +64,13 @@ Todo subconjunto finito de $\Gamma$ é satisfatível: seja $k$ o maior índice
 tal que $!A_k$ pertence ao subconjunto, seja
 $\Domain{M_k} = \{1, \dots, k\}$, seja $\Assign{a_i}{M_k} = i$, e seja
 $\Assign{Q}{M_k} = <$. Como $<$ sobre $\{1, \dots, k\}$ é transitiva e
-inversamente bem fundada, $\Sat{M_k}{!F}$. Por construção,
+conversamente bem fundada, $\Sat{M_k}{!F}$. Por construção,
 $\Sat{M_k}{!A_i}$ para todo $i \le k$. Pelo Teorema da Compacidade para a
 lógica de primeira ordem, $\Gamma$ é satisfatível em alguma
 !!{structure}~$\Struct{M}$. Por hipótese, como $\Sat{M}{!F}$, a relação
-$\Assign{Q}{M}$ é inversamente bem fundada. Mas, claramente,
+$\Assign{Q}{M}$ é conversamente bem fundada. Mas, claramente,
 $\Assign{a_1}{M}$, $\Assign{a_2}{M}$, \dots{} formariam uma sequência
-infinita do tipo excluído pela bem fundação inversa.
+infinita do tipo excluído pela bem fundação conversa.
 
 Um contraexemplo para a segunda afirmação é dado pela propriedade da
 universalidade: para todos $u$ e $v$, $Ruv$. Os quadros universais são
