@@ -8,14 +8,14 @@
 
 \olfileid[pt]{aml}{el}{psm}
 
-\olsection{Semântica da lógica de anúncios públicos}
+\olsection{Semântica da Lógica de Anúncios Públicos}
 
 Os modelos relacionais das lógicas de anúncios públicos são os mesmos
 das lógicas epistêmicas. A semântica do operador de anúncio público,
-porém, é nova.
+porém, é algo novo.
 
 \begin{defn}\ollabel{defn:mmodels} A \emph{verdade de !!a{formula}~$!A$
-  em~$w$} em um~$\mModel M = \tuple{W, R, V}$, em símbolos
+  em~$w$} em um~$\mModel M = \tuple{W, R, V}$, em símbolos:
   $\mSat{M}{!A}[w]$, é definida indutivamente da seguinte maneira:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Nunca $\mSat{M}{\lfalse}[w]$}.}{}
@@ -61,8 +61,8 @@ O aspecto distintivo das lógicas de anúncios públicos, portanto, é que
 a verdade de !!a{formula} em~$\mModel M$ às vezes só pode ser decidida
 por referência a um modelo diferente do próprio~$\mModel M$.
 
-Observe também que nossa semântica trata o operador de anúncio como um
-operador~$\Box$; assim, se !!a{formula}~$!A$ não pode ser anunciada de
+Note também que nossa semântica trata o operador de anúncio como um
+operador~$\Box$, e assim, se !!a{formula}~$!A$ não pode ser anunciada de
 modo verídico em um mundo, então $[!A]B$ valerá ali trivialmente, assim
 como todas as !!{formula}s $\Box$ valem em pontos terminais. 
 
@@ -95,27 +95,27 @@ como todas as !!{formula}s $\Box$ valem em pontos terminais.
   \ollabel{fig:announcement-example}
 \end{figure}
 
-Podemos entender o anúncio público de !!a{formula} como uma redução do
+Podemos ver o anúncio público de !!a{formula} como o encolhimento de um
 modelo, ou como sua restrição aos mundos nos quais a !!{formula} era
-verdadeira. \olref{fig:announcement-example} apresenta um exemplo dos
-efeitos do anúncio público de~$p$. Um aspecto notável desse modelo é
+verdadeira. A \olref{fig:announcement-example} dá um exemplo dos
+efeitos de anunciar publicamente~$p$. Um aspecto notável desse modelo é
 que o agente~$b$ passa a saber que~$p$ como resultado do anúncio,
 enquanto o agente~$a$ não (pois $a$ já sabia que~$p$ era verdadeira).
 
 Mais formalmente, temos $\mSat{M}{\lnot \Knows_b p}[w_1]$, mas $\mSat{M
-\mid p}{\Knows_b p}[w'_1]$. Isso implica $\mSat{M}{[p] \Knows_b
+\mid p}{\Knows_b p}[w'_1]$. Isso implica que $\mSat{M}{[p] \Knows_b
 p}[w_1]$. Podemos, porém, fazer afirmações ainda mais fortes sobre o
-resultado do anúncio. De fato,
+resultado do anúncio. De fato, é o caso que
 $\mSat{M}{[p]\CKnows_{\{a,b\}} p}[w_1]$. Em outras palavras, depois que
 $p$ é anunciada, ela se torna \emph{conhecimento comum}.
 
 Podemos perguntar, porém, se isso vale no caso geral e se um anúncio
 verídico de~$!A$ fará \emph{sempre} com que $!A$ se torne conhecimento
-comum. Talvez seja surpreendente que a resposta seja não. De fato, é
-possível anunciar de modo verídico !!{formula}s que deixam de ser
-verdadeiras assim que são anunciadas. Considere, por exemplo, os efeitos
+comum. Talvez seja surpreendente que a resposta seja não. E, de fato, é
+possível anunciar de modo verídico !!{formula}s que deixarão de ser
+verdadeiras assim que forem anunciadas. Considere, por exemplo, os efeitos
 de anunciar $p \land \lnot \Knows_b p$ em~$w_1$ na
-\olref{fig:announcement-example}. Na realidade, $\mModel M \mid p$ e
+\olref{fig:announcement-example}. De fato, $\mModel M \mid p$ e
 $\mModel M \mid (p \land \lnot \Knows_b p)$ são o mesmo modelo.
 Entretanto, como já observamos, $\mSat{M \mid p}{\Knows_b
 p}[w'_1]$. Portanto, $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot

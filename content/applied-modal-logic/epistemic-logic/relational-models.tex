@@ -8,17 +8,17 @@
 
 \olfileid[pt]{aml}{el}{rel}
 
-\olsection{Modelos relacionais}
+\olsection{Modelos Relacionais}
 
 O conceito semântico básico das lógicas epistêmicas é o mesmo das
-lógicas modais usuais. Os modelos relacionais continuam sendo formados
-por um conjunto de mundos e por uma atribuição que determina quais
+lógicas modais ordinárias. Os modelos relacionais continuam consistindo
+em um conjunto de mundos e uma atribuição que determina quais
 !!{propositional variable}s contam como ``verdadeiras'' em quais
-mundos. Se tratarmos de um único agente, teremos, como de costume, uma
-única relação de acessibilidade. Se, porém, tivermos uma lógica
-epistêmica multiagente, essa única relação de acessibilidade será
-substituída por um conjunto de relações de acessibilidade, uma para
-cada~$a$ de nosso conjunto~$G$ de símbolos de agentes.
+mundos. E, se estivermos lidando com apenas um agente, temos, como de
+costume, uma única relação de acessibilidade. Se, porém, tivermos uma
+lógica epistêmica multiagente, nossa única relação de acessibilidade
+torna-se um conjunto de relações de acessibilidade, uma para
+cada~$a$ em nosso conjunto de símbolos de agente~$G$.
 
 Um \emph{modelo relacional} consiste em um conjunto de mundos,
 relacionados por relações binárias de acessibilidade---uma para cada
@@ -29,14 +29,14 @@ agente---, juntamente com uma atribuição que determina quais
   Um \emph{modelo} para a linguagem epistêmica multiagente é uma tripla
   $\mModel{M} = \tuple{W, R, V}$, em que
   \begin{enumerate}
-  \item $W$ é um conjunto não vazio de ``mundos'';
-  \item para cada $a \in G$, ${R}_a$ é uma relação binária de acessibilidade
-  sobre~$W$; e
+  \item $W$ é um conjunto não vazio de ``mundos'',
+  \item Para cada $a \in G$, ${R}_a$ é uma relação binária de acessibilidade
+  sobre~$W$, e
   \item $V$ é uma função que atribui a cada !!{propositional
     variable}~$p$ um conjunto $V(p)$ de mundos possíveis.
   \end{enumerate}
-  Quando $R_a ww'$, dizemos que $w'$ é \emph{acessível a partir
-    de~$w$ para o agente a}. Quando $w \in V(p)$, dizemos que $p$ é
+  Quando vale $R_a ww'$, dizemos que $w'$ é \emph{acessível por a a
+    partir de}~$w$. Quando $w \in V(p)$, dizemos que $p$ é
   \emph{verdadeira em}~$w$.
 \end{defn}
 
@@ -44,8 +44,8 @@ O funcionamento é o mesmo da lógica modal normal, apenas com o
 acréscimo de mais relações de acessibilidade. Para um agente dado, em
 geral interpretaremos sua relação de acessibilidade como representação
 de algo acerca de seus estados informacionais. Por exemplo, muitas
-vezes tratamos $R_a ww'$ como expressão de que $w'$ é compatível com a
-informação de~$a$ em~$w$. Em outras palavras, em~$w$, esse agente não
-consegue distinguir o mundo $w$ do mundo~$w'$.  
+vezes tratamos $R_a ww'$ como expressão de que $w'$ é consistente com a
+informação de~$a$ em~$w$. Ou, dito de outro modo, em~$w$, esse agente não
+consegue distinguir o mundo $w$ do mundo~$w'$.
 
 \end{document}

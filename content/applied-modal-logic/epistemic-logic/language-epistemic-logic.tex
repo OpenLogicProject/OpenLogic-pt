@@ -8,15 +8,15 @@
 
 \olfileid[pt]{aml}{el}{lan}
 
-\olsection{A linguagem da lógica epistêmica}
+\olsection{A Linguagem da Lógica Epistêmica}
 
 \begin{defn}
-Seja $G$ um conjunto de símbolos de agentes. A linguagem básica da
-lógica epistêmica multiagente contém:
+Seja $G$ um conjunto de símbolos de agente. A linguagem básica da
+lógica epistêmica multiagente contém
 \begin{enumerate}
-  \tagitem{prvFalse}{A constante proposicional de !!{falsity}~$\lfalse$.}{}
-  \tagitem{prvTrue}{A constante proposicional de !!{truth}~$\ltrue$.}{}
-  \item Um conjunto de elementos !!{denumerable}s, as !!{propositional variable}s: $\Obj
+  \tagitem{prvFalse}{A constante proposicional para !!{falsity}~$\lfalse$.}{}
+  \tagitem{prvTrue}{A constante proposicional para !!{truth}~$\ltrue$.}{}
+  \item Um conjunto !!{denumerable} de !!{propositional variable}s: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item Os conectivos proposicionais: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (negação)}{}%
@@ -66,23 +66,23 @@ As \emph{!!^{formula}s} da linguagem epistêmica são definidas
 \end{defn}
 
 Se !!a{formula}~$!A$ não contém $\Knows_a$, dizemos que ela é
-\emph{livre de modalidade}.
+\emph{livre de operadores modais}.
 
 \begin{defn}
-  Enquanto o operador $\Knows$ simboliza o conhecimento individual,
-  $\EKnows$, frequentemente lido como ``todos sabem'', simboliza o
-  conhecimento do grupo. Se $G' \subseteq G$, definimos $\EKnows_{G'} !A$
+  Enquanto o operador $\Knows$ se destina a simbolizar o conhecimento
+  individual, $\EKnows$, frequentemente lido como ``todos sabem'',
+  simboliza o conhecimento de grupo. Se $G' \subseteq G$, definimos $\EKnows_{G'} !A$
  como abreviação de \[\bigwedge_{b \in G'} \Knows_b !A.\]
 \end{defn}
 
-Também podemos definir um sentido ainda mais forte de conhecimento: o
-\emph{conhecimento comum} entre um grupo de agentes~$G$. Quando uma
-informação é conhecimento comum entre um grupo de agentes, isso
-significa que, para toda combinação de agentes do grupo, todos sabem
-que os demais sabem que os demais sabem \dots ad infinitum. Essa noção
-é consideravelmente mais forte do que o conhecimento do grupo, e é
+Também podemos definir um sentido ainda mais forte de conhecimento, a
+saber, o \emph{conhecimento comum} entre um grupo de agentes~$G$. Quando
+uma informação é conhecimento comum entre um grupo de agentes, isso
+significa que, para toda combinação de agentes desse grupo, todos sabem
+que os demais sabem que os demais sabem \dots ad infinitum. Isso
+é significativamente mais forte do que o conhecimento de grupo, e é
 fácil construir modelos relacionais nos quais !!a{formula} é
-conhecimento do grupo, mas não conhecimento comum. Usaremos
+conhecimento de grupo, mas não conhecimento comum. Usaremos
 $\CKnows_G !A$ para simbolizar ``é conhecimento comum entre~$G$
 que~$!A$.''
 

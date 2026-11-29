@@ -8,15 +8,15 @@
 
 \olfileid[pt]{aml}{el}{trw}
 
-\olsection{Verdade em um mundo}
+\olsection{Verdade em um Mundo}
 
-Assim como na lógica modal normal, todo modelo epistêmico determina quais !!{formula}s são verdadeiras em
+Assim como na lógica modal normal, todo modelo epistêmico determina quais !!{formula}s contam como verdadeiras em
 quais de seus mundos. Usamos a mesma notação ``o modelo $\mModel{M}$ torna a
 !!{formula}~$!A$ verdadeira no mundo~$w$'' para a noção básica da semântica
 relacional. A relação é definida indutivamente e, para todos os operadores não modais, é idêntica à do caso modal normal.
 
 \begin{defn}\ollabel{defn:mmodels}
-  A \emph{verdade de !!a{formula}~$!A$ em~$w$} em um~$\mModel M$, em símbolos
+  A \emph{verdade de !!a{formula}~$!A$ em~$w$} em um~$\mModel M$, em símbolos:
   $\mSat{M}{!A}[w]$, é definida indutivamente da seguinte maneira:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Nunca $\mSat{M}{\lfalse}[w]$}.}{}
@@ -39,19 +39,19 @@ relacional. A relação é definida indutivamente e, para todos os operadores n�
   \end{enumerate} 
 \end{defn}
 
-É neste ponto, porém, que precisamos considerar restrições às relações
-de acessibilidade. Afinal, pela cláusula~\olref{defn:sub:mmodels-box},
+É neste ponto, porém, que precisamos pensar em restrições às nossas
+relações de acessibilidade. Afinal, pela cláusula~\olref{defn:sub:mmodels-box},
 !!a{formula}~$\Knows_a !B$ é verdadeira em~$w$ sempre que não existe~$w'$
-tal que $R_a ww'$. Essa é a mesma cláusula da lógica modal normal: quando
-um mundo não tem sucessores, todas as fórmulas-$\Box$ são vacuamente
+tal que $R_a ww'$. Essa é a mesma cláusula da lógica modal normal; quando
+um mundo não tem sucessores, todas as $\Box$-fórmulas são vacuamente
 verdadeiras nele. Isso parece extremamente contraintuitivo se
-entendermos $\Knows$ como representação de \emph{conhecimento}. Afinal,
+pensarmos em $\Knows$ como representação de \emph{conhecimento}. Afinal,
 tendemos a pensar que não há \emph{nenhuma} circunstância na qual um
 agente possa saber ao mesmo tempo tanto $!A$ quanto $\lnot !A$.
 
-Uma solução é garantir que a relação de acessibilidade da lógica
+Uma solução é garantir que nossa relação de acessibilidade na lógica
 epistêmica seja sempre \emph{reflexiva}. Isso corresponde, em linhas
-gerais, à ideia de que o mundo atual é compatível com a informação de
+gerais, à ideia de que o mundo atual é consistente com a informação de
 um agente. De fato, as lógicas epistêmicas costumam usar S5, mas outras
 podem empregar sistemas mais fracos, dependendo do que exatamente se
 pretenda representar pela relação $\Knows_a$.
@@ -76,7 +76,7 @@ pretenda representar pela relação $\Knows_a$.
 \end{figure}
 
 \begin{prob}
-  Determine quais das afirmações seguintes valem em
+  Considere quais das afirmações a seguir valem na
   \olref[aml][el][trw]{fig:simple}:
   \begin{enumerate}
     \item $\mSat{M}{\lnot q}[w_1]$;
@@ -90,11 +90,11 @@ pretenda representar pela relação $\Knows_a$.
 
 Agora que apresentamos nossa definição básica de verdade em um mundo,
 os demais conceitos semânticos da lógica modal normal, como validade
-modal e consequência, são simplesmente transportados para essa nova
-maneira de interpretar os operadores modais.
+modal e consequência, simplesmente se transferem, aplicados a essa nova
+maneira de pensar a interpretação dos operadores modais.
 
 Também podemos agora formular as condições de verdade do operador de
-conhecimento comum~$\CKnows_G$. Recorde, de \olref[sfr][rel][ops]{sec},
+conhecimento comum~$\CKnows_G$. Recorde, da \olref[sfr][rel][ops]{sec},
 que o \emph{fecho transitivo}~$R^+$ de uma relação~$R$ é definido como
 \begin{align*}
   R^+ &= \bigcup_{ n \in \mathbb{N}} R^n, 
@@ -107,7 +107,7 @@ Então, se $G$ é um grupo de agentes, definimos $R_G = ( \bigcup_{b
 acessibilidade de todos os agentes.
 
 \begin{defn}
-Se $G' \subseteq G$, estabelecemos $\mSat{M}{\CKnows_{G'} !A}[ w]$ sse,
+Se $G' \subseteq G$, estabelecemos $\mSat{M}{\CKnows_{G'} !A}[ w]$ sse
 para todo $w'$ tal que $R_{G'} w w'$, $\mSat{M}{!A}[w']$.
 \end{defn}
 

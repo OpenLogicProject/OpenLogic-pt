@@ -15,15 +15,15 @@ epistêmica diz respeito à relação entre os modelos e as fórmulas que
 valem neles. Vimos, por nossos resultados de correspondência de frames,
 que a validade de certas fórmulas em um frame também garante que esse
 frame satisfaça determinadas propriedades. Mas nossa linguagem modal
-permite, por exemplo, distinguir um mundo que possui uma seta reflexiva
-de uma cadeia infinita de mundos, cada um levando ao seguinte? Em outras
-palavras, existe alguma fórmula $A$ que possa valer em apenas um desses
+nos permite, por exemplo, distinguir um mundo no qual há uma seta
+reflexiva de uma cadeia infinita de mundos, cada um levando ao seguinte?
+Isto é, existe alguma fórmula $A$ que possa valer em apenas um desses
 dois mundos?
 
 A bissimulação é uma relação que podemos definir entre modelos
 relacionais para dizer que eles possuem, efetivamente, a mesma
-estrutura. Como veremos, ela capta um sentido de equivalência entre
-modelos que pode ser expresso em nossa linguagem epistêmica.
+estrutura. E, como veremos, ela capturará um sentido de equivalência
+entre modelos que pode ser capturado em nossa linguagem epistêmica.
 
 \begin{defn}[Bissimulação]
 Sejam $M_1 = \tuple{W_1, R_1, V_1}$ e $M_2 = \tuple{W_2, R_2, V_2}$
@@ -33,7 +33,7 @@ $\mathcal{R}$ é uma \emph{bissimulação} quando, para todo
 $\tuple{w_1, w_2} \in \mathcal{R}$, temos:
 
 \begin{enumerate}
-  \item $w_1 \in V_1(p)$ sse $w_2 \in V_2(p)$ para toda
+  \item $w_1 \in V_1(p)$ sse $w_2 \in V_2(p)$ para todas as
   !!{propositional variable}s~$p$.
   \item Para todos os agentes $a \in A$ e mundos $v_1 \in W_1$, se
   $R_{1_a} w_1 v_1$, então existe algum $v_2 \in W_2$ tal que
@@ -53,7 +53,7 @@ $w_1$ e $w_2$, também podemos escrever $\tuple{M_1, w_1} \leftrightarroweq
 
 As diferentes cláusulas da relação de bissimulação garantem coisas
 distintas. A cláusula 1 garante que mundos bissimilares satisfaçam as
-mesmas fórmulas livres de modalidade, pois garante concordância quanto
+mesmas fórmulas livres de operadores modais, pois garante concordância quanto
 a todas as !!{propositional variable}s. As outras duas cláusulas,
 às vezes chamadas, respectivamente, de ``ida'' e ``volta'', garantem
 que as relações de acessibilidade tenham a mesma estrutura.
@@ -91,7 +91,7 @@ $\mSat{M_2}{!A}[w_2]$.
   \ollabel{fig:bisimilar}
 \end{figure}
 
-Embora os dois modelos representados em \olref{fig:bisimilar} não
+Embora os dois modelos representados na \olref{fig:bisimilar} não
 sejam exatamente iguais, existe uma bissimulação que liga os mundos
 $w_1$ e~$v_1$. Essa bissimulação também liga tanto $w_2$ quanto $w_3$
 a~$v_2$: a ideia é que nada expressável em nossa linguagem modal
