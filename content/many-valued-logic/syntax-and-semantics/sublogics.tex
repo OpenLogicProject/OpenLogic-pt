@@ -46,7 +46,7 @@ exatamente as funções de verdade clássicas.
   \item Se $!A \ident \lnot B$, temos
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{pela \olref[val]{defn:pValue}}\\
-    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{pela hipótese de indução}\\
+    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{pela hipótese indutiva}\\
     & = \tf{\lnot}[\LogCL](\pValue v[\LogCL](!B)) 
 &&\text{pela hipótese \olref{prop:not},}\\
 &&&\text{pois $\pValue v[\LogCL](!B) \in \{\True, \False\}$,}\\
@@ -55,7 +55,7 @@ exatamente as funções de verdade clássicas.
 \item Se $!A \ident (!B \land !C)$, temos
 \begin{align*}
   \pValue v[\Log L](!A) & = \tf{\land}[\Log L](\pValue v[\Log L](!B), \pValue v[\Log L](!C)) & &\text{pela \olref[val]{defn:pValue}}\\
-  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{pela hipótese de indução}\\
+  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{pela hipótese indutiva}\\
   & = \tf{\land}[\LogCL](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) 
 &&\text{pela hipótese \olref{prop:land},}\\
 &&&\text{pois $\pValue v[\LogCL](!B),\pValue v[\LogCL](!C) \in \{\True, \False\}$,}\\
