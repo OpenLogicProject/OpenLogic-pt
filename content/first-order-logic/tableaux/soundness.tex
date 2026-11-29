@@ -13,7 +13,7 @@
 \olsection{Correção}
 
 \begin{explain}
-Um sistema de !!{derivation}, tal como tableaux, é \emph{correto}
+Um sistema de !!{derivation}, tal como os tableaux, é \emph{correto}
 se não pode derivar coisas que não valem de fato.  A correção é,
 assim, uma espécie de propriedade de segurança garantida para sistemas de !!{derivation}.
 Dependendo de qual propriedade prova-teorética está em questão, gostaríamos
@@ -212,12 +212,12 @@ Se $\Gamma \Proves !A$, então $\Gamma \Entails !A$.
 \end{cor}
 
 \begin{proof}
-  Se $\Gamma \Proves !A$, então, para alguns $!B_1$, \dots, $!B_n \in
+  Se $\Gamma \Proves !A$, então, para algumas $!B_1$, \dots, $!B_n \in
   \Gamma$, $\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots,
   \sFmla{\True}{!B_n}\}$ tem um !!{tableau} fechado. Pelo
   \olref{thm:tableau-soundness}, toda
   \iftag{FOL}{!!{structure}}{!!{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-  ou torna algum $!B_i$ falso ou torna $!A$ verdadeiro.  Logo, se
+  ou torna alguma $!B_i$ falsa ou torna $!A$ verdadeira.  Logo, se
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então também
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{proof}
