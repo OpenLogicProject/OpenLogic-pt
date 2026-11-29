@@ -39,7 +39,7 @@ formalizarmos isso \emph{em} $\Th{PA}$, teremos uma prova de
 \OCon[\Th{PA}] \lif \lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}}).
 \]
 Suponha agora que $\Th{PA}$ !!{derive} $\OCon[\Th{PA}]$. Então ela
-!!{derive} $\lnot \Prov[\Th{PA}](\gn{!G_\Th{PA}})$. Mas, como
+!!{derive} $\lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}})$. Mas, como
 $!G_\Th{PA}$ é uma sentença de G\"odel, isso é equivalente a
 $!G_\Th{PA}$. Portanto, $\Th{PA}$ !!{derive} $!G_\Th{PA}$.
 
@@ -90,7 +90,7 @@ proposicional, p.ex., a \olref{G2-3} usa $\Proves \lnot!A \liff (!A\lif
 \olref{G2-6} se apoia em instâncias de~P2, $\OProv(\gn{!A \lif !B}) \lif
 (\OProv(\gn{!A}) \lif \OProv(\gn{!B}))$. Na primeira, $!A \ident !G$ e
 $!B \ident \OProv(\gn{!G}) \lif \lfalse$; na segunda, $!A \ident
-\OProv(\gn{G})$ e $!B \ident \lfalse$.
+\OProv(\gn{!G})$ e $!B \ident \lfalse$.
 
 A versão mais abstrata do segundo teorema da incompletude é a seguinte:
 
@@ -99,7 +99,7 @@ A versão mais abstrata do segundo teorema da incompletude é a seguinte:
 consistente e axiomatizada que estenda $\Th{Q}$, e seja
 $\OProv[\Th{T}](y)$ qualquer fórmula que satisfaça as condições de
 !!{derivability} P1--P3 para~$\Th{T}$. Então $\Th{T}$ não
-!!{derive}~$\OCon[T]$.
+!!{derive}~$\OCon[\Th{T}]$.
 \end{thm}
 
 \begin{prob}
