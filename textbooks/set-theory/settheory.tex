@@ -333,20 +333,29 @@ filosoficamente densas.
 \def\ifproblems#1{}
 
 \appendix
-
+\part*{Apêndice}\addcontentsline{toc}{part}{Apêndice}
+\def\figurename{Fig.}
 \setlength{\olphotowidth}{.45\textwidth}
 
 \chapter{Biografias}
 
-\olimport*[history/biographies]{georg-cantor}
+% Cada biografia abre com uma fotografia em wrapfigure; se a seção
+% começasse nas últimas linhas da página, a fotografia saltava para a
+% página seguinte e sobrepunha-se ao texto. \needspace garante espaço
+% para a fotografia inteira.
+\newcommand{\olbiografia}[1]{%
+  \needspace{.42\textheight}%
+  \olimport*[history/biographies]{#1}}
 
-\olimport*[history/biographies]{kurt-goedel}
+\olbiografia{georg-cantor}
 
-\olimport*[history/biographies]{bertrand-russell}
+\olbiografia{kurt-goedel}
 
-\olimport*[history/biographies]{alfred-tarski}
+\olbiografia{bertrand-russell}
 
-\olimport*[history/biographies]{ernst-zermelo}
+\olbiografia{alfred-tarski}
+
+\olbiografia{ernst-zermelo}
 
 \backmatter
 
@@ -354,7 +363,7 @@ filosoficamente densas.
 
 \photocredits
 
-\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliographystyle{\olpath/locale/pt/bib/natbib-oup-pt}
 \bibliography{\olpath/bib/open-logic}
 
 \input{include/siglas}
