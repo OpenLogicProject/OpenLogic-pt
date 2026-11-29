@@ -3,12 +3,9 @@
 %
 % driver file settheory.tex to produce text
 
-\pretocmd{\OLEndChapterHook}{%
-  \IfFileExists{include/summary-\thechapter}{%
-    \section*{Resumo}\addcontentsline{toc}{section}{Resumo}%
-    \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit%
-  }{}%
-}{}{}
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{Resumo}\addcontentsline{toc}{section}{Resumo}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
 
 \problemsperchapter
 
@@ -130,13 +127,6 @@ formal dos conjuntos que introduzimos na \olref[sth][][]{part}.
 
 \olchapter{sfr}{siz}{O Tamanho dos Conjuntos}
 
-% Igualar espaço vertical dos displays ao do texto «longo»: em PT as quebras
-% de linha mudam o \predisplaysize e o TeX usa skips «curtos» (menores) só
-% nalguns displays — o cap. 5 fica visualmente irregular face ao original.
-\begingroup
-\setlength{\abovedisplayshortskip}{\abovedisplayskip}%
-\setlength{\belowdisplayshortskip}{\belowdisplayskip}%
-
 \olimport*[sets-functions-relations/size-of-sets]{introduction}
 \olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
 \olimport*[sets-functions-relations/size-of-sets]{zig-zag}
@@ -148,8 +138,6 @@ formal dos conjuntos que introduzimos na \olref[sth][][]{part}.
 \olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
 \olimport*[history/set-theory]{cantor-plane}
 \olimport*[history/set-theory]{hilbert-curve}
-
-\endgroup
 
 \OLEndChapterHook
 
@@ -339,28 +327,15 @@ filosoficamente ricas.
 
 \chapter{Biografias}
 
-% Cada biografia abre com uma fotografia em wrapfigure; se a seção
-% começasse nas últimas linhas da página, a fotografia saltava para a
-% página seguinte e sobrepunha-se ao texto. \Needspace (teste exacto
-% de \pagegoal-\pagetotal) só muda de página quando não cabe o título +
-% fotografia + legenda. Argumento opcional: razão altura/largura da
-% fotografia (assets/photos/*/*-small.png); 0 = não reservar (1.ª, logo
-% a seguir ao título do capítulo).
-\newcommand{\olbiografia}[2][0]{%
-  \ifdim #1pt>0pt
-    \Needspace{\dimexpr #1\olphotowidth + 5\baselineskip\relax}%
-  \fi
-  \olimport*[history/biographies]{#2}}
+\olimport*[history/biographies]{georg-cantor}
 
-\olbiografia{georg-cantor}
+\olimport*[history/biographies]{kurt-goedel}
 
-\olbiografia[1.507]{kurt-goedel}
+\olimport*[history/biographies]{bertrand-russell}
 
-\olbiografia[1.473]{bertrand-russell}
+\olimport*[history/biographies]{alfred-tarski}
 
-\olbiografia[1.430]{alfred-tarski}
-
-\olbiografia[1.457]{ernst-zermelo}
+\olimport*[history/biographies]{ernst-zermelo}
 
 \backmatter
 
@@ -370,9 +345,5 @@ filosoficamente ricas.
 
 \bibliographystyle{\olpath/locale/pt/bib/natbib-oup-pt}
 \bibliography{\olpath/bib/open-logic}
-
-\input{include/siglas}
-\input{include/notacao}
-\input{include/glossario-termos}
 
 \olimport*[]{open-logic-about}
