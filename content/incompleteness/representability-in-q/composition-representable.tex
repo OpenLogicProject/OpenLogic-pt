@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{cmp}
-\olsection{A composição é representável em $\Th{Q}$}
+\olsection{A Composição é Representável em $\Th{Q}$}
 
 Suponha que $h$ seja definida por
 \[
@@ -19,10 +19,10 @@ em que já encontramos !!{formula}s $!A_f, !A_{g_0}, \dots,
 \dots,~$g_{k-1}$. Precisamos encontrar !!a{formula}~$!A_h$ que
 represente $h$.
 
-Comecemos por um caso simples, no qual todas as funções têm $1$ lugar,
-O.s.\@, considere $h(x) = f(g(x))$. Se $!A_f(y, z)$ representa~$f$ e
+Comecemos por um caso simples, no qual todas as funções são de $1$ lugar,
+i.e., considere $h(x) = f(g(x))$. Se $!A_f(y, z)$ representa~$f$ e
 $!A_g(x, y)$ representa~$g$, precisamos de !!a{formula}~$!A_h(x, z)$
-que represente~$h$. Observe que $h(x) = z$ sse existe um~$y$ tal que
+que represente~$h$. Note que $h(x) = z$ sse existe um~$y$ tal que
 $z = f(y)$ e $y = g(x)$. (Se $h(x) = z$, então $g(x)$ é um tal~$y$;
 se existe tal $y$, então, como $y = g(x)$ e $z = f(y)$,
 $z = f(g(x))$.) Isso sugere que
@@ -36,7 +36,7 @@ Se $h(n) = m$, então $\Th{Q} \Proves !A_h(\num{n}, \num{m})$.
 \end{prop}
 
 \begin{proof}
-Suponha que $h(n) = m$, O.s.\@, $f(g(n)) = m$. Seja $k = g(n)$. Então
+Suponha que $h(n) = m$, i.e., $f(g(n)) = m$. Seja $k = g(n)$. Então
 \begin{align*}
   \Th{Q} & \Proves !A_g(\num{n}, \num{k})
   \intertext{pois $!A_g$ representa~$g$, e}
@@ -46,7 +46,7 @@ Suponha que $h(n) = m$, O.s.\@, $f(g(n)) = m$. Seja $k = g(n)$. Então
   \intertext{e, por conseguinte, também}
   \Th{Q} & \Proves \lexists[y][(!A_g(\num{n}, y) \land !A_f(y, \num{m}))],
 \end{align*}
-O.s.\@, $\Th{Q} \Proves !A_h(\num{n}, \num{m})$.
+i.e., $\Th{Q} \Proves !A_h(\num{n}, \num{m})$.
 \end{proof}
 
 \begin{prop}
@@ -56,7 +56,7 @@ Se $h(n) = m$, então $\Th{Q} \Proves \lforall[z][(!A_h(\num{n}, z) \lif
 \end{prop}
 
 \begin{proof}
-Suponha que $h(n) = m$, O.s.\@, $f(g(n)) = m$. Seja $k = g(n)$. Então
+Suponha que $h(n) = m$, i.e., $f(g(n)) = m$. Seja $k = g(n)$. Então
 \begin{align*}
   \Th{Q} & \Proves \lforall[y][(!A_g(\num{n}, y) \lif \eq[y][\num{k}])]
   \intertext{pois $!A_g$ representa~$g$, e}
@@ -66,7 +66,7 @@ Suponha que $h(n) = m$, O.s.\@, $f(g(n)) = m$. Seja $k = g(n)$. Então
   \Th{Q} & \Proves \lforall[z][(\lexists[y][(!A_g(\num{n}, y) \land
       !A_f(y, z))] \lif \eq[z][\num{m}])].
 \end{align*}
-O.s.\@, $\Th{Q} \Proves \lforall[y][(!A_h(\num n, y) \lif \eq[y][\num m])]$.
+i.e., $\Th{Q} \Proves \lforall[y][(!A_h(\num n, y) \lif \eq[y][\num m])]$.
 \end{proof}
 
 A mesma ideia funciona no caso mais complexo em que $f$ e~$g_i$ têm
@@ -74,16 +74,9 @@ aridade maior que~$1$.
 
 \begin{prop}
 \ollabel{prop:rep-composition}
-Se, em~$\Th{Q}$,
-\[
-\begin{aligned}
-  !A_f(y_0, \dots, y_{k-1}, z)
-    &\text{ representa } f(y_0, \dots, y_{k-1}),\\
-  \text{e}\qquad !A_{g_i}(x_0, \dots, x_{l-1}, y)
-    &\text{ representa } g_i(x_0, \dots, x_{l-1}),
-\end{aligned}
-\]
-então
+Se $!A_f(y_0, \dots, y_{k-1}, z)$ representa $f(y_0, \dots, y_{k-1})$
+em~$\Th{Q}$, e $!A_{g_i}(x_0, \dots, x_{l-1}, y)$ representa
+$g_i(x_0, \dots, x_{l-1})$ em~$\Th{Q}$, então
 \begin{multline*}
   \lexists[y_0\dots][\lexists[y_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},y_0) \land
       \dots \land {}]]\\
@@ -101,8 +94,8 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Usando como guia as provas de \olref[inc][req][cmp]{prop:rep2} e
-\olref[inc][req][cmp]{prop:rep2}, desenvolva em detalhe a prova de
+Usando como guia as provas da \olref[inc][req][cmp]{prop:rep2} e da
+\olref[inc][req][cmp]{prop:rep2}, desenvolva em detalhe a prova da
 \olref[inc][req][cmp]{prop:rep-composition}.
 \end{prob}
 

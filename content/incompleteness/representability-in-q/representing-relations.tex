@@ -8,7 +8,7 @@
 
 \olfileid[pt]{inc}{req}{rel}
 
-\olsection{Representação de relações}
+\olsection{Representando Relações}
 
 Digamos o que significa uma \emph{relação} ser representável.
 
@@ -32,13 +32,13 @@ Para a direção direta, suponha que $R(x_0,\dots,x_k)$ seja
 representada pela fórmula $!A_R(x_0,\dots,x_k)$. Eis um algoritmo para
 computar $R$: com entrada $n_0$, \dots,~$n_k$, procure simultaneamente
 uma prova de $!A_R(\num{n_0}, \dots, \num{n_k})$ e uma prova de
-$\lnot !A_R(\num{n_0}, \dots, \num{n_k})$. Por hipótese, a busca
+$\lnot !A_R(\num{n_0}, \dots, \num{n_k})$. Pela nossa hipótese, a busca
 necessariamente encontrará uma ou outra; se encontrar a primeira,
 responda ``sim'' e, caso contrário, responda ``não''.
 
 Na outra direção, suponha que $R(x_0, \dots, x_k)$ seja computável.
 Por definição, isso significa que a função $\Char{R}(x_0, \dots, x_k)$
-é computável. Por \olref[int]{thm:representable-iff-comp}, $\Char{R}$
+é computável. Pelo \olref[int]{thm:representable-iff-comp}, $\Char{R}$
 é representada por uma fórmula, digamos,
 $!A_{\Char{R}}(x_0, \dots, x_k, y)$. Seja $!A_R(x_0, \dots, x_k)$ a
 fórmula $!A_{\Char{R}}(x_0, \dots, x_k, \num{1})$. Então, para

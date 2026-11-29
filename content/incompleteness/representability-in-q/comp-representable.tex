@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{crq}
-\olsection{Funções computáveis são representáveis em $\Th{Q}$}
+\olsection{Funções Computáveis são Representáveis em $\Th{Q}$}
 
 \begin{thm}
 Toda função computável é representável em~$\Th{Q}$.
@@ -17,11 +17,11 @@ Toda função computável é representável em~$\Th{Q}$.
 Para fixar as ideias, e usando a Tese de Church--Turing, digamos que
 uma função é computável sse é recursiva geral. As funções recursivas
 gerais são aquelas que podem ser definidas a partir da função
-zero~$\Zero$, da função sucessor~$\Succ$ e da função de
+zero~$\Zero$, da função sucessora~$\Succ$ e da função de
 projeção~$\Proj{n}{i}$ usando composição, recursão primitiva e
-minimização regular. Por \olref[pri]{lem:prim-rec}, toda função~$h$ que
-pode ser definida a partir de $f$ e~$g$ também pode ser definida por
-composição e minimização regular a partir de $f$, $g$, $\Zero$,
+minimização regular. Pelo \olref[pri]{lem:prim-rec}, toda função~$h$ que
+pode ser definida a partir de $f$ e~$g$ também pode ser definida usando
+composição e minimização regular a partir de $f$, $g$ e $\Zero$,
 $\Succ$, $\Proj{n}{i}$, $\Add$, $\Mult$, $\Char{=}$. Por conseguinte,
 uma função é recursiva geral sse pode ser definida a partir de $\Zero$,
 $\Succ$, $\Proj{n}{i}$, $\Add$, $\Mult$, $\Char{=}$ usando composição
@@ -40,7 +40,7 @@ função recursiva geral é representável em~$\Th{Q}$.
 \begin{explain}
 Mostramos que o conjunto das funções computáveis pode ser
 caracterizado como o conjunto das funções representáveis em $\Th{Q}$.
-Na verdade, a prova é mais geral. Pela definição de representabilidade,
+De fato, a prova é mais geral. Pela definição de representabilidade,
 não é difícil ver que toda teoria que estenda $\Th{Q}$ (ou na qual se
 possa interpretar $\Th{Q}$) pode representar as funções computáveis.
 Reciprocamente, porém, em todo sistema de !!{derivation} no qual a
@@ -50,8 +50,8 @@ ser caracterizado como o conjunto das funções representáveis na
 aritmética de Peano ou até na teoria dos conjuntos de Zermelo--Fraenkel.
 Como observou G\"odel, isso é um tanto surpreendente. Veremos que, no
 que diz respeito à demonstrabilidade, as questões são muito sensíveis
-à teoria considerada; aproximadamente, quanto mais fortes os axiomas,
-mais se pode provar. Mas, em uma ampla classe de teorias axiomáticas,
+a qual teoria você considera; grosso modo, quanto mais fortes os axiomas,
+mais você consegue provar. Mas, em uma ampla gama de teorias axiomáticas,
 as funções representáveis são exatamente as funções computáveis;
 teorias mais fortes não representam mais funções, desde que sejam
 axiomatizáveis.

@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{bre}
-\olsection{As funções básicas são representáveis em~$\Th{Q}$}
+\olsection{As Funções Básicas são Representáveis em~$\Th{Q}$}
 
 Primeiro, precisamos mostrar que todas as funções básicas são
 representáveis em~$\Th{Q}$. Ao final, precisamos mostrar como atribuir
@@ -15,7 +15,7 @@ a cada função básica $k$-ária $f(x_0,\dots,x_{k-1})$ !!a{formula}
 $!A_f(x_0,\dots,x_{k-1},y)$ que a represente.
 
 Poderemos representar zero, sucessor, adição, multiplicação, a função
-característica da igualdade e as projeções. Em cada caso, a fórmula
+característica da igualdade e as projeções. Em cada caso, a função
 representante adequada é inteiramente direta; por exemplo, zero é
 representada pela fórmula $y = \Obj 0$, sucessor é representada pela
 !!{formula} $x_0' = y$ e adição é representada pela !!{formula}
@@ -30,13 +30,13 @@ de números naturais $m$ e $n$, $\Th{Q}$ prova
 
 \begin{prop}
 \ollabel{prop:rep-zero}
- A função zero $\Zero(x) = 0$ é representada em~$\Th{Q}$ por
+A função zero $\Zero(x) = 0$ é representada em~$\Th{Q}$ por
 $!A_{\Zero}(x,y) \ident \eq[y][\Obj 0]$.
 \end{prop}
 
 \begin{prop}
 \ollabel{prop:rep-succ}
-A função sucessor $\Succ(x) = x+1$ é representada em~$\Th{Q}$ por
+A função sucessora $\Succ(x) = x+1$ é representada em~$\Th{Q}$ por
 $!A_{\Succ}(x,y) \ident \eq[y][x']$.  
 \end{prop}
 
@@ -81,7 +81,7 @@ então $Q \Proves \eq/[\num n][\num m]$.
 
 No caso base, $n = 0$. Se $m$ não é igual a $0$, então $m = k + 1$
 para algum número natural $k$. Temos um axioma que diz
-$\lforall[x][\eq/[0][x']]$. Por um axioma dos quantificadores,
+$\lforall[x][\eq/[0][x']]$. Por um axioma de quantificador,
 substituindo $x$ por $\num k$, podemos concluir
 $\eq/[0][\num k']$. Mas $\num k'$ é simplesmente $\num m$.
 
@@ -92,41 +92,41 @@ primeiro caso é tratado como acima. No segundo, suponha que
 $n+1 \neq k+1$. Então $n \neq k$. Pela hipótese de indução para $n$,
 temos $\Th{Q} \Proves \eq/[\num n][\num k]$. Temos um axioma que diz
 $\lforall[x][\lforall[y][\eq[x'][y'] \lif \eq[x][y]]]$. Usando um
-axioma dos quantificadores, temos
+axioma de quantificador, temos
 $\eq[\num n'][\num k'] \lif \eq[\num n][\num k]$. Usando lógica
 proposicional, podemos concluir, em $\Th{Q}$,
-$\eq/[\num n][\num k] \lif \eq/[\num n'][\num k']$. Por modus ponens,
+$\eq/[\num n][\num k] \lif \eq/[\num n'][\num k']$. Usando modus ponens,
 podemos concluir $\eq/[\num n'][\num k']$, que é o que queremos, pois
 $\num k'$ é $\num m$.
 \end{proof}
 
 \begin{explain}
-Observe que o lema não diz muito: em essência, afirma que $\Th{Q}$
-pode provar que numerais diferentes denotam objetos diferentes. Por
-exemplo, $\Th{Q}$ prova $0'' \neq 0'''$. Mas mostrar que isso vale em
-geral exige algum cuidado. Observe também que, embora estejamos usando
+Note que o lema não diz muito: em essência, afirma que $\Th{Q}$
+pode provar que numerais diferentes denotam objetos diferentes.
+Por exemplo, $\Th{Q}$ prova $0'' \neq 0'''$. Mas mostrar que isso vale em
+geral exige algum cuidado. Note também que, embora estejamos usando
 indução, trata-se de indução \emph{fora} de $\Th{Q}$.
 \end{explain}
 
-\begin{proof}[Prova de \olref{prop:rep-id}]
+\begin{proof}[Prova da \olref{prop:rep-id}]
 Se $n = m$, então $\num{n}$ e $\num{m}$ são o mesmo termo, e
 $\Char{=}(n, m) = 1$. Mas $\Th{Q} \Proves (\eq[\num{n}][\num{m}] \land
 \eq[\num{1}][\num{1}])$; portanto, ela prova $!A_=(\num{n}, \num{m},
-\num{1})$. Se $n \neq m$, então $\Char=(n, m) = 0$. Por
+\num{1})$. Se $n \neq m$, então $\Char=(n, m) = 0$. Pelo
 \olref{lem:q-proves-neq}, $\Th{Q} \Proves \eq/[\num{n}][\num{m}]$
-e também $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$. Logo, $\Th{Q}
+e, portanto, também $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$. Logo, $\Th{Q}
 \Proves !A_=(\num{n}, \num{m}, \num{0})$.
 
 Para a segunda parte, também temos dois casos. Se $n = m$, precisamos
 mostrar que $\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
   \lif \eq[y][\num{1}])]$. Argumentando informalmente, suponha
-$!A_=(\num{n}, \num{m}, y)$, O.s.\@,
+$!A_=(\num{n}, \num{m}, y)$, i.e.,
 \[
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{n}] \land \eq[y][\num{0}])
 \]
-A disjunção à esquerda implica $\eq[y][\num{1}]$ pela lógica; a da
-direita contradiz $\eq[\num{n}][\num{n}]$, que é demonstrável pela
+O disjunto esquerdo implica $\eq[y][\num{1}]$ pela lógica; o
+direito contradiz $\eq[\num{n}][\num{n}]$, que é demonstrável pela
 lógica.
 
 Suponha, por outro lado, que $n \neq m$. Então $!A_=(\num{n},
@@ -135,9 +135,9 @@ Suponha, por outro lado, que $n \neq m$. Então $!A_=(\num{n},
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{m}] \land \eq[y][\num{0}])
 \]
-Aqui, a disjunção à esquerda contradiz $\eq/[\num{n}][\num{m}]$, que é
-demonstrável em $\Th{Q}$ por \olref{lem:q-proves-neq}; a disjunção à
-direita acarreta $\eq[y][\num{0}]$.
+Aqui, o disjunto esquerdo contradiz $\eq/[\num{n}][\num{m}]$, que é
+demonstrável em $\Th{Q}$ pelo \olref{lem:q-proves-neq}; e
+$\eq[y][\num{0}]$ é consequência do disjunto direito.
 \end{proof}
 
 \begin{prop}
@@ -155,11 +155,11 @@ $\Th{Q} \Proves \eq[(\num{n} + \num{m})][\num{n+m}]$
 \end{lem}
 
 \begin{proof}
-Provamos isso por indução sobre~$m$. Se $m = 0$, a afirmação é
+Provamos isso por indução sobre~$m$. Se $m = 0$, a afirmação é que
 $\Th{Q} \Proves \eq[(\num{n} + \Obj 0)][\num{n}]$. Isso decorre do
 axioma~$!Q_4$. Suponha agora a afirmação para $m$; provemos a afirmação
-para $m+1$, O.s.\@, provemos que $\Th{Q} \Proves \eq[(\num{n} +
-  \num{m+1})][\num{n+m+1}]$. Observe que $\num{m+1}$ é simplesmente
+para $m+1$, i.e., provemos que $\Th{Q} \Proves \eq[(\num{n} +
+  \num{m+1})][\num{n+m+1}]$. Note que $\num{m+1}$ é simplesmente
 $\num{m}'$, e $\num{n+m+1}$ é simplesmente $\num{n+m}'$. Pelo axioma
 $!Q_5$, $\Th{Q} \Proves
 \eq[(\num{n} + \num{m}')][(\num{n}+\num{m})']$. Pela hipótese de
@@ -168,12 +168,12 @@ indução, $\Th{Q} \Proves
 \eq[(\num{n} + \num{m}')][\num{n+m}']$.
 \end{proof}
 
-\begin{proof}[Prova de \olref{prop:rep-add}]
+\begin{proof}[Prova da \olref{prop:rep-add}]
 A !!{formula}~$!A_\Add(x_0, x_1, y)$ que representa $\Add$ é
 $\eq[y][(x_0 + x_1)]$. Primeiro mostramos que, se $\Add(n, m) = k$, então
-$\Th{Q} \Proves !A_\Add(\num{n}, \num{m}, \num{k})$, O.s.\@, $\Th{Q}
+$\Th{Q} \Proves !A_\Add(\num{n}, \num{m}, \num{k})$, i.e., $\Th{Q}
 \Proves \eq[\num{k}][(\num{n} + \num{m})]$. Mas, como $k = n + m$,
-$\num{k}$ é simplesmente $\num{n+m}$, e mostramos em
+$\num{k}$ é simplesmente $\num{n+m}$, e mostramos no
 \olref{lem:q-proves-add} que $\Th{Q} \Proves \eq[(\num{n} +
   \num{m})][\num{n+m}]$.
 
@@ -224,9 +224,9 @@ Use \olref[inc][req][bre]{lem:q-proves-mult} para provar
   expressões de números (como em $m \cdot n$), enquanto $\times$
   aparece apenas entre termos da linguagem da aritmética (como em
   $(\num{m} \times \num{n})$). Para tornar as coisas ainda mais
-  confusas, $+$ é usado tanto para a !!{function} quanto para a
+  confusas, $+$ é usado tanto para o !!{function} quanto para a
   operação de adição. Quando aparece entre termos---p.ex., em
-  $(\num{n} + \num{m})$---, é a !!{function} de $2$ lugares da
+  $(\num{n} + \num{m})$---, é o !!{function} de $2$ lugares da
   linguagem da aritmética; quando aparece entre números---p.ex.,
   em $n+m$---, é a operação de adição. Isso inclui o caso
   $\num{n+m}$: este é o numeral padrão correspondente ao número~$n+m$.

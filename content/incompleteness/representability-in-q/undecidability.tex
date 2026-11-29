@@ -16,12 +16,12 @@ prova~$!A$?'', para qualquer sentença~$!A$ na linguagem de~$\Th{T}$.
 Assim, $\Th{Q}$ seria decidível sse existisse um procedimento
 computacional que decidisse, dada uma sentença~$!A$ na linguagem da
 aritmética, se $\Th{Q} \Proves !A$ ou não. Podemos tornar isso mais
-preciso perguntando: a relação~$\Prov[\Th{Q}](y)$, que vale de~$y$ sse
+preciso perguntando: a relação~$\Prov[\Th{Q}](y)$, que vale para~$y$ sse
 $y$ é o número de G\"odel de uma sentença demonstrável em~$\Th{Q}$, é
 recursiva? A resposta é: não.
 
 \begin{thm}
-$\Th{Q}$ é indecidível, O.s.\@, a relação
+$\Th{Q}$ é indecidível, i.e., a relação
 \[
 \Prov[\Th{Q}](y) \defiff \fn{Sent}(y) \land
 \lexists[x][\Prf[\Th{Q}](x, y)]
@@ -31,9 +31,9 @@ não é recursiva.
 
 \begin{proof}
 Suponha que fosse. Então poderíamos resolver o problema da parada da
-seguinte maneira. Dados $e$ e $n$, sabemos que
+seguinte maneira: dados $e$ e $n$, sabemos que
 $\cfind{e}(n) \fdefined$ sse existe um~$s$ tal que $T(e, n, s)$, em que
-$T$ é o predicado de Kleene de
+$T$ é o predicado de Kleene do
 \olref[cmp][rec][nft]{thm:kleene-nf}. Como $T$ é recursivo primitivo,
 ele é representável em~$\Th{Q}$ por uma fórmula $!B_T$, isto é,
 $\Th{Q} \Proves !B_T(\num{e}, \num{n}, \num{s})$ sse $T(e, n, s)$.
@@ -41,13 +41,13 @@ Se $\Th{Q} \Proves !B_T(\num{e}, \num{n}, \num{s})$, então também
 $ \Th{Q} \Proves \lexists[y][!B_T(\num{e}, \num{n}, y)]$. Se não
 existe tal $s$, então $\Th{Q} \Proves \lnot
 !B_T(\num{e}, \num{n}, \num{s})$ para todo~$s$. Mas $\Th{Q}$ é
-$\omega$-consistente, O.s.\@, se
+$\omega$-consistente, i.e., se
 $\Th{Q} \Proves \lnot !A(\num{n})$ para todo~$n \in \Nat$, então
 $\Th{Q} \Proves/ \lexists[y][!A(y)]$. Sabemos disso porque os axiomas
 de $\Th{Q}$ são verdadeiros no modelo padrão~$\Struct{N}$. Logo,
 $\Th{Q} \Proves/ \lexists[y][!B_T(\num{e}, \num{n}, y)]$. Em outras
 palavras, $\Th{Q} \Proves \lexists[y][!B_T(\num{e}, \num{n}, y)]$ sse
-existe um $s$ tal que $T(e, n, s)$, O.s.\@, sse
+existe um $s$ tal que $T(e, n, s)$, i.e., sse
 $\cfind{e}(n) \fdefined$. A partir de $e$ e~$n$, podemos computar
 $\Gn{\lexists[y][!B_T(\num{e}, \num{n}, y)]}$; seja $g(e, n)$ a função
 recursiva primitiva que faz isso. Assim,
@@ -59,7 +59,7 @@ h(e, n) =
 \end{cases}
 \]
 Isso mostraria que $h$ é recursiva se $\Prov[\Th{Q}]$ fosse. Mas~$h$
-não é recursiva, por \olref[cmp][rec][hlt]{thm:halting-problem}; logo,
+não é recursiva, pelo \olref[cmp][rec][hlt]{thm:halting-problem}; logo,
 $\Prov[\Th{Q}]$ também não pode ser.
 \end{proof}
 

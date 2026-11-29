@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{pri}
-\olsection{Simulação da recursão primitiva}
+\olsection{Simulando a Recursão Primitiva}
 
 Agora podemos mostrar que a definição por recursão primitiva pode ser
 ``simulada'' por minimização regular usando a função beta. Suponha que
@@ -18,13 +18,13 @@ h(\vec x, 0) & =  f(\vec x) \\
 h(\vec x, y+1) & =  g(\vec x, y, h(\vec x, y)).
 \end{align*}
 Precisamos mostrar que $h$ pode ser definida a partir de $f$ e~$g$
-usando apenas composição e minimização regular, com as funções básicas
-e as funções delas definidas por composição e minimização regular
+usando apenas composição e minimização regular, usando as funções básicas
+e funções definidas a partir delas usando composição e minimização regular
 (como~$\beta$).
 
 \begin{lem}
 \ollabel{lem:prim-rec}
-Se $h$ pode ser definida a partir de $f$ e $g$ por recursão primitiva,
+Se $h$ pode ser definida a partir de $f$ e $g$ usando recursão primitiva,
 então pode ser definida a partir de $f$, $g$ e das funções $\Zero$,
 $\Succ$, $\Proj{n}{i}$, $\Add$, $\Mult$, $\Char{=}$, usando composição
 e minimização regular.
@@ -44,7 +44,7 @@ x, y)}$. Podemos escrever $\hat h$ como
 \hat h(\vec x, y) = \umin{d}{(\beta(d,0) = f(\vec x) \land \bforall{i <
   y}{\beta(d,i+1) = g(\vec x, i,\beta(d,i)})}.
 \]
-Observe: aqui não é necessária recursão primitiva, apenas minimização.
+Note: aqui não é necessária recursão primitiva, apenas minimização.
 A função que minimizamos é regular por causa do lema da função beta
 \olref[bet]{lem:beta}.
 

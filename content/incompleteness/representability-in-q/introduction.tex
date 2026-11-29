@@ -11,7 +11,7 @@
 
 Os teoremas da incompletude aplicam-se a teorias nas quais fatos
 básicos sobre funções computáveis podem ser expressos e provados.
-Descreveremos uma teoria mínima desse tipo, chamada ``$\Th{Q}$'' (ou,
+Descreveremos uma teoria bem mínima desse tipo, chamada ``$\Th{Q}$'' (ou,
 às vezes, ``$Q$ de Robinson'', em homenagem a Raphael Robinson).
 Diremos o que significa uma função ser \emph{representável} em
 $\Th{Q}$ e, em seguida, provaremos o seguinte:
@@ -38,15 +38,15 @@ regras da lógica de primeira ordem com !!{identity}):
 & \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y]])]] \tag{$!Q_8$}
 \end{align*}
 Para cada número natural $n$, defina o numeral $\num{n}$ como o termo
-$\Obj{0}^{\prime\prime\ldots\prime}$ no qual há, ao todo, $n$ marcas
-de prima. Assim, $\num{0}$ é apenas a !!{constant}~$\Obj{0}$,
-$\num{1}$ é $\Obj{0}'$, $\num{2}$ é $\Obj{0}''$ etc.
+$\Obj{0}^{\prime\prime\ldots\prime}$ no qual há, ao todo, $n$
+apóstrofos. Assim, $\num{0}$ é o !!{constant}~$\Obj{0}$ sozinho,
+$\num{1}$ é $\Obj{0}'$, $\num{2}$ é $\Obj{0}''$, etc.
 
-Como teoria da aritmética, $\Th{Q}$ é \emph{extremamente} fraca; por
-exemplo, não se podem sequer provar fatos muito simples como
+Como teoria da aritmética, $\Th{Q}$ é \emph{extremamente} fraca;
+por exemplo, você não consegue sequer provar fatos muito simples como
 $\lforall[x][\eq/[x][x']]$ ou $\lforall[x][\lforall[y][(x + y) = (y +
     x)]]$. Mas veremos que grande parte do motivo pelo qual $\Th{Q}$ é
-tão interessante está \emph{justamente} em ser tão fraca. Na verdade,
+tão interessante é \emph{porque} ela é tão fraca. De fato,
 ela mal possui força suficiente para que o teorema da incompletude
 valha. Outra razão de $\Th{Q}$ ser interessante é possuir um conjunto
 \emph{finito} de axiomas.
@@ -67,8 +67,8 @@ correspondente é
   \lforall[x][!A(x)])]
 \]
 Usando instâncias do esquema de indução, pode-se provar muito mais a
-partir dos axiomas de~$\Th{PA}$ do que dos axiomas de $\Th{Q}$. Na
-verdade, é necessário bastante trabalho para encontrar afirmações
+partir dos axiomas de~$\Th{PA}$ do que dos de $\Th{Q}$. De
+fato, é necessário bastante trabalho para encontrar afirmações
 ``naturais'' sobre os números naturais que não possam ser provadas na
 aritmética de Peano!{}
 
@@ -86,8 +86,7 @@ aritmética de Peano!{}
 \end{defn}
 
 Há outras maneiras de enunciar a definição; por exemplo, poderíamos
-exigir, de modo equivalente, que $\Th{Q}$ prove
-$\lforall[y][(!A_f(\num{n_0}, \dots,
+exigir, de modo equivalente, que $\Th{Q}$ prove $\lforall[y][(!A_f(\num{n_0}, \dots,
 \num{n_k}, y) \liff \eq[y][\num{m}])]$.
 
 \begin{thm}
@@ -101,27 +100,27 @@ sintaxe. A outra direção exige mais trabalho. A ideia básica é esta:
 adotamos ``recursiva geral'' como uma maneira de tornar precisa a noção
 de ``computável'' e mostramos que toda função recursiva geral é
 representável em~$\Th{Q}$. Lembre-se de que uma função é recursiva geral
-se pode ser definida a partir de $\Zero$, da função sucessor~$\Succ$ e
-das funções de projeção~$\Proj{n}{i}$ por composição, recursão primitiva
+se pode ser definida a partir de $\Zero$, da função sucessora~$\Succ$ e
+das funções de projeção~$\Proj{n}{i}$, usando composição, recursão primitiva
 e minimização regular. Assim, uma forma de mostrar que toda função
 recursiva geral é representável em~$\Th{Q}$ consiste em mostrar que as
 funções básicas são representáveis e que, sempre que certas funções
-são representáveis, também o são as funções delas definidas por
+são representáveis, também o são as funções definidas a partir delas usando
 composição, recursão primitiva e minimização regular. Em outras
-palavras, podemos mostrar que as funções básicas são representáveis e
+palavras, poderíamos mostrar que as funções básicas são representáveis e
 que as funções representáveis são ``fechadas sob'' composição,
 recursão primitiva e minimização regular. Isso garante que toda função
 recursiva geral é representável.
 
 O passo em que mostraríamos que as funções representáveis são fechadas
-sob recursão primitiva revela-se difícil. Para evitá-lo, mostramos
-primeiro que, na verdade, podemos dispensar a recursão primitiva. Isto
-é, mostramos que toda função recursiva geral pode ser definida a partir
+sob recursão primitiva revela-se difícil. Para evitar esse passo, mostramos
+primeiro que, de fato, podemos dispensar a recursão primitiva.
+Isto é, mostramos que toda função recursiva geral pode ser definida a partir
 de funções básicas usando apenas composição e minimização regular. Para
-isso, mostramos que a recursão primitiva pode ser realizada por uma
+isso, mostramos que a recursão primitiva pode, na verdade, ser realizada por uma
 minimização regular específica. Contudo, para que isso funcione,
-precisamos acrescentar algumas funções básicas: adição, multiplicação e
-a função característica da relação de identidade~$\Char{=}$. Podemos,
+precisamos acrescentar algumas funções básicas adicionais: adição, multiplicação e
+a função característica da relação identidade~$\Char{=}$. Podemos,
 então, provar o teorema mostrando que todas \emph{essas} funções
 básicas são representáveis em~$\Th{Q}$ e que as funções representáveis
 são fechadas sob composição e minimização regular.

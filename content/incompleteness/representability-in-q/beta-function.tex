@@ -7,16 +7,16 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{bet}
-\olsection{O lema da função beta}
+\olsection{O Lema da Função Beta}
 
 
 Para mostrar que podemos efetuar recursão primitiva quando dispomos de
 adição, multiplicação e $\Char{=}$, precisamos desenvolver funções que
-tratem sequências. (Se também tivéssemos exponenciação, nossa tarefa
+manipulem sequências. (Se também tivéssemos exponenciação, nossa tarefa
 seria mais fácil.) Quando dispúnhamos de recursão primitiva, podíamos
 definir coisas como o ``$n$-ésimo primo'' e escolher uma codificação
-bastante direta. Aqui, porém, não dispomos de recursão primitiva---na
-verdade, queremos mostrar que podemos realizá-la usando minimização---,
+bastante direta. Aqui, porém, não dispomos de recursão primitiva---de
+fato, queremos mostrar que podemos realizá-la usando minimização---,
 e por isso precisamos ser mais engenhosos.
 
 \begin{lem}
@@ -27,10 +27,10 @@ $\beta(d,i) = a_i$. Além disso, $\beta$ pode ser definida a partir das
 funções básicas usando apenas composição e minimização regular.
 \end{lem}
 
-Pense em $d$ como um código da sequência $\tuple{a_0, \dots, a_n}$ e
-em $\beta(d,i)$ como a função que devolve o $i$-ésimo elemento. (Note
+Pense em $d$ como codificando a sequência $\tuple{a_0, \dots, a_n}$, e
+em $\beta(d,i)$ como devolvendo o $i$-ésimo elemento. (Note
 que essa ``codificação'' \emph{não} usa a codificação por potências de
-primos que já conhecemos!) O lema é bastante minimalista: não afirma
+primos que já conhecemos!). O lema é bastante minimalista; não afirma
 que podemos concatenar sequências ou acrescentar elementos, nem sequer
 que podemos \emph{computar}~$d$ a partir de $a_0$, \dots,~$a_n$ usando
 funções definíveis por composição e minimização regular. Afirma apenas
@@ -38,9 +38,9 @@ que existe uma função de ``decodificação'' tal que toda sequência é
 ``codificada''.
 
 O uso da notação $\beta$ é de G\"odel. Repetindo: a parte difícil da
-prova do lema é definir uma~$\beta$ adequada usando recursos
-aparentemente restritos, O.s.\@, apenas composição e minimização---mas
-podemos usar adição, multiplicação e~$\Char{=}$. Há várias maneiras de
+prova do lema é definir uma~$\beta$ adequada usando os recursos
+aparentemente restritos, i.e., usando apenas composição e minimização---no
+entanto, podemos usar adição, multiplicação e~$\Char{=}$. Há várias maneiras de
 provar esse lema, mas uma das mais elegantes continua sendo o método
 original de G\"odel, que usava um fato da teoria dos números chamado
 Teorema de Sunzi (tradicionalmente, o ``Teorema Chinês do Resto'').
@@ -53,13 +53,13 @@ divisor em comum.
 
 \begin{defn}
 Os números naturais $a$ e $b$ são \emph{congruentes módulo~$c$},
-$a \equiv b \mod c$, sse $c \mid (a-b)$, O.s.\@, $a$ e $b$ deixam o
+$a \equiv b \mod c$, sse $c \mid (a-b)$, i.e., $a$ e $b$ deixam o
 mesmo resto quando divididos por~$c$.
 \end{defn}
 
 Eis o Teorema de Sunzi:
 \begin{thm}
-Suponha que $x_0$, \dots,~$x_n$ sejam dois a dois primos entre si.
+Suponha que $x_0$, \dots,~$x_n$ sejam (dois a dois) primos entre si.
 Sejam $y_0$, \dots,~$y_n$ números quaisquer. Então existe um número $z$
 tal que
 \begin{align*}
@@ -77,7 +77,7 @@ Para recuperar~$y_i$, basta dividir $z$ por~$x_i$ e tomar o resto. Para
 usar essa codificação, precisaremos encontrar valores adequados para
 $x_0$, \dots,~$x_n$.
 
-Algumas observações nos ajudarão nesse ponto. Dados
+Algumas observações nos ajudarão a esse respeito. Dados
 $y_0$, \dots,~$y_n$, sejam
 \begin{align*}
 j &= \max(n, y_0 + 1, \dots, y_n + 1), \\
@@ -96,7 +96,7 @@ Então duas coisas são verdadeiras:
 \item\ollabel{rel-prime} $x_0,\dots,x_n$ são primos entre si.
 \item\ollabel{less} Para cada $i$, $y_i < x_i$.
 \end{enumerate}
-Para ver que \olref{rel-prime} é verdadeira, observe que, se $p$ é um
+Para ver que \olref{rel-prime} é verdadeira, note que, se $p$ é um
 número primo, $p \mid x_i$ e $p \mid x_k$, então
 $p \mid 1 + (i+1) m$ e $p \mid 1 + (k+1) m$. Mas, nesse caso, $p$
 divide a diferença entre eles,
@@ -106,8 +106,8 @@ divide a diferença entre eles,
 Como $p$ divide $1 + (i+1)m$, ele não pode dividir também $m$ (caso
 contrário, a primeira divisão deixaria resto~$1$). Logo, $p$ divide
 $i-k$, pois $p$ divide $(i-k)m$. Mas $\left|i-k\right|$ é no máximo~$n$
-e escolhemos $j \geq n$; portanto, isso implica que $p \mid m$, outra
-contradição. Assim, não há número primo que divida simultaneamente
+e escolhemos $j \geq n$; portanto, isso implica que $p \mid m$, novamente
+uma contradição. Assim, não há número primo que divida simultaneamente
 $x_i$ e $x_k$. A cláusula~\olref{less} é fácil: temos
 $y_i < j \leq m < x_i$.
 
@@ -134,7 +134,7 @@ sem recursão primitiva:
 K(z) & = \bmin{x \leq z}{\bexists{y \leq z}{z = J(x,y)}},\\
 L(z) & = \bmin{y \leq z}{\bexists{x \leq z}{z = J(x,y)}};
 \end{align*}
-\item a relação de menor que $x < y$;
+\item a relação menor-que $x < y$;
 \item a relação de divisibilidade $x \mid y$;
 % \item $x \tsub y$
 % \item $\fn{Prime}(x)$
@@ -154,7 +154,7 @@ Esta é a função que queremos. Dados $a_0,\dots,a_n$ como acima, seja
 \[
 j = \max(n,a_0+1,\dots,a_n+1),
 \]
-e seja $d_1 = \lcm(1,\dots,j)$. Por \olref{rel-prime}, sabemos que
+e seja $d_1 = \lcm(1,\dots,j)$. Por \olref{rel-prime} acima, sabemos que
 $1+d_1$, $1+2 d_1$, \dots, $1+(n+1) d_1$ são primos entre si e, por
 \olref{less}, que todos são maiores que $a_0,\dots,a_n$. Pelo Teorema
 de Sunzi, existe um valor~$d_0$ tal que, para cada~$i$,
@@ -171,7 +171,7 @@ Seja $d = J(d_0,d_1)$. Então, para cada $i \le n$, temos
 & =  \fn{rem}(1+(i+1) d_1,d_0) \\
 & =  a_i
 \end{align*}
-que é o que precisávamos. Isso conclui a prova do lema da função
+que é o que precisamos. Isso conclui a prova do lema da função
 $\beta$.
 
 \begin{prob}

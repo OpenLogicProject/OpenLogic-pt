@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{rpc}
-\olsection{Funções representáveis em $\Th{Q}$ são computáveis}
+\olsection{Funções Representáveis em $\Th{Q}$ são Computáveis}
 
 Provaremos que toda função representável em~$\Th{Q}$ é computável.
 Primeiro, precisamos estabelecer um lema sobre funções representáveis
@@ -24,23 +24,23 @@ em~$\Th{Q}$.
 \end{lem}
 
 \begin{proof}
-  A parte ``se'' é
+  A parte ``se'' é a
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:a}. A parte
 ``somente se'' é vista da seguinte maneira: suponha que
 $\Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})$, mas
-$m \neq f(n_0, \dots, n_k)$. Seja $l = f(n_0, \dots, n_k)$. Por
+$m \neq f(n_0, \dots, n_k)$. Seja $l = f(n_0, \dots, n_k)$. Pela
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:a}, $\Th{Q}
-\Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{l})$. Por
+\Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{l})$. Pela
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:b},
 $\lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif \num{l} =
-y)]$. Usando a lógica e a hipótese de que $\Th{Q} \Proves
+y)]$. Usando lógica e a suposição de que $\Th{Q} \Proves
 !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})$, obtemos que $\Th{Q}
-\Proves \eq[\num{l}][\num{m}]$. Por outro lado, por
+\Proves \eq[\num{l}][\num{m}]$. Por outro lado, pelo
 \olref[bre]{lem:q-proves-neq}, $\Th{Q} \Proves
 \eq/[\num{l}][\num{m}]$. Logo, $\Th{Q}$ é inconsistente. Mas isso é
 impossível, pois $\Th{Q}$ é satisfeita pelo modelo padrão (veja
 \olref[int][def]{def:standard-model}), $\Sat{N}{\Th{Q}}$, e
-sistemas satisfazíveis são sempre consistentes pelo Teorema da Correção
+teorias satisfatíveis são sempre consistentes pelo Teorema da Correção
 (\tagrefs{prfAX/{fol:axd:sou:cor:consistency-soundness},
 prfSC/{fol:seq:sou:cor:consistency-soundness},
 prfND/{fol:ntd:sou:cor:consistency-soundness},
@@ -53,18 +53,18 @@ Toda função representável em $\Th{Q}$ é computável.
 
 \begin{proof}
 Comecemos pela ideia intuitiva de por que isso é verdade. Para
-computar~$f$, fazemos o seguinte. Listamos todas as !!{derivation}s
-possíveis~$\delta$ na linguagem da aritmética. Isso pode ser feito
-mecanicamente. Para cada uma, verificamos se é !!a{derivation} de
+computar~$f$, fazemos o seguinte. Liste todas as possíveis
+!!{derivation}s~$\delta$ na linguagem da aritmética. Isso pode ser feito
+mecanicamente. Para cada uma, verifique se é !!a{derivation} de
 !!a{formula} da forma~$!A_f(\num{n_0}, \dots,
 \num{n_k}, \num{m})$ (a !!{formula} que representa $f$ em~$\Th{Q}$,
-de \olref{lem:rep-q}). Se for, $m = f(n_0, \dots, n_k)$ por
-\olref{lem:rep-q}, e encontramos o valor de~$f$. A busca termina porque
-$\Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k},
-\num{f(n_0, \dots, n_k)})$; portanto, acabamos encontrando um $\delta$
+do \olref{lem:rep-q}). Se for, $m = f(n_0, \dots, n_k)$ pelo
+\olref{lem:rep-q}, e encontramos o valor de~$f$. A busca
+termina porque $\Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k},
+\num{f(n_0, \dots, n_k)})$; portanto, em algum momento encontramos um $\delta$
 do tipo correto.
 
-Isso ainda não é totalmente preciso, pois nosso procedimento opera
+Isso não é totalmente preciso, pois nosso procedimento opera
 sobre !!{derivation}s e !!{formula}s, e não apenas sobre números, e
 não explicamos exatamente por que é mecanicamente possível ``listar
 todas as !!{derivation}s possíveis''. Mas, como vimos, é possível
@@ -97,9 +97,9 @@ R(n_0, \dots, n_k, s) \quad\text{sse}\quad \Prf[\Th{Q}]((s)_0, A(n_0,
 Se encontrarmos um~$s$ tal que $R(n_0, \dots, n_k, s)$ vale, teremos
 encontrado um par de números---$(s)_0$ e~$(s)_1$---tal que $(s)_0$ é o
 número de G\"odel de !!a{derivation} de~$A_f(\num{n_0}, \dots,
-\num{n_k}, (s)_1)$. Assim, procurar~$s$ equivale a procurar o par $d$
+\num{n_k}, (s)_1)$. Assim, procurar~$s$ é como procurar o par $d$
 e $m$ na prova informal. E uma função computável que ``procure'' tal
-$s$ pode ser definida por minimização regular. Observe que $R$ é
+$s$ pode ser definida por minimização regular. Note que $R$ é
 regular: para todos $n_0$, \dots, $n_k$, existe !!a{derivation}~$\delta$
 de $\Th{Q} \Proves !A_f(\num{n_0}, \dots,
 \num{n_k}, \num{f(n_0, \dots, n_k)})$; logo,

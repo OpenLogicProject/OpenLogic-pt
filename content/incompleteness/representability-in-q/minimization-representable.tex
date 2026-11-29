@@ -7,14 +7,14 @@
 \begin{document}
 
 \olfileid[pt]{inc}{req}{min}
-\olsection{A minimização regular é representável em $\Th{Q}$}
+\olsection{A Minimização Regular é Representável em $\Th{Q}$}
 
 Consideremos a busca ilimitada. Suponha que $g(x, z)$ seja regular e
 representável em $\Th{Q}$, digamos, pela !!{formula}~$!A_g(x, z, y)$.
 Seja $f$ definida por $f(z) = \umin{x}{[g(x, z) = 0]}$. Gostaríamos de
 encontrar !!a{formula}~$!A_f(z, y)$ que represente~$f$. O valor
 de~$f(z)$ é o número~$x$ que (a) satisfaz $g(x, z) = 0$ e (b) é o menor
-com essa propriedade, O.s.\@, para todo $w < x$, $g(w, z) \neq 0$.
+com essa propriedade, i.e., para todo $w < x$, $g(w, z) \neq 0$.
 Assim, a escolha a seguir é natural:
 \[
 !A_f(z,y) \ident !A_g(y, z, \Obj 0) \land \lforall[w][(w < y \lif \lnot
@@ -27,7 +27,7 @@ Mais uma vez, a prova envolverá alguns lemas sobre coisas que $\Th{Q}$
 é forte o suficiente para provar.
 
 \begin{lem}
-\ollabel{lem:succ} Para toda !!{constant}~$a$ e todo número
+\ollabel{lem:succ} Para todo !!{constant}~$a$ e todo número
 natural~$n$,
 \[
 \Th{Q} \Proves \eq[(a' + \num n)][(a + \num n)'].
@@ -43,10 +43,10 @@ $\eq[(a' + \Obj 0)][(a + \Obj 0)']$. Mas temos:
   \ollabel{step1}\\
   \Th{Q} & \Proves  \eq[(a + \Obj 0)][a] \quad \text{pelo axioma $Q_4$}
   \ollabel{step2} \\
-  \Th{Q} & \Proves \eq[(a + \Obj 0)'][a'] \quad \text{por \olref{step2}}
+  \Th{Q} & \Proves \eq[(a + \Obj 0)'][a'] \quad \text{pela \olref{step2}}
   \ollabel{step3} \\
   \Th{Q} & \Proves \eq[(a' + \Obj 0)][(a + \Obj 0)'] \quad
-  \text{por \olref{step1} e \olref{step3}}\notag
+  \text{pela \olref{step1} e pela \olref{step3}}\notag
 \end{align}
 No passo de indução, podemos supor que mostramos que $\Th{Q}
 \Proves \eq[(a' + \num n)][(a + \num n)']$. Como $\num{n+1}$ é
@@ -56,9 +56,9 @@ $\eq[(a' + \num{n}')][(a + \num{n}')']$. Temos:
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{pelo axioma $!Q_5$} \ollabel{step5}\\
   \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
-  \text{hipótese de indução} \ollabel{step6}\\
+  \text{hipótese indutiva} \ollabel{step6}\\
   \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
-  \text{por \olref{step5} e \olref{step6}.} \notag
+  \text{pela \olref{step5} e pela \olref{step6}.} \notag
 \end{align}
 \end{proof}
 
@@ -73,7 +73,7 @@ $\Th{Q} \Proves \lforall[x][\lnot x < \Obj 0]$.
 \end{lem}
 
 \begin{proof}
-Apresentamos a prova informalmente (O.s.\@, dando apenas indicações de
+Apresentamos a prova informalmente (i.e., dando apenas dicas de
 como construir a !!{derivation} formal).
 
 Precisamos provar $\lnot a < \Obj 0$ para um~$a$ arbitrário. Pela
@@ -110,25 +110,25 @@ um~$a$ arbitrário. Suponha $a < \num 1$. Então, pelo axioma definidor
 de $<$, temos $\lexists[y][\eq[(y'+a)][\Obj 0']]$ (pois
 $\num 1 \ident \Obj 0'$).
 
-Suponha que $b$ tenha essa propriedade, O.s.\@, que tenhamos
+Suponha que $b$ tenha essa propriedade, i.e., que tenhamos
 $\eq[(b'+a)][\Obj 0']$. Precisamos mostrar $\eq[a][\Obj 0]$. Pelo
 axioma~$!Q_3$, temos ou $\eq[a][\Obj 0]$, ou existe um $c$ tal que
 $\eq[a][c']$. No primeiro caso, não há nada a mostrar. Suponha, então,
-$\eq[a][c']$. Temos $\eq[(b' + c')][\Obj 0']$. Pelo axioma~$!Q_5$ de
+$\eq[a][c']$. Então temos $\eq[(b' + c')][\Obj 0']$. Pelo axioma~$!Q_5$ de
 $\Th{Q}$, temos $\eq[(b'+c)'][\Obj 0']$. Pelo axioma~$!Q_1$, temos
 $\eq[(b' + c)][\Obj 0]$. Mas isso significa, pelo axioma~$!Q_8$, que
-$c < \Obj 0$, contradizendo \olref{lem:less-zero}.
+$c < \Obj 0$, contradizendo o \olref{lem:less-zero}.
 
-Passemos ao passo de indução. Provamos o caso para $n+1$, supondo o
+Agora, o passo indutivo. Provamos o caso para $n+1$, supondo o
 caso para~$n$. Suponha, então, $a < \num {n+2}$. Usando novamente
 $!Q_3$, podemos distinguir dois casos: $\eq[a][\Obj 0]$ e, para algum
 $b$, $\eq[a][b']$. No primeiro, $\eq[a][\Obj 0] \lor \dots \lor
 \eq[a][\num{n+1}]$ decorre trivialmente. No segundo, temos
-$b' < \num {n+2}$, O.s.\@, $b' < \num{n+1}'$. Pelo axioma~$!Q_8$,
+$b' < \num {n+2}$, i.e., $b' < \num{n+1}'$. Pelo axioma~$!Q_8$,
 para algum $c$, $\eq[(c'+b')][\num{n+1}']$. Pelo axioma $!Q_5$,
 $\eq[(c'+b)'][\num{n+1}']$. Pelo axioma~$!Q_1$,
 $\eq[(c'+b)][\num{n+1}]$ e, portanto, $b < \num{n+1}$ pelo
-axioma~$!Q_8$. Pela hipótese de indução,
+axioma~$!Q_8$. Pela hipótese indutiva,
 $\eq[b][\Obj 0] \lor \dots \lor \eq[b][\num{n}]$. Daí obtemos
 $\eq[b'][\Obj 0'] \lor \dots \lor \eq[b'][\num{n}']$ pela lógica e,
 portanto, $\eq[a][\num{1}] \lor \dots \lor \eq[a][\num{n+1}]$, pois
@@ -172,7 +172,7 @@ $a < \num{m+1}$ por $!Q_8$.
 Considere agora o segundo caso, $\eq[a][b']$. Pela hipótese de indução,
 $(b < \num{m} \lor \num{m} < b) \lor \eq[b][\num{m}]$.
 
-A primeira disjunção, $b < \num{m}$, é equivalente (por $!Q_8$) a
+O primeiro disjunto $b < \num{m}$ é equivalente (por $!Q_8$) a
 $\lexists[z][\eq[(z' + b)][\num{m}]]$. Suponha que $c$ tenha essa
 propriedade. Se $\eq[(c' + b)][\num{m}]$, então também
 $\eq[(c' + b)'][\num{m}']$. Por $!Q_5$,
@@ -183,9 +183,9 @@ existencialmente sobre~$c'$ e lembrando que
 $\num{m}' \ident \num{m+1}$. Logo, se $b < \num{m}$, então
 $b' < \num{m+1}$ e, portanto, $a < \num{m+1}$.
 
-Suponha agora $\num{m} < b$, O.s.\@,
+Suponha agora $\num{m} < b$, i.e.,
 $\lexists[z][\eq[(z' + \num{m})][b]]$. Suponha que $c$ seja tal~$z$,
-O.s.\@, $\eq[(c' + \num{m})][b]$. Pela lógica,
+i.e., $\eq[(c' + \num{m})][b]$. Pela lógica,
 $\eq[(c' + \num{m})'][b']$. Por $!Q_5$,
 $\eq[(c' + \num{m}')][b']$. Como $\eq[a][b']$ e
 $\num{m}' \ident \num{m+1}$, $\eq[(c' + \num{m+1})][a]$. Por $!Q_8$,
@@ -194,8 +194,8 @@ $\num{m+1} < a$.
 Por fim, suponha $\eq[b][\num{m}]$. Então, pela lógica,
 $\eq[b'][\num{m}']$ e, portanto, $\eq[a][\num{m+1}]$.
 
-Assim, de cada disjunção do caso para~$m$ e~$b$, podemos obter a
-disjunção correspondente para~$m+1$ e~$a$.
+Assim, de cada disjunto do caso para~$m$ e~$b$, podemos obter o
+disjunto correspondente para~$m+1$ e~$a$.
 \end{proof}
   
 \begin{prop}
@@ -210,7 +210,7 @@ representa $f(z) = \umin{x}{[g(x, z) = 0]}$.
 
 \begin{proof}
 Primeiro mostramos que, se $f(n) = m$, então
-$\Th{Q} \Proves !A_f(\num n, \num m)$, O.s.\@,
+$\Th{Q} \Proves !A_f(\num n, \num m)$, i.e.,
 \begin{align}
   \Th{Q} & \Proves !A_g(\num{m}, \num{n}, \Obj 0) \land \lforall[w][(w <
     \num{m} \lif \lnot !A_g(w, \num{n}, \Obj 0))]. \notag
@@ -219,11 +219,11 @@ $\Th{Q} \Proves !A_f(\num n, \num m)$, O.s.\@,
 \Th{Q} & \Proves !A_g(\num{m}, \num{n}, \Obj 0). \notag
 \intertext{Se $f(n) = m$, então, para todo $k < m$, $g(k, n) \neq 0$. Logo,}
 \Th{Q} & \Proves \lnot !A_g(\num{k}, \num{n}, \Obj 0). \notag
-\intertext{Obtemos}
+\intertext{Obtemos que}
 \Th{Q} & \Proves \lforall[w][(w < \num{m} \lif \lnot
   !A_g(w, \num{n}, \Obj 0))]. \ollabel{rep-less}
 \end{align}
-por \olref{lem:less-zero} no caso $m = 0$ e por
+pelo \olref{lem:less-zero} no caso $m = 0$ e pelo
 \olref{lem:less-nsucc} caso contrário.
 
 Mostremos agora que, se $f(n) = m$, então $\Th{Q} \Proves
@@ -233,7 +233,7 @@ leitor.
 
 Suponha $!A_f(\num{n}, b)$. Daí obtemos (a) $!A_g(b, \num{n},
 \Obj 0)$ e (b) $\lforall[w][(w < b \lif \lnot !A_g(w, \num{n}, \Obj
-  0))]$. Por \olref{lem:trichotomy}, $(b < \num{m} \lor \num{m} < b)
+  0))]$. Pelo \olref{lem:trichotomy}, $(b < \num{m} \lor \num{m} < b)
 \lor \eq[b][\num{m}]$. Mostraremos que tanto $b < \num{m}$ quanto
 $\num{m} < b$ levam a uma contradição.
 
@@ -244,7 +244,7 @@ $g(m, n) = 0$ e, portanto, $\Th{Q} \Proves
 assim, uma contradição.
 
 Suponha agora $b < \num{m}$. Como $\Th{Q} \Proves \lforall[w][(w <
-  \num{m} \lif \lnot !A_g(w, \num{n}, \Obj 0))]$ por
+  \num{m} \lif \lnot !A_g(w, \num{n}, \Obj 0))]$ pela
 \olref{rep-less}, obtemos $\lnot !A_g(b, \num{n}, \Obj 0)$. Isso
 contradiz novamente~(a).
 \end{proof}

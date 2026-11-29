@@ -25,28 +25,28 @@ $Q \Proves \eq/[\num n][\num m]$.
 
 No caso base, $n = 0$. Se $m$ não é igual a $0$, então $m = k + 1$ para
 algum número natural $k$. Temos um axioma que afirma
-$\lforall[x][\eq/[0][x']]$. Por um axioma dos quantificadores, substituindo
+$\lforall[x][\eq/[0][x']]$. Por um axioma de quantificador, substituindo
 $x$ por $\num k$, podemos concluir $\eq/[0][\num k']$. Mas $\num k'$ é
 simplesmente $\num m$.
 
-No passo indutivo, podemos supor que a afirmação seja verdadeira para $n$ e
+No passo de indução, podemos supor que a afirmação seja verdadeira para $n$ e
 considerar $n+1$. Seja $m$ um número natural qualquer. Há duas
 possibilidades: ou $m = 0$, ou, para algum $k$, temos $m = k+1$. O primeiro
 caso é tratado como acima. No segundo caso, suponha $n+1 \neq k+1$. Então
 $n \neq k$. Pela hipótese de indução para $n$, temos
 $\Th{Q} \Proves \eq/[\num n][\num k]$. Temos um axioma que afirma
 $\lforall[x][\lforall[y][\eq[x'][y'] \lif \eq[x][y]]]$. Usando um axioma
-dos quantificadores, temos $\eq[\num n'][\num k'] \lif \eq[\num n][\num
-  k]$. Pela lógica proposicional, podemos concluir, em $\Th{Q}$,
+de quantificador, temos $\eq[\num n'][\num k'] \lif \eq[\num n][\num
+  k]$. Usando lógica proposicional, podemos concluir, em $\Th{Q}$,
 $\eq/[\num n][\num k] \lif \eq/[\num n'][\num k']$. Usando modus ponens,
 podemos concluir $\eq/[\num n'][\num k']$, que é o que queremos, pois
 $\num k'$ é $\num m$.
 \end{proof}
 
-Observe que o lema não diz muita coisa: em essência, afirma que $\Th{Q}$
-pode demonstrar que numerais diferentes denotam objetos diferentes. Por
-exemplo, $\Th{Q}$ demonstra $0'' \neq 0'''$. Mas mostrar que isso vale em
-geral exige algum cuidado. Observe também que, embora estejamos usando
+Note que o lema não diz muita coisa: em essência, afirma que $\Th{Q}$
+pode provar que numerais diferentes denotam objetos diferentes.
+Por exemplo, $\Th{Q}$ prova $0'' \neq 0'''$. Mas mostrar que isso vale em
+geral exige algum cuidado. Note também que, embora estejamos usando
 indução, trata-se de indução \emph{fora} de $\Th{Q}$.
 
 Seremos capazes de representar o zero, o sucessor, a soma, o produto, a
@@ -64,10 +64,10 @@ e a soma é representada pela fórmula
 \[
 x_0 + x_1 = y.
 \]
-O trabalho consiste em mostrar que $\Th{Q}$ pode demonstrar as afirmações
+O trabalho consiste em mostrar que $\Th{Q}$ pode provar as afirmações
 relevantes; por exemplo, dizer que a soma é representada pela fórmula acima
 envolve mostrar que, para todo par de números naturais $m$ e $n$, $\Th{Q}$
-demonstra
+prova
 \[
 \eq[\num n + \num m][\num {n+m}]
 \]
@@ -101,19 +101,19 @@ escolha natural:
 \lif \lnot !A_g(w,\vec z,0))].
 \]
 
-Pode-se mostrar que isso funciona usando alguns lemas adicionais, p.ex.:
+Pode-se mostrar que isso funciona usando alguns lemas adicionais, p.ex.,
 
 \begin{lem}
-  Para toda variável $x$ e todo número natural $n$, $\Th{Q}$ demonstra $\eq[(x'
+  Para toda variável $x$ e todo número natural $n$, $\Th{Q}$ prova $\eq[(x'
   + \num n)][(x + \num n)']$.
 \end{lem}
 
 Vale novamente mencionar que isso é mais fraco do que dizer que $\Th{Q}$
-demonstra $\lforall[x][\lforall[y][(x' + y) = (x +y)']]$ (o que é falso).
+prova $\lforall[x][\lforall[y][(x' + y) = (x +y)']]$ (o que é falso).
 
 \begin{proof}
-A demonstração é, como de costume, por indução sobre $n$. No caso base,
-$n = 0$, precisamos mostrar que $\Th{Q}$ demonstra
+A prova é, como de costume, por indução sobre $n$. No caso base,
+$n = 0$, precisamos mostrar que $\Th{Q}$ prova
 $\eq[(x'+0)][(x+0)']$. Mas temos:
 \begin{eqnarray*}
 & & \eq[(x' + 0)][x'] \quad \text{pelo axioma 4} \\
@@ -121,20 +121,20 @@ $\eq[(x'+0)][(x+0)']$. Mas temos:
 & & \eq[(x+0)'][x'] \quad \text{pela linha 2} \\
 & & \eq[(x' + 0)][(x + 0)'] \quad \text{linhas 1 e 3}
 \end{eqnarray*}
-No passo indutivo, podemos supor que derivamos $\eq[(x' +
+No passo de indução, podemos supor que derivamos $\eq[(x' +
   \num n)][(x + \num n)']$ em $\Th{Q}$. Como $\num{n+1}$ é $\num n'$,
-precisamos mostrar que $\Th{Q}$ demonstra $\eq[(x' + \num n')][(x + \num
+precisamos mostrar que $\Th{Q}$ prova $\eq[(x' + \num n')][(x + \num
 n')']$. A seguinte cadeia de igualdades pode ser derivada em $\Th{Q}$:
 \begin{eqnarray*}
 (x' + \num n') & \eq & (x' + \num n)' \quad \text{axioma 5} \\
-& \eq & (x + \num n')' \quad \text{pela hipótese de indução}
+& \eq & (x + \num n')' \quad \text{pela hipótese indutiva}
 \end{eqnarray*}
 \end{proof}
 
 \begin{lem}
 \begin{enumerate}
-\item $\Th{Q}$ demonstra $\lnot (x < \num 0)$.
-\item Para todo número natural $n$, $\Th{Q}$ demonstra
+\item $\Th{Q}$ prova $\lnot (x < \num 0)$.
+\item Para todo número natural $n$, $\Th{Q}$ prova
 \[
 x < \num {n+1} \lif (\eq[x][\num 0] \lor \dots \lor \eq[x][\num n]).
 \]
@@ -142,10 +142,10 @@ x < \num {n+1} \lif (\eq[x][\num 0] \lor \dots \lor \eq[x][\num n]).
 \end{lem}
 
 \begin{proof}
-Façamos 1 e parte de 2 informalmente (O.s.\@, dando apenas indicações de
+Façamos 1 e parte de 2, informalmente (i.e., dando apenas dicas de
 como construir a !!{derivation} formal).
 
-Para a parte 1, pela definição de $<$, precisamos demonstrar $\lnot
+Para a parte 1, pela definição de $<$, precisamos provar $\lnot
 \lexists[y][\eq[(y'+x)][0]]$ em $\Th{Q}$, o que é equivalente (usando os
 axiomas e as regras da lógica de primeira ordem) a
 $\lforall[y][\eq/[(y' + x)][0]]$. Eis a ideia: suponha
@@ -158,7 +158,7 @@ $\eq[(y' + z)'][0]$, novamente contradizendo o axioma~2.
 
 Para a parte 2, use indução sobre $n$. Consideremos o caso base, quando
 $n =0$. Nesse caso, precisamos mostrar $x < \num 1 \lif \eq[x][\num
-  0]$. Suponha $x < \num 1$. Então, pelo axioma que define $<$, temos
+  0]$. Suponha $x < \num 1$. Então, pelo axioma definidor de $<$, temos
 $\lexists[y][\eq[(y'+x)][0']]$. Suponha que $y$ tenha essa propriedade;
 assim, temos $\eq[y'+x][0']$.
 
@@ -171,19 +171,19 @@ a $z'$ para algum $z$. Então temos $\eq[(y' + z')][0']$. Pelo axioma~5 de
 
 \begin{explain}
 Mostramos que o conjunto das funções computáveis pode ser caracterizado
-como o conjunto das funções representáveis em $\Th{Q}$. Na verdade, a
-demonstração é mais geral. Pela definição de representabilidade, não é
+como o conjunto das funções representáveis em $\Th{Q}$. De fato, a
+prova é mais geral. Pela definição de representabilidade, não é
 difícil ver que qualquer teoria que estenda $\Th{Q}$ (ou na qual se possa
 interpretar $\Th{Q}$) pode representar as funções computáveis; mas,
 reciprocamente, em qualquer sistema de !!{derivation} no qual a noção de
-demonstração seja computável, toda função representável é computável.
+prova seja computável, toda função representável é computável.
 Assim, por exemplo, o conjunto das funções computáveis pode ser
 caracterizado como o conjunto das funções representadas na aritmética de
-Peano ou até mesmo na teoria dos conjuntos de Zermelo--Fraenkel. Como
+Peano ou até mesmo na teoria dos conjuntos de Zermelo Fraenkel. Como
 G\"odel observou, isso é um tanto surpreendente. Veremos que, no que diz
-respeito à demonstrabilidade, as questões são muito sensíveis à teoria
-considerada; grosso modo, quanto mais fortes os axiomas, mais se pode
-demonstrar. Contudo, em uma ampla variedade de teorias axiomáticas, as
+respeito à demonstrabilidade, as questões são muito sensíveis a qual teoria
+você considera; grosso modo, quanto mais fortes os axiomas, mais você consegue
+provar. Contudo, em uma ampla gama de teorias axiomáticas, as
 funções representáveis são exatamente as computáveis.
 \end{explain}
 

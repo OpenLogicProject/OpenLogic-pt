@@ -10,15 +10,14 @@
 \olsection{Completude \texorpdfstring{$\Sigma_1$}{Sigma-1}}
 
 Apesar da incompletude de $\Th{Q}$ e de suas extensões consistentes e
-axiomatizáveis, vimos que $\Th{Q}$ de fato prova muitos fatos básicos
-sobre numerais. Na verdade, isso pode ser ampliado consideravelmente.
+axiomatizáveis, vimos que $\Th{Q}$ realmente prova muitos fatos básicos
+sobre numerais. De fato, isso pode ser estendido de modo bastante considerável.
 Para compreender o alcance do que pode ser provado em~$\Th{Q}$,
 introduzimos as noções de !!{formula}s $\Delta_0$, $\Sigma_1$ e
 $\Pi_1$. Em termos aproximados, !!a{formula} $\Sigma_1$ tem a forma
 $\lexists[x][!B(x)]$, em que $!B$ é construída usando apenas conectivos
 proposicionais e quantificadores limitados. Mostraremos que, se $!A$ é
-!!a{sentence} $\Sigma_1$ verdadeira em $\Struct{N}$, então
-$\Th{Q} \Proves !A$
+!!a{sentence} $\Sigma_1$ verdadeira em $\Struct{N}$, então $\Th{Q} \Proves !A$
 (\olref{thm:sigma1-completeness}).
 
 \begin{defn}
@@ -76,12 +75,12 @@ Para somas, temos
 Pela hipótese de indução e pelas regras da identidade,
 $\Th{Q} \Proves \eq[t_1 + t_2][\num{n_1} + t_2]$, e então
 $\Th{Q} \Proves \eq[t_1 + t_2][\num{n_1} + \num{n_2}]$
-por uma segunda aplicação das regras da identidade. Por
+por uma segunda aplicação das regras da identidade. Pelo
 \olref[inc][req][bre]{lem:q-proves-add},
 $\Th{Q} \Proves \eq[\num{n_1} + \num{n_2}][\num{n_1 + n_2}]$,
 portanto $\Th{Q} \Proves \eq[t_1 + t_2][\num{n_1 + n_2}]$.
 
-Um raciocínio semelhante também funciona para~$\times$, usando
+Um raciocínio semelhante também funciona para~$\times$, usando o
 \olref[inc][req][bre]{lem:q-proves-mult}.
 %
 Como isso esgota os termos fechados da aritmética, temos que
@@ -90,7 +89,7 @@ $\Value{t}{N} = n$.
 \end{proof}
 
 \begin{prob}
-Prove em detalhe a parte de \olref{lem:q-proves-clterm-id} que
+Prove em detalhe a parte do \olref{lem:q-proves-clterm-id} que
 envolve~$\times$.
 \end{prob}
 
@@ -113,7 +112,7 @@ Suponha que $t_1$ e $t_2$ sejam termos fechados. Então
 Dados os termos $t_1$ e $t_2$, fixamos $n = \Value{t_1}{N}$ e
 $m = \Value{t_2}{N}$.
 
-Suponha $!A \ident t_1 = t_2$. Por \olref{lem:q-proves-clterm-id},
+Suponha $!A \ident t_1 = t_2$. Pelo \olref{lem:q-proves-clterm-id},
 $\Th{Q} \Proves \eq[t_1][\num n]$ e $\Th{Q} \Proves \eq[t_2][\num n]$.
 Se $n = m$, então $\Th{Q} \Proves \eq[\num n][\num m]$ e, portanto,
 $\Th{Q} \Proves \eq[t_1][t_2]$ pela transitividade da identidade.
@@ -122,11 +121,11 @@ novamente pela transitividade da identidade,
 $\Th{Q} \Proves \eq/[t_1][t_2]$.
 
 Seja agora $!A \ident t_1 < t_2$. Em ambos os casos, usamos o
-axioma~$!Q_8$, que afirma $x < y \liff \lexists[z][\eq[z' + x][y]]$
+axioma~$!Q_8$, que afirma que $x < y \liff \lexists[z][\eq[z' + x][y]]$
 para todos $x,y$.
 
 Suponha $\Sat{N}{t_1 < t_2}$. Então existe algum $k \in \Nat$ tal que
-$n + k + 1 = m$. Por \olref{lem:q-proves-clterm-id},
+$n + k + 1 = m$. Pelo \olref{lem:q-proves-clterm-id},
 $\Th{Q} \Proves \eq[t_1][\num n]$ e $\Th{Q} \Proves \eq[t_2][\num m]$
 e, pela primeira parte deste lema,
 $\Th{Q} \Proves \eq[\num n + {\num k}'][\num m]$.
@@ -136,7 +135,7 @@ portanto $\Th{Q} \Proves \lexists[z][\eq[z' + t_1][t_2]]$.
 Pela direção da direita para a esquerda de~$!Q_8$,
 $\Th{Q} \Proves t_1 < t_2$.
 
-Suponha, em vez disso, que $\Sat/{N}{t_1 < t_2}$, O.s.\@, $m \leq n$.
+Suponha, em vez disso, que $\Sat/{N}{t_1 < t_2}$, i.e., $m \leq n$.
 %
 Trabalhamos em~$\Th{Q}$ e supomos que $t_1 < t_2$. Pela direção da
 esquerda para a direita de~$!Q_8$, existe algum~$z$ tal que
@@ -167,27 +166,27 @@ $k=\Value{t}{N}$. Então
 \begin{proof}
     Provamos o caso do quantificador universal limitado. Se
     $\Value{t}{N} = 0$, então o lado esquerdo da equivalência é
-    demonstrável em~$\Th{Q}$, pois não existe $x<\num 0$ por
+    demonstrável em~$\Th{Q}$, pois não existe $x<\num 0$ pelo
     \olref[inc][req][min]{lem:less-zero}. De modo semelhante, podemos
     tomar uma conjunção vazia simplesmente como $\ltrue$, que também é
     demonstrável em~$\Th{Q}$.
     %
     Supomos, portanto, que $\Value{t}{N} = k+1$ para algum número
-    natural~$k$. Por \olref{lem:q-proves-clterm-id}, podemos supor que
+    natural~$k$. Pelo \olref{lem:q-proves-clterm-id}, podemos supor que
     estamos trabalhando com !!a{formula} da forma
     $\bforall{x<\num{k+1}}{!A(x)}$.
     
     Suponha que $\Th{Q} \Proves \bforall{x<\num{k+1}}{!A(x)}$ e seja
-    $n \leq k$. Como $\Th{Q} \Proves \num n < \num{k+1}$ por
+    $n \leq k$. Como $\Th{Q} \Proves \num n < \num{k+1}$ pelo
     \olref{lem:atomic-completeness}, segue pela lógica que
-    $\Th{Q} \Proves !A(\num n)$. Aplicando esse fato $k+1$ vezes, uma
-    para cada $n \leq k$, obtemos
+    $\Th{Q} \Proves !A(\num n)$. Aplicando esse fato $k+1$ vezes,
+    para cada $n \leq k$, obtemos que
     $\Th{Q} \Proves !A(\num 0) \land \dots \land !A(\num k)$, como
     desejado.
     
     Para a outra direção, suponha que
     $\Th{Q} \Proves !A(\num 0) \land \dots \land !A(\num k)$.
-    Trabalhando em $\Th{Q}$, suponha que $x < \num{k+1}$. Por
+    Trabalhando em $\Th{Q}$, suponha que $x < \num{k+1}$. Pelo
     \olref[inc][req][min]{lem:less-nsucc}, temos
     $x = \num 0 \lor \dots \lor x = \num k$; pela lógica, segue
     então~$!A(x)$ e, portanto, segue a afirmação universal
@@ -198,7 +197,7 @@ $k=\Value{t}{N}$. Então
 \end{proof}
 
 \begin{prob}
-Apresente uma prova detalhada do caso existencial em
+Apresente uma prova detalhada do caso existencial no
 \olref{lem:bounded-quant-equiv}.
 \end{prob}
 
@@ -211,7 +210,7 @@ $\Th{Q} \Proves !A$.
 \begin{proof}
 Provamos isso por indução sobre a complexidade da !!{formula}.
 %
-O caso base é dado por \olref{lem:atomic-completeness}; passamos,
+O caso base é dado pelo \olref{lem:atomic-completeness}; passamos,
 portanto, ao passo de indução. Para simplificar, dividimos o caso da
 negação em subcasos, dependendo da estrutura da !!{formula} à qual ela
 é aplicada.
@@ -244,7 +243,7 @@ conseguinte, $\Th{Q} \Proves \lnot(!A \lor !B)$ pela lógica.
 em~$\Struct{N}$, em que $t$ é um termo fechado e $k=\Value{t}{N}$.
 Pela hipótese de indução e pela lógica, se $!A(\num n)$ é verdadeira
 em~$\Struct{N}$ para todo $n < \Value{t}{N}$, então
-$\Th{Q} \Proves !A(\num 0) \land \dots \land !A(\num{k-1})$. Por
+$\Th{Q} \Proves !A(\num 0) \land \dots \land !A(\num{k-1})$. Pelo
 \olref{lem:bounded-quant-equiv}, segue que
 $\Th{Q} \Proves \bforall{x<t}{!A(x)}$.
 %
@@ -267,7 +266,7 @@ quantificadores universais limitados.
 \item Por fim, suponha que $\lnot !A$ seja verdadeira em $\Struct{N}$.
 Os únicos casos restantes são aqueles em que $!A$ é atômica e aqueles
 em que $\lnot !A \ident \lnot\lnot !B$ para alguma !!{sentence}
-$\Delta_0$ $!B$. Se $!A$ é atômica, então, por
+$\Delta_0$ $!B$. Se $!A$ é atômica, então, pelo
 \olref{lem:atomic-completeness}, $\Th{Q} \Proves \lnot !A$. Se
 $\lnot !A \ident \lnot\lnot !B$, então, pela lógica, ela é
 demonstravelmente equivalente em~$\Th{Q}$ a~$!B$, que é verdadeira
@@ -277,7 +276,7 @@ hipótese de indução, temos, portanto, $\Th{Q} \Proves \lnot !A$.
 \end{proof}
 
 \begin{prob}
-Apresente uma prova detalhada do caso existencial em
+Apresente uma prova detalhada do caso existencial no
 \olref{lem:delta0-completeness}.
 \end{prob}
 
@@ -293,7 +292,7 @@ em~$\Struct{N}$, então existem um número natural~$n$ e uma atribuição
 de variáveis~$s$ tais que $s(x) = n$ e $\Sat{N}{!A(x)}[s]$. Pelos
 fatos usuais sobre a relação de satisfação, segue
 $\Sat{N}{!A(\num n)}$. Mas $!A(\num n)$ é uma !!{formula} $\Delta_0$;
-portanto, por \olref{lem:delta0-completeness}, temos
+portanto, pelo \olref{lem:delta0-completeness}, temos
 $\Th{Q} \Proves !A(\num n)$ e, consequentemente, pela lógica, também
 temos $\Th{Q} \Proves \lexists[x][!A(x)]$.
 \end{proof}
