@@ -23,7 +23,7 @@ ocorre à direita do sequente. Fazendo o sequente inteiro corresponder
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \Gamma \fCenter \Delta, !A \lif !B $
 \DisplayProof\]
-somos levados a tomar $\Gamma = \{!C \lif (!D \lif !E)\}$, $\Delta =
+somos levados a tomar $\Gamma = \{(!C \land !D) \lif !E\}$, $\Delta =
 \emptyset$, $!A \ident !C$ e $!B \ident !D \lif !E$. Assim, a última
 inferência de uma prova poderia ser
 \[\Axiom$ !C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -62,7 +62,7 @@ principal e a regra $\RightR{\land}$, obtemos
 \RightLabel{\RightR{\land}}
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!D, !C, !E \fCenter !E$
-\RightLabel{\RightR{\lif}}
+\RightLabel{\LeftR{\lif}}
 \BinaryInf$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -86,7 +86,7 @@ da seguinte maneira:
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$!D, !C \fCenter !C$
 \RightLabel{\RightR{\Weakening}}
-\UnaryInf$!D, !C \fCenter !E, !C$
+\UnaryInf$!D, !C \fCenter !E, !C$ \DisplayProof
 \]
 No conjunto, temos !!a{proof} em \Log{G1c} com o seguinte aspecto:
 \[
@@ -104,7 +104,7 @@ No conjunto, temos !!a{proof} em \Log{G1c} com o seguinte aspecto:
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
-\UnaryInf$!C, !E \fCenter !C$
+\UnaryInf$!C, !E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$!D, !C, !E \fCenter !E$
 \RightLabel{\LeftR{\lif}}
@@ -129,7 +129,7 @@ Nosso fragmento de prova só é uma prova completa em \Log{G3c} se $!C$,
 $!D$ e $!E$ forem !!{formula}s atômicas.
 
 Embora, a rigor, não tenhamos mostrado que
-\[\Log{G1c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
+\[\Log{G3c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
 !E),\] na prática isso é tudo o que precisamos (e podemos) fazer. Isso
 ocorre porque todo sequente da forma $!A, \Gamma \Sequent \Delta, !A$ é
 demonstrável em \Log{G3c}, mesmo que a própria $!A$ não seja atômica. Podemos mostrar
@@ -139,14 +139,14 @@ isso por indução sobre a profundidade~$\depth{!A}$ de~$!A$.
 A \emph{profundidade}~$\depth{!A}$ de !!a{formula} é definida da seguinte maneira:
 \begin{enumerate}
   \item Se $!A$ é atômica, $\depth{!A} = 0$.
-  \item Se $!A \ident \lnot !B$, $!A \ident \lforall[x][A]$ ou 
-  $!A \ident \lexists[x][A]$, então $\depth{!A} = \depth{!B} + 1$.
+  \item Se $!A \ident \lnot !B$, $!A \ident \lforall[x][!B]$ ou
+  $!A \ident \lexists[x][!B]$, então $\depth{!A} = \depth{!B} + 1$.
   \item Se $!A \ident (!B \land !C)$, $(!B \lor !C)$ ou $(!B \lif
   !C)$, então $\depth{!A} = \max(\depth{!B},\depth{!C}) + 1$.
 \end{enumerate}
 \end{defn}
 
-Não é difícil provar que $\depth{A(x)} = \depth{A(t)}$ para qualquer
+Não é difícil provar que $\depth{!A(x)} = \depth{!A(t)}$ para qualquer
 termo~$t$. O fato importante para nós é que, em qualquer regra, a profundidade
 da !!{formula} principal é sempre maior que a profundidade das
 !!{formula}s ativas. Por exemplo, temos:
@@ -168,7 +168,7 @@ na qual todos os axiomas são atômicos.
   atômica, e $!A \Sequent !A$ já é uma !!{proof} em~\Log{G1c} da
   forma exigida. Se $\depth{!A} > 0$, $!A$ é construída a partir de
   !!{formula}s de menor profundidade, p.ex., $!A \ident \lnot !B$, $!A \ident
-  (!B \land !C)$ ou $!A \ident \lforall[x][A(x)]$. A hipótese
+  (!B \land !C)$ ou $!A \ident \lforall[x][!B(x)]$. A hipótese
   indutiva é que, para toda $!D$ com $\depth{!D} < \depth{!A}$,
   $\Log{G1c} \Proves !D \Sequent !D$ a partir de axiomas atômicos.
 
@@ -197,35 +197,35 @@ na qual todos os axiomas são atômicos.
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!B, \fCenter !B$
+  \Deduce$!B \fCenter !B$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !B$
+  \UnaryInf$!B, !C \fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C\fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !B$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!C, \fCenter !C$
+  \Deduce$!C \fCenter !C$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !C$
+  \UnaryInf$!B, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !C$
   \RightLabel{\RightR{\land}}
-  \BinaryInf$!B \land !C \fCenter !B \land !C$
+  \BinaryInf$!B \land !C, !B \land !C \fCenter !B \land !C$
   \RightLabel{\LeftR{\Contraction}}
-  \UnaryInf$!B \land !C \fCenter !B$
+  \UnaryInf$!B \land !C \fCenter !B \land !C$
   \DisplayProof
   \]
 
-  Agora, suponha $!A \ident \lforall[x][B(x)]$. Tome !!a{constant}~$c$
-  que não ocorra em $\lforall[x][B(x)]$. Então $\depth{B(c)} =
+  Agora, suponha $!A \ident \lforall[x][!B(x)]$. Tome !!a{constant}~$c$
+  que não ocorra em $\lforall[x][!B(x)]$. Então $\depth{!B(c)} =
   \depth{!B(x)} < \depth{!A}$ e, pela hipótese indutiva, existe
   !!a{proof}~$\pi_1$ em \Log{G1c}, a partir de axiomas atômicos, de $!B(c)
   \Sequent !B(c)$. Podemos estendê-la a !!a{proof} de
-  $\lforall[x][B(x)] \Sequent \lforall[x][B(x)]$ da
+  $\lforall[x][!B(x)] \Sequent \lforall[x][!B(x)]$ da
   seguinte maneira:
   \[
   \AxiomC{}
@@ -244,7 +244,7 @@ na qual todos os axiomas são atômicos.
 \begin{prob}
   Complete a prova da \olref{prop:G1c-axioms}, tratando os
   casos em que $!A \ident (!B \lor !C)$, $!A \ident (!B \lif !C)$ e
-  $!A \ident \lexists[x][B(x)]$.
+  $!A \ident \lexists[x][!B(x)]$.
 \end{prob}
 
 Para nossos fins, também poderíamos ter usado a !!{proof}
@@ -294,12 +294,12 @@ precisamos ter cuidado com a hipótese indutiva. O caso em que $n =
 \Gamma \Sequent \Delta, !A$ é um axioma de~\Log{G3c}.
 
 Agora, suponha $n>0$. Novamente distinguimos casos. A hipótese
-indutiva é: para toda $D!$ com $\depth{!D} < n$, e todos os $\Pi$
+indutiva é: para toda $!D$ com $\depth{!D} < n$, e todos os $\Pi$
 e $\Lambda$, $\Log{G3c} \Proves !D, \Pi \Sequent \Lambda, !D$. Eis
 o caso de $!A \ident (!B \land !C)$. Usamos a hipótese
 indutiva duas vezes: uma para $!D = !B$, $\Pi = !C, \Gamma$ e $\Lambda
 = \Delta$, obtendo !!a{proof}~$\pi_1$ de $!B, !C, \Gamma \Sequent
-\Delta, !B$, e outra para $!D = !C$, $\Pi = !B, \Lambda$ e $\Lambda
+\Delta, !B$, e outra para $!D = !C$, $\Pi = !B, \Gamma$ e $\Lambda
 = \Delta$, obtendo !!a{proof}~$\pi_2$ de $!B, !C, \Gamma \Sequent
 \Delta, !C$. Eis a !!{proof} de~$!B \land !C, \Gamma \Sequent
 \Delta, !B \land !C$:
@@ -319,7 +319,7 @@ indutiva duas vezes: uma para $!D = !B$, $\Pi = !C, \Gamma$ e $\Lambda
 \DisplayProof
 \]
 
-Para $!A \ident \lforall[x][!B(x)]$, escolha !!a{constant} que não ocorra
+Para $!A \ident \lforall[x][!B(x)]$, escolha !!a{constant}~$c$ que não ocorra
 em~$\lforall[x][!B(x)]$, $\Gamma$ nem~$\Delta$. Aplique a hipótese
 indutiva a $!D = !B(c)$, $\Pi = \lforall[x][!B(x)], \Gamma$
 e $\Lambda = \Delta$. Isso fornece !!a{proof}~$\pi_1$ de $!B(c),
@@ -342,7 +342,7 @@ maneira como escolhemos~$c$.
 \begin{prob}
   Continue a prova da \olref{prop:G3c-axioms}, tratando os
   casos em que $!A \ident (!B \lif !C)$ e $!A \ident
-  \lexists[x][B(x)]$.
+  \lexists[x][!B(x)]$.
 \end{prob}
 
 \end{document}

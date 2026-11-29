@@ -30,7 +30,7 @@ Se $\Log{G1c} \Proves S$, então $\Log{G3c} \Proves S$.
 
   Se $n = 0$, então $\pi$ é um axioma. O axioma $\lfalse \Sequent
   \quad$ também é um axioma em~\Log{G3c} (tome o contexto $\Gamma,
-  \Delta$ como vazio). Em \Log{G3c}, são permitidos axiomas
+  \Delta$ como vazio). Em \Log{G1c}, são permitidos axiomas
   $!A \Sequent !A$ com $!A$ arbitrária, não apenas atômica. Mas
   provamos na \olref[ex]{prop:G3c-axioms} que todos esses sequentes
   são !!{provable}s em~\Log{G3c}.
@@ -91,7 +91,7 @@ Se $\Log{G3c} \Proves S$, então $\Log{G1c} \Proves S$.
   \RightLabel{\RightR{\lor}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !B$
   \RightLabel{\RightR{\lor}}
-  \UnaryInf$\Gamma \fCenter \Delta, , !A \lor !B, !A \lor !B$
+  \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !A \lor !B$
   \RightLabel{\RightR{\Contraction}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
     \DisplayProof

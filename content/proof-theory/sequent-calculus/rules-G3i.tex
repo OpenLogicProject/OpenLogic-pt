@@ -61,7 +61,7 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \UnaryInf$ \Gamma \fCenter !A \lif !B $
 \DisplayProof
 \\[4ex]
-\Axiom$ !A(t), \lforall[x][!A(x)]\Gamma \fCenter \Delta$
+\Axiom$ !A(t), \lforall[x][!A(x)], \Gamma \fCenter \Delta$
 \RightLabel{\LeftR{\lforall}}
 \UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
 \DisplayProof
@@ -86,7 +86,7 @@ $\RightR{\forall}$ e $\LeftR{\exists}$, o !!{constant}~$a$ não pode
 ocorrer no sequente de conclusão. $\Gamma$ é um multiconjunto de
 !!{formula}s, e $\Delta$ pode ser vazio ou conter uma única
 !!{formula}. Nos axiomas, a !!{formula}~$!C$ deve ser atômica.
-\Log{G1m} é \Log{G1i} sem os axiomas $\lfalse, \Gamma \Sequent
+\Log{G3m} é \Log{G3i} sem os axiomas $\lfalse, \Gamma \Sequent
 \Delta$.}
 \ollabel{tab:G3i}
 \end{table}

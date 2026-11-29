@@ -59,7 +59,7 @@ estrutural~$\LeftR{\Contraction}$:
 \RightLabel{$\LeftR{\land}_2$}
 \UnaryInf$!A \land !B, !A \land !B, \Gamma \fCenter \Delta$
 \RightLabel{\LeftR{\Contraction}}
-\UnaryInf$!A \land !B \Gamma \fCenter \Delta$
+\UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
 \end{ex}
@@ -112,7 +112,7 @@ abreviação de $(!A \lif !B) \land (!B \lif !A)$. Mostre que as regras
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
+\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -138,7 +138,7 @@ em~\Log{G3c}. A ideia da prova é simples: suponha que haja
 !!a{proof}~$\pi$ da premissa $\Gamma \Sequent \Delta$ em~\Log{G3c}.
 Acrescente a !!{formula}~$!A$ ao sucedente de cada sequente
 em~$\pi$. Axiomas continuam sendo axiomas; inferências corretas continuam
-sendo inferências corretas. A !!{formula} final da nova !!{proof} é $\Gamma \Sequent
+sendo inferências corretas. O sequente final da nova !!{proof} é $\Gamma \Sequent
 \Delta, !A$.
 
 A regra $\RightR{\Weakening}$, contudo, não é derivável

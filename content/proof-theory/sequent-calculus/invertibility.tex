@@ -21,9 +21,9 @@ Uma regra~$R$,
 \DisplayProof
 \]
 é \emph{invertível} em um sistema se, sempre que $\Proves S$, então
-$\Proves[h_i] S_i$ para $i = 1$, \dots,~$n$. Ela é
+$\Proves S_i$ para $i = 1$, \dots,~$n$. Ela é
 \emph{invertível com preservação de !!{height}} (ou \emph{!!{hp}-invertível})
-em um sistema se, sempre que $\Proves_n S$, então $\Proves[n] S_i$ para $i =
+em um sistema se, sempre que $\Proves[m] S$, então $\Proves[m] S_i$ para $i =
 1$, \dots,~$n$.
 \end{defn}
 
@@ -115,7 +115,7 @@ prova~$\pi'$. Por exemplo, suponha que $\pi$ termine em~\LeftR{\lif}:
 Aqui, $!C \lif !D$ à esquerda é principal, e o contexto à
 esquerda é $!A \land !B, \Gamma'$ (i.e., $\Gamma = \Gamma', !C \lif !D$).
 A hipótese indutiva produz !!{proof}s $\pi_1'$ e $\pi_2'$ de
-$!A \land !B, \Gamma' \Sequent \Delta, !C$ e $!A \land !B, \Gamma',
+$!A, !B, \Gamma' \Sequent \Delta, !C$ e $!A, !B, \Gamma',
 !D \Sequent \Delta$, respectivamente. Esses dois sequentes podem novamente
 servir como premissas da regra \LeftR{\lif} para obter~$\pi'$:
 \[
