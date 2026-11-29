@@ -14,9 +14,9 @@
 
 \begin{explain}
 Um sistema de !!{derivation}, como a dedução natural, é \emph{correto}
-se não pode derivar coisas que de fato não seguem.  A correção é
+se não pode derivar coisas que na verdade não seguem.  A correção é
 assim uma espécie de propriedade de segurança garantida para sistemas de
-!!{derivation}. Dependendo de qual propriedade da Teoria da Prova está em
+!!{derivation}. Dependendo de qual propriedade prova-teorética está em
 questão, gostaríamos de saber, por exemplo, que
 \begin{enumerate}
 \item toda !!{sentence} !!{derivable} é \iftag{FOL}{válida}{uma tautologia};
@@ -50,15 +50,15 @@ que satisfaz todas as hipóteses !!{undischarged}s da prova
 também satisfaz~$!A$.
 
 Agora o passo indutivo. Suponha que $\delta$ contém~$n$
-inferências. A(s) premissa(s) da inferência mais baixa são !!{derive}das
+inferências. A(s) premissa(s) da inferência mais abaixo são !!{derive}das
 usando sub-!!{derivation}s, cada uma das quais contém menos de~$n$
-inferências.  Assumimos a hipótese de indução: as premissas da
-inferência mais baixa seguem das hipóteses !!{undischarged}s das
+inferências.  Supomos a hipótese de indução: as premissas da
+inferência mais abaixo seguem das hipóteses !!{undischarged}s das
 sub-!!{derivation}s que terminam nessas premissas.  Temos que mostrar
 que a conclusão~$!A$ segue das hipóteses !!{undischarged}s
 de toda a prova.
 
-Distinguimos casos de acordo com o tipo da inferência mais baixa.
+Distinguimos casos de acordo com o tipo da inferência mais abaixo.
 Primeiro, consideramos as possíveis inferências com apenas uma premissa.
 
 \begin{enumerate}
@@ -93,13 +93,13 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  Pela hipótese de indução, $!A \land !B$ segue das
+  Pela hipótese indutiva, $!A \land !B$ segue das
   hipóteses !!{undischarged}s~$\Gamma$ de~$\delta_1$. Considere
   !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Suponha
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Pela nossa hipótese
-  de indução ($\Gamma \Entails !A \land !B$), sabemos que
+  indutiva ($\Gamma \Entails !A \land !B$), sabemos que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$. Por definição,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ sse
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ e

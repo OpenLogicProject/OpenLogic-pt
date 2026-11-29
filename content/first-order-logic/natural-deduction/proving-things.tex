@@ -77,11 +77,11 @@ regra \Intro{\lif}.  Uma aplicação correta deve ser assim:
 Isso nos deixa com duas possibilidades para continuar. Podemos
 continuar trabalhando de baixo para cima e procurar outra aplicação
 da regra \Intro{\lif}, ou podemos trabalhar de cima para baixo e aplicar a
-regra \Elim{\lor}. Vamos adotar a segunda opção. Usaremos a suposição
+regra \Elim{\lor}. Vamos adotar a segunda opção. Usaremos a hipótese
 $\lnot !A \lor !B$ como a premissa mais à esquerda de \Elim{\lor}.  Para uma
 aplicação válida de \Elim{\lor}, as outras duas premissas devem ser idênticas
 à conclusão $!A \lif !B$, mas cada uma pode ser derivada, por sua vez, de
-outra suposição, a saber, um dos dois disjuntandos de $\lnot !A \lor !B$.
+outra hipótese, a saber, um dos dois disjuntandos de $\lnot !A \lor !B$.
 Nossa !!{derivation} ficará, então, assim:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -171,7 +171,7 @@ sem usar a outra, tudo bem.  E para derivar $!B$ a partir de~$!B$
 \DischargeRule{\Intro{\lif}}{1} 
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-Observe que, na !!{derivation} concluída, a inferência \Intro{\lif}
+Note que, na !!{derivation} concluída, a inferência \Intro{\lif}
 mais à direita na verdade não descarrega nenhuma hipótese.
 \end{ex}
 

@@ -121,7 +121,7 @@ aplicaremos essa regra primeiro. Obtemos o seguinte:
 \DischargeRule{\Elim{\lexists}}{1}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-As duas suposições com as quais estamos trabalhando compartilham~$!B$.
+As duas hipóteses com as quais estamos trabalhando compartilham~$!B$.
 Pode ser útil neste ponto aplicar \Elim{\land} para separar~$!B(a)$.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}
@@ -175,7 +175,7 @@ nosso objetivo.
 \insertBetweenHyps{\hspace{-5em}}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-Como garantimos em cada etapa que as condições de variável própria
+Como garantimos em cada passo que as condições de variável própria
 não foram violadas, podemos estar confiantes de que esta é uma
 !!{derivation} correta.
 \end{ex}
