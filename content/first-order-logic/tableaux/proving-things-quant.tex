@@ -19,7 +19,7 @@ cuidar primeiro das regras sujeitas à condição de variável própria
 
 Vamos ver como daríamos !!a{tableau} para a !!{sentence}
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$.
-Começando como de costume, começamos registrando a hipótese,
+Como de costume, começamos registrando a hipótese,
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss]
@@ -36,7 +36,7 @@ $\TRule{\False}{\lif}$:
   ]
 ]
 \end{oltableau}
-A próxima linha a tratar é~$2$. Usamos
+A próxima linha a tratar é a~$2$. Usamos
 $\TRule{\True}{\lexists}$. Isso exige um novo !!{constant}; como ainda não
 ocorrem !!{constant}s, podemos escolher qualquer um, digamos,~$a$.
 \begin{oltableau}
@@ -100,7 +100,7 @@ Vamos ver como daríamos !!a{tableau} para o conjunto
 \sFmla{\True}{\lexists[x][(!A(x) \land !B(x))]},
 \sFmla{\True}{\lforall[x][(!B(x) \lif !C(x,b))]}.
 \]
-Começando como de costume, começamos com as hipóteses:
+Como de costume, começamos com as hipóteses:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -241,8 +241,8 @@ as regras que resultam em uma divisão.
   ]
 \end{oltableau}
 A nova linha~$4$ exige $\TRule{\False}{\lexists}$, uma regra de
-quantificador sem a condição de variável própria. Então adiamos isso em
-favor de usar $\TRule{\True}{\lif}$ na linha~$2$.
+quantificador sem a condição de variável própria. Então adiamos isso,
+preferindo usar $\TRule{\True}{\lif}$ na linha~$2$.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
