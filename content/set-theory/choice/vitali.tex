@@ -54,7 +54,7 @@ radianos, de modo que $\rho \circ \rho^{-1} = 0_\rotationsgroup$.
 
 A composição é associativa: $\comp{\rho}{(\comp{\sigma}{\tau})} =
 \comp{(\comp{\rho}{\sigma})}{\tau}$ para quaisquer $\rho, \sigma, \tau \in
-\rotationsgroup$
+\rotationsgroup$.
 
 A composição é comutativa: $\comp{\rho}{\sigma} =
 \comp{\sigma}{\rho}$ para quaisquer $\rho, \sigma \in \rotationsgroup$.
@@ -156,7 +156,7 @@ Usando $\rotationsgroup_{1}$ e $\rotationsgroup_{2}$ do \olref{disjointgroup}, s
 Essa é uma partição de $\onesphere$, pelo \olref{vitalicover}, e $D_1$
 e $D_2$ são disjuntos pelo \olref{vitalinooverlap}. Por construção,
 $D_1$ pode ser particionado em uma quantidade contável de conjuntos,
-$\funimage{\rho}{C}$ para cada $\rho \in R_1$. E esses podem ser rotacionados
+$\funimage{\rho}{C}$ para cada $\rho \in \rotationsgroup_1$. E esses podem ser rotacionados
 para formar uma cópia de $\onesphere$, pois $\onesphere = \bigcup_{\rho \in
 \rotationsgroup}\funimage{\rho}{C} = \bigcup_{\rho \in
 \rotationsgroup_1}\funimage{(\comp{\rho}{\rho})}{C}$ pelo
@@ -254,9 +254,9 @@ $\funimage{\rho}{C}$ é não mensurável para todo $\rho \in
 \begin{proof}
 Por redução ao absurdo, suponha o contrário. Então seja $\mu(\funimage{\sigma}{C}) =
 r$ para algum $\sigma \in \rotationsgroup$ e algum $r \in \Real$. Para
-qualquer $\rho \in C$, $\funimage{\rho}{C}$ e $\funimage{\sigma}{C}$ são
+qualquer $\rho \in \rotationsgroup$, $\funimage{\rho}{C}$ e $\funimage{\sigma}{C}$ são
 congruentes, e portanto  $\mu(\funimage{\rho}{C}) = r$ para qualquer $\rho \in
-C$. Pelo \olref{vitalicover} e pelo \olref{vitalinooverlap}, $\onesphere =
+\rotationsgroup$. Pelo \olref{vitalicover} e pelo \olref{vitalinooverlap}, $\onesphere =
 \bigcup_{\rho \in \rotationsgroup}\funimage{\rho}{C}$ é uma união contável
 de conjuntos dois a dois disjuntos. Logo, a aditividade contável dita que
 $\mu(\onesphere) = 1$ é a soma das medidas de cada
