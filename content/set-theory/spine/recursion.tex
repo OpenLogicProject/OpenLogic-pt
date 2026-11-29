@@ -13,7 +13,7 @@ recursão (transfinita) será bem-sucedida. Esse é o objetivo desta seção.
 \emph{Aviso: este material é delicado}. A moral geral,
 porém, é bem simples: Indução Transfinita mais Substituição
 garantem a legitimidade de (várias versões de) recursão
-transfinita.\footnote{Um lembrete: todas as fórmulas e termos podem ter parâmetros (a menos que explicitamente indicado o contrário).}
+transfinita.\footnote{Um lembrete: todas as fórmulas e termos podem ter parâmetros (salvo indicação explícita em contrário).}
 
 \begin{defn}
 	Seja $\tau(x)$ um termo; seja $f$ uma função; seja $\alpha$ um ordinal. Dizemos que $f$ é uma \emph{$\alpha$-aproximação} para $\tau$ sse tanto $\dom{f} = \alpha$ quanto $(\forall \beta \in \alpha)f(\beta) = \tau(\funrestrictionto{f}{\beta})$.
@@ -82,8 +82,8 @@ ordinais, contradizendo o Paradoxo de Burali-Forti
 
 Ainda resta mostrar, porém, que o \olref{transrecursionschema}
 legitima nossa definição dos $V_\alpha$. Isso pode não ser
-imediatamente óbvio; mas se tornará evidente com uma última, simples,
-versão da recursão transfinita.
+imediatamente óbvio; mas se tornará evidente com uma última versão,
+simples, da recursão transfinita.
 
 \begin{thm}[Recursão Simples]\ollabel{simplerecursionschema}
 Para quaisquer termos $\tau(x)$ e $\theta(x)$ e qualquer conjunto $A$, podemos
