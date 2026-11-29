@@ -3,66 +3,66 @@
 \begin{document}
 
 \olfileid[pt]{sth}{spine}{recursion}
-\olsection{Teorema(s) de recursão transfinita}
+\olsection{O(s) Teorema(s) da Recursão Transfinita}
 
-O primeiro passo é, contudo, confirmar que
-\olref[valpha]{defValphas} é uma definição bem sucedida. De modo mais geral,
-precisamos de provar que qualquer tentativa de definir por recursão transfinita
-(transfinita) terá êxito. Esse é o objetivo deste texto.
+A primeira coisa que temos que fazer, porém, é confirmar que
+\olref[valpha]{defValphas} é uma definição bem-sucedida. De modo mais geral,
+precisamos provar que qualquer tentativa de oferecer uma definição por
+recursão (transfinita) será bem-sucedida. Esse é o objetivo desta seção.
 
-\emph{Aviso: este material é delicado}. A lição geral,
-no entanto, é bem simples: a indução transfinita mais o Esquema de Substituição
-garantem a legitimidade de (várias versões da) recursão
-transfinita.\footnote{Lembrete: todas as fórmulas e termos podem ter parâmetros (salvo indicação em contrário).}
+\emph{Aviso: este material é delicado}. A moral geral,
+porém, é bem simples: Indução Transfinita mais Substituição
+garantem a legitimidade de (várias versões de) recursão
+transfinita.\footnote{Um lembrete: todas as fórmulas e termos podem ter parâmetros (a menos que explicitamente indicado o contrário).}
 
 \begin{defn}
-	Seja $\tau(x)$ um termo; seja $f$ uma função; seja $\alpha$ um ordinal. Dizemos que $f$ é uma \emph{aproximação de ordem $\alpha$} para $\tau$ sse $\dom{f} = \alpha$ e $(\forall \beta \in \alpha)f(\beta) = \tau(\funrestrictionto{f}{\beta})$.
+	Seja $\tau(x)$ um termo; seja $f$ uma função; seja $\alpha$ um ordinal. Dizemos que $f$ é uma \emph{$\alpha$-aproximação} para $\tau$ sse tanto $\dom{f} = \alpha$ quanto $(\forall \beta \in \alpha)f(\beta) = \tau(\funrestrictionto{f}{\beta})$.
 \end{defn}
 
-\begin{lem}[Recursão limitada]\ollabel{transrecursionfun}
-Para qualquer termo $\tau(x)$ e qualquer ordinal $\alpha$, existe uma única aproximação de ordem $\alpha$ para $\tau$.
+\begin{lem}[Recursão Limitada]\ollabel{transrecursionfun}
+Para qualquer termo $\tau(x)$ e qualquer ordinal $\alpha$, há uma única $\alpha$-aproximação para $\tau$.
 \end{lem}
 \begin{proof}
-Mostraremos que, para qualquer $\gamma \leq \alpha$, existe uma única
-aproximação de ordem $\gamma$. 
+Mostraremos que, para qualquer $\gamma \leq \alpha$, há uma única
+$\gamma$-aproximação.
 
-Começamos por estabelecer a unicidade. Sejam $g$ e $h$ (respetivamente) aproximações de ordem $\gamma$ e~$\delta$. Uma indução transfinita nos seus argumentos mostra que
+Primeiro estabelecemos a unicidade. Sejam $g$ e $h$ (respectivamente) $\gamma$- e $\delta$-aproximações. Uma indução transfinita em seus argumentos mostra que
 $g(\beta) = h(\beta)$ para qualquer $\beta \in \dom{g} \cap \dom{h} =
-\gamma \cap \delta = \min(\gamma, \delta)$. Logo as aproximações são únicas (se existem) e coincidem em todos os valores.
+\gamma \cap \delta = \min(\gamma, \delta)$. Logo, nossas aproximações são únicas (se existem), e concordam em todos os valores.
 
 Para estabelecer a existência, usamos agora uma indução transfinita simples
 (\olref[ordinals][opps]{simpletransrecursion}) nos ordinais
-$\delta \leq \alpha$. 
+$\delta \leq \alpha$.
 
-A função vazia é trivialmente uma aproximação de ordem $\emptyset$. 
+A função vazia é trivialmente uma $\emptyset$-aproximação.
 
-Se $g$ é uma aproximação de ordem $\gamma$, então $g \cup
-\{\tuple{\gamma, \tau(g)}\}$ é uma aproximação de ordem $\ordsucc{\gamma}$.
+Se $g$ é uma $\gamma$-aproximação, então $g \cup
+\{\tuple{\gamma, \tau(g)}\}$ é uma $\ordsucc{\gamma}$-aproximação.
 
-Se $\gamma$ é um ordinal limite e $g_\delta$ é uma aproximação de ordem $\delta$ para todo o $\delta < \gamma$, seja $g = \bigcup_{\delta \in \gamma} g_\delta$. Isto
-é uma função, pois as várias $g_\delta$ coincidem em todos os valores. E
-se $\delta \in \gamma$ então $g(\delta) = g_{\ordsucc{\delta}}(\delta) =
+Se $\gamma$ é um ordinal limite e $g_\delta$ é uma $\delta$-aproximação para todo $\delta < \gamma$, seja $g = \bigcup_{\delta \in \gamma} g_\delta$. Isso
+é uma função, já que nossas várias $g_\delta$ concordam em todos os valores. E,
+se $\delta \in \gamma$, então $g(\delta) = g_{\ordsucc{\delta}}(\delta) =
 \tau(\funrestrictionto{g_{\ordsucc{\delta}}}{\delta}) =
 \tau(\funrestrictionto{g}{\delta})$.
 
-Isto completa a prova por indução transfinita.
+Isso completa a prova por indução transfinita.
 \end{proof}
 
 Se nos permitirmos definir um \emph{termo} em vez de uma função,
-podemos retirar a cota $\alpha$ do resultado anterior. No
+então podemos remover a cota $\alpha$ do resultado anterior. No
 enunciado e na prova do resultado seguinte, quando $\sigma$ é um termo,
-definimos $\funrestrictionto{\sigma}{\alpha} = \Setabs{\tuple{\beta,
+fazemos $\funrestrictionto{\sigma}{\alpha} = \Setabs{\tuple{\beta,
 \sigma(\beta)}}{\beta \in \alpha}$.
 
-\begin{thm}[Recursão geral]\ollabel{transrecursionschema}
+\begin{thm}[Recursão Geral]\ollabel{transrecursionschema}
 Para qualquer termo $\tau(x)$, podemos definir explicitamente um termo
-$\sigma(x)$ tal que
+$\sigma(x)$, tal que
 $\sigma(\alpha) = \tau(\funrestrictionto{\sigma}{\alpha})$ para qualquer
 ordinal~$\alpha$.
 \end{thm}
 
 \begin{proof}
-Para cada $\alpha$, por \olref{transrecursionfun} existe uma única aproximação de ordem $\alpha$, $f_\alpha$, para~$\tau$. Definimos $\sigma(\alpha)$ como $f_{\ordsucc{\alpha}}(\alpha)$. Ora:
+Para cada $\alpha$, pelo \olref{transrecursionfun} há uma única $\alpha$-aproximação, $f_\alpha$, para~$\tau$. Defina $\sigma(\alpha)$ como $f_{\ordsucc{\alpha}}(\alpha)$. Agora:
 	\begin{align*}
 		\sigma(\alpha) &= 
 		f_{\ordsucc{\alpha}}(\alpha) \\&= 
@@ -71,21 +71,21 @@ Para cada $\alpha$, por \olref{transrecursionfun} existe uma única aproximaçã
 		\tau(\Setabs{\tuple{\beta, f_{\ordsucc{\beta}}(\beta)}}{\beta \in \alpha})\\&=
 		\tau(\funrestrictionto{\sigma}{\alpha})
 	\end{align*}
-notando que $f_{\ordsucc{\beta}}(\beta) = f_{\ordsucc{\alpha}}(\beta)$ para todo o $\beta < \alpha$, como no \olref{transrecursionfun}. 
+notando que $f_{\ordsucc{\beta}}(\beta) = f_{\ordsucc{\alpha}}(\beta)$ para todo $\beta < \alpha$, como no \olref{transrecursionfun}.
 \end{proof}
-\noindent 
-Notemos que \olref{transrecursionschema} é um \emph{esquema}. Crucialmente, não podemos
-esperar que $\sigma$ defina uma função, isto é, um certo tipo de
-\emph{conjunto}, pois então $\dom{\sigma}$ seria o conjunto de todos os
-ordinais, contradizendo o paradoxo de Burali-Forti
+\noindent
+Note que \olref{transrecursionschema} é um \emph{esquema}. Crucialmente, não podemos
+esperar que $\sigma$ defina uma função, i.e., um certo tipo de
+\emph{conjunto}, já que então $\dom{\sigma}$ seria o conjunto de todos os
+ordinais, contradizendo o Paradoxo de Burali-Forti
 (\olref[ordinals][basic]{buraliforti}).
 
-Ainda falta mostrar, contudo, que \olref{transrecursionschema}
-justifica a nossa definição dos $V_\alpha$. Isto pode não ser
-óbvio de imediato; mas tornar-se-á claro com uma última versão simples
-da recursão transfinita.
+Ainda resta mostrar, porém, que \olref{transrecursionschema}
+legitima nossa definição dos $V_\alpha$. Isso pode não ser
+imediatamente óbvio; mas se tornará evidente com uma última, simples,
+versão da recursão transfinita.
 
-\begin{thm}[Recursão simples]\ollabel{simplerecursionschema} 
+\begin{thm}[Recursão Simples]\ollabel{simplerecursionschema}
 Para quaisquer termos $\tau(x)$ e $\theta(x)$ e qualquer conjunto $A$, podemos
 definir explicitamente um termo $\sigma(x)$ tal que:
 \begin{align*}
@@ -98,7 +98,7 @@ definir explicitamente um termo $\sigma(x)$ tal que:
 \end{thm}
 
 \begin{proof}
-Começamos por definir um termo, $\xi(x)$, do seguinte modo: 
+Começamos definindo um termo, $\xi(x)$, como segue:
 %t $\xi(x) = A$ if $x$ is not a function whose domain is an ordinal;
 %otherwise let:
 \[
@@ -110,22 +110,22 @@ Começamos por definir um termo, $\xi(x)$, do seguinte modo:
 			\theta(\ran{x}) & \text{se $\dom{x}$ é um ordinal limite}
 	\end{cases}
 \]
-Por \olref{transrecursionschema}, existe um termo $\sigma(x)$ tal que
-$\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha})$ para todo o
+Pelo \olref{transrecursionschema}, há um termo $\sigma(x)$ tal que
+$\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha})$ para todo
 ordinal $\alpha$; além disso, $\funrestrictionto{\sigma}{\alpha}$ é uma
 função com domínio $\alpha$. Mostramos que $\sigma$ tem as propriedades
-pretendidas, por indução transfinita simples
-(\olref[ordinals][opps]{simpletransrecursion}). 
+requeridas, por indução transfinita simples
+(\olref[ordinals][opps]{simpletransrecursion}).
 
-Primeiro, $\sigma(\emptyset) = \xi(\emptyset) = A$. 
+Primeiro, $\sigma(\emptyset) = \xi(\emptyset) = A$.
 
-Segundo, $\sigma(\ordsucc{\alpha}) = \xi(\funrestrictionto{\sigma}{\ordsucc{\alpha}}) = \tau(\funrestrictionto{\sigma}{\ordsucc{\alpha}}(\alpha)) = \tau(\sigma(\alpha))$.
+Em seguida, $\sigma(\ordsucc{\alpha}) = \xi(\funrestrictionto{\sigma}{\ordsucc{\alpha}}) = \tau(\funrestrictionto{\sigma}{\ordsucc{\alpha}}(\alpha)) = \tau(\sigma(\alpha))$.
 
-Por fim, $\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha}) = \theta(\ran{\funrestrictionto{\sigma}{\alpha}})$, quando $\alpha$ é limite.
+Por último, $\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha}) = \theta(\ran{\funrestrictionto{\sigma}{\alpha}})$, quando $\alpha$ é um limite.
 \end{proof}
 \noindent
-Ora, para justificar \olref[valpha]{defValphas}, basta tomar $A
-= \emptyset$, $\tau(x) = \Pow{x}$ e $\theta(x) = \bigcup x$. Por fim, isto justifica a definição dos $V_\alpha$!{}
+Agora, para legitimar \olref[valpha]{defValphas}, basta tomar $A
+= \emptyset$ e $\tau(x) = \Pow{x}$ e $\theta(x) = \bigcup x$. Finalmente, isso legitima a definição dos $V_\alpha$!{}
 
 
 \end{document}
