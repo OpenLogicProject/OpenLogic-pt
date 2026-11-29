@@ -38,8 +38,8 @@ prova foi feita por indução sobre~$\pheight{\pi}$. No caso base,
 substituímos um axioma por outro axioma. Portanto, as condições (a) e~(b) são
 trivialmente satisfeitas. Se a última regra de~$\pi$ era~$R$, suas
 sub-!!{proof}s imediatas são as !!{proof}s~$\pi_i$ que queremos, e (a) e~(b)
-são ambas satisfeitas. Em todos os outros casos, aplicamos a hipótese de
-indução às sub-!!{proof}s imediatas de~$\pi$, i.e., às que
+são ambas satisfeitas. Em todos os outros casos, aplicamos a hipótese
+indutiva às sub-!!{proof}s imediatas de~$\pi$, i.e., às que
 levam à premissa ou às premissas da última inferência~$R$, e depois aplicamos
 essa mesma regra $R$ aos resultados. As condições (a) e~(b) valem para
 as sub-!!{proof}s imediatas da nova prova e, portanto, (a) e~(b) valem
@@ -87,7 +87,7 @@ o lema da invertibilidade. Estaríamos, portanto, argumentando em círculo.
 Podemos usar \cref{pt:cut:inv:lem:inv-G3c-cut} para dar uma prova
 alternativa da eliminação do corte. Nessa prova, não removemos
 sucessivamente ocorrências mais acima de inferências \CutCS{}, mas sim
-ocorrências de inferências \CutCS{} de posto máximo. Isto é, começamos com
+ocorrências de inferências \CutCS{} de posto maximal. Isto é, começamos com
 !!a{proof}~$\pi$ em $\Log{G3c} + \CutCS$ e removemos um corte em qualquer
 lugar dela (possivelmente substituindo-o por cortes de posto menor)---e então
 continuamos fazendo isso até não restar nenhum corte. A única condição é que,

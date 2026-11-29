@@ -36,7 +36,7 @@ em~\Log{G3c}.
 \end{lem}
 
 \begin{proof}
-A prova é por indução dupla na !!{height} e no posto de
+A prova é por indução dupla sobre a !!{height} e o posto de
 corte. A !!{proof}~$\pi$ termina em:
 \[
 \AxiomC{}
@@ -435,7 +435,7 @@ Considere a !!{proof} que termina em \CutCS,
 \]
 onde $\pi_2'''$ é obtida de $\pi_2''$ por enfraquecimento com preservação
 de !!{height}. Ela tem posto de corte $< \cutr{\pi}$, pois $\depth{!C} <
-\depth{!B \lor !C}$; assim, a hipótese de indução fornece, em
+\depth{!B \lor !C}$; assim, a hipótese indutiva fornece, em
 \Log{G3c}, !!a{proof}~$\pi_1''$ de $\Gamma \fCenter \Delta, !B$. A !!{proof} que
 termina em \CutCS,
 \[
@@ -450,7 +450,7 @@ termina em \CutCS,
 \DisplayProof
 \]
 tem posto de corte $= \depth{!B} < \depth{!B \lor !C}$; portanto, a
-hipótese de indução se aplica novamente e fornece !!a{proof} $\pi'$ de
+hipótese indutiva se aplica novamente e fornece !!a{proof} $\pi'$ de
 $\Gamma \fCenter \Delta$.
 
 \item $!A \ident (!B \land !C)$. Exercício.
@@ -488,7 +488,7 @@ A !!{proof} que termina em \CutCS,
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
-tem posto de corte menor que~$\pi$. A hipótese de indução fornece
+tem posto de corte menor que~$\pi$. A hipótese indutiva fornece
 !!a{proof}~$\pi_1''$ de $!B, \Gamma \fCenter \Delta$. Considere agora a
 !!{proof} que termina em \CutCS,
 \[
@@ -523,7 +523,7 @@ $\Gamma \fCenter \Delta$.
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-Pela hipótese de indução, \CutCS{} pode ser eliminado de
+Pela hipótese indutiva, \CutCS{} pode ser eliminado de
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -595,7 +595,7 @@ de $\pi_1$ e $\pi_2$, e $!A \ident \lexists[x][!B(x)]$.
 \end{prob}
 
 Note que, no caso~E, a !!{height} de corte da !!{proof} que termina
-em \CutCS{} e à qual aplicamos a hipótese de indução pode ser maior que
+em \CutCS{} e à qual aplicamos a hipótese indutiva pode ser maior que
 a !!{height} de corte da prova original. P.ex., no caso em que
 $!A \ident (!B \lif !C)$, transformamos $\pi$ em !!a{proof} que envolve
 duas inferências \CutCS{},
@@ -618,7 +618,7 @@ duas inferências \CutCS{},
 \]
 O \CutCS{} de cima, entre $\pi_1'$ e $\pi_2''$, tem tanto posto de corte
 quanto !!{height} de corte menores que os de~$\pi$. Mas a
-!!{proof}~$\pi_1''$---o resultado da aplicação da hipótese de indução---já
+!!{proof}~$\pi_1''$---o resultado da aplicação da hipótese indutiva---já
 não tem !!{height} de corte menor que~$\pi$. Contudo, como a !!{formula}
 de corte do \CutCS{} de baixo é $!B$, seu \emph{posto} de corte é menor
 que o posto de corte de~$\pi$.

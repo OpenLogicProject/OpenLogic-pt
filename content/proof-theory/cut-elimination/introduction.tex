@@ -58,7 +58,7 @@ clássica: muitas outras lógicas têm cálculos de sequentes. Para algumas
 lógicas, uma prova direta da completude de seus cálculos de
 sequentes é difícil ou impossível, de modo que traduções de outros sistemas
 (usando \Cut) são a única maneira de mostrar a completude. Nesse caso,
-provar a eliminação do corte por métodos da teoria da prova é necessário
+provar a eliminação do corte prova-teoreticamente é necessário
 para estabelecer que \Cut{} é supérfluo e que o sistema sem \Cut{} é
 completo.
 
@@ -76,12 +76,12 @@ qual a inferência \Cut{} foi removida ou substituída por outras. Tais
 argumentos fornecem algoritmos passo a passo para transformar !!{proof}s
 com \Cut{} em outras sem ele. Isso fornece mais informações quando
 procedimentos de eliminação do corte são usados em aplicações. Por
-exemplo, há provas, por métodos da teoria dos modelos, do lema da
+exemplo, há provas modelo-teoréticas do lema da
 interpolação da forma ``se $!A \lif !B$'' é válida, então existe um interpolante
-(não importa, por enquanto, o que é um interpolante). Um argumento da
-teoria da prova que usa a eliminação do corte fornece um algoritmo que
+(não importa, por enquanto, o que é um interpolante). Um argumento
+prova-teorético que usa a eliminação do corte fornece um algoritmo que
 recebe !!a{proof} de $!A \lif !B$ e devolve um interpolante. Ao contrário
-do argumento da teoria dos modelos, o argumento da teoria da prova é
+do argumento modelo-teorético, o argumento prova-teorético é
 \emph{construtivo}.
 
 Há duas maneiras populares de provar o teorema da eliminação do
@@ -89,7 +89,7 @@ corte. Uma (que remonta a Gentzen) mostra que você pode remover os
 cortes mais acima em uma prova e então simplesmente remove os cortes mais
 acima até que não reste nenhum. A outra (originalmente devida a Sch\"utte e Tait)
 concentra-se nos cortes mais complexos de !!a{proof} e remove
-sucessivamente cortes que são máximos no sentido de que nenhum outro corte
+sucessivamente cortes que são maximais no sentido de que nenhum outro corte
 tem uma !!{formula} de corte de profundidade maior. Cada uma tem suas
 vantagens e desvantagens. Para alguns sistemas, uma abordagem funciona,
 enquanto a outra é difícil de implementar ou até mesmo impossível. Por

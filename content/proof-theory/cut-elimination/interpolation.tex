@@ -31,7 +31,7 @@ ela pode defini-lo explicitamente.
 
 Como muitos resultados da lógica matemática, o teorema da interpolação
 pode ser provado tanto pelos métodos da teoria dos modelos quanto
-pelos da teoria da prova. A vantagem dos métodos da teoria da prova é
+pelos da teoria da prova. A vantagem dos métodos prova-teoréticos é
 que eles não apenas mostram a existência de um interpolante, mas também
 fornecem um algoritmo que computa o interpolante a partir de !!a{proof} de
 que $!A \Entails !B$, p.ex., !!a{proof} em~\Log{G3c} de $!A \Sequent !B$.
@@ -55,7 +55,7 @@ antecedente e o sucedente dos sequentes estejam separados em duas
 partes cada um. Escrevemos $\maeh{\Gamma_1}{\Gamma_2} \Sequent
 \maeh{\Delta_1}{\Delta_2}$ para indicar que $\Gamma_1$ e $\Delta_1$
 pertencem à primeira parte, e $\Gamma_2$ e $\Delta_2$, à segunda. O
-teorema da interpolação decorre então imediatamente do lema seguinte.
+teorema da interpolação segue então imediatamente do lema seguinte.
 
 \begin{lem}[Lema de Maehara]\ollabel{lem:maehara} Se $\Log{G3c}
 \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\Delta_1}{\Delta_2}$,
@@ -96,7 +96,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
   \end{enumerate}
   Os casos em que $\maeh{\Gamma_1}{\Gamma_2} \Sequent
   \maeh{\Delta_1}{\Delta_2}$ é um axioma porque $\lfalse \in \Gamma_1$
-  ou $\lfalse \in \Gamma_2$ ficam como exercícios.
+  ou $\lfalse \in \Gamma_2$ são deixados como exercícios.
 
   Se $n>0$, $\pi$ termina em uma inferência lógica. Devemos distinguir
   os casos conforme a regra usada e a parte à qual pertence a fórmula
@@ -132,7 +132,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     Note que, se a !!{formula} principal~$\lnot !A$ pertence à
     primeira parte, atribuímos a !!{formula} ativa~$!A$ também à
     primeira parte da premissa. Essa é uma escolha que nos cabe fazer. A
-    hipótese de indução também se aplicaria se atribuíssemos a fórmula
+    hipótese indutiva também se aplicaria se atribuíssemos a fórmula
     ativa à outra parte, mas então não conseguiríamos encontrar um
     interpolante (exercício: tente).
 
@@ -149,7 +149,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \end{align*}
     É claro que podemos simplesmente tomar $!C \ident !C_1$: a hipótese
     indutiva já nos disse que o sequente à direita é !!{provable}, e o
-    sequente à esquerda decorre, por~$\RightR{\lnot}$, do sequente obtido
+    sequente à esquerda segue, por~$\RightR{\lnot}$, do sequente obtido
     pela hipótese indutiva. A hipótese indutiva também nos diz que
     $\Lang L(!C_1) \subseteq \Lang L(!A, \Gamma_1, \Delta_1) \cap \Lang
     L(\Gamma_2, \Delta_2)$. Como $\Lang L(\lnot !A) = \Lang L(!A)$ e
@@ -351,7 +351,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     na regra \RightR{\lforall} ao final de~$\pi$.) Assim, $!C_1$ seria
     um interpolante se fosse satisfeita a condição $\Lang L(!C_1)
     \subseteq \Lang L(\Gamma_1, \Delta_1, \lforall[x][!A(x)]) \cap
-    \Lang L(\Gamma_2, \Delta_2)$. Pela hipótese de indução, temos $\Lang
+    \Lang L(\Gamma_2, \Delta_2)$. Pela hipótese indutiva, temos $\Lang
     L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1, !A(c)) \cap \Lang
     L(\Gamma_2, \Delta_2)$. Portanto, temos de nos preocupar com~$c$---$c$
     pode ocorrer em~$!C_1$? Não pode. Se $c$ ocorresse em $!C_1$,
@@ -385,7 +385,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     Assim, $!C_1$ seria novamente um interpolante se fosse satisfeita a
     condição $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)]) \cap \Lang L(\Gamma_2, \Delta_2)$. Aqui, a
-    hipótese de indução nos dá $\Lang L(!C_1) \subseteq \Lang
+    hipótese indutiva nos dá $\Lang L(!C_1) \subseteq \Lang
     L(\Gamma_1, \Delta_1, \lexists[x][!A(x)], !A(t)) \cap \Lang
     L(\Gamma_2, \Delta_2)$. Lembre-se agora de que supusemos não haver
     !!{function}s. Isso significa que o termo~$t$ só pode ser
@@ -420,7 +420,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \UnaryInf$\lforall[y][!C_1'(y)], \Gamma_2 \fCenter \Delta_2$
     \DisplayProof
     \]
-    As !!{proof}s dos sequentes no topo vêm da hipótese de indução
+    As !!{proof}s dos sequentes no topo vêm da hipótese indutiva
     (na segunda, aplicamos a admissibilidade do enfraquecimento com
     $\lforall[y][!C_1'(y)]$ no antecedente). A condição de variável
     própria de \RightR{\lforall} na primeira !!{proof} é satisfeita
@@ -562,7 +562,7 @@ como $\Gamma \subseteq \Gamma_2$, $\Gamma_2 \Entails !A$. Logo, $\Gamma
 A inexistência de !!a{sentence}~$!A$ na !!{language} conjunta~$\Lang
 L(\Gamma_1) \cap \Lang L(\Gamma_2)$ com $\Gamma_1 \Entails !A$ e
 $\Gamma_2 \Entails \lnot !A$ é tudo o que é necessário para a prova,
-que apresentamos aqui por métodos da teoria da prova usando o Lema de
+que apresentamos aqui prova-teoreticamente usando o Lema de
 Maehara.
 
 \begin{thm}[Teorema da Consistência Conjunta de Robinson]
