@@ -19,7 +19,7 @@ correção é, assim, uma espécie de propriedade de segurança garantida
 para sistemas de !!{derivation}.  Dependendo de qual propriedade
 prova-teorética está em questão, gostaríamos de saber, por exemplo, que
 \begin{enumerate}
-\item todo~$!A$ !!{derivable} é \iftag{FOL}{válido}{uma tautologia};
+\item toda~$!A$ !!{derivable} é \iftag{FOL}{válida}{uma tautologia};
 \item se !!a{sentence} é !!{derivable} de algumas outras, ela também é
   consequência delas;
 \item se um conjunto de !!{sentence}s é inconsistente, ele é insatisfatível.
@@ -347,7 +347,7 @@ Complete a prova do \olref[pl][seq][sou]{thm:sequent-soundness}.
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-Se $\Proves !A$, então $!A$ é \iftag{FOL}{válido}{uma tautologia}.
+Se $\Proves !A$, então $!A$ é \iftag{FOL}{válida}{uma tautologia}.
 \end{cor}
 
 \begin{cor}
@@ -360,7 +360,7 @@ Se $\Gamma \Proves !A$, então, para algum subconjunto finito $\Gamma_0
 \subseteq \Gamma$, há !!a{derivation} de $\Gamma_0 \Sequent !A$.  Pelo
 \olref{thm:sequent-soundness}, toda
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-ou torna algum $!B \in \Gamma_0$ falso ou torna $!A$ verdadeiro.  Logo,
+ou torna alguma $!B \in \Gamma_0$ falsa ou torna $!A$ verdadeira.  Logo,
 se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então também
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{proof}
