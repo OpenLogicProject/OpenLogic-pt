@@ -69,9 +69,9 @@
 
   \begin{prob}
     Seja $M$ uma máquina de Turing com o único estado $q_0$ e a única
-    instrução $\delta(q_0,\TMblank) = \tuple{q,\TMblank,\TMstay}$.
+    instrução $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$.
     Seja $\Domain{M''} = \{0, 1, 2\}$, $\Assign{\prime}{M''}(0) =
-    \Assign{\prime}{M'}(1) = 1$ e $\Assign{\prime}{M''}(2) = 2$, e
+    \Assign{\prime}{M''}(1) = 1$ e $\Assign{\prime}{M''}(2) = 2$, e
     $\Assign{<}{M''} = \{\tuple{0,1}, \tuple{1,1}, \tuple{2,2}\}$.
     Defina $\Assign{\Obj Q_{q_0}}{M''}$, $\Assign{\Obj
     S_{\TMblank}}{M''}$ e $\Assign{\Obj S_{\TMendtape}}{M''}$ de modo
@@ -133,7 +133,7 @@ Para o que segue, seja $!A(x, y)$ como antes, e seja
 \end{align*}
 \end{enumerate}
 Como você pode ver, as !!{sentence}s que descrevem as transições de~$M$ 
-são as mesmas que a !!{sentence} correspondente
+são as mesmas que as !!{sentence}s correspondentes
 em~$!T(M,w)$, exceto que adicionamos $!B(y')$ ao final. $!B(y')$~garante
 que o número $y'$ da ``próxima'' configuração é diferente de
 todos os números anteriores $\Obj 0$, $\Obj 0'$, \dots.
@@ -183,12 +183,12 @@ máquina de Turing~$M$ e a entrada~$w$.
   \end{align*}
   em que $n = \max(k,\len{w})$ e $k$~é o menor número tal que
   $M$ iniciada na entrada~$w$ parou após~$k$ passos. Deixamos como
-  exercício a verificação de que $\Sat{M'}{!T'(M,w) \land E(M,w)}$.
+  exercício a verificação de que $\Sat{M'}{!T'(M,w) \land !E(M,w)}$.
 \end{proof}
 
 \begin{prob}
   Complete a prova do \olref[tur][und][tra]{lem:halts-sat}
-  provando que $\Sat{M'}{!T(M,w) \land E(M,w)}$.
+  provando que $\Sat{M'}{!T'(M,w) \land !E(M,w)}$.
 \end{prob}
 
 \begin{lem}\ollabel{lem:sat-halts}
@@ -199,7 +199,7 @@ máquina de Turing~$M$ e a entrada~$w$.
 \begin{proof}
   Mostramos a contrapositiva. Suponha que $M$ iniciada em~$w$ não
   pare. Se $!T'(M,w) \land !E(M,w)$ não tem modelo algum, terminamos.
-  Então suponha que $\Struct{M}$ seja um modelo de~$!T(M,w) \land !E(M, w)$.
+  Então suponha que $\Struct{M}$ seja um modelo de~$!T'(M,w) \land !E(M, w)$.
   Temos de mostrar que ele não pode ser finito.
   
   Podemos provar, tal como no \olref[ver]{lem:config}, que se~$M$,

@@ -38,7 +38,7 @@ uma configuração de parada. Assim, se $M$ para na entrada~$w$, então
 para algum~$n$, $M$ estará em uma configuração de parada após
 $n$~passos. Logo, $!T(M, w) \Entails !C(M, w, n)$ em que $!C(M, w, n)$
 descreve uma configuração de parada, e como nesse caso $!C(M, w, n)
-\Entails !E(M, w)$, obtemos que $T(M, w) \Entails !E(M, w)$, i.e.,
+\Entails !E(M, w)$, obtemos que $!T(M, w) \Entails !E(M, w)$, i.e.,
 que $\Entails !T(M, w) \lif !E(M, w)$.
 
 A estratégia para a conversa é bem diferente. Aqui supomos que
@@ -49,7 +49,7 @@ verdadeira. Assim, descreveremos !!a{structure}~$\Struct{M}$ em que
 $!T(M, w)$ é verdadeira: seu domínio será $\Nat$, e a interpretação de
 todos os $\Obj Q_q$ e $\Obj S_\sigma$ será dada pelas configurações
 de~$M$ durante uma execução na entrada~$w$. Assim, p.ex.,
-$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ sse $T$, quando
+$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ sse $M$, quando
 executada na entrada~$w$ por $n$ passos, está no estado~$q$ e
 examinando o quadrado~$m$. Ora, como $!T(M, w) \Entails !E(M, w)$ por
 hipótese, e como $\Sat{M}{!T(M, w)}$ por construção, $\Sat{M}{!E(M,
@@ -92,10 +92,10 @@ Essas cláusulas juntas implicam $!E(M, w)$:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-já que $\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
+já que $\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
 \num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
 \num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$, pois
-$\tuple{q',\sigma'} \in X$. 
+$\tuple{q,\sigma} \in X$.
 \end{proof}
 
 \begin{explain}
@@ -169,7 +169,7 @@ Consideraremos cada um desses três casos por sua vez.
 \end{align*}
 como segue: A primeira linha vem diretamente do consequente do
 condicional precedente, por modus ponens. Cada conjuntando na
-linha do meio---que exclui $S_{\sigma_m}(\num{m},\num{n}')$---segue
+linha do meio---que exclui $\Obj S_{\sigma_m}(\num{m},\num{n}')$---segue
 do conjuntando correspondente em~$!C(M, w, n)$ junto com
 $!A(\num{m}, \num{n})$.
 
@@ -207,9 +207,9 @@ exercício.)
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
   S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+& \lforall[y][((\Obj Q_{q}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{é um conjuntando de $!T(M,w)$. Se $m>0$, então seja
   $l = m - 1$ (i.e., $m = l+1$). O seguinte é consequência do primeiro
@@ -220,8 +220,8 @@ exercício.)
 \num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Caso contrário, seja $l = m = 0$ e considere a seguinte
   !!{sentence}, que é consequência do segundo conjuntando:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_{q}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
 \intertext{Qualquer das sentenças implica}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
@@ -256,7 +256,7 @@ Dê !!a{derivation} de $\lforall[x][(\num{k}' < x \lif \Obj
   S_\TMblank(x, \num{n}'))]$ a partir de $\lforall[x][(\num{k} < x \lif \Obj
   S_\TMblank(x, \num{n}'))]$, $\lforall[x][x < x']$ e
 $\lforall[x][\lforall[y][\lforall[z][ ((x < y \land y < z) \lif x <
-      z)]]]$.)
+      z)]]]$.
 \end{prob}
 
 
