@@ -33,7 +33,7 @@ premissa desse tipo deve existir para cada~$n$, pois, do contrário, o
 algoritmo teria encontrado !!a{proof}. Seja $C_n$ o conjunto de
 !!{constant}s associado a~$\Pi_n \Sequent \Delta_n$.
 
-Se o algoritmo abortar em um sequente no topo constituído apenas por
+Se o algoritmo abortar em um sequente mais acima constituído apenas por
 !!{formula}s atômicas, o ramo que termina nesse sequente será um ramo
 de falha. Se o algoritmo nunca terminar, ele continuará gerando
 árvores cada vez maiores. Você pode pensar nelas como o crescimento de
@@ -108,7 +108,7 @@ $!A$ distinguindo casos.
 Observe primeiro que, quando $!A^i$ ocorre em $\Pi_n \Sequent
 \Lambda_n$, $!A^i$ também ocorre em $\Pi_{n+1} \Sequent
 \Lambda_{n+1}$, a menos que $i$ seja o menor índice em $\Pi_n \Sequent
-\Lambda_n$. Como o menor índice aumenta nos sequentes no topo
+\Lambda_n$. Como o menor índice aumenta nos sequentes mais acima
 acrescentados em cada estágio, acabamos chegando a $\Pi_n \Sequent
 \Lambda_n$ no qual $!A^i$ ocorre e $i$ é o menor índice. No estágio
 $n+1$, o algoritmo reduz~$!A^i$. Em outras palavras, se $!A \in

@@ -26,7 +26,7 @@ Chamamos essa característica de \emph{equidade}.
 
 O algoritmo funciona em estágios. A saída de cada estágio é uma árvore
 de sequentes, e a saída do estágio seguinte é produzida reduzindo
-!!a{formula} em cada sequente no topo que ainda não seja um axioma.
+!!a{formula} em cada sequente mais acima que ainda não seja um axioma.
 
 No estágio $0$, começamos com $\Gamma \Sequent \Delta$. Para garantir a
 equidade, atribuímos números como índices às !!{formula}s de $\Gamma$ e
@@ -54,22 +54,22 @@ ele não contiver !!{constant}s.
 
 Suponha que o algoritmo tenha gerado, no estágio~$n$, uma árvore de
 sequentes indexados, com conjuntos associados de !!{constant}s. No
-estágio~$n+1$, fazemos o seguinte para cada sequente no topo.
+estágio~$n+1$, fazemos o seguinte para cada sequente mais acima.
 
 Se houver uma !!{formula} atômica~$!A$ que ocorra tanto à esquerda
 quanto à direita do sequente, ou se o lado esquerdo contiver~$\lfalse$,
 não fazemos nada: tais sequentes têm !!{proof}s em~\Log{G3c}, e, para
-esse sequente no topo em particular, não resta nada a fazer.
+esse sequente mais acima em particular, não resta nada a fazer.
 
 Se não houver nenhuma !!{formula} não atômica no sequente, aborte o
 algoritmo. Não há prova de $\Gamma \Sequent \Delta$.
 
 Caso contrário, escolha a !!{formula} não atômica~$!A$ com o menor
-índice~$i$. Então, o sequente no topo em questão é $!A^i, \Pi \Sequent
+índice~$i$. Então, o sequente mais acima em questão é $!A^i, \Pi \Sequent
 \Lambda$ ou $\Pi \Sequent \Lambda, !A^i$. Seja $k$ o índice máximo do
 sequente e $C$ o conjunto de !!{constant}s atribuído a ele.
 
-``Reduzimos'' $!A^i$, i.e., geramos novos sequentes no topo, de
+``Reduzimos'' $!A^i$, i.e., geramos novos sequentes mais acima, de
 acordo com a regra de inferência determinada pelo !!{main operator}
 de~$!A$ e conforme $!A^i$ apareça à esquerda ou à direita.
 
@@ -129,10 +129,10 @@ de~$!A$ e conforme $!A^i$ apareça à esquerda ou à direita.
 \end{enumerate}
 
 Se, no estágio $n+1$, não tivermos acrescentado um novo sequente a
-nenhum sequente no topo, o algoritmo terminará com êxito. Nesse caso,
+nenhum sequente mais acima, o algoritmo terminará com êxito. Nesse caso,
 teremos encontrado !!a{proof} de~$\Gamma \Sequent \Delta$, obtida da
-árvore no estágio $n+1$ apagando todos os índices. Os sequentes no
-topo são todos da forma $!A, \Pi \Sequent \Lambda, !A$ com $!A$
+árvore no estágio $n+1$ apagando todos os índices. Os sequentes mais
+acima são todos da forma $!A, \Pi \Sequent \Lambda, !A$ com $!A$
 atômica, ou da forma $\lfalse, \Pi \Sequent \Lambda$. Todas as
 inferências são inferências corretas de~\Log{G3c}. Isso é evidente para
 as inferências proposicionais. Observe que, em cada passo, o
