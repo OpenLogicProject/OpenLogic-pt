@@ -24,7 +24,7 @@ Mas as coisas ficam mais nebulosas assim que consideramos conjuntos infinitos. P
 exemplo, considere esta extensão ``minimal'' do que foi dito acima:
 
 \begin{defish}
-\emph{Escolha Enumerável.} Todo conjunto \emph{enumerável} tem uma função de escolha.
+\emph{Escolha Contável.} Todo conjunto \emph{contável} tem uma função de escolha.
 \end{defish}
 
 Esse é um caso especial da Escolha. E acontece que esse
@@ -46,7 +46,7 @@ garantida. Isto é: supusemos explicitamente a Escolha.
 De fato, \citet{Dedekind1888} ofereceu sua própria prova dessa
 alegação, como segue:
 
-\begin{thm}[em $\Zminus + \text{Escolha Enumerável}$]
+\begin{thm}[em $\Zminus + \text{Escolha Contável}$]
 Para qualquer $A$, ou $\cardle{\omega}{A}$ ou $\cardeq{A}{n}$ para algum
 $n \in \omega$.
 \end{thm}
@@ -90,10 +90,10 @@ conjuntos contáveis é contável. Ele não apresentou uma prova, talvez
 indicando que considerava a prova óbvia. Agora, cautelosos como
 somos, provamos uma versão mais geral desse resultado na
 \olref[card-arithmetic][simp]{kappaunionkappasize}. Mas nossa prova
-assumiu explicitamente a Escolha. E mesmo a prova do resultado menos geral
+supôs explicitamente a Escolha. E mesmo a prova do resultado menos geral
 requer a Escolha Contável.
 
-\begin{thm}[em $\Zminus + \text{Escolha Enumerável}$]
+\begin{thm}[em $\Zminus + \text{Escolha Contável}$]
 Se $A_n$ é contável para cada $n \in \omega$, então $\bigcup_{n <
 \omega} A_n$ é contável.
 \end{thm}
@@ -103,20 +103,20 @@ Sem perda de generalidade, suponha que cada $A_n \neq \emptyset$. Então,
 para cada $n \in \omega$ existe !!a{surjection} $f_n \colon \omega
 \to A_n$. Defina $f \colon \omega \times \omega \to \bigcup_{n <
 \omega} A_n$ por $f(m, n) = f_n(m)$. O resultado segue porque $\omega
-\times \omega$ é enumerável
+\times \omega$ é contável
 (\olref[sfr][siz][zigzag]{natsquaredenumerable}) e $f$ é
 !!a{surjection}.
 \end{proof}
 \noindent 
-Você notou o uso da Escolha Enumerável? Ela é usada para escolher nossa
+Você notou o uso da Escolha Contável? Ela é usada para escolher nossa
 sequência de funções $f_0$, $f_1$, $f_2$, \dots\footnote{Um uso semelhante
 da Escolha ocorreu na
 \olref[card-arithmetic][simp]{kappaunionkappasize}, quando demos a
 instrução ``Para cada $\beta \in \cardfont{a}$, fixe !!a{injection}
 $f_\beta$''.} E, de novo, o resultado falha na ausência de qualquer princípio de Escolha.
 Especificamente, \citet{FefermanLevy1963} provaram que é
-consistente com $\ZF$ que uma união enumerável de conjuntos enumeráveis tenha
-cardinalidade~$\beth_1$. Mas eis uma formulação muito mais engraçada da
+consistente com $\ZF$ que uma união contável de conjuntos contáveis tenha
+cardinalidade~$\beth_1$. Mas eis uma afirmação muito mais engraçada da
 questão, de Russell:
 \begin{quote}
   Isso é ilustrado pelo milionário que comprava um par de meias
@@ -127,14 +127,14 @@ questão, de Russell:
   seleção de uma de cada par, a saber, podemos escolher todas as
   botas direitas ou todas as botas esquerdas; mas com as meias nenhum princípio
   de seleção desse tipo se apresenta, e não podemos ter certeza, a menos que
-  assumamos o axioma multiplicativo [i.e., na prática, a Escolha], de que
+  suponhamos o axioma multiplicativo [i.e., na prática, a Escolha], de que
   haja alguma classe que consista em uma meia de cada par.
   \citep[p.~126]{Russell1919}
 \end{quote}
 Em suma, alguma forma de Escolha é necessária para provar o seguinte: Se você
-tem uma quantidade enumerável de pares de meias, então você tem (apenas) uma quantidade enumerável de
-meias. E, de fato, sem a Escolha Enumerável (ou algo equivalente), uma união enumerável de conjuntos enumeráveis pode não ser
-enumerável.
+tem uma quantidade contável de pares de meias, então você tem (apenas) uma quantidade contável de
+meias. E, de fato, sem a Escolha Contável (ou algo equivalente), uma união contável de conjuntos contáveis pode não ser
+contável.
 \end{ex}
 
 A moral é que a Escolha Contável foi usada repetidamente, sem muita
