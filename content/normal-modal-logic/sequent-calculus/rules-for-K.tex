@@ -14,9 +14,9 @@ As regras para os conectivos proposicionais usuais são as mesmas do
 cálculo de sequentes usual~$\Log{LK}$. Os axiomas também são os mesmos:
 todo sequente da forma $!A \Sequent !A$ conta como axioma.
 
-Para a linguagem modal, com\iftag{prvBox}{\iftag{prvDiamond}{~$\Box$
-e}{~$\Box$}}{}\iftag{prvDiamond}{~$\Diamond$}{}, temos a
-\iftag{notprvBox,notprvDiamond}{seguinte regra adicional}{seguintes regras adicionais}:
+Para \iftag{prvBox}{\iftag{prvDiamond}{os operadores modais~$\Box$
+e}{o operador modal~$\Box$}}{o operador modal}\iftag{prvDiamond}{~$\Diamond$}{}, temos
+\iftag{notprvBox,notprvDiamond}{a seguinte regra adicional}{as seguintes regras adicionais}:
 \[
   \iftag{prvBox}{\iftag{prvDiamond}{% <> and [] primitive
     \Axiom$\Gamma \fCenter \Delta, !A$
@@ -58,11 +58,11 @@ do sequente da conclusão também é vazia.
 A restrição de acrescentar
 \iftag{prvBox}{$\Box$ à direita\iftag{prvDiamond}{ e
 }{}}{}\iftag{prvDiamond}{$\Diamond$ à esquerda}{}
-a uma única !!{formula}~$!A$ é necessária. Se fosse permitido
+a uma única !!{formula}~$!A$ é necessária. Se permitíssemos
 \iftag{prvBox}{acrescentar $\Box$ a qualquer número de !!{formula}s à
 direita\iftag{prvDiamond}{ ou }{}}{}\iftag{prvDiamond}{acrescentar $\Diamond$
-a qualquer número de !!{formula}s à esquerda}{}, seria possível
-!!{derive}:
+a qualquer número de !!{formula}s à esquerda}{}, poderíamos
+derivar:
   \[
     \iftag{prvBox}{
       \Axiom$!A \fCenter !A$
@@ -91,11 +91,11 @@ Mas \iftag{prvBox}{$\Box!A \lor \Box \lnot !A$\iftag{prvDiamond}{ e
 $\Diamond!A \lif \lnot\Diamond\lnot !A$ não são válidas}{ não é válida}}{$\Diamond!A \lif
 \lnot\Diamond\lnot !A$ não é válida} em~$\Log{K}$.
 
-Se fossem permitidas fórmulas laterais além de~$!A$ na premissa e se
-permitisse \iftag{prvBox}{que a regra $\Box$ acrescentasse $\Box$ apenas a~$!A$ à
-direita\iftag{prvDiamond}{, ou se permitisse }{}}{}\iftag{prvDiamond}{que a
-regra $\Diamond$ acrescentasse $\Diamond$ apenas a~$!A$ à esquerda}{} (sem
-fazer nada com as fórmulas laterais), seria possível !!{derive}:
+Se permitíssemos fórmulas laterais além de~$!A$ na premissa, e
+permitíssemos \iftag{prvBox}{que a regra $\Box$ acrescentasse $\Box$ apenas a~$!A$ à
+direita\iftag{prvDiamond}{, ou permitíssemos }{}}{}\iftag{prvDiamond}{que a
+regra $\Diamond$ acrescentasse $\Diamond$ apenas a~$!A$ à esquerda}{} (mas sem
+fazer nada com as fórmulas laterais), poderíamos derivar:
 \[
   \iftag{prvBox}{
     \Axiom$!A \fCenter !A$

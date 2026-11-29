@@ -8,10 +8,10 @@
 
 \olfileid[pt]{nml}{seq}{mru}
 
-\olsection{Regras para outras relações de acessibilidade}
+\olsection{Regras para Outras Relações de Acessibilidade}
 
 Para tratar de lógicas determinadas por relações de acessibilidade
-especiais, consideramos as regras adicionais de \olref{tab:more-rules}.
+especiais, consideramos as regras adicionais da \olref{tab:more-rules}.
 
 \iftag{prvBox}{\iftag{prvDiamond}{% [] and <> primitive
 \begin{table}
@@ -163,7 +163,7 @@ especiais, consideramos as regras adicionais de \olref{tab:more-rules}.
 }
 
 O acréscimo dessas regras resulta em sistemas corretos e completos para
-as lógicas apresentadas em \olref{tab:logics-rules}.
+as lógicas apresentadas na \olref{tab:logics-rules}.
 
 \begin{table}
   \begin{center}
@@ -221,7 +221,7 @@ as lógicas apresentadas em \olref{tab:logics-rules}.
 
 \iftag{prvBox}{
 \begin{ex}
-  Apresentamos uma !!{derivation} por sequentes que mostra $\Log{K4} \Proves \Ax{4}$, O.s.\@,
+  Apresentamos uma !!{derivation} no cálculo de sequentes que mostra $\Log{K4} \Proves \Ax{4}$, i.e.,
   $\Box!A \lif \Box\Box!A$.
   \begin{prooftree}
     \Axiom$\Box!A \fCenter \Box!A$
@@ -233,7 +233,7 @@ as lógicas apresentadas em \olref{tab:logics-rules}.
 \end{ex}
 }{\iftag{prvDiamond}{
 \begin{ex}
-  Apresentamos uma !!{derivation} por sequentes que mostra $\Log{K4} \Proves \Ax{4}$, O.s.\@,
+  Apresentamos uma !!{derivation} no cálculo de sequentes que mostra $\Log{K4} \Proves \Ax{4}$, i.e.,
   $\Diamond\Diamond!A \lif \Diamond!A$.
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter \Diamond!A$
@@ -247,7 +247,7 @@ as lógicas apresentadas em \olref{tab:logics-rules}.
 
 \iftag{prvBox}{\iftag{prvDiamond}{% <> and [] primitive
 \begin{ex}
-  Apresentamos uma !!{derivation} por sequentes que mostra $\Log{S5} \Proves \Ax{5}$, O.s.\@,
+  Apresentamos uma !!{derivation} no cálculo de sequentes que mostra $\Log{S5} \Proves \Ax{5}$, i.e.,
   $\Diamond!A \lif \Box\Diamond!A$.
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter \Diamond!A$
@@ -259,7 +259,7 @@ as lógicas apresentadas em \olref{tab:logics-rules}.
 \end{ex}
 }{% only Box primitive
 \begin{ex}
-  Apresentamos uma !!{derivation} por sequentes que mostra $\Log{S5} \Proves \Ax{5}$, O.s.\@,
+  Apresentamos uma !!{derivation} no cálculo de sequentes que mostra $\Log{S5} \Proves \Ax{5}$, i.e.,
   $\Diamond!A \lif \Box\Diamond!A$.
   \begin{prooftree}
     \Axiom$\Box\lnot!A \fCenter \Box\lnot!A$
@@ -275,7 +275,7 @@ as lógicas apresentadas em \olref{tab:logics-rules}.
 \end{ex}
 }}{% only <> prmitive
 \begin{ex}
-  Apresentamos uma !!{derivation} por sequentes que mostra $\Log{S5} \Proves \Ax{5}$, O.s.\@,
+  Apresentamos uma !!{derivation} no cálculo de sequentes que mostra $\Log{S5} \Proves \Ax{5}$, i.e.,
   $\Diamond!A \lif \Box\Diamond!A$.
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter\Diamond!A$
@@ -294,7 +294,7 @@ as lógicas apresentadas em \olref{tab:logics-rules}.
 O cálculo de sequentes para \Log{S5} não é completo sem a regra
 \Cut{}; p.ex., \iftag{prvBox}{$\Diamond\Box !A \lif !A$}{$!A \lif
 \Box\Diamond !A$}, que é válida em~$\Log{S5}$, não possui uma prova
-sem~\Cut. Eis uma !!a{derivation} que usa~\Cut:
+sem~\Cut. Eis !!a{derivation} que usa~\Cut:
 \begin{prooftree}
 \iftag{prvBox}{\iftag{prvDiamond}{% both [] and <> primitive
 \Axiom$\Box !A \fCenter \Box!A$
@@ -350,7 +350,7 @@ sem~\Cut. Eis uma !!a{derivation} que usa~\Cut:
 \end{ex}
 
 \begin{prob}
-Forneça !!{derivation}s por sequentes que mostrem o seguinte:
+Forneça !!{derivation}s no cálculo de sequentes que mostrem o seguinte:
   \begin{enumerate}
   \item $\Log{KT5} \Proves \Ax{B}$;
   \item $\Log{KT5} \Proves \Ax{4}$;
