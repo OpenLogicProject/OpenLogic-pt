@@ -25,14 +25,16 @@
 % -- Próprio desta edição -----------------------------------------------------
 
 % Biografias (apêndice): cada seção abre com uma fotografia em wrapfigure.
-% Antes de cada seção do apêndice reserva-se o espaço do título, da
-% fotografia e da legenda; se não couber, a seção começa na página
-% seguinte, e a fotografia não salta para longe do seu texto.
+% Antes de cada seção do apêndice reserva-se o espaço do título e de umas
+% linhas ao lado da fotografia; se não couber, a seção começa na página
+% seguinte. Uma reserva para a fotografia inteira deixava meia página em
+% branco; assim, quando a fotografia não cabe, passa para o alto da página
+% seguinte, ao lado do texto da mesma seção, como no livro inglês.
 
 \RequirePackage{needspace}
 \AddToHook{cmd/appendix/after}{%
   \AddToHook{cmd/section/before}{%
-    \Needspace{\dimexpr 1.51\olphotowidth + 5\baselineskip\relax}}}
+    \Needspace{\dimexpr \olphotowidth + 4\baselineskip\relax}}}
 
 % Crédito de tradução (página de rosto + caixa de licença).
 % \olremixedby e \ollicensetext são definidos em
