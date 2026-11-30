@@ -398,7 +398,41 @@
   \fi
 }
 
+% - As frases em português são mais longas e fórmulas longas no meio do
+%   texto passavam a margem direita. Uma folga de emergência deixa o TeX
+%   espaçar um pouco mais só os parágrafos que, sem ela, ficariam com uma
+%   linha a passar a margem; os outros não mudam.
+\AtBeginDocument{\setlength{\emergencystretch}{2em}}
+
 \RequirePackage{needspace}
+
+% - Livros: o título de uma seção ou subseção seguido de uma caixa
+%   (definição, teorema) ou de uma fotografia ficava às vezes sozinho no fim
+%   da página. Antes de cada título reserva-se espaço para ele e para umas
+%   linhas a seguir (não logo depois de outro título, para não os separar).
+\@ifclassloaded{open-logic-book}{%
+  \AddToHook{cmd/section/before}{\if@nobreak\else\Needspace{6\baselineskip}\fi}%
+  \AddToHook{cmd/subsection/before}{\if@nobreak\else\Needspace{6\baselineskip}\fi}%
+}{}
+
+% - Títulos de capítulo dos livros (44pt): o TeX nunca hifeniza a primeira
+%   palavra de um parágrafo, e «Representabilidade em Q» e «Computabilidade
+%   e Incompletude» passavam a margem. Um espaço nulo antes do título deixa
+%   hifenizar a primeira palavra quando não cabe na linha. Num título de
+%   uma só palavra («Indecidibilidade») não se faz: partir a única palavra
+%   fica pior do que deixá-la tocar a margem.
+\AtBeginDocument{%
+  \ifdefined\printchaptertitle
+    \let\olpt@printchaptertitle\printchaptertitle
+    \renewcommand*{\printchaptertitle}[1]{%
+      \in@{ }{#1}%
+      \ifin@
+        \olpt@printchaptertitle{\hspace{0pt}#1}%
+      \else
+        \olpt@printchaptertitle{#1}%
+      \fi}%
+  \fi
+}
 
 % - open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Nas figuras
 %   colocadas no meio do texto, isso cola o diagrama ao parágrafo anterior;
