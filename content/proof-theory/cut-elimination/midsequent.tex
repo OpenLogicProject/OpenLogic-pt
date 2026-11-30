@@ -25,17 +25,17 @@ caso geral é um pouco difícil de descrever, mas, em termos muito gerais, tem
 a forma seguinte: para toda !!{sentence} !!{provable}~$!A$ da lógica de primeira
 ordem, existe uma tautologia proposicional~$!A'$ a partir da qual $!A$ se !!{prove}. Eis a versão para
 !!{sentence}s da forma~$\lexists[x][!B(x)]$, em que $!B$ é
-sem quantificadores:
+livre de quantificadores:
 
 \begin{thm}[Teorema de Herbrand]
-Suponha que $!B(x)$ seja sem quantificadores e que $\Proves 
+Suponha que $!B(x)$ seja livre de quantificadores e que $\Proves 
 \lexists[x][!B(x)]$. Então existem termos~$t_1$, \dots, $t_n$
 tais que $\Proves !B(t_1) \lor \dots \lor !B(t_n)$.
 \end{thm}
 
 A !!{formula}~$!B(t_1) \lor \dots \lor !B(t_n)$ é chamada de
 \emph{disjunção de Herbrand} de~$\lexists[x][!B(x)]$. Como $!B$ é
-sem quantificadores, essa disjunção também é sem quantificadores. Assim, se ela é
+livre de quantificadores, essa disjunção também é livre de quantificadores. Assim, se ela é
 !!{provable}, é !!{provable} por uma prova sem corte e, consequentemente,
 por !!a{proof} que usa apenas inferências proposicionais. Logo, é
 uma tautologia.
@@ -236,7 +236,7 @@ com um sequente médio~$S$, que deve ter a forma \[\Sequent
 acima de $S$ são proposicionais, $\lexists[x][!A(x)]$ não pode ser principal
 em uma inferência acima de~$S$. Como não é atômica, não pode ser
 principal em um axioma. Como $\lexists[x][!A(x)]$ não pode ser uma subfórmula
-própria de $!A(t_1)$ (lembre-se de que $!A(x)$ é sem quantificadores), também
+própria de $!A(t_1)$ (lembre-se de que $!A(x)$ é livre de quantificadores), também
 não pode ser ativa acima de~$S$. Portanto, apagar $\lexists[x][!A(x)]$ da
 sub-!!{proof} que termina em~$S$ produz uma !!{proof} correta
 de $\Sequent !A(t_1), \dots, !A(t_n)$, da qual se pode obter !!a{proof} de
