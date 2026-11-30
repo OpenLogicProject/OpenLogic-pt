@@ -24,8 +24,8 @@ seguidas de uma inferência.
 Uma \emph{$\Log{LK}$-!!{derivation}} de um sequente~$S$ é uma árvore finita
 de sequentes que satisfaz as seguintes condições:
 \begin{enumerate}
-\item Os sequentes no topo da árvore são sequentes iniciais.
-\item O sequente na base da árvore é~$S$.
+\item Os sequentes mais acima na árvore são sequentes iniciais.
+\item O sequente mais abaixo na árvore é~$S$.
 \item Todo sequente na árvore exceto $S$ é uma premissa de uma aplicação
   correta de uma regra de inferência cuja conclusão está diretamente
   abaixo daquele sequente na árvore.
@@ -35,7 +35,7 @@ que $S$ é \emph{!!{derivable} em $\Log{LK}$} (ou $\Log{LK}$-!!{derivable}).
 \end{defn}
 
 \begin{ex}
-Todo sequente inicial, por exemplo, $!C \Sequent !C$, é !!a{derivation}. Podemos
+Todo sequente inicial, p.ex., $!C \Sequent !C$, é !!a{derivation}. Podemos
 obter uma nova !!{derivation} a partir disso aplicando, digamos, a regra
 $\LeftR{\Weakening}$,
 \begin{prooftree}
@@ -43,8 +43,8 @@ $\LeftR{\Weakening}$,
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$ !A, \Gamma \fCenter \Delta$
 \end{prooftree}
-A regra, contudo, deve ser geral: podemos substituir o $!A$ na
-regra por qualquer !!{sentence}, por exemplo, também por~$!D$. Se a premissa
+A regra, contudo, deve ser entendida como geral: podemos substituir o $!A$ na
+regra por qualquer !!{sentence}, p.ex., também por~$!D$. Se a premissa
 corresponde ao nosso sequente inicial $!C \Sequent !C$, isso significa que tanto
 $\Gamma$ quanto $\Delta$ são apenas~$!C$, e a conclusão seria então
 $!D, !C \Sequent !C$. Assim, o seguinte é !!a{derivation}:
@@ -78,7 +78,7 @@ semelhante, vemos também que
 \UnaryInf$ !C, !D \fCenter !D$
 \end{prooftree}
 é !!a{derivation}. Agora podemos pegar essas duas !!{derivation}s e combiná-las
-usando $\RightR{\land}$. Aquela regra era
+usando $\RightR{\land}$. Essa regra era
 \begin{prooftree}
 \Axiom$\Gamma \fCenter \Delta, !A$
 \Axiom$ \Gamma \fCenter \Delta, !B$

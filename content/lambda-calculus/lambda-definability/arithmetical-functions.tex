@@ -6,37 +6,37 @@
 
 \begin{document}
 
-\olfileid{lam}{rep}{arf}
-\olsection{\usetoken{S}{lambda definable} Arithmetical Functions}
+\olfileid[pt]{lam}{rep}{arf}
+\olsection{Funções Aritméticas \usetoken{P}{lambda definable}}
 
 \begin{prop}
   \ollabel{prop:succ-ld}
-  The successor function~$\Succ$ is !!{lambda definable}.
+  A função sucessora~$\Succ$ é !!{lambda definable}.
 \end{prop}
 
 \begin{proof}
-A term that !!{lambda define}s the successor function is
+Um termo que !!{lambda define} a função sucessora é
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
-  \intertext{Given our conventions, this is short for}
+  \intertext{De acordo com nossas convenções, esta é uma abreviação de}
   \fn{Succ} & \ident \lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]].
-  \intertext{$\fn{Succ}$ is a function that accepts as argument a
-    number~$a$, and evaluates to another function, $\lambd[fx][f ({a}
-      f x)]$. That function is not itself a Church numeral. However,
-    if the argument $a$ is a Church numeral, it reduces to one. Consider:}
+  \intertext{$\fn{Succ}$ é uma função que recebe como argumento um
+    número~$a$ e resulta em outra função, $\lambd[fx][f ({a}
+      f x)]$. Essa função não é, ela própria, um numeral de Church. No entanto,
+    se o argumento $a$ for um numeral de Church, ela se reduz a um. Considere:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{The embedded term $\num{n}fx$ is a redex, since
-     $\num{n}$ is $\lambd[fx][f^nx]$. So $\num{n}fx \redone f^nx$ and
-     so, for the entire term we have}
+   \intertext{O termo interno $\num{n}fx$ é um redex, pois
+     $\num{n}$ é $\lambd[fx][f^nx]$. Assim, $\num{n}fx \redone f^nx$ e,
+     portanto, para o termo inteiro temos}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
-O.s.\@, $\num{n+1}$.
+i.e., $\num{n+1}$.
 \end{proof}
 
 \begin{ex}
-  Let's look at what happens when we apply $\fn{Succ}$ to~$\num{0}$,
-  O.s.\@, $\lambd[fx][x]$. We'll spell the terms out in full:
+  Vejamos o que acontece quando aplicamos $\fn{Succ}$ a~$\num{0}$,
+  i.e., $\lambd[fx][x]$. Escreveremos os termos por extenso:
   \begin{align*}
     \fn{Succ}\, \num{0} & \ident (\lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]])(\lambd[f][\lambd[x][x]])\\
     & \redone \lambd[f][\lambd[x][(f (({(\lambd[f][\lambd[x][x]])} f) x))]] \\
@@ -46,96 +46,102 @@ O.s.\@, $\num{n+1}$.
 \end{ex}
 
 \begin{prob}
-  The term 
+  O termo 
   \begin{align*}
     \fn{Succ}' & \ident \lambd[{n}][\lambd[fx][{n} f (f x)]]
   \end{align*}
-  !!{lambda define}s the successor function. Explain why.
+  !!{lambda define} a função sucessora. Explique por quê.
 \end{prob}
 
 \begin{prop}
   \ollabel{prop:add-ld}
-  The addition function~$\Add$ is !!{lambda definable}.
+  A função adição~$\Add$ é !!{lambda definable}.
 \end{prop}
 
 \begin{proof}
-Addition is !!{lambda define}d by the terms  
+A adição é $\lambda$-definida pelos termos
 \begin{align*}
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
-\intertext{or, alternatively,}
+\intertext{ou, alternativamente,}
   \fn{Add}' & \ident \lambd[{a}{b}][{a}\, \fn{Succ} \, {b}].
-\intertext{The first addition works as follows: $\fn{Add}$ first
-  accept two numbers ${a}$ and ${b}$. The result is a function that
-  accepts $f$ and $x$ and returns $af(bfx)$. If $a$ and $b$ are Church
-  numerals $\num{n}$ and $\num{m}$, this reduces to $f^{n+m}(x)$,
-  which is identical to $f^{n}(f^{m}(x))$. Or, slowly:}
+\intertext{A primeira adição funciona da seguinte maneira: $\fn{Add}$ primeiro
+  recebe dois números, ${a}$ e ${b}$. O resultado é uma função que
+  recebe $f$ e $x$ e devolve $af(bfx)$. Se $a$ e $b$ forem os numerais de Church
+  $\num{n}$ e $\num{m}$, isso se reduz a $f^{n+m}(x)$,
+  que é idêntico a $f^{n}(f^{m}(x))$. Ou, passo a passo:}
   (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
   & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
-\intertext{The second representation of addition $\fn{Add'}$ works
-  differently: Applied to two Church numerals $\num{n}$ and
+\intertext{A segunda representação da adição, $\fn{Add'}$, funciona
+  de outro modo: aplicada a dois numerais de Church $\num{n}$ e
   $\num{m}$,}
 \fn{Add}' \num n \,\num m
 & \redone \num{n}\, \fn{Succ}\, \num{m}.
-\intertext{But $\num{n} f x$ always reduces to $f^n(x)$. So,}
+\intertext{Mas $\num{n} f x$ sempre se reduz a $f^n(x)$. Portanto,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
-And since $\fn{Succ}$ !!{lambda define}s the successor function, and the
-successor function applied $n$ times to~$m$ gives $n+m$, this in turn
-reduces to~$\num{n+m}$.
+E, como $\fn{Succ}$ !!{lambda define} a função sucessora, e a função
+sucessora aplicada $n$ vezes a~$m$ dá $n+m$, isso, por sua vez,
+se reduz a~$\num{n+m}$.
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:mult-ld}
-  Multiplication is !!{lambda definable} by the term
+  A multiplicação é !!{lambda definable} pelo termo
   \[
   \fn{Mult} \ident \lambd[ab][\lambd[fx][a (b f) x]]
   \]
 \end{prop}
 
 \begin{proof}
-  To see how this works, suppose we apply $\fn{Mult}$ to Church numerals
-  $\num{n}$ and $\num{m}$: $\fn{Mult} \, \num{n} \, \num{m}$ reduces to
-  $\lambd[fx][\num{n}(\num{m}\, f)x]$.  The term $\num{m} f$ defines a
-  function which applies $f$ to its argument $m$ times. Consequently,
-  $\num{n} (\num{m} f) x$ applies the function ``apply $f$ $m$ times''
-  itself $n$ times to~$x$. In other words, we apply $f$ to $x$, $n\cdot
-  m$ times. But the resulting normal term is just the Church numeral
+  Para ver como isso funciona, suponha que apliquemos $\fn{Mult}$ aos numerais de Church
+  $\num{n}$ e $\num{m}$: $\fn{Mult} \, \num{n} \, \num{m}$ se reduz a
+  $\lambd[fx][\num{n}(\num{m}\, f)x]$. O termo $\num{m} f$ define uma
+  função que aplica $f$ a seu argumento $m$ vezes. Consequentemente,
+  $\num{n} (\num{m} f) x$ aplica a própria função ``aplicar $f$ $m$ vezes''
+  $n$ vezes a~$x$. Em outras palavras, aplicamos $f$ a $x$, $n\cdot
+  m$ vezes. Mas o termo normal resultante é precisamente o numeral de Church
   $\num{nm}$.
 \end{proof}
 
 \begin{editorial}
-We can actually simplify this term further by $\eta$-reduction:
+Na verdade, podemos simplificar ainda mais esse termo por $\eta$-redução:
 \[
   \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
 \]
 
-But then we first have to explain $\eta$-reduction.
+Mas então primeiro precisamos explicar a $\eta$-redução.
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+A multiplicação e a exponenciação podem ser $\lambda$-definidas pelos termos
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ e}\\
+  \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+  Exercício.
+\end{proof}
+
 \begin{prob}
-Multiplication can be !!{lambda define}d by the term
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, a) \num{0}].
-\]
-Explain why this works.
+  Explique por que as definições de multiplicação e de exponenciação
+  dadas na \olref{prop:mult-exp-ld} funcionam.
 \end{prob}
 
-The definition of exponentiation as a $\lambd$-term is
-surprisingly simple:
+\begin{editorial}
+Uma definição surpreendentemente simples da exponenciação como $\lambd$-termo é:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
-The first argument $b$ is the base and the second~$e$ is the exponent.
-Intuitively, $e f$ is $f^e$ by our encoding of numbers. If you find it
-hard to understand, we can still define exponentiation also by
-iterated multiplication:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+O primeiro argumento $b$ é a base, e o segundo,~$e$, é o expoente.
+Intuitivamente, $e b$ é $b^e$ pela nossa codificação dos números. Sem a
+$\eta$-redução, porém, isso não funciona para o expoente~$0$.
+\end{editorial}
 
-Predecessor and subtraction on Church numeral is not as simple as we
-might think: it requires encoding of pairs.
+O predecessor e a subtração em numerais de Church não são tão fáceis de
+definir quanto poderíamos pensar: isso requer a codificação de pares.
 
 \end{document}

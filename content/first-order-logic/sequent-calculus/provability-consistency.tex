@@ -25,7 +25,7 @@ papel na prova do teorema da completude.
 Há $\Gamma_0$ e $\Gamma_1 \subseteq \Gamma$ finitos tais que
 $\Log{LK}$ !!{derive} $\Gamma_0 \Sequent !A$ e $!A, \Gamma_1
 \Sequent \quad$.  Seja $\pi_0$ a $\Log{LK}$-!!{derivation} de $\Gamma_0 \Sequent
-!A$ e $\pi_1$ a $\Log{LK}$-!!{derivation} de $\Gamma_1, !A
+!A$ e $\pi_1$ a $\Log{LK}$-!!{derivation} de $!A, \Gamma_1
 \Sequent \quad$. Podemos então derivar
 \begin{prooftree}
 \AxiomC{}
@@ -44,14 +44,14 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; portanto, $\Gamma$~é inconsistente.
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ se, e somente se, $\Gamma \cup \{\lnot !A\}$ é inconsistente.
+$\Gamma \Proves !A$ sse $\Gamma \cup \{\lnot !A\}$ é inconsistente.
 \end{prop}
 
 \begin{proof}
-Primeiro, suponha $\Gamma \Proves !A$, isto é, há
+Primeiro, suponha $\Gamma \Proves !A$, i.e., há
 !!a{derivation}~$\pi_0$ de $\Gamma \Sequent !A$. Acrescentando uma
 regra $\LeftR{\lnot}$, obtemos !!a{derivation} de~$\lnot !A, \Gamma
-\Sequent \quad$, isto é, $\Gamma \cup \{\lnot !A\}$ é inconsistente.
+\Sequent \quad$, i.e., $\Gamma \cup \{\lnot !A\}$ é inconsistente.
 
 Se $\Gamma \cup \{\lnot !A\}$ é inconsistente, há
 !!a{derivation}~$\pi_1$ de $\lnot !A, \Gamma \Sequent \quad$. O
@@ -69,7 +69,7 @@ seguinte é !!a{derivation} de $\Gamma \Sequent !A$:
 \end{proof}
 
 \begin{prob}
-Prove que $\Gamma \Proves \lnot !A$ se, e somente se, $\Gamma \cup \{!A\}$ é inconsistente.
+Prove que $\Gamma \Proves \lnot !A$ sse $\Gamma \cup \{!A\}$ é inconsistente.
 \end{prob}
 
 \begin{prop}\ollabel{prop:explicit-inc}

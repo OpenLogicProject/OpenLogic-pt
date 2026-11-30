@@ -11,16 +11,16 @@
 
 \begin{explain}
 Na \olref[sfr][set][bas]{sec}, introduzimos definições de conjuntos por
-abstração, isto é, definições da forma $\Setabs{x}{\phi(x)}$.
+abstração, i.e., definições da forma $\Setabs{x}{\phi(x)}$.
 Aqui invocamos alguma propriedade~$\phi$, e essa propriedade pode mencionar
 conjuntos que já definimos. Assim, por exemplo, se $A$ e~$B$ são conjuntos,
 o conjunto $\Setabs{x}{x \in A \lor x \in B}$ consiste em todos aqueles
-objetos que são !!{element}s de $A$ ou de~$B$, isto é, é o
+objetos que são !!{element}s de $A$ ou de~$B$, i.e., é o
 conjunto que reúne os !!{element}s de $A$ e~$B$. Podemos visualizar
 isto como na \olref{fig:union}, onde a área realçada indica os
 !!{element}s dos dois conjuntos $A$ e~$B$ juntos.
 
-\begin{figure}[H]
+\begin{figure}
   \olasset{assets/diagrams/union.tikz}
   \caption{A união $A \cup B$ de dois conjuntos é o conjunto dos !!{element}s de
    $A$ juntamente com os de~$B$.}
@@ -28,7 +28,7 @@ isto como na \olref{fig:union}, onde a área realçada indica os
 \end{figure}
 
 Esta operação sobre conjuntos---combiná-los---é muito útil e comum,
-e por isso damos-lhe um nome formal e um símbolo. 
+e por isso lhe damos um nome formal e um símbolo.
 \end{explain}
 
 \begin{defn}[União]
@@ -42,7 +42,7 @@ A \cup B = \Setabs{x}{x \in A \lor x \in B}
 \begin{ex}
 Como a multiplicidade de !!{element}s não importa, a união de dois
 conjuntos que têm !!a{element} em comum contém esse !!{element} apenas uma vez,
-por exemplo, $\{ a, b, c\} \cup \{ a, 0, 1\} = \{a, b, c, 0, 1\}$.
+p.ex., $\{ a, b, c\} \cup \{ a, 0, 1\} = \{a, b, c, 0, 1\}$.
 
 A união de um conjunto com um dos seus subconjuntos é simplesmente o conjunto maior: $\{a,
 b, c \} \cup \{a \} = \{a, b, c\}$.
@@ -59,8 +59,8 @@ Prove que se $A \subseteq B$, então $A \cup B = B$.
 Também podemos considerar uma operação ``dual'' à união. É a
 operação que forma o conjunto de todos os !!{element}s que são !!{element}s
 de~$A$ e são também !!{element}s de~$B$. Esta operação chama-se
-\emph{interseção}, e pode representar-se como na \olref{fig:intersection}.
-\begin{figure}[H]
+\emph{interseção}, e pode ser representada como na \olref{fig:intersection}.
+\begin{figure}
   \olasset{assets/diagrams/intersection.tikz}
   \caption{A interseção $A \cap B$ de dois conjuntos é o conjunto dos
     !!{element}s que têm em comum.}
@@ -70,7 +70,7 @@ de~$A$ e são também !!{element}s de~$B$. Esta operação chama-se
 
 \begin{defn}[Interseção]
 A \emph{interseção} de dois conjuntos $A$ e $B$, escrita $A \cap B$, é
-o conjunto de todas as coisas que são !!{element}s de ambos $A$ e~$B$.
+o conjunto de todas as coisas que são !!{element}s tanto de $A$ quanto de~$B$.
 \[
 A \cap B = \Setabs{x}{x \in A \land x \in B}
 \]
@@ -83,7 +83,7 @@ Se dois conjuntos não têm !!{element}s em comum, a sua interseção é vazia:
 $\{ a, b, c\} \cap \{ 0, 1\} = \emptyset$.
 
 Se dois conjuntos têm !!{element}s em comum, a sua interseção é o conjunto de
-todos esses !!{element}s: $\{a, b, c \} \cap \{a, b, d \} = \{a, b\}$.
+todos esses: $\{a, b, c \} \cap \{a, b, d \} = \{a, b\}$.
 
 A interseção de um conjunto com um dos seus subconjuntos é simplesmente o conjunto menor:
 $\{a, b, c\} \cap \{a, b\} = \{a, b\}$.
@@ -99,7 +99,7 @@ Prove rigorosamente que se $A \subseteq B$, então $A \cap B = A$.
 \begin{explain}
 Também podemos formar a união ou a interseção de mais de dois
 conjuntos. Uma forma elegante de tratar disso em geral é a
-seguinte: suponhamos que reunimos num único conjunto todos os conjuntos dos quais queremos formar a união
+seguinte: suponha que você reúna num único conjunto todos os conjuntos dos quais quer formar a união
 (ou a interseção). Então podemos definir a união
 de todos os nossos conjuntos originais como o conjunto de todos os objetos que pertencem a pelo
 menos um !!{element} desse conjunto, e a interseção como o conjunto de
@@ -111,7 +111,7 @@ Se $A$ é um conjunto de conjuntos, então $\bigcup A$ é o conjunto dos !!{elem
 !!{element}s de~$A$:
 \begin{align*}
 \bigcup A & = \Setabs{x}{x \text{ pertence a !!a{element} de } A},
-\text{ isto é,}\\
+\text{ i.e.,}\\
 & = \Setabs{x}{\text{existe um } B \in A
   \text{ tal que } x \in B}
 \end{align*}
@@ -122,7 +122,7 @@ Se $A$ é um conjunto de conjuntos, então $\bigcap A$ é o conjunto dos objetos
 todos os elementos de~$A$ têm em comum:
 \begin{align*}
 \bigcap A & = \Setabs{x}{x \text{ pertence a todo !!{element} de } A},
-\text{ isto é,}\\
+\text{ i.e.,}\\
  & = \Setabs{x}{\text{para todo } B \in A, x \in B}
 \end{align*}
 \end{defn}
@@ -141,7 +141,7 @@ Também poderíamos fazer o mesmo para uma sequência de conjuntos $A_1$, $A_2$,
 \bigcap_i A_i & = \Setabs{x}{x \text{ pertence a todos os } A_i}.
 \end{align*}
 
-Quando temos um \emph{índice} de conjuntos, isto é, algum conjunto $I$ tal que
+Quando temos um \emph{índice} de conjuntos, i.e., algum conjunto $I$ tal que
 consideramos $A_i$ para cada $i \in I$, podemos também usar estas
 abreviaturas:
 \begin{align*}
@@ -152,7 +152,7 @@ abreviaturas:
 Finalmente, podemos querer pensar no conjunto de todos os !!{element}s em~$A$
 que não estão em~$B$. Podemos representá-lo como na \olref{difference}.
 
-\begin{figure}[H]
+\begin{figure}
   \olasset{assets/diagrams/difference.tikz}
   \caption{A diferença $A \setminus B$ de dois conjuntos é o conjunto dos
     !!{element}s de~$A$ que não são também !!{element}s de~$B$.}
@@ -160,8 +160,8 @@ que não estão em~$B$. Podemos representá-lo como na \olref{difference}.
 \end{figure}
 
 \begin{defn}[Diferença]
-A \emph{diferença} de conjuntos~$A \setminus B$ é o conjunto de todos os !!{element}s de
-$A$ que não são também !!{element}s de~$B$, isto é,
+A \emph{diferença de conjuntos}~$A \setminus B$ é o conjunto de todos os !!{element}s de
+$A$ que não são também !!{element}s de~$B$, i.e.,
 \[
 A\setminus B = \Setabs{x}{x\in A \text{ e } x \notin B}.
 \]

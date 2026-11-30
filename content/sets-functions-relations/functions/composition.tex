@@ -13,9 +13,9 @@
 \oliflabeldef{sfr:fun:inv:sec}{Vimos na \olref[inv]{sec} que a
 inversa~$f^{-1}$ de !!a{bijection}~$f$ é ela própria uma função. Outra
 operação sobre funções é a composição: p}{P}odemos definir uma nova
-função compondo duas funções, $f$ e~$g$, isto é, aplicando primeiro
+função compondo duas funções, $f$ e~$g$, i.e., aplicando primeiro
 $f$ e depois~$g$. Claro que isto só é possível se as imagens e os domínios
-forem compatíveis, isto é, a imagem de~$f$ tem de ser um subconjunto do
+forem compatíveis, i.e., a imagem de~$f$ tem de ser um subconjunto do
 domínio de~$g$. \oliflabeldef{sfr:rel:ops:sec}{Esta operação sobre
 funções é o análogo da operação de produto relativo sobre
 relações na \olref[rel][ops]{sec}.}{}
@@ -29,7 +29,7 @@ associado !!a{element} de $A$ do seguinte modo: dada uma entrada $x \in
 A$, aplicamos primeiro a função $f$ a~$x$, obtendo algum $f(x)
 = y \in B$, depois aplicamos a função $g$ a~$y$, obtendo algum
 $g(f(x)) = g(y) = z \in C$.
-\begin{figure}[H]
+\begin{figure}
   \olasset[2\olphotowidth]{assets/diagrams/composition.tikz}
   \caption{A composição $g \circ f$ de duas funções $f$ e~$g$.}
   \ollabel{fig:composition}
@@ -44,23 +44,23 @@ onde $(\comp{f}{g})(x) = g(f(x))$.
 
 \begin{ex}
 Consideremos as funções $f(x) = x + 1$, e $g(x) = 2x$. Como
-$(\comp{f}{g})(x) = g(f(x))$, para cada entrada~$x$ deve primeiro tomar-se
-o sucessor, depois multiplicar o resultado por dois. Logo a composição
+$(\comp{f}{g})(x) = g(f(x))$, para cada entrada~$x$ você deve primeiro tomar
+o sucessor dela, depois multiplicar o resultado por dois. Logo a composição
 é dada por $(\comp{f}{g})(x) = 2(x+1)$.
 \end{ex}
 
 \begin{prob}
 Mostre que, se $f \colon A \to B$ e $g \colon B \to C$ são ambas
-!!{injective}, então $\comp{f}{g}\colon A \to C$ é !!{injective}.
+!!{injective}s, então $\comp{f}{g}\colon A \to C$ é !!{injective}.
 \end{prob}
 
 \begin{prob}
 Mostre que, se $f \colon A \to B$ e $g \colon B \to C$ são ambas
-!!{surjective}, então $\comp{f}{g}\colon A \to C$ é !!{surjective}.
+!!{surjective}s, então $\comp{f}{g}\colon A \to C$ é !!{surjective}.
 \end{prob}
 
 \begin{prob}
-Suponhamos $f \colon A \to B$ e $g \colon B \to C$. Mostre que o gráfico
+Suponha $f \colon A \to B$ e $g \colon B \to C$. Mostre que o gráfico
 de $\comp{f}{g}$ é $R_f \mid R_g$.
 \end{prob}
 

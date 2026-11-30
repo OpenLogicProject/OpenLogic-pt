@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pt]{inc}{cpi}{hal}
+\olsection{Incompletude por meio do Problema da Parada}
+
+\begin{thm}\ollabel{thm:undecidable}
+Se $\Th{T}$ é uma teoria $\omega$-consistente que representa todas as
+relações recursivas primitivas, então $\Th{T}$~é indecidível.
+\end{thm}
+
+\begin{proof}
+  Como $\Th{T}$ representa todas as funções recursivas primitivas, ela
+  representa em particular o predicado~$T$ de Kleene. Isto é, há uma
+  !!{formula}~$!T(e, x, s)$ tal que:
+  \begin{enumerate}
+    \item\ollabel{case:def} se $\cfind{e}(n) \fdefined$, há um~$k \in \Nat$ tal
+    que $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$, e
+    \item\ollabel{case:undef} se $\cfind{e}(n) \fundefined$, então, para todo $k \in \Nat$,
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$.
+  \end{enumerate}
+  Mostraremos que, se $\Th{T}$ é $\omega$-consistente e representa
+  todas as relações recursivas primitivas, seríamos capazes de decidir o
+  conjunto $K = \Setabs{e}{\cfind{e}(e) \fdefined}$, o ``problema da
+  autoparada''.
+
+  Como $\Th{T}$ é uma teoria, ela é fechada sob consequência. Em
+  particular, se $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$, então
+  também $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. Junto
+  com~\olref{case:def}, isso significa que, se $\cfind{e}(e) \fdefined$,
+  então $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. Por
+  outro lado, como $\Th{T}$ é $\omega$-consistente, não podemos ter ao mesmo tempo
+  que $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ para todo $k
+  \in \Nat$ e também $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$. Assim, por \olref{case:undef}, se $\cfind{e}(e) \fundefined$, então $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$. Juntando tudo, temos que
+  $\cfind{e}(e) \fdefined$ sse $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$.
+
+  Se $\Th{T}$ fosse decidível, isso nos permitiria responder
+  se $\cfind{e}(e)$ está definida, i.e., se $e \in K$, decidindo
+  se $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$.
+  No entanto, $K$ é indecidível (\olref[cmp][thy][ncp]{thm:K}).
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  Se\/ $\Th{T}$ é uma teoria completa, consistente e !!{c.e.}, então
+  $\Th{T}$ é decidível.
+\end{thm}
+
+\begin{proof}
+  Informalmente, podemos enumerar computavelmente todos os teoremas de uma
+  teoria !!{c.e.} Para decidir se $\Th{T} \Proves !A$ para uma dada $!A$, basta
+  percorrer essa enumeração de todos os teoremas até encontrarmos ou
+  $!A$ ou~$\lnot !A$. Como $\Th{T}$ é completa, isso
+  eventualmente\ntrad{eventualmente} tem de acontecer. Quando $!A$ aparece na enumeração,
+  sabemos que $\Th{T} \Proves !A$. A consistência garante que apenas uma dentre $!A$ e
+  $\lnot !A$ é um teorema. Assim, quando $\lnot !A$ aparece na enumeração,
+  sabemos que $\Th{T} \Proves/ !A$.
+
+  Mais formalmente, como $\Th{T}$ é completa, consistente e
+  enumerada por uma função computável~$f$, o
+  complemento do conjunto dos números de G\"odel dos teoremas de $\Th{T}$ é
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ sse $!A$ não é de modo algum uma sentença ou sua
+  negação é um teorema de~$\Th{T}$). Pelo
+  \olref[cmp][thy][eqc]{thm:exists-char}, $\Complement{\Gn{\Th{T}}}$
+  é !!{c.e.}, e assim, pelo \olref[cmp][thy][cmp]{thm:ce-comp}, $\Th{T}$
+  é decidível.
+\end{proof}
+
+\begin{cor}
+  Se\/ $\Th{T}$ é $\omega$-consistente, !!{c.e.} e representa todas as
+  relações recursivas primitivas, ela é incompleta.
+\end{cor}
+
+\begin{proof}
+  Suponha que $\Th{T}$ seja completa. Como teorias $\omega$-consistentes
+  são consistentes, $\Th{T}$ é consistente e decidível pelo
+  \olref{thm:complete-decidable}. Isso contradiz o
+  \olref{thm:undecidable}.
+\end{proof}
+
+Essa prova do primeiro teorema da incompletude de G\"odel não fornece
+um exemplo de sentença indecidível do modo como o faz uma prova por meio do
+lema diagonal (veja a \olref[inc][inp][1in]{sec}).
+
+\begin{thm}\ollabel{thm:g1} Suponha que $\Th{T}$ seja uma teoria $\omega$-consistente
+  e !!{c.e.} que representa todas as relações recursivas primitivas.
+  Então há !!a{sentence}~$G$ tal que $\Th{T} \Proves/ G$ e
+  $\Th{T} \Proves/ \lnot G$. $G$~pode ser especificada explicitamente a partir da
+  enumeração computável de\/~$\Th{T}$.
+\end{thm}
+
+\begin{proof}
+  Seja $f$ uma enumeração computável de~$\Th{T}$. Considere a
+  função~$g(e)$ que devolve $0$ se uma busca por uma prova de
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ usando~$f$ é bem-sucedida,
+  e é indefinida se não é. Seja $k$ o índice de~$g$, i.e., $g
+  = \cfind{k}$. Então $g(e) \fdefined$ sse $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$, pela definição de~$g$.
+  Consequentemente, há um $m$ tal que $T(k, e, m)$ sse $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$. Tomando $e = k$,
+  temos que há um $m$ tal que $T(k, k, m)$ sse $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  Suponha que $g(k) \fdefined$, i.e., $\cfind{k}(k) \fdefined$, i.e.,
+  para algum $m$, $T(k, k, m)$ vale. Pela equivalência precedente,
+  temos que $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$. Por outro lado, como $\Th{T}$ representa~$T$, temos que
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$ e, portanto, também $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$. Isso contradiz a
+  consistência de~$\Th{T}$. Podemos concluir que $g(k) \fundefined$,
+  i.e., $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  Como $g(k) \fundefined$, $T(k, k, m)$ não vale para nenhum~$m$. Como
+  $\Th{T}$ representa~$T$, temos que $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$ para todo~$m$. Como $\Th{T}$ é
+  $\omega$-consistente, $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$.
+
+  Mostramos que podemos tomar a sentença $G$ como sendo
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$. Se temos uma descrição
+  explícita de~$g$, podemos determinar o índice~$k$ de~$g$. Junto
+  com uma descrição explícita de~$T$ e uma prova efetiva da
+  representabilidade de~$T$ em~$\Th{T}$ como !!a{formula}~$!T$, temos
+  que $G$ pode ser encontrada efetivamente a partir da enumeração computável
+  de~$\Th{T}$.
+\end{proof}
+
+Lembre-se de que $\lexists[z][!T(\num{e}, \num{k}, z)]$ ``diz que''
+$\cfind{e}(k)\fdefined$. Consequentemente, $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ``diz que'' $g(k) = \cfind{k}(k)\fdefined$, ou que
+$g$ autopara. Em outras palavras, então, $g$ busca uma prova
+em~$\Th{T}$ de uma fórmula que diz ``$g$ não autopara'' e
+para se tal prova existe, mas não para se ela não existe.
+
+\end{document}

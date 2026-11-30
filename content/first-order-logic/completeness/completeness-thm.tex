@@ -23,9 +23,9 @@ Seja $\Gamma$ um conjunto de !!{sentence}s.  Se $\Gamma$ é consistente, então
 \end{thm}
 
 \begin{proof}
-Suponha que $\Gamma$ seja consistente.\iftag{FOL}{ Por
+Suponha que $\Gamma$ seja consistente.\iftag{FOL}{ Pelo
   \olref[hen]{lem:henkin}, existe um conjunto saturado consistente
-  $\Gamma' \supseteq \Gamma$.}{} Por \olref[lin]{lem:lindenbaum}, existe
+  $\Gamma' \supseteq \Gamma$.}{} Pelo \olref[lin]{lem:lindenbaum}, existe
 um $\Gamma^* \supseteq \iftag{FOL}{\Gamma'}{\Gamma}$ que é
 consistente e !!{complete}.
 \iftag{FOL}{
@@ -35,15 +35,15 @@ consistente e !!{complete}.
         {$\lexists[x][!A(x)] \lif !A(c)$}
         {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c)$}
   e, assim, $\Gamma^*$ é saturado.  Se $\Gamma$
-  não contém~$\eq$, então, por}{Por}
+  não contém~$\eq$, então, pelo}{Pelo}
 \olref[mod]{lem:truth},
-$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ se e somente se $!A \in
+$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ sse $!A \in
 \Gamma^*$.  Disso segue, em particular, que, para todo $!A \in
 \Gamma$, $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$, de modo que
 $\Gamma$ é satisfatível.\iftag{FOL}{
   Se $\Gamma$ de fato contém~$\eq$,
-  então, por \olref[ide]{lem:truth}, para todas as !!{sentence}s~$!A$,
-  $\Sat{\equivclass{M}{\approx}}{!A}$ se e somente se $!A \in \Gamma^*$.  Em
+  então, pelo \olref[ide]{lem:truth}, para todas as !!{sentence}s~$!A$,
+  $\Sat{\equivclass{M}{\approx}}{!A}$ sse $!A \in \Gamma^*$.  Em
   particular, $\Sat{\equivclass{M}{\approx}}{!A}$ para todo $!A \in
   \Gamma$, de modo que $\Gamma$ é satisfatível.}{}
 \end{proof}
@@ -55,19 +55,19 @@ $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{proof}
-Note que os $\Gamma$ em \olref{cor:completeness} e
-\olref{thm:completeness} são universalmente quantificados.  Para nos
-certificarmos de que não nos confundimos, reformulemos \olref{thm:completeness}
+Note que os $\Gamma$ no \olref{cor:completeness} e no
+\olref{thm:completeness} são universalmente quantificados.  Para
+garantir que não nos confundamos, reformulemos o \olref{thm:completeness}
 usando uma variável diferente: para qualquer conjunto de !!{sentence}s~$\Delta$, se
 $\Delta$ é consistente, então é satisfatível.  Por contraposição, se
 $\Delta$ não é satisfatível, então $\Delta$ é inconsistente.  Usaremos
 isso para provar o corolário.
 
 Suponha que $\Gamma \Entails !A$.  Então $\Gamma \cup \{\lnot !A\}$ é
-insatisfatível por \olref[syn][sem]{prop:entails-unsat}.  Tomando $\Gamma
-\cup \{\lnot !A\}$ como nosso $\Delta$, a versão anterior de
+insatisfatível pela \olref[syn][sem]{prop:entails-unsat}.  Tomando $\Gamma
+\cup \{\lnot !A\}$ como nosso $\Delta$, a versão anterior do
 \olref{thm:completeness} nos dá que $\Gamma \cup \{\lnot !A\}$ é
-inconsistente.  Por
+inconsistente.  \iftagplural{prfAX,prfSC,prfND,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfAX/{fol:axd:prv:prop:prov-incons},
     prfSC/{fol:seq:prv:prop:prov-incons},
@@ -82,7 +82,7 @@ $\Gamma \Proves !A$.
 
 \tagprob{FOL}
 \begin{prob}
-Use \olref[fol][com][cth]{cor:completeness} para provar
+Use o \olref[fol][com][cth]{cor:completeness} para provar o
 \olref[fol][com][cth]{thm:completeness}, mostrando assim que as duas
 formulações do teorema da completude são equivalentes.
 \end{prob}
@@ -90,7 +90,7 @@ formulações do teorema da completude são equivalentes.
 
 \tagprob{notFOL}
 \begin{prob}
-Use \olref[pl][com][cth]{cor:completeness} para provar
+Use o \olref[pl][com][cth]{cor:completeness} para provar o
 \olref[pl][com][cth]{thm:completeness}, mostrando assim que as duas
 formulações do teorema da completude são equivalentes.
 \end{prob}
@@ -103,7 +103,7 @@ fortes o suficiente para provar que todo conjunto insatisfatível é inconsisten
 regras de !!{derivation} foram necessárias para provar a completude?  Alguma
 dessas regras não é usada em nenhum lugar da prova?  Para responder
 a essas perguntas, faça uma lista ou diagrama que mostre quais das regras
-de !!{derivation} foram usadas em quais resultados que levam à prova de
+de !!{derivation} foram usadas em quais resultados que levam à prova do
 \olref[fol][com][cth]{thm:completeness}.  Certifique-se de anotar quaisquer
 usos tácitos de regras nessas provas.
 \end{prob}
@@ -116,7 +116,7 @@ fortes o suficiente para provar que todo conjunto insatisfatível é inconsisten
 regras de !!{derivation} foram necessárias para provar a completude?  Alguma
 dessas regras não é usada em nenhum lugar da prova?  Para responder
 a essas perguntas, faça uma lista ou diagrama que mostre quais das regras
-de !!{derivation} foram usadas em quais resultados que levam à prova de
+de !!{derivation} foram usadas em quais resultados que levam à prova do
 \olref[pl][com][cth]{thm:completeness}.  Certifique-se de anotar quaisquer
 usos tácitos de regras nessas provas.
 \end{prob}

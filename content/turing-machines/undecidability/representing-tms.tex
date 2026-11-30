@@ -19,13 +19,13 @@ passos de execução (``momentos'') e as posições na fita.
 Introduzimos dois tipos de !!{predicate}s, ambos de 2 lugares: para
 cada estado~$q$, !!a{predicate}~$\Obj Q_q$, e para cada símbolo de
 fita~$\sigma$, !!a{predicate}~$\Obj S_\sigma$. Os primeiros
-permitem-nos descrever o estado de~$M$ e a posição de seu cabeçote de
+permitem-nos descrever o estado de~$M$ e a posição de seu cabeçote da
 fita; os segundos permitem-nos descrever o conteúdo da fita.
 
-A fim de exprimir as posições do cabeçote de fita e o número de passos
+A fim de exprimir as posições do cabeçote da fita e o número de passos
 executados, precisamos de uma maneira de exprimir números. Isso é
 feito usando !!a{constant}~$\Obj 0$ e uma função de $1$ lugar~$\prime$,
-a função sucessor. Por convenção, ela é escrita \emph{depois} de seu
+a função sucessora. Por convenção, ela é escrita \emph{depois} de seu
 argumento (e omitimos os parênteses).
 
 Para cada número $n$ há um termo canônico~$\num{n}$, o \emph{numeral}
@@ -36,9 +36,9 @@ formalmente:
 \num{0} & = \Obj 0 \\
 \num{n+1} &= \num{n}'
 \end{align*}
-O termo $\num{0}$, isto é, $\Obj 0$, nomeia a posição mais à esquerda
+O termo $\num{0}$, i.e., $\Obj 0$, nomeia a posição mais à esquerda
 na fita, bem como o instante anterior ao primeiro passo de execução (a
-configuração inicial). O termo $\num{1}$, isto é, $\Obj 0'$, nomeia o
+configuração inicial). O termo $\num{1}$, i.e., $\Obj 0'$, nomeia o
 quadrado à direita do quadrado mais à esquerda, e o instante posterior
 ao primeiro passo de execução, e assim por diante.
 
@@ -47,7 +47,7 @@ das posições na fita (quando significa ``à esquerda de'') quanto a dos
 passos de execução (caso em que significa ``antes'').
 
 Uma vez que tenhamos a linguagem montada, listamos os ``axiomas'' de
-$!T(M, w)$, isto é, as !!{sentence}s que, tomadas em conjunto,
+$!T(M, w)$, i.e., as !!{sentence}s que, tomadas em conjunto,
 descrevem o comportamento de~$M$ quando executada na entrada~$w$.
 Haverá !!{sentence}s que estabelecem condições sobre $\Obj 0$,
 $\prime$ e $<$, !!{sentence}s que descrevem a configuração de entrada,
@@ -63,11 +63,11 @@ linguagem~$\Lang L_M$ consiste em:
 \item Um !!{predicate} de dois lugares $\Obj Q_q(x, y)$ para todo
   estado~$q \in Q$.  Intuitivamente, $\Obj Q_q(\num{m}, \num{n})$
   exprime ``após $n$ passos, $M$ está no estado~$q$ examinando o
-  $m$-ésimo quadrado.''
+  $m$-ésimo quadrado''.
 \item Um !!{predicate} de dois lugares $\Obj S_\sigma(x, y)$ para todo
   símbolo~$\sigma\in \Sigma$.  Intuitivamente, $\Obj S_\sigma(\num{m},
   \num{n})$ exprime ``após $n$ passos, o $m$-ésimo quadrado contém o
-  símbolo~$\sigma$.''
+  símbolo~$\sigma$''.
 \item Um !!{constant} $\Obj 0$
 \item Um !!{function} de um lugar $\prime$
 \item Um !!{predicate} de dois lugares $<$
@@ -104,7 +104,7 @@ entrada $w = \sigma_{i_1}\dots\sigma_{i_k}$ são as seguintes:
 \dots \land
 \Obj S_{\sigma_{i_k}}(\num{k}, \num{0})
 \]
-\item Caso contrário, a fita está vazia:
+\item Quanto ao resto, a fita está vazia:
 \[
 \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{0}))]
 \]
@@ -121,7 +121,7 @@ Para o que segue, seja $!A(x, y)$ a conjunção de todas as
 \]
 em que $\sigma \in \Sigma$.  Usamos $!A(\num{m},\num{n})$ para exprimir
 ``exceto no quadrado~$m$, a fita após $n+1$ passos é a mesma que após
-$n$ passos.''
+$n$ passos''.
 \begin{enumerate}
 \item \ollabel{rep-right} Para toda instrução $\delta(q_i, \sigma) =
   \tuple{q_j, \sigma', \TMright}$, a !!{sentence}:
@@ -150,17 +150,17 @@ distinto de~$x$ contém o mesmo símbolo que continha após~$y$ passos.
   y') \land !A(\num{0}, y)))
 \end{align*}
 Reserve um momento para pensar em como isso funciona: agora não
-começamos com ``se examinando o quadrado~$x$ \dots'', mas: ``se
-examinando o quadrado $x+1$ \dots''. Um movimento para a esquerda
+começamos com ``se está examinando o quadrado~$x$ \dots'', mas: ``se
+está examinando o quadrado $x+1$ \dots''. Um movimento para a esquerda
 significa que no próximo passo a máquina está examinando o
 quadrado~$x$.  Mas o quadrado em que se escreve é~$x+1$.  Fazemos
-assim porque não temos subtração nem uma função predecessor.
+assim porque não temos subtração nem uma função predecessora.
 
-Note que os números da forma $x+1$ são $1$, $2$, \dots, isto é, isso
+Note que os números da forma $x+1$ são $1$, $2$, \dots, i.e., isso
 não cobre o caso em que a máquina está examinando o quadrado~$0$ e
 deveria mover-se para a esquerda (o que, é claro, não pode fazer---ela
-simplesmente permanece onde está). Esse caso especial é coberto pela
-segunda conjunção: ela diz que se, após $y$ passos, a máquina está
+simplesmente permanece onde está). Esse caso especial é coberto pelo
+segundo conjuntando\ntrad{conjuntando}: ele diz que se, após $y$ passos, a máquina está
 examinando o quadrado~$0$ no estado $q_i$ e o quadrado~$0$ contém o
 símbolo~$\sigma$, então após $y+1$ passos ela ainda está examinando o
 quadrado~$0$, está agora no estado~$q_j$, o símbolo no quadrado~$0$ é
@@ -181,7 +181,7 @@ máquina de Turing~$M$ e a entrada~$w$.
 
 A fim de exprimir que~$M$ eventualmente para, temos de encontrar uma
 !!{sentence} que diga ``após algum número de passos, a função de
-transição será indefinida.''  Seja $X$~o conjunto de todos os pares
+transição será indefinida''.  Seja $X$~o conjunto de todos os pares
 $\tuple{q, \sigma}$ tais que~$\delta(q, \sigma)$ é indefinida.  Seja
 então $!E(M, w)$ a !!{sentence}
 \[
@@ -206,8 +206,8 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[tur][und][rep]{prop:mlessk}.
-(Dica: use indução em $k-m$).
+Prove a \olref[tur][und][rep]{prop:mlessk}.
+(Dica: use indução sobre $k-m$).
 \end{prob}
 
 \end{document}

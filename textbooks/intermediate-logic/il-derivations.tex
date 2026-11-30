@@ -1,0 +1,417 @@
+
+\chapter{Derivações em Teorias Aritméticas}
+
+Quando mostramos que todas as funções recursivas gerais são representáveis
+em~$\Th{Q}$, e nas provas dos teoremas da incompletude,
+alegamos\ntrad{alegacao} que várias coisas são demonstráveis em $\Th{Q}$ e~$\Th{PA}$. As
+provas dessas alegações, porém, apenas deram os argumentos informalmente,
+sem exibir !!{derivation}s reais em dedução natural. Fornecemos
+algumas dessas !!{derivation}s neste capítulo.
+
+Por exemplo, no \olref[inc][req][bre]{lem:q-proves-add} provamos
+que, para todos $n$ e $m \in \Nat$, $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$. Fizemos isso por indução sobre $m$.
+
+\begin{proof}[Prova do {\olref[inc][req][bre]{lem:q-proves-add}}]
+Caso base: $m = 0$. Então o que tem de ser provado é que, para todo $n$,
+$\Th{Q} \Proves \num{n} + \num{0} = \num{n+0}$. Como $\num{0}$ é
+apenas $\Obj 0$ e $\num{n+0}$ é $\num{n}$, isso equivale a mostrar
+que $\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$. A !!{derivation}
+\begin{prooftree}
+  \AxiomC{$\lforall[x][(x + \Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n} + \Obj 0) = \num{n}$}
+\end{prooftree}
+é uma !!{derivation} em dedução natural de $(\num{n} + \Obj 0) = \num{n}$
+com uma hipótese não descarregada, e essa hipótese não descarregada é
+um axioma de~$\Th{Q}$.
+
+Passo indutivo: Suponha que, para qualquer $n$, $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$ (digamos, por !!a{derivation} $\delta_{n,m}$). Temos
+de mostrar que também $\Th{Q} \Proves (\num{n} + \num{m+1}) =
+\num{n+m+1}$. Note que $\num{m+1} \ident \num{m}'$, e que
+$\num{n+m+1} \ident \num{n+m}'$. Assim, estamos procurando !!a{derivation} de
+$(\num{n} + \num{m}') = \num{n+m}'$ a partir dos axiomas de~$\Th{Q}$. Nossa
+!!{derivation} pode usar a !!{derivation} $\delta_{n,m}$, que existe pela hipótese
+indutiva.
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\delta_{n,m}$}
+  \DeduceC{$(\num{n} + \num{m}) = \num{n+m}$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(\num{n}+y') = (\num{n}+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n}+\num{m}') = (\num{n}+\num{m})'$}
+    \RightLabel{\Elim=}
+    \BinaryInfC{$(\num{n}+\num{m}') = \num{n+m}'$}
+\end{prooftree}
+Na última inferência $\Elim=$, substituímos o subtermo $\num{n} +
+\num{m}$ do lado direito $(\num{n} + \num{m})'$ da premissa direita
+pelo termo $\num{n+m}$.
+\end{proof}
+
+No \olref[inc][req][min]{lem:less-zero}, mostramos que $\Th{Q} \Proves
+\lforall[x][\lnot x < \Obj 0]$. Como é uma !!{derivation} real?
+
+\begin{proof}[Prova do {\olref[inc][req][min]{lem:less-zero}}]
+Para provar uma alegação universal como essa, usamos $\Intro\lforall$, que
+requer !!a{derivation} de $\lnot a < \Obj 0$. Olhando para o axioma $!Q_8$,
+isso significa provar $\lnot \exists z (z' + a) = \Obj 0$. Especificamente,
+se tivéssemos uma prova desta última, $!Q_8$ nos permitiria provar a
+primeira (lembre-se de que $A \liff B$ abrevia $(A \lif B) \land (B \lif
+A)$).
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\lforall[x][\lforall[y][(x < y \liff \lexists[z][(z' + x) = y])]]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(a < y \liff \lexists[z][(z' + a) = y])]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$a < \Obj 0 \liff \lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\land}
+  \UnaryInfC{$a < \Obj 0 \lif \lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\Discharge{a < \Obj 0}{1}$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\lnot}
+  \insertBetweenHyps{\hskip -3em}
+  \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{1}
+  \UnaryInfC{$\lnot a<\Obj 0$}
+\end{prooftree}
+Essa é !!a{derivation} de $\lnot a<\Obj 0$ a partir de $\lnot\lexists[z][(z' +
+a) = \Obj 0]$ (e~$!Q_8$); vamos chamá-la de~$\delta_1$.
+
+Agora, como provamos $\lnot\lexists[z][(z' + a) = \Obj 0]$ a partir dos
+axiomas de~$\Th{Q}$? Para provar uma alegação negada como essa, precisaríamos de
+!!a{derivation} da forma
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+Para obter uma contradição de uma alegação existencial, introduzimos uma
+constante~$b$ para a variável existencialmente quantificada~$z$ e usamos
+\Elim\lexists:
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\Discharge{(b'+a) = \Obj 0}{3}$}
+  \RightLabel{$\delta_2$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+Agora a tarefa é preencher $\delta_2$, i.e., provar $\lfalse$ a partir de
+$(b'+a) = \Obj 0$ e dos axiomas de~$\Th{Q}$. $Q_2$ diz que $\Obj 0$
+não pode ser o sucessor de nenhum número, de modo que uma maneira de fazer isso seria
+mostrar que $(b' + a)$ é igual ao sucessor de algum número.
+Como essa expressão é ela própria uma soma, os axiomas para a adição têm de
+entrar em jogo. Se $\eq[a][\Obj 0]$, $Q_5$ nos diria que $\eq[(b'
++ a)][b']$, i.e., $b' + a$ é o sucessor de algum número, a saber,
+de~$b$. Por outro lado, se $\eq[a][c']$ para algum $c$, então
+$\eq[(b'+a)][(b'+c')]$ por \Elim\eq, e $\eq[(b'+c')][(b'+c)']$
+por~$Q_6$. Assim, novamente, $b'+a$ é o sucessor de um número---neste
+caso, $b'+c$. Portanto, a estratégia é dividir a tarefa nesses dois
+casos. Também temos de verificar que $\Th{Q}$ prova que um desses
+casos vale, i.e., $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$,
+mas isso segue diretamente de $Q_3$ por \Elim\lforall. Eis os
+dois casos:
+
+Caso 1: Provar $\lfalse$ a partir de $\eq[a][\Obj 0]$ e $\eq[(b'+a)][\Obj
+  0]$ (e dos axiomas $Q_2$, $Q_5$):
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = b'$}
+  \AxiomC{$\lforall[x][(x+\Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + \Obj 0) = b'$}
+  \AxiomC{$a = \Obj 0$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$(b' + \Obj 0) = \Obj 0$}
+  \doubleLine
+  \UnaryInfC{$\Obj 0 = (b' + \Obj 0)$}
+      \insertBetweenHyps{\hskip -.5em}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\Obj 0 = b'$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+Chame essa !!{derivation} de~$\delta_3$. (Abreviamos a !!{derivation} de
+$\Obj 0 = (b' + \Obj 0)$ a partir de $(b' + \Obj 0) = \Obj 0$ por uma linha
+de inferência dupla.)
+
+Caso 2: Provar $\lfalse$ a partir de $\lexists[y][a = y']$ e
+$\eq[(b'+a)][\Obj 0]$ (e dos axiomas $Q_2$, $Q_6$). Primeiro mostramos como
+derivar $\lfalse$ a partir de $\eq[a][c']$ e $\eq[(b'+a)][\Obj 0]$.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = (b'+c)'$}
+  \AxiomC{$a = c'$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+          \insertBetweenHyps{\hskip -.3em}
+  \BinaryInfC{$\Obj (b'+c') = \Obj 0$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(b'+y') = (b'+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + c') = (b'+c)'$}
+  \RightLabel{\Elim=}
+        \insertBetweenHyps{\hskip .5em}
+  \BinaryInfC{$\Obj 0 = (b' + c)'$}
+  \RightLabel{\Elim\lnot}
+          \insertBetweenHyps{\hskip -.5em}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+Chame-a de $\delta_4$. Obtemos a !!{derivation} requerida $\delta_5$
+aplicando $\Elim\lexists$ e descarregando a hipótese $\eq[a][c']$:
+\begin{prooftree}
+  \AxiomC{$\lexists[y][a=y']$}
+  \AxiomC{$\Discharge{a = c'}{6} \quad \eq[(b'+a)][\Obj 0]$}
+  \RightLabel{$\delta_4$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Elim\exists}{6}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+
+  
+Juntando tudo, a prova completa fica assim:
+\begin{prooftree}\footnotesize
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\begin{gathered}
+  \lforall[x][(x = 0 \lor {}]\\
+  \lexists[y][(a = y')])
+  \end{gathered}$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\begin{gathered}a = 0 \lor {}\\
+  \lexists[y][(a = y')]
+  \end{gathered}$}
+  \AxiomC{$\begin{gathered}[b]
+      \Discharge{a = \Obj 0}{7} \\
+      \Discharge{(b'+a) = \Obj 0}{3}
+      \end{gathered}$}
+    \RightLabel{$\delta_3$}
+    \DeduceC{$\lfalse$}
+    \AxiomC{$\begin{gathered}[b]
+        \Discharge{\lexists[y][a=y']}{7} \\
+        \Discharge{(b'+a) = \Obj 0}{3}
+        \end{gathered}$\quad}
+    \RightLabel{$\delta_5$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\lor}{7}
+    \insertBetweenHyps{\hskip -.5em}
+    \TrinaryInfC{$\lfalse$}
+    \RightSubproofLabel{$\delta_2$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lnot a<\Obj 0$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[x][\lnot x < \Obj 0]$}
+\end{prooftree}
+\end{proof}
+
+Na prova do \olref[inc][inp][ros]{thm:rosser}, definimos
+$\ORProv(y)$ como \[\lexists[x][(\OPrf(x, y) \land \lforall[z][(z < x
+    \lif \lnot \ORefut(z, y))])].\] $\OPrf(x,y)$ é a fórmula
+que representa a relação de prova de~$\Th{T}$ (uma extensão consistente e
+axiomatizável de~$\Th{Q}$) em $\Th{Q}$, e $\ORefut(z, y)$
+é a fórmula que representa a relação de refutação. Isso significa que,
+se $n$ é o número de G\"odel de uma prova de~$!A$, então $\Th{Q} \Proves
+\OPrf(\num{n}, \gn{!A})$, e caso contrário $\Th{Q} \Proves
+\lnot\OPrf(\num{n}, \gn{!A})$. De modo semelhante, se $n$ é o número de G\"odel
+de uma prova de $\lnot !A$, então $\Th{Q} \Proves \ORefut(\num{n},
+\gn{!A})$, e caso contrário $\Th{Q} \Proves \lnot\ORefut(\num{n},
+\gn{!A})$. Usamos o Lema Diagonal para encontrar uma sentença $!R$ tal que
+$\Th{Q} \Proves !R \liff \lnot \ORProv(\gn{!R})$. O Teorema de Rosser
+afirma que $\Th{T} \Proves/ !R$ e $\Th{T} \Proves/ \lnot !R$. Ambas as
+alegações foram provadas indiretamente: mostramos que, se $\Th{T} \Proves !R$,
+$\Th{T}$ é inconsistente, i.e., $\Th{T} \Proves \lfalse$, e o mesmo
+se $\Th{T} \Proves \lnot !R$.
+
+\begin{proof}[Prova do {\olref[inc][inp][ros]{thm:rosser}}]
+Primeiro provamos algumas coisas sobre~$<$. Pelo
+\olref[inc][req][min]{lem:less-nsucc}, sabemos que $\Th{Q} \Proves
+\lforall[x][(x < \num {n+1} \lif (\eq[x][\Obj 0] \lor \dots \lor
+  \eq[x][\num n]))]$ para todo~$n$. Assim, é claro, também (se $n>1$),
+$\Th{Q} \Proves \lforall[x][(x < \num {n} \lif (\eq[x][\Obj 0] \lor
+  \dots \lor \eq[x][\num{n-1}]))]$. Podemos usar isso para derivar
+$\eq[a][\Obj 0] \lor \dots \lor \eq[a][\num{n-1}]$ a partir de $a < \num{n}$:
+\begin{prooftree}
+  \AxiomC{$a < \num{n}$}
+  \AxiomC{}
+  \DeduceC{$\lforall[x][(x < \num{n} \lif (x = \num{0} \lor 
+      \dots \lor x = \num{n-1}))]$}
+  \RightLabel{\Elim\forall}
+  \UnaryInfC{$a < \num{n} \lif (a = \num{0} \lor 
+      \dots \lor a = \num{n-1})$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$a = \num{0} \lor \dots \lor a = \num{n-1}$}
+\end{prooftree}
+Vamos chamar essa !!{derivation} de $\lambda_1$.
+
+Agora, para mostrar que $\Th{T} \Proves/ !R$, supomos que $\Th{T}
+\Proves !R$ (com !!a{derivation}~$\delta$) e mostramos que $\Th{T}$ seria
+então inconsistente. Seja $n$ o número de G\"odel
+de~$\delta$. Como $\OPrf$ representa a relação de prova em~$\Th{Q}$,
+há !!a{derivation}~$\delta_1$ de $\OPrf(\num{n},
+\gn{!R})$. Além disso, nenhum $k < n$ é o número de G\"odel de uma
+refutação de~$!R$, pois se supõe que $\Th{T}$ é consistente, de modo que, para
+cada $k < n$, $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$; seja
+$\rho_k$ a !!{derivation} correspondente. Obtemos !!a{derivation} de
+$\ORProv(\gn{!R})$:
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\OPrf(\num{n}, \gn{!R})$}
+
+  \AxiomC{$\Discharge{a < \num{n}}{1}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]
+      a= \num{0} \lor \dots {} \\
+      {} \lor a = \num{n-1}
+      \end{gathered}$}
+  \AxiomC{$\dots$}
+
+  \AxiomC{$\Discharge{a=\num{k}}{2}$}
+  \AxiomC{}
+  \RightLabel{$\rho_k$}
+  \DeduceC{$\lnot \ORefut(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \AxiomC{$\dots$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \doubleLine
+  \insertBetweenHyps{\hskip -1pt}
+  \QuaternaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$a < \num{n} \lif \lnot \ORefut(a, \gn{!R})$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
+
+    \insertBetweenHyps{\hskip -5pt}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(\num{z}, \gn{!R}))]$}
+  \RightLabel{\Intro\lexists}
+  \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
+\end{prooftree}
+(Abreviamos acima múltiplas aplicações de $\Elim\lor$ por
+$\Elim\lor^*$.)  Mostramos que, se $\Th{T} \Proves !R$, haveria
+!!a{derivation} de~$\ORProv(\gn{!R})$.  Então, como $\Th{T} \Proves R \liff
+\lnot \ORProv(\gn{!R})$, também $\Th{T} \Proves \ORProv(\gn{!R}) \lif
+\lnot R$, teríamos $\Th{T} \Proves \lnot !R$ e $\Th{T}$ seria
+inconsistente.
+
+Agora vamos mostrar que $\Th{T} \Proves/ \lnot !R$. Novamente, suponha que
+provasse. Então há !!a{derivation} $\rho$ de $\lnot !R$ com número de
+G\"odel $m$---uma refutação de~$!R$---e assim $\Th{Q} \Proves
+\ORefut(\num{m}, \gn{!R})$ por !!a{derivation}~$\rho_1$. Como supomos que
+$\Th{T}$ é consistente, $\Th{T} \Proves/ !R$. Assim, para todo $k$, $k$ não
+é um número de G\"odel de !!a{derivation} de~$!R$, e portanto $\Th{Q} \Proves \lnot
+\OPrf(\num{k}, \gn{!R})$ por !!a{derivation}~$\pi_k$. Temos, então:
+
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_2$}
+  \DeduceC{$\begin{gathered}[b] a = \num{0} \lor \dots \lor\\
+      a = \num{m} \lor \num{m} < a\end{gathered}$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\begin{gathered}\Discharge{\OPrf(a, \gn{!R})}{1}\\
+    \Discharge{a = \num{k}}{2}\end{gathered}$}
+  \RightLabel{$\pi_k'$}
+  \DeduceC{$\lfalse$}
+  \RightLabel{$\lfalse_I$}
+  \UnaryInfC{$\num{m}<a$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\Discharge{\num{m} < a}{2}$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \insertBetweenHyps{\hspace{-.1em}}
+  \doubleLine
+  \QuinaryInfC{$\num{m} < a$}
+  \AxiomC{}
+  \RightLabel{$\rho_1$}
+  \DeduceC{$\ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\land}
+    \insertBetweenHyps{\hspace{-.1em}}
+  \BinaryInfC{$\num{m}
+    < a \land \ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\exists}
+  \UnaryInfC{$\exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$\OPrf(a, \gn{!R}) \lif \exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \RightLabel{\Intro\forall}
+  \UnaryInfC{$\forall x(\OPrf(x, \gn{!R}) \lif \exists z(z
+    < x \land \ORefut(z, \gn{!R})))$}
+  \DeduceC{$\lnot\exists x(\OPrf(x, \gn{!R}) \land \forall z(z
+    < x \lif \lnot \ORefut(z, \gn{!R})))$}
+\end{prooftree}
+em que $\pi_k'$ é a !!{derivation}
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\pi_k$}
+  \DeduceC{$\lnot \OPrf(\num{k}, \gn{!R})$}
+  \AxiomC{$a = \num{k}$}
+  \AxiomC{$\OPrf(a, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\OPrf(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+e $\lambda_2$ é
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_3$}
+  \DeduceC{$\begin{gathered}[b](a < \num{m} \lor {}\\a = \num{m}) \lor {}\\ \num{m} < a\end{gathered}$}
+
+  \AxiomC{$\Discharge{a < \num{m}}{3}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]a = \num{0} \lor \dots \lor {}\\
+  a = \num{m-1}\end{gathered}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  \AxiomC{$\Discharge{a = \num{m}}{3}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+  
+  \AxiomC{$\Discharge{\num{m} < a}{3}$}
+  \doubleLine
+  \RightLabel{$\Intro\lor^*$}
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  %\insertBetweenHyps{\hskip 5pt}
+  \doubleLine
+  \DischargeRule{$\Elim\lor^2$}{3}
+  \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
+\end{prooftree}
+(A !!{derivation} $\lambda_3$ existe pelo
+\olref[inc][req][min]{lem:trichotomy}. Abreviamos o uso repetido de
+$\Intro\lor$ por $\Intro\lor^*$ e o uso duplo de $\Elim\lor$ para
+derivar $a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$ a partir de
+$(a < \num{m} \lor a = \num{m}) \lor \num{m} < a$ como $\Elim\lor^2$.)
+\end{proof}
+
+\OLEndChapterHook
+
+

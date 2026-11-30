@@ -17,7 +17,7 @@
   \olref[red-alt]{sec}.
 \end{editorial}
 
-Mostramos $\Pow{\PosInt}$ como !!{nonenumerable} por um argumento de diagonalização.
+Mostramos que $\Pow{\PosInt}$ é !!{nonenumerable} por um argumento de diagonalização.
 Já tínhamos uma prova de que $\Bin^\omega$, o conjunto de todas as
 sequências infinitas de $0$s e $1$s, é !!{nonenumerable}. Eis
 outra maneira de provar que $\Pow{\PosInt}$ é !!{nonenumerable}:
@@ -47,8 +47,8 @@ pode usar~$g$ para transformar uma enumeração de~$A$ em uma de~$B$.
 Suponha que $\Pow{\PosInt}$ fosse !!{enumerable}, e portanto que
 há uma enumeração dele, $Z_{1}$, $Z_{2}$, $Z_{3}$, \dots
 
-Defina a função $f \colon \Pow{\PosInt} \to \Bin^\omega$ fazendo
-$f(Z)$ ser a sequência $s_{k}$ tal que $s_{k}(n) = 1$ sse $n \in Z$,
+Defina a função $f \colon \Pow{\PosInt} \to \Bin^\omega$ tomando como
+$f(Z)$ a sequência $s_{k}$ tal que $s_{k}(n) = 1$ sse $n \in Z$,
 e $s_k(n) = 0$ caso contrário. Isso define claramente uma função, já que
 sempre que $Z \subseteq \PosInt$, qualquer $n \in \PosInt$ ou é
 !!a{element} de $Z$ ou não é. Por exemplo, o conjunto $2\PosInt = \{2,
@@ -57,7 +57,7 @@ $010101\dots$, o conjunto vazio é mapeado para $0000\dots$ e o conjunto
 $\PosInt$ para $1111\dots$.
 
 Também é !!{surjective}: toda sequência de $0$s e $1$s corresponde
-a algum conjunto de inteiros positivos, nomeadamente aquele que tem como
+a algum conjunto de inteiros positivos, a saber, aquele que tem como
 membros os inteiros correspondentes às posições onde a sequência
 tem~$1$s. Mais precisamente, suponha $s \in \Bin^\omega$. Defina $Z
 \subseteq \PosInt$ por:
@@ -90,7 +90,7 @@ que mapeia uma sequência de $0$s e $1$s para seu primeiro !!{element}. Ela
 é !!{surjective}, porque algumas sequências começam com $0$ e outras começam
 com $1$. Mas $\Bin$ é finito.) Note também que a função~$f$ deve
 ser !!{surjective}, caso contrário o argumento não se sustenta:
-$f(x_1)$, $f(x_2)$, \dots{} não estariam garantidos de incluir
+não haveria então garantia de que $f(x_1)$, $f(x_2)$, \dots{} incluíssem
 todos os !!{element}s de~$B$. Por exemplo,
 \[
 h(n) = \underbrace{000\dots0}_{\text{$n$ $0$s}}
@@ -125,7 +125,7 @@ de enumerar $\Bin^\omega$ a enumerar~$Q$).
 
 \begin{prob}
 Seja $S$ o conjunto de todas as funções !!{surjective}s do conjunto dos
-inteiros positivos para o conjunto \{0,1\}, isto é, $S$ consiste de todas as
+inteiros positivos para o conjunto \{0,1\}, i.e., $S$ consiste de todas as
 !!{surjective}s~$f\colon \PosInt \to \Bin$. Mostre que $S$ é
 !!{nonenumerable}.
 \end{prob}

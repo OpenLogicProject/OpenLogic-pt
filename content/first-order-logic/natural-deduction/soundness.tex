@@ -14,9 +14,9 @@
 
 \begin{explain}
 Um sistema de !!{derivation}, como a dedução natural, é \emph{correto}
-se não pode derivar coisas que de fato não seguem.  A correção é
+se não pode !!{derivar} coisas que não seguem de fato.  A correção é
 assim uma espécie de propriedade de segurança garantida para sistemas de
-!!{derivation}. Dependendo de qual propriedade da Teoria da Prova está em
+!!{derivation}. Dependendo de qual propriedade prova-teorética está em
 questão, gostaríamos de saber, por exemplo, que
 \begin{enumerate}
 \item toda !!{sentence} !!{derivable} é \iftag{FOL}{válida}{uma tautologia};
@@ -26,7 +26,7 @@ questão, gostaríamos de saber, por exemplo, que
 \end{enumerate}
 Estas são propriedades importantes de um sistema de !!{derivation}. Se
 alguma delas não vale, o sistema de !!{derivation} é deficiente---ele
-!!{derive} demais.  Consequentemente, estabelecer a correção de um
+!!{derivaria} demais.  Consequentemente, estabelecer a correção de um
 sistema de !!{derivation} é da maior importância.
 \end{explain}
 
@@ -38,11 +38,11 @@ $\Gamma$, então $\Gamma \Entails !A$.
 
 \begin{proof}
 Seja $\delta$ uma !!{derivation} de $!A$. Procedemos por
-indução no número de inferências em~$\delta$.
+indução sobre o número de inferências em~$\delta$.
 
-Para a base da indução, mostramos a afirmação quando o número de
-inferências é~$0$. Neste caso, $\delta$ consiste apenas de uma única
-!!{sentence}~$!A$, isto é, uma hipótese. Essa hipótese é
+Para a base da indução, mostramos a alegação\ntrad{alegacao} quando o número de
+inferências é~$0$. Neste caso, $\delta$ consiste apenas em uma única
+!!{sentence}~$!A$, i.e., uma hipótese. Essa hipótese é
 !!{undischarged}, pois hipóteses só podem ser !!{discharged}s por
 inferências, e não há inferências.  Assim, qualquer
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
@@ -50,15 +50,15 @@ que satisfaz todas as hipóteses !!{undischarged}s da prova
 também satisfaz~$!A$.
 
 Agora o passo indutivo. Suponha que $\delta$ contém~$n$
-inferências. A(s) premissa(s) da inferência mais baixa são !!{derive}das
+inferências. A(s) premissa(s) da inferência mais abaixo são !!{derivada}s
 usando sub-!!{derivation}s, cada uma das quais contém menos de~$n$
-inferências.  Assumimos a hipótese de indução: as premissas da
-inferência mais baixa seguem das hipóteses !!{undischarged}s das
+inferências.  Supomos a hipótese de indução: as premissas da
+inferência mais abaixo seguem das hipóteses !!{undischarged}s das
 sub-!!{derivation}s que terminam nessas premissas.  Temos que mostrar
 que a conclusão~$!A$ segue das hipóteses !!{undischarged}s
 de toda a prova.
 
-Distinguimos casos de acordo com o tipo da inferência mais baixa.
+Distinguimos casos de acordo com o tipo da inferência mais abaixo.
 Primeiro, consideramos as possíveis inferências com apenas uma premissa.
 
 \begin{enumerate}
@@ -71,20 +71,20 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \DischargeRule{\Intro{\lnot}}{n}
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
-  Pela hipótese de indução, $\lfalse$ segue das hipóteses
+  Pela hipótese indutiva, $\lfalse$ segue das hipóteses
   !!{undischarged}s $\Gamma \cup \{!A\}$ de~$\delta_1$. Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$. Suponha por redução ao
   absurdo que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mas
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, isto é,
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, i.e.,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Isto significaria que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$. Isto é
-  contrário à nossa hipótese de indução. Logo,
+  contrário à nossa hipótese indutiva. Logo,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$.
 
 \item A última inferência é \Elim{\land}: há duas variantes: $!A$
-  ou $!B$ pode ser inferido da premissa $!A \land !B$. Considere o
+  ou $!B$ pode ser inferida da premissa $!A \land !B$. Considere o
   primeiro caso. A !!{derivation}~$\delta$ tem este aspecto:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -93,21 +93,21 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  Pela hipótese de indução, $!A \land !B$ segue das
+  Pela hipótese indutiva, $!A \land !B$ segue das
   hipóteses !!{undischarged}s~$\Gamma$ de~$\delta_1$. Considere
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}. Precisamos
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Suponha
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Pela nossa hipótese
-  de indução ($\Gamma \Entails !A \land !B$), sabemos que
+  indutiva ($\Gamma \Entails !A \land !B$), sabemos que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$. Por definição,
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ se, e somente se,
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ sse
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ e
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$.  (O caso em que $!B$ é
-  inferido de $!A \land !B$ é tratado de forma similar.)
+  inferida de $!A \land !B$ é tratado de forma similar.)
   
 \item A última inferência é \Intro{\lor}: há duas variantes: $!A
-  \lor !B$ pode ser inferido da premissa~$!A$ ou da
+  \lor !B$ pode ser inferida da premissa~$!A$ ou da
   premissa~$!B$. Considere o primeiro caso. A !!{derivation} tem a forma
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -116,19 +116,19 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \RightLabel{\Intro{\lor}}
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
-  Pela hipótese de indução, $!A$ segue das hipóteses
+  Pela hipótese indutiva, $!A$ segue das hipóteses
   !!{undischarged}s~$\Gamma$ de~$\delta_1$.  Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Precisamos
   mostrar que, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$. Suponha
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$; então
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, pois $\Gamma \Entails !A$ (a
-  hipótese de indução). Logo também deve ser o caso que
+  hipótese indutiva). Logo também deve ser o caso que
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$.  (O caso em que $!A
-  \lor !B$ é inferido de~$!B$ é tratado de forma similar.)
+  \lor !B$ é inferida de~$!B$ é tratado de forma similar.)
   
-\item A última inferência é \Intro{\lif}: $!A \lif !B$ é inferido
-  de uma subprova com hipótese~$!A$ e conclusão~$!B$, isto é,
+\item A última inferência é \Intro{\lif}: $!A \lif !B$ é inferida
+  de uma subprova com hipótese~$!A$ e conclusão~$!B$, i.e.,
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
     \RightLabel{$\delta_1$}
@@ -136,19 +136,19 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
     \DischargeRule{\Intro{\lif}}{n}
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
-  Pela hipótese de indução, $!B$ segue das hipóteses
-  !!{undischarged}s de~$\delta_1$, isto é, $\Gamma \cup \{!A\} \Entails
+  Pela hipótese indutiva, $!B$ segue das hipóteses
+  !!{undischarged}s de~$\delta_1$, i.e., $\Gamma \cup \{!A\} \Entails
   !B$. Considere
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. As
   hipóteses !!{undischarged}s de~$\delta$ são apenas $\Gamma$, pois
-  $!A$ é descartada na última inferência. Precisamos mostrar que
+  $!A$ é descarregada na última inferência. Assim, precisamos mostrar que
   $\Gamma \Entails !A \lif !B$.  Por redução ao absurdo, suponha que para alguma
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ mas
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$. Assim,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ e
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. Mas por hipótese, $!B$ é uma
-  consequência de $\Gamma \cup \{!A\}$, isto é,
+  consequência de $\Gamma \cup \{!A\}$, i.e.,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, o que é uma contradição. Logo,
   $\Gamma \Entails !A \lif !B$.
 
@@ -162,7 +162,7 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   \end{prooftree}
   Pela hipótese de indução, $\Gamma \Entails \lfalse$. Temos que mostrar
   que $\Gamma \Entails !A$. Suponha o contrário; então para
-  algum~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ temos
+  alguma~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ temos
     $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ e
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. Mas sempre temos
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$, de modo que isto
@@ -187,33 +187,33 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   é !!a{sentence}, isto significa que temos que mostrar que para toda
   atribuição de variáveis~$s$, $\Sat{M}{!A(x)}[s]$
   (\olref[syn][ass]{prop:sat-quant}). Como $\Gamma$ consiste inteiramente
-  em sentenças, $\Sat{M}{!B}[s]$ para todo $!B \in \Gamma$ por
+  em sentenças, $\Sat{M}{!B}[s]$ para todo $!B \in \Gamma$ pela
   \olref[syn][sat]{defn:satisfaction}.  Seja $\Struct{M'}$ como
   $\Struct{M}$, exceto que $\Assign{a}{M'} = s(x)$.  Como $a$ não
-  ocorre em~$\Gamma$, $\Sat{M'}{\Gamma}$ por
+  ocorre em~$\Gamma$, $\Sat{M'}{\Gamma}$ pelo
   \olref[syn][ext]{cor:extensionality-sent}. Como $\Gamma \Entails
   !A(a)$, $\Sat{M'}{!A(a)}$.  Como $!A(a)$ é !!a{sentence},
-  $\Sat{M'}{!A(a)}[s]$ por
-  \olref[syn][ass]{prop:sentence-sat-true}. $\Sat{M'}{!A(x)}[s]$ se, e somente se,
-  $\Sat{M'}{!A(a)}$ por \olref[syn][ext]{prop:ext-formulas} (lembre que
+  $\Sat{M'}{!A(a)}[s]$ pela
+  \olref[syn][ass]{prop:sentence-sat-true}. $\Sat{M'}{!A(x)}[s]$ sse
+  $\Sat{M'}{!A(a)}$ pela \olref[syn][ext]{prop:ext-formulas} (lembre que
   $!A(a)$ é apenas $\Subst{!A(x)}{a}{x}$). Assim,
-  $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, por
+  $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, pela
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Mas $s$
-  foi uma atribuição de variáveis arbitrária, de modo que
+  era uma atribuição de variáveis arbitrária, de modo que
   $\Sat{M}{\lforall[x][!A(x)]}$.
   
 \item A última inferência é \Intro{\lexists}: Exercício.
 
-\item A última inferência é \Elim{\forall}: Exercício.
+\item A última inferência é \Elim{\lforall}: Exercício.
 }{}
 \end{enumerate}
 
 Agora consideremos as possíveis inferências com várias premissas:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, e
-  \Elim{\lexists}}{e \Elim{\lif}}.
+\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, \Elim{\lnot} e
+  \Elim{\lexists}}{\Elim{\lif} e \Elim{\lnot}}.
 \begin{enumerate}
 
-\item A última inferência é \Intro{\land}. $!A \land !B$ é inferido
+\item A última inferência é \Intro{\land}. $!A \land !B$ é inferida
   das premissas $!A$ e $!B$ e $\delta$ tem a forma
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
@@ -237,11 +237,11 @@ Agora consideremos as possíveis inferências com várias premissas:
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, pois $\Gamma_1 \Entails !A$, e
   como $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_2}$,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, pois $\Gamma_2 \Entails
-  !B$. Juntas, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
+  !B$. Em conjunto, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
   
 \item A última inferência é \Elim{\lor}: Exercício.
 
-\item A última inferência é \Elim{\lif}. $!B$ é inferido das
+\item A última inferência é \Elim{\lif}. $!B$ é inferida das
   premissas $!A \lif !B$ e~$!A$. A !!{derivation}~$\delta$ tem este aspecto:
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
@@ -278,13 +278,13 @@ Agora consideremos as possíveis inferências com várias premissas:
 
 \tagprob{FOL}
 \begin{prob}
-Complete a prova de \olref[fol][ntd][sou]{thm:soundness}.
+Complete a prova do \olref[fol][ntd][sou]{thm:soundness}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Complete a prova de \olref[pl][ntd][sou]{thm:soundness}.
+Complete a prova do \olref[pl][ntd][sou]{thm:soundness}.
 \end{prob}
 \tagendprob
 
@@ -300,15 +300,15 @@ Se $\Gamma$ é satisfatível, então é consistente.
 
 \begin{proof}
 Provamos a contrapositiva.  Suponha que $\Gamma$ não é consistente.
-Então $\Gamma \Proves \lfalse$, isto é, há uma !!{derivation} de
-$\lfalse$ a partir de hipóteses !!{undischarged}s em~$\Gamma$. Por
+Então $\Gamma \Proves \lfalse$, i.e., há uma !!{derivation} de
+$\lfalse$ a partir de hipóteses !!{undischarged}s em~$\Gamma$. Pelo
 \olref{thm:soundness}, qualquer
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
 que satisfaz $\Gamma$ deve satisfazer $\lfalse$.  Como
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ para toda
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
 nenhuma \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} pode satisfazer $\Gamma$,
-isto é, $\Gamma$ não é satisfatível.
+i.e., $\Gamma$ não é satisfatível.
 \end{proof}
 
 \end{document}

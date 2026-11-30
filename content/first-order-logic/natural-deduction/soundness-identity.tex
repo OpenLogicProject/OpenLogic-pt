@@ -17,11 +17,11 @@ A dedução natural com regras para $\eq$ é correta.
 \begin{proof}
 Qualquer !!{formula} da forma $\eq[t][t]$ é válida, pois
 para toda !!{structure}~$\Struct M$, $\Sat{M}{\eq[t][t]}$. (Note que
-assumimos que o termo $t$ é fechado, isto é, não contém variáveis,
+supomos que o termo $t$ é fechado, i.e., não contém variáveis,
 de modo que as atribuições de variáveis são irrelevantes).
 
-Suponha que a última inferência em uma !!{derivation} é \Elim{\eq},
-isto é, a !!{derivation} tem a seguinte forma:
+Suponha que a última inferência em !!a{derivation} é \Elim{\eq},
+i.e., a !!{derivation} tem a seguinte forma:
 \begin{prooftree}
   \AxiomC{$\Gamma_1$}
   \RightLabel{$\delta_1$}
@@ -32,15 +32,15 @@ isto é, a !!{derivation} tem a seguinte forma:
   \RightLabel{\Elim{\eq}}
   \BinaryInfC{$!A(t_2)$}
 \end{prooftree}
-As premissas $\eq[t_1][t_2]$ e $!A(t_1)$ são !!{derive}das a partir de
+As premissas $\eq[t_1][t_2]$ e $!A(t_1)$ são derivadas a partir de
 hipóteses !!{undischarged}s~$\Gamma_1$ e $\Gamma_2$, respectivamente.
 Queremos mostrar que $!A(t_2)$ segue de $\Gamma_1 \cup \Gamma_2$.
 Considere uma !!{structure}~$\Struct{M}$ com $\Sat{M}{\Gamma_1 \cup
   \Gamma_2}$. Pela hipótese de indução, $\Sat{M}{!A(t_1)}$ e
 $\Sat{M}{\eq[t_1][t_2]}$. Portanto, $\Value{t_1}{M} = \Value{t_2}{M}$. Seja
-$s$ qualquer atribuição de variáveis e $m = \Value{t_1}{M} = \Value{t_2}{M}$. Por
-\olref[fol][syn][ext]{prop:ext-formulas}, $\Sat{M}{!A(t_1)}[s]$ se, e somente se,
-$\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ se, e somente se, $\Sat{M}{!A(t_2)}[s]$. Como
+$s$ qualquer atribuição de variáveis e $m = \Value{t_1}{M} = \Value{t_2}{M}$. Pela
+\olref[fol][syn][ext]{prop:ext-formulas}, $\Sat{M}{!A(t_1)}[s]$ sse
+$\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ sse $\Sat{M}{!A(t_2)}[s]$. Como
 $\Sat{M}{!A(t_1)}$, temos $\Sat{M}{!A(t_2)}$.
 \end{proof}
 

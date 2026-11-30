@@ -17,7 +17,7 @@ com a ordem de execução de certas inferências. Em geral, ajuda tentar
 cuidar primeiro das regras sujeitas à condição de variável própria
 (elas ficarão mais abaixo na prova finalizada).
 
-Vamos ver como daríamos !!a{derivation} de !!{formula}
+Vamos ver como daríamos !!a{derivation} da !!{formula}
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$.
 Começando como de costume, escrevemos
 \begin{prooftree}
@@ -36,7 +36,7 @@ Como não há uma regra óbvia para aplicar a $\lnot \lforall[x][!A(x)]$,
 prosseguiremos montando a !!{derivation} de modo que possamos usar a
 regra \Elim{\lexists}. Aqui devemos prestar atenção à condição de
 variável própria e escolher uma constante que não apareça em
-$\lexists[x][!A(x)]$ nem em quaisquer suposições das quais ela
+$\lexists[x][\lnot !A(x)]$ nem em quaisquer hipóteses das quais esta
 dependa. (Como, no entanto, nenhum !!{constant} aparece, qualquer
 escolha servirá.)
 \begin{prooftree}
@@ -50,8 +50,8 @@ escolha servirá.)
 \end{prooftree}
 Para derivar $\lnot \lforall[x][!A(x)]$, tentaremos usar a regra
 \Intro{\lnot}: isso exige que derivemos uma contradição, possivelmente
-usando $\lforall[x][!A(x)]$ como suposição adicional. É claro que essa
-contradição pode envolver a suposição $\lnot !A(a)$, que será
+usando $\lforall[x][!A(x)]$ como hipótese adicional. É claro que essa
+contradição pode envolver a hipótese $\lnot !A(a)$, que será
 descarregada pela inferência \Elim{\lexists}. Podemos montá-la da
 seguinte forma:
 \begin{prooftree}
@@ -89,18 +89,18 @@ continuar usando~$a$ para chegarmos a uma contradição.
 É importante, especialmente ao lidar com quantificadores, verificar com
 cuidado neste ponto que a condição de variável própria não foi
 violada. Como a única regra que aplicamos sujeita à condição de
-variável própria foi \Elim{\exists}, e a variável própria~$a$ não
-ocorre em nenhuma suposição da qual dependa, esta é uma
+variável própria foi \Elim{\lexists}, e a variável própria~$a$ não
+ocorre em nenhuma hipótese da qual dependa, esta é uma
 !!{derivation} correta.
 \end{ex}
 
 \begin{ex}
 Às vezes podemos derivar !!a{formula} a partir de outras !!{formula}s.
-Nesses casos, podemos ter suposições não descarregadas. É
-importante acompanhar nossas suposições, bem como o objetivo final.
+Nesses casos, podemos ter hipóteses não descarregadas. É
+importante acompanhar nossas hipóteses, bem como o objetivo final.
 
-Vamos ver como daríamos !!a{derivation} de !!{formula}
-$\lexists[x][!C(x,b)]$ a partir das suposições $\lexists[x][(!A(x) 
+Vamos ver como daríamos !!a{derivation} da !!{formula}
+$\lexists[x][!C(x,b)]$ a partir das hipóteses $\lexists[x][(!A(x) 
 \land !B(x))]$ e $\lforall[x][(!B(x) \lif !C(x,b))]$.
 Começando como de costume, escrevemos a conclusão na parte
 inferior.
@@ -110,7 +110,7 @@ inferior.
 \end{prooftree}
 
 Temos duas premissas com as quais trabalhar. Para usar a primeira,
-isto é, tentar encontrar !!a{derivation} de $\lexists[x][!C(x, b)]$
+i.e., tentar encontrar !!a{derivation} de $\lexists[x][!C(x, b)]$
 a partir de $\lexists[x][(!A(x) \land !B(x))]$, usaríamos a regra
 \Elim{\lexists}. Como ela possui condição de variável própria,
 aplicaremos essa regra primeiro. Obtemos o seguinte:
@@ -121,10 +121,10 @@ aplicaremos essa regra primeiro. Obtemos o seguinte:
 \DischargeRule{\Elim{\lexists}}{1}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-As duas suposições com as quais estamos trabalhando compartilham~$!B$.
+As duas hipóteses com as quais estamos trabalhando compartilham~$!B$.
 Pode ser útil neste ponto aplicar \Elim{\land} para separar~$!B(a)$.
 \begin{prooftree}
-\AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}
+\AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) 
 \land !B(a)}{1}$}
 \RightLabel{\Elim{\land}}
@@ -134,7 +134,7 @@ Pode ser útil neste ponto aplicar \Elim{\land} para separar~$!B(a)$.
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-A segunda suposição com a qual temos de trabalhar
+A segunda hipótese com a qual temos de trabalhar
 é~$\lforall[x][(!B(x) \lif !C(x,b))]$. Como não há condição de
 variável própria, podemos instanciar $x$ com o !!{constant}~$a$ usando
 \Elim{\lforall} para obter $!B(a) \lif !C(a, b)$. Agora temos tanto
@@ -175,14 +175,14 @@ nosso objetivo.
 \insertBetweenHyps{\hspace{-5em}}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-Como garantimos em cada etapa que as condições de variável própria
+Como garantimos em cada passo que as condições de variável própria
 não foram violadas, podemos estar confiantes de que esta é uma
 !!{derivation} correta.
 \end{ex}
 
 \begin{ex}
-Dê !!a{derivation} de !!{formula}
-$\lnot\lforall[x][!A(x)]$ a partir das suposições $\lforall[x][!A(x)] 
+Dê !!a{derivation} da !!{formula}
+$\lnot\lforall[x][!A(x)]$ a partir das hipóteses $\lforall[x][!A(x)] 
 \lif \lexists[y][!B(y)]$ e $\lnot\lexists[y][!B(y)]$.
 Começando como de costume, escrevemos a !!{formula} alvo na parte
 inferior.
@@ -191,7 +191,7 @@ inferior.
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
 A última linha da !!{derivation} é uma negação, então vamos tentar
-usar \Intro{\lnot}. Isso exigirá que descubramos como derivar uma
+usar \Intro{\lnot}. Isso exigirá que descubramos como !!{derivar} uma
 contradição.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lforall[x][!A(x)]}{1}$}
@@ -201,7 +201,7 @@ contradição.
 \end{prooftree}
 Até aqui, tudo bem. Podemos usar \Elim{\lforall}, mas não é óbvio se
 isso nos ajudará a alcançar nosso objetivo. Em vez disso, vamos usar
-uma de nossas suposições. $\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$
+uma de nossas hipóteses. $\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$
 junto com $\lforall[x][!A(x)]$ nos permitirá usar a regra \Elim{\lif}.
 \begin{prooftree}
 \AxiomC{$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$}
@@ -212,7 +212,7 @@ junto com $\lforall[x][!A(x)]$ nos permitirá usar a regra \Elim{\lif}.
 \DischargeRule{\Intro{\lnot}}{1}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-Agora temos uma suposição final com a qual trabalhar, e parece que
+Agora temos uma hipótese final com a qual trabalhar, e parece que
 isso nos ajudará a chegar a uma contradição usando \Elim{\lnot}.
 \begin{prooftree}
 \AxiomC{$\lnot\lexists[y][!B(y)]$}
@@ -249,7 +249,7 @@ Dê !!{derivation}s que mostrem o seguinte:
 \item $(\lforall[x][!A(x)] \lif !B) \Proves \lexists[y][(!A(y) \lif !B)]$.
 \item $\Proves \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$.
 \end{enumerate}
-(Todas exigem a regra $\FalseCl$~.)
+(Todas exigem a regra~$\FalseCl$.)
 \end{prob}
 
 \end{document}

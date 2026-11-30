@@ -11,12 +11,12 @@
 \olsection{Modelos e Teorias}
 
 Uma vez que definimos a sintaxe e a semântica da lógica de primeira
-ordem, podemos trabalhar investigando as propriedades de
+ordem, podemos pôr mãos à obra e investigar as propriedades de
 !!{structure}s e as noções semânticas. Também podemos definir sistemas
 de !!{derivation} e investigá-los.  Para um conjunto de
 !!{sentence}s, podemos perguntar: quais !!{structure}s tornam todas as
 !!{sentence}s desse conjunto verdadeiras?  Dado um conjunto de
-!!{sentence}s~$\Gamma$, uma !!{structure}~$\Struct{M}$ que as satisfaz
+!!{sentence}s~$\Gamma$, !!a{structure}~$\Struct{M}$ que as satisfaz
 é chamada de \emph{modelo de~$\Gamma$}.  Podemos começar
 de~$\Gamma$ e tentar encontrar seus modelos---como eles são? Quão
 grandes ou pequenos precisam ser? Mas também podemos começar com uma
@@ -27,15 +27,15 @@ somente elas, são verdadeiras nelas? Esses tipos de questões são o
 domínio da \emph{teoria dos modelos}.  Elas também fundamentam o
 \emph{método axiomático}: descrever uma coleção de !!{structure}s por
 um conjunto de !!{sentence}s, os axiomas de uma teoria. Isso é possível
-pela observação de que exatamente aquelas !!{sentence}s que são consequência
-na lógica de primeira ordem dos axiomas são verdadeiras em todos os
+pela observação de que exatamente aquelas !!{sentence}s que, na lógica
+de primeira ordem, são consequência dos axiomas são verdadeiras em todos os
 modelos dos axiomas.
 
 Como exemplo muito simples, considere pré-ordens. Uma pré-ordem é uma
 relação~$R$ sobre algum conjunto~$A$ que é reflexiva e transitiva.
-Um conjunto~$A$ com uma relação binária $R \subseteq A \times A$ sobre
+Um conjunto~$A$ com uma relação de dois lugares $R \subseteq A \times A$ sobre
 ele é exatamente o que precisaríamos para dar uma !!{structure} para uma
-linguagem de primeira ordem com um único símbolo de predicado de dois
+linguagem de primeira ordem com um único símbolo de relação de dois
 lugares~$\Obj P$: definiríamos $\Domain{M} = A$ e $\Assign{\Obj P}{M} =
 R$.  Como $R$~é uma pré-ordem, é reflexiva e transitiva, e podemos
 encontrar um conjunto~$\Gamma$ de !!{sentence}s da lógica de primeira
@@ -47,15 +47,15 @@ ordem que diz isso:
 Estas !!{sentence}s são apenas as simbolizações de ``para todo~$x$,
 $Rxx$'' ($R$ é reflexiva) e ``sempre que $Rxy$ e $Ryz$, então também
 $Rxz$'' ($R$ é transitiva). Vemos que uma !!{structure}~$\Struct{M}$
-é um modelo dessas duas !!{sentence}s~$\Gamma$ se, e somente se, $R$
-(isto é, $\Assign{\Obj P}{M}$), é uma pré-ordem sobre~$A$ (isto é,
+é um modelo dessas duas !!{sentence}s~$\Gamma$ sse $R$
+(i.e., $\Assign{\Obj P}{M}$), é uma pré-ordem sobre~$A$ (i.e.,
 $\Domain{M}$). Em outras palavras, os modelos de $\Gamma$ são
 exatamente as pré-ordens. Qualquer propriedade de todas as pré-ordens
 que possa ser expressa na linguagem de primeira ordem apenas com~$\Obj P$
 como !!{predicate} (como reflexividade e transitividade acima), é
 consequência das duas !!{sentence}s em~$\Gamma$ e vice-versa.  Assim,
-qualquer coisa que possamos provar sobre modelos de~$\Gamma$ provamos
-sobre todas as pré-ordens.
+qualquer coisa que possamos provar sobre modelos de~$\Gamma$ teremos
+provado sobre todas as pré-ordens.
 
 Para qualquer teoria particular e classe de modelos (como $\Gamma$ e
 todas as pré-ordens), haverá questões interessantes sobre o que pode ser

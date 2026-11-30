@@ -1,0 +1,41 @@
+O \textbf{cálculo lambda} é um dos primeiros modelos de computação. Sua
+sintaxe é muito simples: os $\lambd$-termos são gerados indutivamente a partir de
+variáveis $x$, $y$, \dots{} e constantes $f$, $g$, \dots{} pelas
+operações de \textbf{aplicação} e \textbf{abstração lambda}. Se
+$M$ e~$N$ são $\lambd$-termos, então a aplicação de $M$ a~$N$,
+$(MN)$, é um termo. E se $N$ é um termo e $x$ uma variável, então
+$\lambd[x][M]$ é um termo. Intuitivamente, os termos do cálculo lambda
+representam funções. Um termo de aplicação ($MN)$ representa o resultado
+de aplicar a função $M$ a~$N$. E se $M$ é um termo, então
+$\lambd[x][M]$ é a função de~$x$ especificada por~$M$. Em
+$\lambd[x][M]$, toda ocorrência de~$x$ é ligada por $\lambd[x]$ de
+modo muito semelhante ao que acontece em, digamos, $\lforall[x][A]$.
+
+Termos lambda da forma $(\lambd[x][M])N$ podem ser simplificados para
+$\Subst{M}{N}{x}$ substituindo toda ocorrência livre de~$x$ em~$M$
+por~$N$. Passos sucessivos de simplificação geram a noção de
+(\textbf{$\beta$-redução}). Escrevemos $M \red N$ para dizer que $M$
+pode ser simplificado para~$N$ em um número finito de passos. Um termo que
+não pode ser $\beta$-reduzido a outro é chamado de \textbf{forma normal}.
+A \textbf{forma normal} de um termo é única, se existe. (Isso
+segue da \textbf{propriedade de Church-Rosser}.) Nem todo termo
+se reduz a uma forma normal.
+
+Podemos tomar $\lambd$-termos especiais para representar os números naturais.
+O \textbf{numeral de Church}~$\num{n}$ para~$n$ é o termo
+$\lambd[x][f^n(x)]$, em que $f^n(x)$ representa $(f(f(\dots(f x))))$ com
+$n$ ocorrências de~$f$. Usando esses numerais, podemos definir quando uma
+função~$h\colon \Nat \to \Nat$ é \textbf{$\lambd$-definível},
+a saber, quando há um termo~$H$ tal que $(H\, \num{n})$
+se $\beta$-reduz à forma normal~$\num{m}$ sempre que $h(n) = m$.
+Usando \textbf{Currying}, é possível estender essa definição a
+funções de mais de um argumento.
+
+Verifica-se que as funções $\lambd$-definíveis são exatamente as
+funções recursivas parciais. Isso é provado mostrando que as
+funções iniciais $\Zero$, $\Succ$ e~$\Proj{i}{j}$ são
+$\lambd$-definíveis e que, além disso, as funções $\lambd$-definíveis
+são fechadas sob composição, recursão primitiva e
+minimização ilimitada. Isso mostra que todas as funções recursivas parciais
+são $\lambd$-definíveis. Usando a codificação de $\lambd$-termos, pode-se mostrar
+a conversa\ntrad{conversa}, que toda função $\lambd$-computável é recursiva parcial.

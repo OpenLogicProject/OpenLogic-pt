@@ -32,10 +32,10 @@ Começando como de costume, escrevemos
 \AxiomC{}
 \UnaryInf$\lexists[x][\lnot !A(x)] \fCenter \lnot \lforall[x][!A(x)]$
 \end{prooftree}
-Poderíamos executar a regra \LeftR{\exists} ou a regra \RightR{\lnot}.
-Como a regra \LeftR{\exists} está sujeita à condição de variável
-própria, é uma boa ideia cuidar dela mais cedo do que mais
-tarde, então faremos essa primeiro.
+Poderíamos executar a regra \LeftR{\lexists} ou a regra \RightR{\lnot}.
+Como a regra \LeftR{\lexists} está sujeita à condição de variável
+própria, é uma boa ideia cuidar dela o quanto antes, então
+faremos essa primeiro.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ \lnot !A(a) \fCenter \lnot \lforall[x][!A(x)]$
@@ -55,9 +55,9 @@ Aplicando as regras \LeftR{\lnot} e \RightR{\lnot} de trás para frente, obtemos
 \RightLabel{\LeftR{\lexists}}
 \UnaryInf$ \lexists[x] \lnot !A(x) \fCenter \lnot \lforall[x] !A(x)$
 \end{prooftree}
-Neste ponto, nossa única opção é executar a regra \LeftR{\forall}.
+Neste ponto, nossa única opção é executar a regra \LeftR{\lforall}.
 Como essa regra não está sujeita à restrição de variável própria,
-estamos livres. Lembre-se, queremos tentar obter um sequente
+estamos a salvo. Lembre-se, queremos tentar obter um sequente
 inicial (da forma $!A(a) \Sequent !A(a)$), então devemos escolher $a$
 como nosso argumento para $!A$ ao aplicarmos a regra.
 \begin{prooftree}
@@ -73,10 +73,10 @@ como nosso argumento para $!A$ ao aplicarmos a regra.
 \RightLabel{\LeftR{\lexists}}
 \UnaryInf$ \lexists[x][ \lnot !A(x)] \fCenter \lnot \lforall[x][!A(x)]$
 \end{prooftree}
-É importante, especialmente ao lidar com quantificadores, verificar com
-cuidado neste ponto que a condição de variável própria não foi
+É importante, especialmente ao lidar com quantificadores, verificar
+novamente neste ponto que a condição de variável própria não foi
 violada. Como a única regra que aplicamos sujeita à condição de
-variável própria foi \LeftR{\exists}, e a variável própria~$a$
+variável própria foi \LeftR{\lexists}, e a variável própria~$a$
 não ocorre em seu sequente inferior (o sequente final), esta é uma
 !!{derivation} correta.
 \end{ex}

@@ -1,0 +1,207 @@
+% Part: proof-theory
+% Chapter: proof-search
+% Section: tableaux
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pt]{pt}{ps}{tab}
+
+\olsection{Tableaux}
+
+Os sistemas de tableaux são sistemas de !!{proof} estreitamente
+relacionados aos cálculos de sequentes e particularmente adequados à
+busca de provas, tanto à mão quanto em implementações de software.
+Em vez de construir árvores de sequentes, nos tableaux !!a{proof} é uma
+árvore de !!{formula}s. No entanto, ao contrário da dedução natural, as
+regras refletem as do cálculo de sequentes. Uma !!{proof} por tableau é,
+em essência, uma busca explícita por um modelo. Por isso, os tableaux às
+vezes são chamados de tableaux \emph{semânticos} ou também de
+\emph{árvores de verdade}.
+
+Um tableau \emph{assinado} é uma árvore de !!{formula}s assinadas,
+que podem ter a forma $\sFmla{\True}{!A}$ ou $\sFmla{\False}{!A}$. As
+árvores crescem para baixo. Elas começam com !!{formula}s que especificam
+aquilo de que queremos !!a{proof}. P.ex., para !!a{proof} de um sequente
+$!A, !B \Sequent !C, !D$, o tableau começaria com $\sFmla{\True}{!A},
+\sFmla{\True}{!B}, \sFmla{\False}{!C}, \sFmla{\False}{!D}$.
+!!^a{structure} que torna $!A$ e~$!B$ verdadeiras e $!C$ e~$!D$ falsas
+é !!a{structure} que mostra que $!A, !B \Sequent !C, !D$ não é
+válido. 
+
+Um nó folha (o mais abaixo) do tableau pode ser estendido por regras de
+extensão de ramo, que acrescentam outros nós ao mesmo ramo ou acrescentam
+dois nós irmãos abaixo dele, dividindo o ramo em dois novos ramos. As
+regras podem ser aplicadas a qualquer !!{formula} assinada que esteja
+acima dele no mesmo ramo. As regras de extensão de ramo do sistema
+clássico de tableaux \Log{Tc} são dadas na \olref{tab:Tc}.
+
+\subfile{rules-Tc}
+
+Como você pode ver, as regras são simplesmente as de \Log{G3c} de cabeça
+para baixo, e os sinais $\True$ e $\False$ indicam, respectivamente, se
+!!a{formula} é principal no lado esquerdo ou direito de um sequente.
+
+Um ramo de um tableau é \emph{fechado} se contém tanto
+$\sFmla{\True}{!A}$ quanto $\sFmla{\False}{!A}$, ou contém
+$\sFmla{\True}{\lfalse}$. Se todos os ramos são fechados, dizemos que o
+tableau inteiro é fechado. Por exemplo, eis um tableau fechado para
+$!A \lor (!B \land !C) \Sequent (!A \lor !B) \land (!A \lor !C)$,
+i.e., que começa com
+$\sFmla{\True}{!A \lor (!B \land !C)}$ e
+$\sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}$:
+\begin{maxwidth}
+  \begin{tableau}{}
+  [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
+    just=\TAss, checked
+    [\sFmla{\False}{(\formula{A} \lor \formula{B}) \land
+        (\formula{A} \lor \formula{C})}, just=\TAss, checked
+      [\sFmla{\True}{\formula{A}}, just={\TRule{\True}{\lor}[1]}
+        [\sFmla{\False}{\formula{A} \lor \formula{B}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\False}{\formula{A}},
+            just={\TRule{\False}{\lor}[4]}
+            [\sFmla{\False}{\formula{B}},
+              just={\TRule{\False}{\lor}[4]}, close]
+          ]
+        ]
+        [\sFmla{\False}{\formula{A} \lor \formula{C}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\False}{\formula{A}},
+            just={\TRule{\False}{\lor}[4]}
+            [\sFmla{\False}{\formula{C}},
+              just={\TRule{\False}{\lor}[4]}, close]
+          ]
+        ]
+      ]
+      [\sFmla{\True}{\formula{B} \land \formula{C}},
+        just={\TRule{\True}{\lor}[1]}, checked
+        [\sFmla{\False}{\formula{A} \lor \formula{B}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\True}{\formula{B}},
+            just={\TRule{\True}{\land}[3]}, move by=2
+            [\sFmla{\True}{\formula{C}},
+              just={\TRule{\True}{\land}[3]}
+              [\sFmla{\False}{\formula{A}},
+                just={\TRule{\False}{\lor}[4]}
+                [\sFmla{\False}{\formula{B}},
+                  just={\TRule{\False}{\lor}[4]},close
+                ]
+              ]
+            ]
+          ]
+        ]
+        [\sFmla{\False}{\formula{A} \lor \formula{C}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\True}{\formula{B}},
+            just={\TRule{\True}{\land}[3]}, move by=2
+              [\sFmla{\True}{\formula{C}},
+                just={\TRule{\True}{\land}[3]}
+                [\sFmla{\False}{\formula{A}},
+                  just={\TRule{\False}{\lor}[4]}
+                  [\sFmla{\False}{\formula{C}},
+                  just={\TRule{\False}{\lor}[4]},close
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+\end{tableau}
+\end{maxwidth}
+
+As marcas de verificação indicam que a regra correspondente foi aplicada
+a !!a{formula} em todos os ramos abaixo dela. O símbolo~$\otimes$ indica
+que um ramo está fechado. Os números de linha após as regras indicam a
+quais !!{formula}s assinadas a regra é aplicada (a saber, à !!{formula}
+no mesmo ramo na linha indicada).
+
+A busca de provas é fácil em tableaux. Geramos um tableau em estágios.
+No estágio~$0$, simplesmente escreva as !!{formula}s iniciais no topo.
+No estágio~$n+1$, faça o seguinte para cada nó folha: encontre a
+primeira fórmula assinada não atômica (a mais acima) ainda não marcada
+como verificada que não seja da forma $\sFmla{\True}{\lforall}$ ou
+$\sFmla{\False}{\lexists}$. Aplique a regra de extensão de ramo a essa
+fórmula. Depois que a regra tiver sido aplicada em todos os ramos que
+incluem a fórmula assinada em questão, marque-a como verificada. (O
+exemplo acima é gerado usando esse algoritmo.)
+
+As !!{formula}s assinadas da forma $\sFmla{\True}{\lforall}$ e
+$\sFmla{\False}{\lexists}$ nunca são marcadas como verificadas e,
+portanto, precisam ser tratadas de modo especial. Se estiverem
+presentes, precisamos garantir que as regras $\TRule{\True}{\lforall}$ e
+$\TRule{\False}{\lexists}$ sejam eventualmente aplicadas para todos
+os termos aplicáveis. Isso pode ser garantido, por exemplo, aplicando-as
+em cada estágio a todas essas fórmulas em todos os ramos (depois de
+tratar da !!{formula} assinada mais acima que não seja dessa forma). O
+termo $t$ a usar é o primeiro termo~$t$ que pode ser construído a partir
+dos !!{constant}s que já ocorrem no ramo (ou $\Obj c_0$, se nenhum
+!!{constant} ocorrer) e dos !!{function}s que ocorrem nas !!{formula}s
+iniciais, e tal que a !!{formula} assinada correspondente
+$\sFmla{\True}{!B(t)}$ ou~$\sFmla{\False}{!B(t)}$ ainda não ocorra no
+ramo.
+
+Se essa busca de provas não produz um tableau fechado, ou ele contém um
+ramo aberto finito no qual todas as !!{formula}s não atômicas estão
+marcadas como verificadas, exceto as da forma $\sFmla{\True}{\lforall}$
+e $\sFmla{\False}{\lexists}$, que foram aplicadas a todos os termos
+disponíveis, ou a busca produz uma árvore infinita, finitamente
+ramificada, que deve conter um ramo infinito. Assim como na
+\olref[cpl]{sec}, podemos definir !!a{structure}~$\Struct{M}$ tal que,
+se $\sFmla{\True}{!A}$ ocorre no ramo, então $\Sat{M}{!A}$, e, se
+$\sFmla{\False}{!A}$ ocorre, então $\Sat/{M}{!A}$. (Tome $\Theta =
+\Setabs{!A}{\sFmla{\True}{!A} \text{ no ramo}}$ e $\Xi =
+\Setabs{!A}{\sFmla{\False}{!A} \text{ no ramo}}$.)
+
+Os tableaux gerados por esse método de busca de provas podem ser
+traduzidos facilmente em provas de \Log{G3c}, atribuindo-se um sequente
+a cada nó. Se as fórmulas iniciais correspondem a um sequente $\Gamma
+\Sequent \Delta$, rotule cada uma das fórmulas iniciais com $\Gamma
+\Sequent \Delta$. Se um ramo é estendido pela aplicação de uma regra de
+extensão de ramo a uma !!{formula} assinada $\sFmla{\True}{!A}$, a
+folha é rotulada com $!A, \Pi \Sequent \Lambda$, e, se a regra é
+aplicada a uma !!{formula} assinada $\sFmla{\False}{!A}$, a folha é
+rotulada com $\Pi \Sequent \Lambda, !A$. Onde o tableau aplica uma regra
+\TRule{\True}{\star}, aplique ao sequente a regra \LeftR{\star} (com
+$!A$ principal); onde ele aplica uma regra \TRule{\False}{\star},
+aplique a regra \RightR{\star}. As premissas da regra são os sequentes
+que rotulam os nós correspondentes acrescentados ao tableau. Quando um
+tableau se fecha com $\sFmla{\True}{!A}$ e $\sFmla{\False}{!A}$, o
+rótulo do nó folha final será um sequente da forma $!A, \Pi \Sequent
+\Lambda, !A$. Alguns nós sucessivos no tableau receberão o mesmo
+sequente; elimine as duplicatas. Por exemplo, o tableau acima se
+traduz na !!{proof}:
+
+\begin{maxwidth}
+$
+\Axiom$!A \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !B$
+\Axiom$!A \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!A \fCenter (!A \lor !B) \land (!A \lor !C)$
+\Axiom$!B, !C \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !B$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !B$
+\Axiom$!B, !C \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !C$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!B \land !C \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!A \lor (!B \land !C) \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\DisplayProof$
+\end{maxwidth}
+
+\end{document}

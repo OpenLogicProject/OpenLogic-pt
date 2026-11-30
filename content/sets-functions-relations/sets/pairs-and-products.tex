@@ -10,17 +10,17 @@
 \olsection{Pares, Tuplas, Produtos Cartesianos}
 
 \begin{explain}
-Da extensionalidade segue-se que os conjuntos não têm ordem entre os seus
+Segue da extensionalidade que os conjuntos não têm ordem entre os seus
 elementos. Por isso, se queremos representar ordem, usamos \emph{pares ordenados}
 $\tuple{x, y}$. Num par não ordenado $\{x, y\}$, a ordem não
 importa: $\{x, y\} = \{y, x\}$. Num par ordenado, importa: se $x
 \neq y$, então $\tuple{x, y} \neq \tuple{y, x}$.
 
 Como devemos pensar os pares ordenados na teoria dos conjuntos? O essencial é
-preservar a ideia de que pares ordenados são idênticos se e só se
-compartilham o mesmo primeiro elemento e o mesmo segundo elemento, isto é:
+preservar a ideia de que pares ordenados são idênticos sse
+compartilham o mesmo primeiro elemento e o mesmo segundo elemento, i.e.:
 \[
-  \tuple{a, b}= \tuple{c, d}\text{ se e só se }a = c \text{ e }b=d.
+  \tuple{a, b}= \tuple{c, d}\text{ sse }a = c \text{ e }b=d.
 \]
 Podemos definir pares ordenados na teoria dos conjuntos usando a definição de
 Wiener--Kuratowski.
@@ -31,22 +31,22 @@ Wiener--Kuratowski.
 \end{defn}
 
 \begin{prob}
-	Usando \olref[sfr][set][pai]{wienerkuratowski}, prove que $\tuple{a,
-	b}= \tuple{c, d}$ se e só se $a = c$ e $b=d$.
+	Usando a \olref[sfr][set][pai]{wienerkuratowski}, prove que $\tuple{a,
+	b}= \tuple{c, d}$ sse $a = c$ e $b=d$.
 \end{prob}
 
 \begin{explain}
 Tendo fixado uma definição de par ordenado, podemos usá-la para definir
-outros conjuntos. Por exemplo, por vezes queremos sequências ordenadas de
-mais de dois objetos, p.ex., \emph{triplos} $\tuple{x, y, z}$,
-\emph{quádruplos} $\tuple{x, y, z, u}$, e assim por diante.  Podemos pensar nos
-triplos como pares ordenados especiais, em que o primeiro elemento é ele próprio um
+outros conjuntos. Por exemplo, às vezes também queremos sequências ordenadas de
+mais de dois objetos, p.ex., \emph{triplas} $\tuple{x, y, z}$,
+\emph{quádruplas} $\tuple{x, y, z, u}$, e assim por diante.  Podemos pensar nas
+triplas como pares ordenados especiais, em que o primeiro elemento é ele próprio um
 par ordenado: $\tuple{x, y, z}$ é $\tuple{\tuple{x, y},z}$. O mesmo
-vale para quádruplos: $\tuple{x,y,z,u}$ é
+vale para quádruplas: $\tuple{x,y,z,u}$ é
 $\tuple{\tuple{\tuple{x,y},z},u}$, e assim por diante. Em geral, falamos de
 \emph{$n$-tuplas ordenadas} $\tuple{x_1, \dots, x_n}$.
 
-Certos conjuntos de pares ordenados, ou outras $n$-tuplas ordenadas, serão úteis.
+Certos conjuntos de pares ordenados, ou de outras $n$-tuplas ordenadas, serão úteis.
 \end{explain}
 
 \begin{defn}[Produto cartesiano]
@@ -68,7 +68,7 @@ A \times B = \{ \tuple{0, 1}, \tuple{0, a}, \tuple{0, b},
 \begin{ex}
 Se $A$ é um conjunto, o produto de $A$ consigo próprio, $A \times A$, também se
 escreve~$A^2$. É o conjunto de \emph{todos} os pares $\tuple{x, y}$ com
-$x, y \in A$. O conjunto de todos os triplos $\tuple{x, y, z}$ é $A^3$, e
+$x, y \in A$. O conjunto de todas as triplas $\tuple{x, y, z}$ é $A^3$, e
 assim por diante. Podemos dar uma definição recursiva:
 \begin{align*}
   A^1 & = A\\
@@ -93,7 +93,7 @@ forma $\tuple{x, y} \in A \times B$. Seja $B_x = \Setabs{\tuple{x, y}}{y
 \dots, x_n\}$, então $A \times B = B_{x_1} \cup \dots \cup B_{x_n}$, e portanto tem
 $n\cdot m$ !!{element}s.
 
-Para visualizar isto, dispomos os !!{element}s de~$A \times B$ numa grade:
+Para visualizar isto, disponha os !!{element}s de~$A \times B$ numa grade:
 \[
 \begin{array}{rcccc}
   B_{x_1} = & \{\tuple{x_1, y_1} & \tuple{x_1, y_2} & \dots & \tuple{x_1, y_m}\}\\
@@ -108,7 +108,7 @@ deles.
 \end{proof}
 
 \begin{prob}
-Mostre, por indução em~$k$, que para todo $k \ge 1$, se $A$ tem $n$
+Mostre, por indução sobre~$k$, que para todo $k \ge 1$, se $A$ tem $n$
 !!{element}s, então $A^k$ tem $n^k$ !!{element}s.
 \end{prob}
 
@@ -116,8 +116,8 @@ Mostre, por indução em~$k$, que para todo $k \ge 1$, se $A$ tem $n$
 Se $A$ é um conjunto, uma \emph{palavra} sobre~$A$ é qualquer sequência de
 !!{element}s de~$A$. Uma sequência pode ser vista como uma $n$-tupla de
 !!{element}s de~$A$. Por exemplo, se $A = \{a, b, c\}$, então a
-sequência ``$bac$'' pode ser vista como o triplo~$\tuple{b, a, c}$.
-Palavras, isto é, sequências de símbolos, são de importância crucial na
+sequência ``$bac$'' pode ser vista como a tripla~$\tuple{b, a, c}$.
+Palavras, i.e., sequências de símbolos, são de importância crucial na
 ciência da computação. Por convenção, contamos os !!{element}s de~$A$ como
 sequências de comprimento~$1$, e $\emptyset$ como a sequência de comprimento~$0$.
 O conjunto de \emph{todas} as palavras sobre~$A$ é então

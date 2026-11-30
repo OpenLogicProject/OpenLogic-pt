@@ -20,8 +20,8 @@ como parênteses e vírgulas, formam-se \emph{termos} e
 
 \begin{explain}
 Informalmente, !!{predicate}s são nomes para propriedades e relações,
-!!{constant}s são nomes para objetos individuais, e !!{function}s são
-nomes para mapeamentos.  Estes, exceto a !!{identity}~$\eq$, são os
+!!{constant}s são nomes para objetos individuais e !!{function}s são
+nomes para mapeamentos.  Estes, exceto o !!{identity}~$\eq$, são os
 \emph{símbolos não lógicos} e juntos constituem uma linguagem.  Qualquer
 linguagem de primeira ordem~$\Lang L$ é determinada por seus símbolos não
 lógicos.  No caso mais geral, $\Lang L$ contém infinitos
@@ -45,7 +45,7 @@ lógica de primeira ordem:
   \iftag{prvEx}{\ycomma $\lexists$ (quantificador existencial)}{}.
 \tagitem{prvFalse}{A constante proposicional para !!{falsity}~$\lfalse$.}{}
 \tagitem{prvTrue}{A constante proposicional para !!{truth}~$\ltrue$.}{}
-\item A !!{identity} de dois lugares~$\eq$.
+\item O !!{identity} de dois lugares~$\eq$.
 \item Um conjunto !!{denumerable} de !!{variable}s: $\Obj v_0$, $\Obj v_1$, $\Obj
   v_2$, \dots
 \end{enumerate}
@@ -55,7 +55,7 @@ lógica de primeira ordem:
 \item Um conjunto !!{denumerable} de !!{predicate}s de $n$ lugares para cada $n>0$: $\Obj
   A^n_0$, $\Obj A^n_1$, $\Obj A^n_2$, \dots
 \item Um conjunto !!{denumerable} de !!{constant}s: $\Obj c_0$, $\Obj c_1$, $\Obj
-  c_2$, \dots.
+  c_2$, \dots
 \item Um conjunto !!{denumerable} de !!{function}s de $n$ lugares para cada $n>0$:
   $\Obj f^n_0$, $\Obj f^n_1$, $\Obj f^n_2$, \dots
 \end{enumerate}
@@ -84,7 +84,7 @@ de dois lugares~$\le$.
 \end{ex}
 
 Novamente, estas são convenções: oficialmente, estes são apenas apelidos,
-por exemplo, $<$, $\in$ e $\le$ são apelidos para $\Obj A^2_0$, $\Obj 0$ para
+p.ex., $<$, $\in$ e $\le$ são apelidos para $\Obj A^2_0$, $\Obj 0$ para
 $\Obj c_0$, $\prime$ para $\Obj f^1_0$, $+$ para $\Obj f^2_0$, $\times$ para
 $\Obj f^2_1$.
 
@@ -122,19 +122,19 @@ Você pode estar familiarizado com terminologia e símbolos diferentes dos
 que usamos acima. Textos de lógica (e professores) comumente usam 
 $\sim$, $\neg$, ou~!\ para ``negação'', $\wedge$, $\cdot$, ou $\&$
 para ``conjunção''.  Símbolos comumente usados para o ``condicional'' ou
-``implicação'' são $\rightarrow$, $\Rightarrow$, e $\supset$.
+``implicação'' são $\rightarrow$, $\Rightarrow$ e $\supset$.
 \iftag{prvIff,defIff}{Símbolos para ``bicondicional'', ``bi-implicação'',
   ou ``equivalência (material)'' são $\leftrightarrow$,
-  $\Leftrightarrow$, e $\equiv$.}{}
+  $\Leftrightarrow$ e $\equiv$.}{}
 \iftag{prvFalse,defFalse}{O símbolo $\lfalse$ é chamado de várias formas:
   ``falsidade'', ``falsum'', ``absurdo'', ou ``bottom''.}{}
 \iftag{prvTrue,defTrue}{O símbolo $\ltrue$ é chamado de várias formas:
   ``verdade'', ``verum'', ou ``top''.}{}
 
-É convencional usar letras minúsculas (por exemplo, $a$, $b$, $c$) do
+É convencional usar letras minúsculas (p.ex., $a$, $b$, $c$) do
 início do alfabeto latino para !!{constant}s (às vezes chamados
-de nomes), e letras minúsculas do final (por exemplo, $x$, $y$, $z$) para
-!!{variable}s. Quantificadores combinam-se com !!{variable}s, por exemplo, $x$;
+de nomes), e letras minúsculas do final (p.ex., $x$, $y$, $z$) para
+!!{variable}s. Quantificadores combinam-se com !!{variable}s, p.ex., $x$;
 variações notacionais incluem $\forall x$, $(\forall x)$, $(x)$, $\Pi x$,
 $\bigwedge_x$ para o quantificador universal e $\exists x$, $(\exists
 x)$, $(Ex)$, $\Sigma x$, $\bigvee_x$ para o quantificador existencial.
@@ -144,15 +144,15 @@ x)$, $(Ex)$, $\Sigma x$, $\bigvee_x$ para o quantificador existencial.
 Poderíamos tratar todos os operadores proposicionais e ambos os quantificadores como
 símbolos primitivos da linguagem.  Poderíamos, em vez disso, escolher um estoque
 menor de símbolos primitivos e tratar os outros !!{operator}s como
-definidos. Conjuntos ``funcionalmente completos para a verdade'' de operadores booleanos
-incluem $\{ \lnot, \lor \}$, $\{ \lnot, \land \}$, e $\{ \lnot,
+definidos. Conjuntos ``verofuncionalmente completos'' de operadores booleanos
+incluem $\{ \lnot, \lor \}$, $\{ \lnot, \land \}$ e $\{ \lnot,
 \lif\}$---estes podem ser combinados com qualquer um dos quantificadores para uma
 linguagem de primeira ordem expressivamente completa.
 
 Você pode estar familiarizado com dois outros !!{operator}s: a barra de Sheffer~$|$ (em homenagem a Henry Sheffer), e a
 seta de Peirce~$\downarrow$, também conhecida como adaga de Quine.  Quando recebem suas
 leituras usuais de ``nand'' e ``nor'' (respectivamente), esses operadores
-são funcionalmente completos para a verdade por si sós.
+são verofuncionalmente completos por si sós.
 \end{explain}
 
 \end{document}

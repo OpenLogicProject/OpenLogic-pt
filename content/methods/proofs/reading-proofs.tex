@@ -34,10 +34,10 @@ portanto também $z \in A \cap (A \cup B)$.
 A prova precedente da lei da absorção é muito condensada. Não há
 menção a quaisquer definições usadas, nenhum ``temos de provar que''
 antes de prová-lo, etc. Vamos desempacotá-la.  A proposição provada é
-uma afirmação geral sobre quaisquer conjuntos $A$ e $B$, e quando a
+uma alegação geral sobre quaisquer conjuntos $A$ e $B$, e quando a
 prova menciona $A$ ou $B$, estes são variáveis para conjuntos
-arbitrários.  As afirmações gerais que a prova estabelece são o que se
-exige para provar a identidade de conjuntos, isto é, que todo
+arbitrários.  A alegação geral que a prova estabelece é o que se
+exige para provar a identidade de conjuntos, i.e., que todo
 !!{element} do lado esquerdo da identidade é !!a{element} do direito e
 vice-versa.
 
@@ -48,13 +48,13 @@ vice-versa.
 
 Esta é a primeira metade da prova da identidade: ela estabelece
 que, se um~$z$ arbitrário é !!a{element} do lado esquerdo, ele também é
-!!a{element} do direito, isto é, $A \cap (A \cup B) \subseteq A$.
-Assuma que $z \in A \cap (A \cup B)$. Como $z$ é !!a{element} da
-interseção de dois conjuntos se, e somente se, é !!a{element} de ambos
+!!a{element} do direito, i.e., $A \cap (A \cup B) \subseteq A$.
+Suponha que $z \in A \cap (A \cup B)$. Como $z$ é !!a{element} da
+interseção de dois conjuntos sse é !!a{element} de ambos
 os conjuntos, podemos concluir que $z \in A$ e também $z \in A \cup B$.
 Em particular, $z \in A$, que é o que queríamos mostrar.  Como isso é
 tudo o que precisa ser feito para a primeira metade, sabemos que o
-restante da prova deve ser uma prova da segunda metade, isto é, uma
+restante da prova deve ser uma prova da segunda metade, i.e., uma
 prova de que $A \subseteq A \cap (A \cup B)$.
 
 \begin{quote}
@@ -62,43 +62,43 @@ prova de que $A \subseteq A \cap (A \cup B)$.
 portanto também $z \in A \cap (A \cup B)$.''
 \end{quote}
 
-Começamos assumindo que $z \in A$, já que estamos mostrando que, para
+Começamos supondo que $z \in A$, já que estamos mostrando que, para
 qualquer~$z$, se $z \in A$ então $z \in A \cap (A \cup B)$.  Para mostrar
 que $z \in A \cap (A \cup B)$, temos de mostrar (pela definição de
 ``$\cap$'') que (i) $z \in A$ e também (ii) $z \in A \cup B$. Aqui (i) é
 justamente nossa suposição, então não há mais nada a provar, e é por isso
 que a prova não a menciona novamente. Para (ii), lembre-se de que $z$ é
-!!a{element} de uma união de conjuntos se, e somente se, é !!a{element}
+!!a{element} de uma união de conjuntos sse é !!a{element}
 de pelo menos um desses conjuntos. Como $z \in A$, e $A \cup B$ é a união
 de $A$ e $B$, este é o caso aqui. Então $z \in A \cup B$. Mostramos
-ambos (i) $z \in A$ e (ii) $z \in A \cup B$, logo, pela definição de
-``$\cap$,'' $z \in A \cap (A \cup B)$.  A prova não menciona essas
-definições; presume-se que o leitor já as tenha internalizado.  Se você
+tanto (i) $z \in A$ quanto (ii) $z \in A \cup B$, logo, pela definição de
+``$\cap$'', $z \in A \cap (A \cup B)$.  A prova não menciona essas
+definições; supõe-se que o leitor já as tenha internalizado.  Se você
 não as internalizou, terá de voltar e relembrar quais são. Então também
-terá de reconhecer por que decorre de $z \in A$ que $z \in A \cup B$, e
+terá de reconhecer por que segue de $z \in A$ que $z \in A \cup B$, e
 de $z \in A$ e $z \in A \cup B$ que $z \in A \cap (A \cup B)$.
 
 Eis outra versão da prova acima, com tudo tornado explícito:
 \begin{proof}{}
-[Pela definição de $=$ para conjuntos, $A \cap (A \cup B) = A$, temos
-  de mostrar (a) $A \cap (A \cup B) \subseteq A$ e (b) $A \cap (A \cup B)
-  \subseteq A$. (a): Pela definição de $\subseteq$, temos de mostrar
+[Pela definição de $=$ para conjuntos, para mostrar que $A \cap (A \cup B) = A$, temos
+  de mostrar (a) $A \cap (A \cup B) \subseteq A$ e (b) $A \subseteq A \cap (A
+  \cup B)$. (a): Pela definição de $\subseteq$, temos de mostrar
   que se $z \in A \cap (A \cup B)$, então $z \in A$.]  Se $z \in A
 \cap (A \cup B)$, então $z \in A$ [já que pela definição de $\cap$, $z
-  \in A \cap (A \cup B)$ se, e somente se, $z \in A$ e $z \in A \cup B$], logo $A
+  \in A \cap (A \cup B)$ sse $z \in A$ e $z \in A \cup B$], logo $A
 \cap (A \cup B) \subseteq A$. [(b): Pela definição de $\subseteq$,
   temos de mostrar que se $z \in A$, então $z \in A \cap (A \cup B)$.] Agora
 suponha [(1)] $z \in A$. Então também [(2)] $z \in A \cup B$ [já que por
   (1) $z \in A$ ou $z \in B$, o que pela definição de $\cup$ significa $z
   \in A \cup B$], e portanto também $z \in A \cap (A \cup B)$ [já que
-  a definição de $\cap$ requer que $z \in A$, isto é, (1), e $z
-  \in A \cup B)$, isto é, (2)].
+  a definição de $\cap$ requer que $z \in A$, i.e., (1), e $z
+  \in A \cup B$, i.e., (2)].
 \end{proof}
 
 \begin{prob}
 Expanda a seguinte prova de $A \cup (A \cap B) = A$, mencionando todos
-os padrões de inferência usados, por que cada passo decorre de
-suposições ou afirmações estabelecidas antes dele, e onde temos de
+os padrões de inferência usados, por que cada passo segue de
+suposições ou alegações estabelecidas antes dele e onde temos de
 apelar para quais definições.
 \begin{proof}
   Se $z \in A \cup (A \cap B)$ então $z \in A$ ou $z \in A \cap B$. Se

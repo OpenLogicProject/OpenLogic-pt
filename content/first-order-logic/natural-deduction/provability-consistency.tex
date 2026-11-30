@@ -13,7 +13,7 @@
 \olsection{\usetoken{S}{derivability} e Consistência}
 
 Estabeleceremos agora várias propriedades da relação de
-!!{derivability}.  Elas são independentemente interessantes, mas cada
+!!{derivability}.  Elas são interessantes por si mesmas, mas cada
 uma desempenhará um papel na prova do teorema da completude.
 
 \begin{prop}\ollabel{prop:provability-contr}
@@ -22,9 +22,9 @@ uma desempenhará um papel na prova do teorema da completude.
 \end{prop}
 
 \begin{proof}
-Seja a !!{derivation} de~$!A$ a partir de~$\Gamma$ igual a~$\delta_1$ e a
-!!{derivation} de~$\lfalse$ a partir de $\Gamma \cup \{!A\}$
-igual a~$\delta_2$. Podemos então derivar:
+Sejam $\delta_1$ a !!{derivation} de~$!A$ a partir de~$\Gamma$ e $\delta_2$ a
+!!{derivation} de~$\lfalse$ a partir de $\Gamma \cup \{!A\}$.
+Podemos então derivar:
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{!A}{1}$}
 \RightLabel{$\delta_2$}
@@ -38,18 +38,18 @@ igual a~$\delta_2$. Podemos então derivar:
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
 Na nova !!{derivation}, a hipótese~$!A$ é !!{discharged}, de modo que é
-uma !!{derivation} a partir de~$\Gamma$.
+!!a{derivation} a partir de~$\Gamma$.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ se, e somente se, $\Gamma \cup \{\lnot !A\}$ é inconsistente.
+$\Gamma \Proves !A$ sse $\Gamma \cup \{\lnot !A\}$ é inconsistente.
 \end{prop}
 
 \begin{proof}
-Primeiro suponha que $\Gamma \Proves !A$, isto é, há uma
-!!{derivation}~$\delta_0$ de~$!A$ a partir de hipóteses
-!!{undischarged}s~$\Gamma$. Obtemos uma !!{derivation} de $\lfalse$ a partir de
+Primeiro suponha que $\Gamma \Proves !A$, i.e., há
+!!a{derivation}~$\delta_0$ de~$!A$ a partir de hipóteses
+!!{undischarged}s~$\Gamma$. Obtemos !!a{derivation} de $\lfalse$ a partir de
 $\Gamma \cup \{\lnot !A\}$ da seguinte forma:
 \begin{prooftree}
   \AxiomC{$\lnot !A$}
@@ -63,19 +63,18 @@ $\Gamma \cup \{\lnot !A\}$ da seguinte forma:
 Agora suponha que $\Gamma \cup \{\lnot !A\}$ é inconsistente, e seja
 $\delta_1$ a !!{derivation} correspondente de~$\lfalse$ a partir de
 hipóteses !!{undischarged}s em~$\Gamma \cup \{\lnot !A\}$. Obtemos
-uma !!{derivation} de~$!A$ apenas a partir de~$\Gamma$ usando~\FalseCl:
+!!a{derivation} de~$!A$ apenas a partir de~$\Gamma$ usando~$\FalseCl$:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}
   \DeduceC{$\lfalse$}
-  \RightLabel{\FalseCl}
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A$}
 \end{prooftree}
 \end{proof}
 
 \begin{prob}
-Prove que $\Gamma \Proves \lnot !A$ se, e somente se, $\Gamma \cup \{!A\}$ é
+Prove que $\Gamma \Proves \lnot !A$ sse $\Gamma \cup \{!A\}$ é
 inconsistente.
 \end{prob}
 
@@ -86,7 +85,7 @@ inconsistente.
 
 \begin{proof}
   Suponha que $\Gamma \Proves !A$ e $\lnot !A \in \Gamma$.  Então há
-  uma !!{derivation}~$\delta$ de~$!A$ a partir de~$\Gamma$. Considere esta
+  !!a{derivation}~$\delta$ de~$!A$ a partir de~$\Gamma$. Considere esta
     aplicação simples da regra $\Elim{\lnot}$:
   \begin{prooftree}
     \AxiomC{$\lnot !A$}
@@ -124,7 +123,7 @@ Há !!{derivation}s $\delta_1$ e $\delta_2$ de~$\lfalse$ a partir de
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
 Como as hipóteses $!A$ e $\lnot !A$ são !!{discharged}s, isto é
-uma !!{derivation} de~$\lfalse$ apenas a partir de~$\Gamma$. Logo $\Gamma$ é
+!!a{derivation} de~$\lfalse$ apenas a partir de~$\Gamma$. Logo $\Gamma$ é
 inconsistente.
 \end{proof}
 

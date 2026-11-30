@@ -17,10 +17,19 @@
 \newcommand*{\ollangid}{pt}
 \newcommand*{\ollanguage}{brazilian}
 
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
 \usepackage{gitinfo2}
 
 \input{\olpath/sty/open-logic.sty}
 \input{\olpath/sty/open-logic-debug.sty}
+
+% open-logic-debug.sty fixes the English bibliography style at the end
+% of the document; use the Portuguese style instead.
+\let\olbibliographystyle\bibliographystyle
+\renewcommand{\bibliographystyle}[1]{%
+  \olbibliographystyle{\olpath/locale/pt/bib/natbib-oup-pt}}
 
 % all sections have filename & link to GitHub printed
 
@@ -45,21 +54,28 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-Debug Build
+Compilação de Depuração
 \ifdefined\ollangid
-  \quad (\ollanguage~/ \ollangid)
+  \\ (português do Brasil~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-Revision\gitRel: \gitAbbrevHash{} (\gitBranch)\\
+Revisão\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
 
 \vfill
 
+% Na licença da capa o autor é o Projeto Open Logic: «do» em vez de «de».
+\renewcommand*{\ollicensetext}[3]
+  {\textit{#1},
+  do
+  #2,
+  está licenciado sob uma
+  #3.}
 \ollicense
 
 \end{titlingpage}

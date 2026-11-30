@@ -5,35 +5,35 @@
 \olfileid[pt]{sth}{choice}{woproblem}
 \olsection{O Problema da Boa Ordenação}
 
-Evidentemente que muito depende de aceitarmos ou não a Boa Ordenação. Mas
-a discussão deste princípio tendeu a concentrar-se num equivalente,
-o Axioma da Escolha. Voltemos então a atenção para esse axioma
-(e provemos a equivalência). 
+Evidentemente, muita coisa depende de aceitarmos ou não a Boa Ordenação. Mas
+a discussão desse princípio tendeu a se concentrar em um princípio equivalente,
+o Axioma da Escolha. Então voltaremos agora nossa atenção para ele
+(e provaremos a equivalência).
 
-Em \citeyear{Cantor1883}, Cantor exprimiu o seu apoio ao Axioma
-da Boa Ordenação, chamando-lhe ``uma lei do pensamento que me parece
-fundamental, rica nas suas consequências e particularmente notável
-pela sua generalidade'' (citado em \citeauthor{Potter2004}
-\citeyear[p.~243]{Potter2004}). Mas Cantor acabou por convencer-se
+Em \citeyear{Cantor1883}, Cantor expressou seu apoio ao Axioma
+da Boa Ordenação, chamando-o de ``uma lei do pensamento que me parece
+ser fundamental, rica em suas consequências e particularmente notável
+por sua validade geral'' (citado em \citeauthor{Potter2004}
+\citeyear[p.~243]{Potter2004}). Mas Cantor acabou se convencendo
 de que o ``Axioma'' precisava de prova. A comunidade matemática
-também. 
+também.
 
 O problema foi ``resolvido'' por Zermelo em \citeyear{Zermelo1904}. Para
-explicar a solução, precisamos de algumas definições. 
+explicar sua solução, precisamos de algumas definições.
 
 \begin{defn}
-Uma função $f$ é uma \emph{função de escolha} sse $f(x) \in x$ para todo o $x \in \dom{f}$. Dizemos que $f$ é uma \emph{função de escolha para $A$} sse $f$ é uma função de escolha com $\dom{f} = A \setminus \{\emptyset\}$.
+Uma função $f$ é uma \emph{função de escolha} sse $f(x) \in x$ para todo $x \in \dom{f}$. Dizemos que $f$ é uma \emph{função de escolha para $A$} sse $f$ é uma função de escolha com $\dom{f} = A \setminus \{\emptyset\}$.
 \end{defn}
 
-Intuitivamente, para cada conjunto (não vazio) $x \in A$, uma função de escolha
+Intuitivamente, para todo conjunto (não vazio) $x \in A$, uma função de escolha
 para $A$ \emph{escolhe} um elemento particular, $f(x)$, de $x$. O
 Axioma da Escolha é então:
 
 \begin{axiom}[Escolha]
-	Todo o conjunto tem uma função de escolha.
+	Todo conjunto tem uma função de escolha.
 \end{axiom}
 
-Zermelo mostrou que a Escolha implica a boa ordenação, e vice-versa:
+Zermelo mostrou que a boa ordenação é consequência da Escolha, e vice-versa:
 
 \begin{thm}[em $\ZF$]\ollabel{thmwochoice}
 A Boa Ordenação e a Escolha são equivalentes.
@@ -41,39 +41,40 @@ A Boa Ordenação e a Escolha são equivalentes.
 
 \begin{proof}
 \emph{Da esquerda para a direita.} Seja $A$ um conjunto de conjuntos. Então $\bigcup A$
-existe pelo Axioma da União, e logo, pela Boa Ordenação, existe alguma relação
-$<$ que bem ordena $\bigcup A$. Seja agora $f(x) = \text{o membro $<$-mínimo de }x$. Isto é uma função de escolha para $A$.
+existe pelo Axioma da União, e assim, pela Boa Ordenação, existe algum
+$<$ que bem ordena $\bigcup A$. Agora seja $f(x) = \text{o $<$-menor
+membro de }x$. Essa é uma função de escolha para $A$.
 
-\emph{Da direita para a esquerda.} Fixe-se $A$. Pela Escolha, existe uma função de escolha,
-$f$, para $\Pow{A} \setminus \{\emptyset\}$. Usando Recursão Transfinita, defina-se uma função:
+\emph{Da direita para a esquerda.} Fixe $A$. Pela Escolha, existe uma função de escolha,
+$f$, para $\Pow{A} \setminus \{\emptyset\}$. Usando Recursão Transfinita, defina uma função:
 \begin{align*}
 	g(0) &= f(A)\\
-	g(\alpha) &= 
+	g(\alpha) &=
 		\begin{cases}
-			\text{parar!{}} &\text{se }A = \funimage{g}{\alpha}\\
-			f(A \setminus \funimage{g}{\alpha}) & \text{caso contrário}\\	
+			\text{pare!{}} &\text{se }A = \funimage{g}{\alpha}\\
+			f(A \setminus \funimage{g}{\alpha}) & \text{caso contrário}\\
 		\end{cases}
 \end{align*}
-A indicação ``parar!'' é apenas uma abreviatura para o que seria
-de outro modo uma definição mais longa. Ou seja, quando $A =
-\funimage{g}{\alpha}$ pela primeira vez, seja $g(\delta) = A$ para todo o
-$\delta \leq \alpha$. Agora, em primeiro lugar, só podemos ter a certeza de que isto define um \emph{termo} (ver as observações após \olref[sth][spine][recursion]{transrecursionschema}); mas mostraremos que de fato temos uma função.
+A indicação ``pare!'' é apenas uma abreviação para o que seria,
+de outro modo, uma definição mais prolixa. Isto é, quando $A =
+\funimage{g}{\alpha}$ pela primeira vez, seja $g(\delta) = A$ para todo
+$\delta \geq \alpha$. Agora, em um primeiro momento, só podemos ter certeza de que isso define um \emph{termo} (veja as observações depois do \olref[sth][spine][recursion]{transrecursionschema}); mas mostraremos que de fato temos uma função.
 
-Como $f$ é função de escolha, para cada $\alpha$ (quando definido) temos $g(\alpha) =
+Como $f$ é uma função de escolha, para cada $\alpha$ (quando definido) temos $g(\alpha) =
 f(A \setminus \funimage{g}{\alpha}) \in A \setminus
-\funimage{g}{\alpha}$; isto é, $g(\alpha) \notin \funimage{g}{\alpha}$.
+\funimage{g}{\alpha}$; i.e., $g(\alpha) \notin \funimage{g}{\alpha}$.
 Logo, se $g(\alpha) = g(\beta)$ então $g(\beta) \notin
-\funimage{g}{\alpha}$, isto é, $\beta \notin \alpha$, e analogamente
-$\alpha \notin \beta$. Logo $\alpha = \beta$, por Tricotomia. Assim, $g$ é
+\funimage{g}{\alpha}$, i.e., $\beta \notin \alpha$, e analogamente
+$\alpha \notin \beta$. Logo $\alpha = \beta$, por Tricotomia. Logo, $g$ é
 !!{injective}.
 
-Observe-se a seguir que de fato paramos!{}, isto é, que existe algum ordinal mínimo $\alpha$ tal que $A = g[\alpha]$. De fato, suponhamos o contrário; então, como $g$ é !!{injective}, teríamos $\cardless{\alpha}{\Pow{A} \setminus \{\emptyset\}}$ para
-todo o ordinal $\alpha$, contradizendo \olref[hartogs]{HartogsLemma}. Daí também $\ran{g} = A$.
+Em seguida, observe que de fato paramos!{}, i.e.\ que existe algum (menor) ordinal $\alpha$ tal que $A = g[\alpha]$. Pois suponha o contrário; então, como $g$ é !!{injective}, teríamos $\cardless{\alpha}{\Pow{A} \setminus \{\emptyset\}}$ para
+todo ordinal $\alpha$, contradizendo o \olref[hartogs]{HartogsLemma}. Portanto, também $\ran{g} = A$.
 
-Reunindo estes fatos, $g$ é !!a{bijection} de algum ordinal para $A$. Agora, $g$ pode ser usada para bem ordenar $A$.
+Reunindo esses fatos, $g$ é !!a{bijection} de algum ordinal para $A$. Agora, $g$ pode ser usada para bem ordenar $A$.
 \end{proof}
 
-Assim, a Boa Ordenação e a Escolha estão de pé ou caem juntas. Mas a questão
-permanece: estão de pé ou caem?
+Assim, a Boa Ordenação e a Escolha ficam de pé ou caem juntas. Mas a questão
+permanece: elas ficam de pé ou caem?
 
 \end{document}

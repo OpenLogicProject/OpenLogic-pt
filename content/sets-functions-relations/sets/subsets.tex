@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pt]{sfr}{set}{sub}
-\olsection{Subconjuntos e conjuntos potência}
+\olsection{Subconjuntos e Conjuntos Potência}
 
 \begin{explain}
 Com frequência quereremos comparar conjuntos. E um tipo óbvio de comparação
@@ -34,28 +34,28 @@ números naturais. Também $\{ a, b \} \subseteq \{ a, b, c \}$. Mas $\{ a, b, e
 \begin{ex}
 O número $2$ é um !!{element} do conjunto dos inteiros, ao passo que o
 conjunto dos números pares é subconjunto do conjunto dos inteiros. Contudo, um
-conjunto pode tanto ser !!a{element} quanto subconjunto de algum outro
-conjunto, por exemplo, $\{0\} \in \{0, \{0\}\}$ e também $\{0\} \subseteq \{0,
+conjunto pode \emph{tanto} ser !!a{element} quanto subconjunto de algum outro
+conjunto, p.ex., $\{0\} \in \{0, \{0\}\}$ e também $\{0\} \subseteq \{0,
 \{0\}\}$.
 \end{ex}
 
-A extensionalidade dá um critério de identidade para conjuntos: $A = B$ se e só se
+A extensionalidade dá um critério de identidade para conjuntos: $A = B$ sse
 todo !!{element} de~$A$ é também !!a{element} de~$B$ e vice-versa.
 A definição de ``subconjunto'' define $A \subseteq B$ precisamente como a
 primeira metade deste critério: todo !!{element} de~$A$ é também
 !!a{element} de~$B$. Claro que a definição também se aplica se trocarmos
-$A$ e $B$: isto é, $B \subseteq A$ se e só se todo !!{element}
+$A$ e $B$: isto é, $B \subseteq A$ sse todo !!{element}
 de~$B$ é também !!a{element} de~$A$. E isso, por sua vez, é exatamente a
-parte ``vice-versa'' da extensionalidade. Em outras palavras, a extensionalidade
-implica que conjuntos são iguais se e só se são subconjuntos um do outro.
+parte ``vice-versa'' da extensionalidade. Em outras palavras, é consequência da
+extensionalidade que conjuntos são iguais sse são subconjuntos um do outro.
 
 \begin{prop}
-$A = B$ se e só se $A \subseteq B$ e $B \subseteq A$.
+$A = B$ sse $A \subseteq B$ e $B \subseteq A$.
 \end{prop}
 
 Agora é também boa ocasião para introduzir mais alguma
 notação útil. Ao definir quando $A$ é subconjunto de~$B$ dissemos que
-``todo !!{element} de~$A$ é \dots,'' e preenchemos os ``$\dots$'' com
+``todo !!{element} de~$A$ é \dots'', e preenchemos os ``$\dots$'' com
 ``!!a{element} de $B$''. Mas esta é uma \emph{forma} tão comum de
 expressão que convém introduzir notação formal para ela.
 
@@ -65,7 +65,7 @@ $(\forall x \in A)\phi$ abrevia $\forall x(x \in A \lif
 \in A \land \phi)$. 
 \end{defn}
 
-Com esta notação, podemos dizer que $A \subseteq B$ se e só se $(\forall
+Com esta notação, podemos dizer que $A \subseteq B$ sse $(\forall
 x \in A)x \in B$. 
 
 Passamos agora a considerar um certo tipo de conjunto: o conjunto de todos os
@@ -73,11 +73,12 @@ subconjuntos de um dado conjunto.
 
 \begin{defn}[Conjunto potência]
 O conjunto constituído por todos os subconjuntos de um conjunto~$A$ chama-se o
-\emph{conjunto potência} de~$A$, e denota-se $\Pow{A}$.
+\emph{conjunto potência}\ntradmarca{potencia} de~$A$, e denota-se $\Pow{A}$.
   \[
-    \Pow{A} = \Setabs{B}{B \subseteq A} 
+    \Pow{A} = \Setabs{B}{B \subseteq A}
   \]
 \end{defn}
+\ntradtexto{potencia}
 
 \begin{ex}
 Quais são todos os subconjuntos possíveis de $\{ a, b, c \}$? São:

@@ -10,7 +10,7 @@
       {\olfileid[pt]{fol}{ntd}{ptn}}
       {\olfileid[pt]{pl}{ntd}{ptn}}
 
-\olsection{Noções da Teoria da Prova}
+\olsection{Noções Prova-Teoréticas}
 
 \begin{editorial}
 Esta seção reúne as definições da relação de demonstrabilidade
@@ -19,18 +19,18 @@ e de consistência para a dedução natural.
 
 \begin{explain}
 Assim como definimos várias noções semânticas importantes
-(validade, consequência, satisfatibilidade), agora definimos noções
-\emph{da Teoria da Prova} correspondentes.  Elas não são definidas por
+(validade, consequência, satisfatibilidade), agora definimos
+\emph{noções prova-teoréticas}\ntrad{teoretico} correspondentes.  Elas não são definidas por
 apelo à satisfação de !!{sentence}s em !!{structure}s, mas por apelo à
 !!{derivability} ou !!{nonderivability} de certas !!{sentence}s a
-partir de outras.  Foi uma descoberta importante que essas noções
-coincidem. Que coincidem é o conteúdo dos teoremas de
+partir de outras.  Foi uma descoberta importante a de que essas noções
+coincidem. O fato de coincidirem é o conteúdo dos teoremas de
 \emph{correção} e \emph{completude}.
 \end{explain}
 
 
 \begin{defn}[Teoremas]
-Uma !!{sentence}~$!A$ é um \emph{teorema} se há uma !!{derivation}
+Uma !!{sentence}~$!A$ é um \emph{teorema} se há !!a{derivation}
 de~$!A$ em dedução natural na qual todas as hipóteses são
 !!{discharged}s.  Escrevemos $\Proves !A$ se $!A$ é um teorema e
 $\Proves/ !A$ se não o é.
@@ -38,15 +38,15 @@ $\Proves/ !A$ se não o é.
 
 \begin{defn}[!!^{derivability}]
 !!^a{sentence} $!A$ é \emph{!!{derivable} de} um conjunto de
-!!{sentence}s~$\Gamma$, $\Gamma \Proves !A$, se há uma
-!!{derivation} com conclusão~$!A$ e na qual toda hipótese
+!!{sentence}s~$\Gamma$, $\Gamma \Proves !A$, se há
+!!a{derivation} com conclusão~$!A$ e na qual toda hipótese
 é ou !!{discharged} ou está em~$\Gamma$. Se $!A$ não é
 !!{derivable} de $\Gamma$, escrevemos $\Gamma \Proves/ !A$.
 \end{defn}
 
 \begin{defn}[Consistência]
-Um conjunto de !!{sentence}s~$\Gamma$ é \emph{inconsistente} se, e somente se, $\Gamma
-\Proves \lfalse$.  Se $\Gamma$ não é inconsistente, isto é, se
+Um conjunto de !!{sentence}s~$\Gamma$ é \emph{inconsistente} sse $\Gamma
+\Proves \lfalse$.  Se $\Gamma$ não é inconsistente, i.e., se
 $\Gamma \Proves/ \lfalse$, dizemos que é \emph{consistente}.
 \end{defn}
 
@@ -56,8 +56,8 @@ Se $!A \in \Gamma$, então $\Gamma \Proves !A$.
 \end{prop}
 
 \begin{proof}
-A hipótese $!A$ por si só é uma !!{derivation} de~$!A$ em que toda
-hipótese !!{undischarged} (isto é, $!A$) está em~$\Gamma$.
+A hipótese $!A$ por si só é !!a{derivation} de~$!A$ em que toda
+hipótese !!{undischarged} (i.e., $!A$) está em~$\Gamma$.
 \end{proof}
   
 
@@ -68,7 +68,7 @@ Se $\Gamma \subseteq \Delta$ e $\Gamma \Proves !A$, então $\Delta
 \end{prop}
 
 \begin{proof}
-Qualquer !!{derivation} de $!A$ a partir de $\Gamma$ é também uma !!{derivation} de
+Qualquer !!{derivation} de $!A$ a partir de $\Gamma$ é também !!a{derivation} de
 $!A$ a partir de~$\Delta$.
 \end{proof}
 
@@ -79,9 +79,9 @@ Se $\Gamma \Proves !A$ e $\{!A\} \cup \Delta \Proves
 \end{prop}
 
 \begin{proof}
-Se $\Gamma \Proves !A$, há uma !!{derivation}~$\delta_0$ de~$!A$
+Se $\Gamma \Proves !A$, há !!a{derivation}~$\delta_0$ de~$!A$
 com todas as hipóteses !!{undischarged}s em~$\Gamma$.  Se $\{!A\} \cup
-\Delta \Proves !B$, então há uma !!{derivation}~$\delta_1$ de~$!B$
+\Delta \Proves !B$, então há !!a{derivation}~$\delta_1$ de~$!B$
 com todas as hipóteses !!{undischarged}s em~$\{!A\} \cup \Delta$.
 Considere agora:
 \begin{prooftree}
@@ -123,13 +123,13 @@ Exercício.
 
 \tagprob{FOL}
 \begin{prob}
-Prove \olref[fol][ntd][ptn]{prop:incons}
+Prove a \olref[fol][ntd][ptn]{prop:incons}
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Prove \olref[pl][ntd][ptn]{prop:incons}
+Prove a \olref[pl][ntd][ptn]{prop:incons}
 \end{prob}
 \tagendprob
 
@@ -145,12 +145,12 @@ Prove \olref[pl][ntd][ptn]{prop:incons}
 
 \begin{proof}
   \begin{enumerate}
-    \item Se $\Gamma \Proves !A$, então há uma
-      !!{derivation}~$\delta$ de~$!A$ a partir de~$\Gamma$. Seja $\Gamma_0$
+    \item Se $\Gamma \Proves !A$, então há
+      !!a{derivation}~$\delta$ de~$!A$ a partir de~$\Gamma$. Seja $\Gamma_0$
       o conjunto de hipóteses !!{undischarged}s de~$\delta$.  Como
       toda !!{derivation} é finita, $\Gamma_0$ só pode conter
-      finitamente muitas !!{sentence}s.  Assim, $\delta$ é uma !!{derivation}
-      de~$!A$ a partir de um $\Gamma_0$ finito $\subseteq \Gamma$.
+      um número finito de !!{sentence}s.  Assim, $\delta$ é !!a{derivation}
+      de~$!A$ a partir de um~$\Gamma_0 \subseteq \Gamma$ finito.
     \item Isto é a contrapositiva de (1) no caso especial $!A
       \ident \lfalse$.
   \end{enumerate}

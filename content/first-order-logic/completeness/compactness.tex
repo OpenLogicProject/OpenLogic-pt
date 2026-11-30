@@ -15,7 +15,7 @@
 Uma consequência importante do teorema da completude é o
 teorema da compacidade.  O teorema da compacidade afirma que, se cada
 subconjunto \emph{finito} de um conjunto de !!{sentence}s é satisfatível, o
-conjunto inteiro é satisfatível --- mesmo que o próprio conjunto seja infinito. Isso
+conjunto inteiro é satisfatível---mesmo que o próprio conjunto seja infinito. Isso
 está longe de ser óbvio. Não há nada que pareça descartar, ao menos à primeira
 vista, a possibilidade de existirem conjuntos infinitos de
 !!{sentence}s que sejam contraditórios, mas em que a contradição só
@@ -23,20 +23,20 @@ surge, por assim dizer, do número infinito.  O teorema da compacidade
 diz que tal cenário pode ser descartado: não existem
 conjuntos infinitos insatisfatíveis de !!{sentence}s tais que cada subconjunto finito
 deles seja satisfatível. Como o teorema da completude, ele tem uma versão
-relacionada à consequência lógica: se um conjunto infinito de !!{sentence}s implica
-algo, então já um subconjunto finito o implica.
+relacionada à consequência: se algo é consequência de um conjunto infinito de
+!!{sentence}s, então já é consequência de um subconjunto finito.
 
 \begin{defn}
-  Um conjunto $\Gamma$ de !!{formula}s é \emph{finitamente satisfatível} se e somente se todo $\Gamma_0 \subseteq \Gamma$ finito é satisfatível.
+  Um conjunto $\Gamma$ de !!{formula}s é \emph{finitamente satisfatível} sse todo $\Gamma_0 \subseteq \Gamma$ finito é satisfatível.
 \end{defn}
 
 \begin{thm}[Teorema da Compacidade]
 \ollabel{thm:compactness}
 O seguinte vale para quaisquer sentenças $\Gamma$ e $!A$:
 \begin{enumerate}
-  \item $\Gamma \Entails !A$ se e somente se existe um $\Gamma_0
+  \item $\Gamma \Entails !A$ sse existe um $\Gamma_0
     \subseteq \Gamma$ finito tal que $\Gamma_0 \Entails !A$.
-  \item $\Gamma$ é satisfatível se e somente se é finitamente
+  \item $\Gamma$ é satisfatível sse é finitamente
     satisfatível.
 \end{enumerate}
 \end{thm}
@@ -61,7 +61,7 @@ finito~$\Gamma_0 \subseteq \Gamma$ é satisfatível.  Pela correção
     prfND/{pl:ntd:sou:cor:consistency-soundness},
     prfTab/{pl:tab:sou:cor:consistency-soundness}}}),
 todo subconjunto finito é consistente.  Então o próprio $\Gamma$ deve ser
-consistente por
+consistente \iftagplural{prfAX,prfSC,prfND,prfTab}{pelas}{pela}
 \iftag{FOL}{%
   \tagrefs{prfAX/{fol:axd:ptn:prop:proves-compact},
     prfSC/{fol:seq:ptn:prop:proves-compact},
@@ -77,13 +77,13 @@ consistente, ele é satisfatível.
 
 \tagprob{FOL}
 \begin{prob}
-Prove (1) de \olref[fol][com][com]{thm:compactness}.
+Prove (1) do \olref[fol][com][com]{thm:compactness}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Prove (1) de \olref[pl][com][com]{thm:compactness}.
+Prove (1) do \olref[pl][com][com]{thm:compactness}.
 \end{prob}
 \tagendprob
 
@@ -98,31 +98,31 @@ não é o caso se $\Gamma$ tem modelos infinitos. Eis como ver
 isso: Seja $\Struct{M}$ um modelo infinito de~$\Gamma$, e seja $c$
 !!a{constant} que não está na linguagem de~$\Gamma$. Seja $\Delta$ o
 conjunto de todas as sentenças $\eq/[c][t]$ para $t$ um termo na
-linguagem~$\Lang{L}$ de~$\Gamma$, isto é,
+linguagem~$\Lang{L}$ de~$\Gamma$, i.e.,
   \[
   \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
   \]
 Um subconjunto finito de $\Gamma \cup \Delta$ pode ser escrito como $\Gamma'
 \cup \Delta'$, com $\Gamma' \subseteq \Gamma$ e $\Delta' \subseteq
-\Delta$. Como $\Delta'$ é finito, ele pode conter apenas finitos
+\Delta$. Como $\Delta'$ é finito, ele pode conter apenas um número finito de
 termos. Seja $a \in \Domain{M}$ !!a{element} de $\Domain{M}$ que não é
 designado por nenhum deles, e seja $\Struct{M'}$ a !!{structure}
 que é exatamente como $\Struct{M}$, mas com $\Assign{c}{M'} = a$ também. Como
 $a \neq \Value{t}{M}$ para todo~$t$ que ocorre em~$\Delta'$,
 $\Sat{M'}{\Delta'}$. Como $\Sat{M}{\Gamma}$, $\Gamma' \subseteq
-\Gamma$, e $c$ não ocorre em~$\Gamma$, também
+\Gamma$ e $c$ não ocorre em~$\Gamma$, também
 $\Sat{M'}{\Gamma'}$. Juntando, $\Sat{M'}{\Gamma' \cup \Delta'}$ para
 todo subconjunto finito $\Gamma' \cup \Delta'$ de $\Gamma \cup \Delta$. Assim,
 todo subconjunto finito de $\Gamma \cup \Delta$ é satisfatível. Por
 compacidade, o próprio $\Gamma \cup \Delta$ é satisfatível. Logo, existem
-modelos~$\Sat{M}{\Gamma \cup \Delta}$. Todo tal $\Struct{M}$ é um
+modelos~$\Sat{M}{\Gamma \cup \Delta}$. Todo $\Struct{M}$ desse tipo é um
 modelo de~$\Gamma$, mas não é coberto, já que $\Value{c}{M} \neq
 \Value{t}{M}$ para todos os termos~$t$ de~$\Lang{L}$.
 \end{ex}
 
 \begin{ex}
 Considere !!a{language} $\Lang{L}$ contendo o !!{predicate}~$<$,
-!!{constant}s $\Obj{0}$, $\Obj{1}$, e !!{function}s $+$, $\times$, e
+!!{constant}s $\Obj{0}$, $\Obj{1}$ e !!{function}s $+$, $\times$ e
 $-$. Seja $\Gamma$ o conjunto de todas as !!{sentence}s nesta
 !!{language} verdadeiras na !!{structure}~$\Struct{Q}$ com domínio~$\Rat$ e as
 interpretações óbvias.  $\Gamma$~é o conjunto de todas as !!{sentence}s
@@ -133,9 +133,9 @@ existisse, seria um \emph{infinitesimal:} não nulo, mas infinitamente
 pequeno.  O teorema da compacidade pode ser usado para mostrar que há
 modelos de~$\Gamma$ nos quais infinitesimais existem. Não temos
 !!a{function} para a divisão em nossa linguagem (a divisão por zero é
-indefinida, e !!{function}s têm de ser interpretadas por funções totais).
-Contudo, ainda podemos expressar que $r < 1/k$, já que isso ocorre se e somente se
-$r \cdot k < 1$. Agora seja $c$ !!a{constant} nova e seja $\Delta$
+indefinida, e !!{function}s têm de ser interpretados por funções totais).
+Contudo, ainda podemos expressar que $r < 1/k$, já que isso ocorre sse
+$r \cdot k < 1$. Agora seja $c$ um novo !!{constant} e seja $\Delta$
 \[
 \{\Obj{0} < c\}
 \cup \Setabs{ c \times \num k < \Obj{1} }{k \in \PosInt}
@@ -169,7 +169,7 @@ da aritmética $\Struct{N}$ também são verdadeiras em
 \iftag{FOL}{
 \begin{ex}
 Sabemos que a lógica de primeira ordem com !!{identity} pode expressar que o
-tamanho do !!{domain} deve ter algum tamanho mínimo: A
+tamanho do !!{domain} deve ter algum tamanho minimal: A
 sentença~$!A_{\ge n}$ (que diz ``existem pelo menos $n$ objetos
 distintos'') é verdadeira apenas em estruturas onde $\Domain{M}$ tem pelo
 menos~$n$ objetos. Assim, se tomarmos
@@ -182,7 +182,7 @@ modelos de $\Gamma \cup \Delta$ são todos os modelos infinitos
 de~$\Gamma$, e apenas eles.
 
 Portanto, a lógica de primeira ordem pode expressar a infinitude. O teorema da compacidade
-mostra que ela não pode expressar a finitude, no entanto. Pois suponha que algum conjunto
+mostra, no entanto, que ela não pode expressar a finitude. Pois suponha que algum conjunto
 de sentenças $\Lambda$ fosse satisfeito em todas as !!{structure}s finitas, e
 apenas nelas. Então $\Delta \cup \Lambda$ é finitamente
 satisfatível. Por quê? Suponha que $\Delta' \cup \Lambda' \subseteq \Delta \cup

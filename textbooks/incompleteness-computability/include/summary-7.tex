@@ -1,0 +1,53 @@
+Um \textbf{modelo da aritmética} é !!a{structure} para a
+linguagem~$\Lang{L_A}$ da aritmética.  Há um modelo destacado desse
+tipo, o \textbf{modelo padrão}~$\Struct{N}$, com $\Domain{N}
+= \Nat$ e interpretações de $\Obj 0$, $\prime$, $+$, $\times$ e
+$<$ dadas por $0$, pelas funções sucessora, adição e multiplicação
+sobre~$\Nat$ e pela relação menor-que. $\Struct{N}$ é um
+modelo das teorias $\Th{Q}$ e~$\Th{PA}$.
+
+De modo mais geral, !!a{structure} para $\Lang{L_A}$ é
+chamada de \textbf{padrão} sse é isomorfa a~$\Struct{N}$. Duas
+!!{structure}s são isomorfas se há um \textbf{isomorfismo}
+entre elas, i.e., uma função !!{bijective} que preserva as
+interpretações dos !!{constant}s, !!{function}s e !!{predicate}s.
+Pelo \textbf{teorema do isomorfismo}, estruturas isomorfas
+são \textbf{elementarmente equivalentes}, i.e., tornam verdadeiras as mesmas
+sentenças.  Nos modelos padrão, o domínio é apenas o conjunto dos
+valores de todos os numerais~$\num{n}$.
+
+Os modelos de $\Th{Q}$ e $\Th{PA}$ que não são isomorfos
+a~$\Struct{N}$ são chamados de \textbf{não padrão}. Nos modelos
+não padrão, o domínio não se esgota nos valores dos numerais.  Um
+elemento $x \in \Domain{M}$ em que $x \neq \Value{\num{n}}{M}$ para
+todo~$n \in \Nat$ é chamado de \textbf{elemento não padrão}
+de~$\Struct{M}$.  Se $\Sat{M}{\Th{Q}}$, os elementos não padrão têm de
+obedecer aos axiomas de~$\Th{Q}$, p.ex., eles têm sucessores únicos,
+podem ser somados e multiplicados e podem ser comparados usando~$<$. Os
+elementos padrão de~$\Struct{M}$ são todos $\Assign{<}{M}$ todos os
+elementos não padrão.  Os modelos não padrão existem por causa do teorema da
+compacidade, e para $\Th{Q}$ eles podem ser dados explicitamente com
+relativa facilidade. Tais modelos podem ser usados para mostrar que, p.ex., $\Th{Q}$ não é
+forte o suficiente para provar certas !!{sentence}s, p.ex.,
+$\Th{Q} \Proves/ \lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$. Isso é
+feito definindo um $\Struct{M}$ não padrão no qual os elementos
+não padrão não obedecem à lei da comutatividade.
+
+Os modelos não padrão de~$\Struct{PA}$ não podem ser especificados
+explicitamente com tanta facilidade. Mostrando que $\Th{PA}$ prova certas sentenças, podemos
+investigar a estrutura da parte não padrão de um modelo
+não padrão de~$\Th{PA}$. Se um modelo não padrão~$\Struct{M}$ de~$\Th{PA}$
+é !!{enumerable}, todo elemento não padrão faz parte de um ``bloco''
+de elementos não padrão que são ordenados como~$\Int$
+por~$\Assign{<}{M}$.  Esses blocos, por sua vez, estão dispostos como~$\Rat$,
+i.e., não há um menor nem um maior bloco, e há sempre um
+bloco entre quaisquer dois blocos.
+
+Todo modelo !!{enumerable} é isomorfo a um com domínio~$\Nat$. Se
+as interpretações de $\prime$, $+$, $\times$ e $<$ em tal
+modelo são funções computáveis, dizemos que ele é um \textbf{modelo
+computável}. O modelo padrão~$\Struct{N}$ é computável, pois as
+funções sucessora, adição e multiplicação e a relação
+menor-que sobre~$\Nat$ são computáveis. É possível definir modelos
+não padrão computáveis de~$\Th{Q}$, mas $\Struct{N}$ é o único
+modelo computável de~$\Th{PA}$. Esse é o \textbf{Teorema de Tennenbaum}.

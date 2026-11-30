@@ -17,6 +17,7 @@
 \newcommand*{\ollangid}{pt}
 \newcommand*{\ollanguage}{brazilian}
 
+\usepackage[T1]{fontenc}
 \usepackage{mathpazo}
 \usepackage{helvet}
 \usepackage{courier}
@@ -44,21 +45,28 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-Complete Build
+Compilação Completa
 \ifdefined\ollangid
-  \quad (\ollanguage~/ \ollangid)
+  \\ (português do Brasil~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-Revision\gitRel: \gitAbbrevHash{} (\gitBranch)\\
+Revisão\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
 
 \vfill
 
+% Na licença da capa o autor é o Projeto Open Logic: «do» em vez de «de».
+\renewcommand*{\ollicensetext}[3]
+  {\textit{#1},
+  do
+  #2,
+  está licenciado sob uma
+  #3.}
 \ollicense
 
 \end{titlingpage}
@@ -73,7 +81,7 @@ Revision\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 
 \photocredits
 
-\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliographystyle{\olpath/locale/pt/bib/natbib-oup-pt}
 \bibliography{\olpath/bib/open-logic}
 
 \end{document}

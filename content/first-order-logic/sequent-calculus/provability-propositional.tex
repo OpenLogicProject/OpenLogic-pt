@@ -48,7 +48,11 @@
     \item Eis !!a{derivation} do sequente $!A, !B \Sequent !A \land !B$:
     \begin{prooftree}
       \Axiom$!A \fCenter !A$
+      \doubleLine
+      \UnaryInf$!A, !B \fCenter !A$
       \Axiom$!B \fCenter !B$
+      \doubleLine
+      \UnaryInf$!A, !B \fCenter !B$
       \RightLabel{\RightR{\land}}
       \BinaryInf$!A, !B \fCenter !A \land !B$
     \end{prooftree}

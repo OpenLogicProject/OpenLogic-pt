@@ -1,0 +1,26 @@
+Para mostrar como teorias como~$\Th{Q}$ podem ``falar'' sobre
+funções computáveis---e especialmente sobre demonstrabilidade (por meio de números de
+G\"odel)---estabelecemos que $\Th{Q}$ \textbf{representa} todas as
+funções computáveis. Por ``$\Th{Q}$ representa $f(n)$'' queremos dizer que
+há !!a{formula}~$!A_f(x, y)$ em~$\Lang{L_A}$ que expressa
+que $f(x) = y$, e $\Th{Q}$ pode provar que ela o faz.  Isso, por sua vez,
+significa que, sempre que $f(n) = m$, então $\Th{Q} \Proves !A_f(\num{n},
+\num{m})$ e $\Th{Q} \Proves \lforall[y][(!A_f(\num{n}, y) \lif y =
+\num{m})]$. (Aqui, $\num{n}$ é o \textbf{numeral padrão} para~$n$,
+i.e., o termo $\Obj 0^{\prime\dots\prime}$ com $n$~$\prime$s. O
+termo~$\num{n}$ designa o número~$n$ no modelo
+padrão~$\Struct{N}$, de modo que é uma maneira conveniente de representar o
+número~$n$ em $\Lang{L_A}$.) Para provar que $\Th{Q}$ representa todas as
+funções computáveis, voltamos à caracterização das funções
+computáveis como aquelas que podem ser definidas a partir de $\Zero$, $\Succ$ e das
+funções de projeção, por composição, recursão primitiva e
+minimização regular. Embora seja relativamente fácil provar que as funções
+básicas são representáveis e que funções definidas por composição
+e minimização regular a partir de funções representáveis também são
+representáveis, a recursão primitiva é mais difícil. Mostramos que, na
+verdade, podemos evitar a definição por recursão primitiva, se admitirmos algumas
+funções básicas adicionais (a saber, adição, multiplicação e a
+função característica de~$=$). Isso exigiu uma \textbf{função
+beta}, que nos permite lidar com sequências de números de
+maneira rudimentar e que pode ser definida sem usar recursão
+primitiva.

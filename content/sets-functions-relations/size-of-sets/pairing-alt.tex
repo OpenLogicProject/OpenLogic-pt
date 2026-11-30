@@ -16,9 +16,9 @@ quais são suas inversas. Eis uma. Em vez de
 visualizar a enumeração em uma matriz, comece com a lista de
 inteiros positivos associados a espaços (inicialmente) vazios. Imagine
 preencher esses espaços sucessivamente com pares $\tuple{n,m}$ da seguinte forma.
-Começando com os pares que têm~$0$ na primeira posição (isto é, pares
-$\tuple{0,m}$), coloque o primeiro (isto é, $\tuple{0,0}$) no primeiro espaço vazio,
-depois pule um espaço vazio, coloque o segundo (isto é, $\tuple{0,2}$)
+Começando com os pares que têm~$0$ na primeira posição (i.e., pares
+$\tuple{0,m}$), coloque o primeiro (i.e., $\tuple{0,0}$) no primeiro espaço vazio,
+depois pule um espaço vazio, coloque o segundo (i.e., $\tuple{0,1}$)
 no próximo espaço vazio, pule outro, e assim por diante. O
 começo (incompleto) de nossa enumeração agora se parece com isto
 \[\small
@@ -28,7 +28,7 @@ começo (incompleto) de nossa enumeração agora se parece com isto
 \end{array}
 \]
 Repita isso com pares $\tuple{1,m}$ nos lugares que ainda permanecem
-vazios, novamente pulando cada outro espaço vazio:
+vazios, novamente pulando um espaço vazio sim, outro não:
 \[\small
 \begin{array}{@{}c c c c c c c c c c c@{}}
 \mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
@@ -36,8 +36,8 @@ vazios, novamente pulando cada outro espaço vazio:
 \tuple{0,3} & & \tuple{0,4} &  \tuple{1,2} & \dots \\
 \end{array}
 \]
-Insira pares $\tuple{2,m}$, $\tuple{2,m}$, etc., da mesma forma. Nossa
-enumeração completa assim começa assim:
+Insira pares $\tuple{2,m}$, $\tuple{3,m}$, etc., da mesma forma. Nossa
+enumeração completa começa, portanto, assim:
 \[\small
 \begin{array}{@{}cc c c c c c c c c c@{}}
 \mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
@@ -46,7 +46,7 @@ enumeração completa assim começa assim:
 \end{array}
 \]
 Se numerarmos as células na matriz acima de acordo com essa
-enumeração, não encontraremos uma linha zigue-zague arrumada, mas este
+enumeração, não encontraremos uma linha em zigue-zague arrumada, mas este
 arranjo:
 \[
 \begin{array}{ c | c | c | c | c | c | c | c }
@@ -68,7 +68,7 @@ arranjo:
 \end{array}
 \]
 Podemos ver que os pares na linha~$0$ estão nas posições ímpares de
-nossa enumeração, isto é, o par $\tuple{0,m}$ está na posição $2m+1$; os pares na
+nossa enumeração, i.e., o par $\tuple{0,m}$ está na posição $2m+1$; os pares na
 segunda linha, $\tuple{1,m}$, estão em posições cujo número é o
 dobro de um número ímpar, especificamente, $2 \cdot (2m+1)$; os pares na
 terceira linha, $\tuple{2,m}$, estão em posições cujo número é quatro vezes um
@@ -78,7 +78,7 @@ $1= 2^0$, $2 = 2^1$, $4 = 2^2$, $8 = 2^3$, \dots\@ De fato, o
 expoente relevante é sempre o primeiro membro do par em
 questão. Assim, para o par $\tuple{n,m}$ o fator é $2^n$. Isso
 nos dá a fórmula geral: $2^n \cdot (2m+1)$. Contudo, isso é um
-mapeamento de pares para inteiros \emph{positivos}, isto é, $\tuple{0,0}$ tem
+mapeamento de pares para inteiros \emph{positivos}, i.e., $\tuple{0,0}$ tem
 posição~$1$. Se quisermos começar na posição~$0$ devemos subtrair~$1$
 do resultado. Isso nos dá:
 \end{explain}
@@ -92,7 +92,7 @@ h(n,m) = 2^n (2m+1) - 1
 \end{ex}
 
 \begin{explain}
-De acordo com nossa segunda enumeração de $\Nat^2$, o par
+Assim, em nossa segunda enumeração de $\Nat^2$, o par
 $\tuple{0,0}$ tem código $h(0,0) = 2^0(2\cdot 0+1) - 1 = 0$;
 $\tuple{1,2}$ tem código $2^{1} \cdot (2 \cdot 2 + 1) - 1 = 2
 \cdot 5 - 1 = 9$; $\tuple{2,6}$ tem código $2^{2} \cdot (2

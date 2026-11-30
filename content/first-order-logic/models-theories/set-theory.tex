@@ -28,7 +28,7 @@ conjuntos (como $X \cup Y$ e $\Pow{X}$), muito menos outras
 construções que envolvem coisas diferentes de conjuntos, como relações
 e funções.
 
-Para começar, ``é um elemento de'' não é a única relação na qual estamos
+Em primeiro lugar, ``é um elemento de'' não é a única relação na qual estamos
 interessados: ``é um subconjunto de'' parece quase tão importante.  Mas nós
 podemos \emph{definir} ``é um subconjunto de'' em termos de ``é um elemento de''.
 Para fazer isso, temos que encontrar !!a{formula}~$!A(x, y)$ na
@@ -84,8 +84,8 @@ ou !!{element}s de~$X$ ou !!{element}s de~$Y$, e os
 isso não nos permite usar $x \cup y$ ou $\Pow{x}$ como se fossem
 termos: só podemos usar as !!{formula}s inteiras que definem as
 relações $X \cup Y = Z$ e $\Pow{X} = Y$. De fato, não sabemos
-que essas relações são alguma vez satisfeitas, isto é, não sabemos que
-uniões e conjuntos potência sempre existem. Por exemplo, a !!{sentence}
+se essas relações são alguma vez satisfeitas, i.e., não sabemos se
+uniões e conjuntos potência\ntrad{potencia} sempre existem. Por exemplo, a !!{sentence}
 $\lforall[x][\lexists[y][\Pow{x} = y]]$ é outro axioma
 de~$\Log{ZFC}$ (o axioma do conjunto potência).
 
@@ -94,7 +94,7 @@ explicar como podemos pensar em pares ordenados e funções como tipos especiais
 de conjuntos.  Uma maneira de definir o par ordenado $\tuple{x, y}$ é
 como o conjunto $\{\{x\}, \{x, y\}\}$.  Mas, como antes, não podemos
 introduzir !!a{function} que nomeie esse conjunto; só podemos definir a
-relação $\tuple{x, y} = z$, isto é, $\{\{x\}, \{x, y\}\} = z$:
+relação $\tuple{x, y} = z$, i.e., $\{\{x\}, \{x, y\}\} = z$:
 \[
 \lforall[u][(u \in z \liff (\lforall[v][(v \in u \liff v = x)] \lor
   \lforall[v][(v \in u \liff (v = x \lor v = y))]))]
@@ -102,19 +102,19 @@ relação $\tuple{x, y} = z$, isto é, $\{\{x\}, \{x, y\}\} = z$:
 Isso diz que os !!{element}s~$u$ de~$z$ são exatamente aqueles conjuntos que
 ou têm $x$ como seu único !!{element} ou têm $x$ e~$y$ como seus
 únicos !!{element}s (em outras palavras, aqueles conjuntos que são ou idênticos
-a $\{x\}$ ou idênticos a $\{x, y\}$).  Uma vez que temos isso, podemos dizer
-outras coisas, por exemplo, que $X \times Y = Z$:
+a $\{x\}$ ou idênticos a $\{x, y\}$).  Uma vez que tenhamos isso, podemos dizer
+outras coisas, p.ex., que $X \times Y = Z$:
 \[
 \lforall[z][(z \in Z \liff \lexists[x][\lexists[y][(x \in
         X \land y \in Y \land \tuple{x, y} = z)]])]
 \]
 
 Uma função $f \colon X \to Y$ pode ser pensada como a relação $f(x)
-= y$, isto é, como o conjunto de pares~$\Setabs{\tuple{x,y}}{f(x) = y}$. Nós
+= y$, i.e., como o conjunto de pares~$\Setabs{\tuple{x,y}}{f(x) = y}$. Nós
 podemos então dizer que um conjunto~$f$ é uma função de $X$ em $Y$ se (a) é
-uma relação $\subseteq X \times Y$, (b) é total, isto é, para todo $x
+uma relação $\subseteq X \times Y$, (b) é total, i.e., para todo $x
 \in X$ há algum $y \in Y$ tal que $\tuple{x, y} \in f$ e (c)
-é funcional, isto é, sempre que $\tuple{x, y}, \tuple{x, y'} \in f$,
+é funcional, i.e., sempre que $\tuple{x, y}, \tuple{x, y'} \in f$,
 $y = y'$ (porque os valores de funções devem ser únicos). Então ``$f$ é uma
 função de $X$ em $Y$'' pode ser escrito como:
 \begin{align*}
@@ -161,8 +161,8 @@ princípio da compreensão afirma
 \[
 \lexists[y][\lforall[x][(x \in y \liff x \notin x)]],
 \]
-isto é, afirma a existência de um conjunto de todos os conjuntos que não são
-!!{element}s de si mesmos. Nenhum tal conjunto pode existir---este é o
+i.e., afirma a existência de um conjunto de todos os conjuntos que não são
+!!{element}s de si mesmos. Não pode existir tal conjunto---este é o
 Paradoxo de Russell.  $\Log{ZFC}$, de fato, contém uma versão restrita---e
 consistente---deste princípio, o princípio da separação:
 \[

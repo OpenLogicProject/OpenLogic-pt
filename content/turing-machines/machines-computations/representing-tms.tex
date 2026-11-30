@@ -28,9 +28,9 @@ apenas dois estados internos, $q_0$ e $q_1$, e uma instrução:
   \path (A) edge  node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (B);
 \end{tikzpicture}
 \]
-Lembre-se de que a máquina de Turing tem uma cabeça de leitura/escrita e uma fita com
+Lembre-se de que a máquina de Turing tem um cabeçote de leitura/escrita e uma fita com
 a entrada escrita nela. A instrução pode ser lida como \emph{se
-lendo um~$\TMblank$ no estado $q_0$, escreva um~$\TMstroke$, mova-se à direita,
+estiver lendo um~$\TMblank$ no estado $q_0$, escreva um~$\TMstroke$, mova-se à direita
 e vá para o estado $q_1$}. Isto é equivalente à função de
 transição que mapeia $\tuple{q_0, \TMblank}$ em $\tuple{q_1, \TMstroke,
 \TMright}$.
@@ -72,12 +72,12 @@ Daremos uma definição formal de configurações mais adiante. Por enquanto,
 podemos pensar intuitivamente nas configurações como uma série de diagramas que mostram o 
 estado da máquina em qualquer instante durante a operação.
 As configurações mostram o conteúdo da fita, o estado da máquina e a
-posição da cabeça de leitura/escrita.
+posição do cabeçote de leitura/escrita.
 
 Vamos rastrear as configurações da máquina par se ela for
 iniciada com uma entrada de quatro $\TMstroke$. Nesse caso, esperamos que a
-máquina pare.  Em seguida, executaremos a máquina com uma entrada de três
-$\TMstroke$, na qual a máquina rodará para sempre.
+máquina pare.  Em seguida, executaremos a máquina em uma entrada de três
+$\TMstroke$, na qual a máquina executará para sempre.
 
 A máquina inicia no estado~$q_0$, examinando o~$\TMstroke$ mais à esquerda.
 Podemos representar o estado inicial da máquina da seguinte forma:
@@ -85,7 +85,7 @@ Podemos representar o estado inicial da máquina da seguinte forma:
 \TMendtape \TMstroke_0 \TMstroke \TMstroke \TMstroke \TMblank \ldots
 \]
 A configuração acima é direta. Como se pode ver, a
-máquina inicia no estado um, examinando o~$\TMstroke$ mais à esquerda. Isso
+máquina inicia no estado~$q_0$, examinando o~$\TMstroke$ mais à esquerda. Isso
 é representado por um subscrito do nome do estado no
 primeiro~$\TMstroke$. A instrução aplicável neste ponto é
 $\delta(q_0, \TMstroke) = \tuple{q_1, \TMstroke, \TMright}$, e assim
@@ -139,11 +139,11 @@ a entrada.
 \end{explain}
 
 \begin{explain}
-É importante observar que nem todas as máquinas param. Se parar
+É importante notar que nem todas as máquinas param. Se parar
 significa que a máquina fica sem instruções a executar, então
 podemos criar uma máquina que nunca para, simplesmente garantindo que haja
 uma seta de saída para cada símbolo em cada estado. A máquina par pode
-ser modificada para rodar indefinidamente adicionando uma instrução para examinar um
+ser modificada para executar indefinidamente adicionando uma instrução para examinar um
 $\TMblank$ em~$q_0$.
 \end{explain}
 
@@ -256,24 +256,24 @@ $\TMstroke$ na fita, produz como saída um bloco de~$2n$ $\TMstroke$.
 
 \begin{prob}
 Escolha uma entrada arbitrária e rastreie as configurações da
-máquina duplicadora em \olref[tur][mac][rep]{ex:doubler}.
+máquina duplicadora no \olref[tur][mac][rep]{ex:doubler}.
 \end{prob}
 
 \begin{prob}
 Projete uma máquina de Turing com alfabeto $\{\TMendtape,\TMblank, A, B\}$
-que aceite, isto é, pare, qualquer cadeia de $A$ e $B$ na qual o
+que aceite, i.e., pare em, qualquer cadeia de $A$ e $B$ na qual o
 número de $A$ seja igual ao número de $B$ \emph{e} todos os
-$A$ precedam todos os $B$, e que rejeite, isto é, não pare, qualquer
+$A$ precedam todos os $B$, e que rejeite, i.e., não pare em, qualquer
 cadeia em que o número de $A$ não seja igual ao número de~$B$, ou
-os $A$ não precedam todos os~$B$. (Por exemplo, a máquina deve aceitar
+os $A$ não precedam todos os~$B$. (P.ex., a máquina deve aceitar
 $AABB$, e $AAABBB$, mas rejeitar tanto $AAB$ quanto $AABBAABB$.)
 \end{prob}
 
 \begin{prob}
 Projete uma máquina de Turing com alfabeto $\{\TMendtape,\TMblank, A, B\}$
 que receba como entrada qualquer cadeia $\alpha$ de $A$ e $B$ e
-a duplique para produzir uma saída da forma $\alpha\alpha$. (Por exemplo,
-a entrada $ABBA$ deve resultar na saída $ABBAABBA$).
+a duplique para produzir uma saída da forma $\alpha\alpha$. (P.ex.\ a
+entrada $ABBA$ deve resultar na saída $ABBAABBA$).
 \end{prob}
 
 \begin{prob}
@@ -289,7 +289,7 @@ entrada na fita, e ou parar, se a cadeia for
 \emph{Ordenador alfabético:} Projete uma máquina de Turing com alfabeto
 $\{\TMendtape,\TMblank, A, B\}$ que receba como entrada uma sequência finita
 de $A$ e $B$ e os reorganize de modo que todos os $A$ fiquem à
-esquerda de todos os~$B$. (Por exemplo, a sequência $BABAA$ deve tornar-se a
+esquerda de todos os~$B$. (P.ex., a sequência $BABAA$ deve tornar-se a
 sequência $AAABB$, e a sequência $ABBABB$ deve tornar-se a sequência
 $AABBBB$).
 \end{prob}

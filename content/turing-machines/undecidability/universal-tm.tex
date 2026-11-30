@@ -18,8 +18,8 @@ isso significa que há uma função !!{surjective} de~$\Nat$ nessas
 descrições. Uma tal função !!{surjective} pode ser obtida, por exemplo,
 usando o método zigue-zague de Cantor. Ele nos dá uma maneira de
 enumerar todas as (descrições de) máquinas de Turing. Se fixarmos uma
-tal enumeração, passa a fazer sentido falar da primeira, da segunda,
-\dots, $e$-ésima máquina de Turing. Esses números são chamados de
+tal enumeração, passa a fazer sentido falar da $1$ª, da $2$ª,
+\dots, da $e$-ésima máquina de Turing. Esses números são chamados de
 \emph{índices}.
 
 \begin{defn}
@@ -28,7 +28,7 @@ dizemos que $e$~é um \emph{índice} de~$M$. Escrevemos $M_e$ para a
 $e$-ésima máquina de Turing.
 \end{defn}
 
-Uma máquina pode ter mais de um índice; por exemplo, duas descrições
+Uma máquina pode ter mais de um índice; p.ex., duas descrições
 de~$M$ podem diferir na ordem em que listamos suas instruções, e essas
 diferentes descrições terão índices diferentes.
 
@@ -36,7 +36,7 @@ diferentes descrições terão índices diferentes.
 máquinas de Turing de tal modo que possamos computar efetivamente a
 descrição de~$M$ a partir de seu índice, e computar efetivamente um
 índice de uma máquina~$M$ a partir de sua descrição. Pela tese de
-Church-Turing, é então possível encontrar uma máquina de Turing que
+Church--Turing, é então possível encontrar uma máquina de Turing que
 recupera a descrição da máquina de Turing com índice~$e$ e escreve a
 descrição correspondente em sua fita como saída. A descrição seria uma
 sequência de blocos de~$\TMstroke$ (representando os inteiros positivos
@@ -60,8 +60,8 @@ Um resultado notável é o seguinte:
 \begin{thm}\ollabel{thm:universal-tm} Há uma \emph{máquina de Turing
   universal}~$U$ que, quando iniciada na entrada $\tuple{e,n}$,
   \begin{enumerate}
-    \item para se, e somente se, $M_e$ para na entrada~$n$, e
-    \item se $M_e$ para com saída $m$, então $U$ também para.
+    \item para sse $M_e$ para na entrada~$n$, e
+    \item se $M_e$ para com saída $m$, então $U$ também para com essa saída.
   \end{enumerate}
   Assim, $U$ computa a função $f\colon \Nat \times \Nat \pto \Nat$
   dada por $f(e,n) = m$ se $M_e$ iniciada na entrada~$n$ para com
@@ -71,11 +71,11 @@ Um resultado notável é o seguinte:
 \begin{proof}
   Produzir de fato~$U$ é basicamente impossível, já que se trata de
   uma máquina extremamente complicada. Mas podemos descrever em linhas
-  gerais como ela funciona, e então invocar a tese de Church-Turing.
+  gerais como ela funciona, e então invocar a tese de Church--Turing.
   Quando ela começa, a fita de~$U$ contém um bloco de $e$ $\TMstroke$
   seguido de um bloco de $n$~$\TMstroke$. Ela primeiro ``decodifica''
   o índice~$e$ à direita da entrada~$n$. Isso produz uma lista de
-  números (isto é, blocos de $\TMstroke$ separados por~$\TMblank$) que
+  números (i.e., blocos de $\TMstroke$ separados por~$\TMblank$) que
   descreve as instruções da máquina~$M_e$. Em seguida, $U$ escreve o
   número do estado inicial de~$M_e$ e o número~$1$ na fita, à direita
   da descrição de~$M_e$. (Novamente, esses são representados em unário,
@@ -113,7 +113,7 @@ Um resultado notável é o seguinte:
     e apagar um~$\TMstroke$ ou adicionar um~$\TMstroke$ (se a instrução
     mandar mover para a esquerda ou para a direita, respectivamente).
     \item Repetir.\footnote{Estamos passando por cima de algumas
-    dificuldades sutis aqui. Por exemplo, $U$~pode precisar de algum
+    dificuldades sutis aqui. P.ex., $U$~pode precisar de algum
     espaço extra quando incrementa o contador onde mantém o registro
     da ``posição atual do cabeçote''---nesse caso, terá de mover toda
     a ``fita'' para a direita.}
@@ -133,7 +133,7 @@ Um resultado notável é o seguinte:
   Se $U$ encontrar algo diferente de um bloco de três~$\TMstroke$ na
   ``fita'', ela para imediatamente. Como a fita de~$U$ nesse caso não
   contém um único bloco de~$\TMstroke$, sua saída não é um número
-  natural, isto é, $f(e,n)$ é indefinida nesse caso.
+  natural, i.e., $f(e,n)$ é indefinida nesse caso.
 \end{proof}
 
 \end{document}

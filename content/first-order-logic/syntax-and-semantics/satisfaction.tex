@@ -12,13 +12,13 @@
   em \article{structure} \printtoken{S}{structure}}
 
 \begin{explain}
-A noção básica que relaciona expressões como termos e
+As noções básicas que relacionam expressões como termos e
 !!{formula}s, por um lado, e !!{structure}s, por outro, são
 as de \emph{!!{value}} de um termo e \emph{satisfação} de
 !!a{formula}.  Informalmente, o !!{value} de um termo é !!a{element} de
 !!a{structure}---se o termo é apenas uma constante, seu !!{value} é o
 objeto atribuído à constante pela !!{structure}, e se ele é
-construído usando !!{function}s, o !!{value} é calculado a partir dos
+construído usando !!{function}s, o !!{value} é computado a partir dos
 !!{value}s das constantes e das funções atribuídas às funções no
 termo.  !!^a{formula} é \emph{satisfeita} em !!a{structure} se a
 interpretação dada aos predicados torna a !!{formula} verdadeira no
@@ -35,13 +35,13 @@ O caso dos quantificadores aqui é um pouco delicado, pois a
 !!{variable}s.  Para lidar com essa dificuldade, também
 introduzimos \emph{atribuições de variáveis} e definimos a satisfação não em
 relação a !!a{structure} sozinha, mas em relação a !!a{structure}
-mais uma atribuição de variáveis.
+mais uma atribuição de !!{variable}s.
 \end{explain}
 
 \begin{defn}[Atribuição de Variáveis]
 Uma \emph{atribuição de variáveis}~$s$ para !!a{structure}~$\Struct{M}$ é uma
 função que mapeia cada !!{variable} para !!a{element} de~$\Domain M$,
-isto é, $s\colon \Var \to \Domain M$.
+i.e., $s\colon \Var \to \Domain M$.
 \end{defn}
 
 \begin{explain}
@@ -50,14 +50,14 @@ atribuição de variáveis a cada variável.  Mas queremos usar termos construí
 a partir deles para também nomear !!{element}s do !!{domain}.  Para isso,
 definimos o !!{value} dos termos indutivamente. Para !!{constant}s e
 variáveis, o valor é exatamente como a !!{structure} ou a atribuição de
-variáveis o especifica; para termos mais complexos, ele é calculado
+variáveis o especifica; para termos mais complexos, ele é computado
 recursivamente usando as funções que a !!{structure} atribui aos
 !!{function}s.
 \end{explain}
 
 \begin{defn}[!!^{value} de Termos]
-Se $t$ é um termo da linguagem~$\Lang L$, $\Struct M$ é
-!!a{structure} para~$\Lang L$, e $s$ é uma atribuição de variáveis
+Se $t$ é um termo da linguagem~$\Lang L$, $\Struct M$ é uma
+!!{structure} para~$\Lang L$ e $s$ é uma atribuição de !!{variable}s
 para~$\Struct M$, o \emph{!!{value}}~$\Value{t}{M}[s]$ é definido como
 segue:
 \begin{enumerate}
@@ -72,8 +72,8 @@ segue:
 \end{defn}
 
 \begin{defn}[$x$-Variante]
-Se $s$ é uma atribuição de variáveis para !!a{structure}~$\Struct M$, então qualquer
-atribuição de variáveis~$s'$ para~$\Struct M$ que difere de~$s$ no máximo
+Se $s$ é uma atribuição de !!{variable}s para !!a{structure}~$\Struct M$, então qualquer
+atribuição de !!{variable}s~$s'$ para~$\Struct M$ que difere de~$s$ no máximo
 no que atribui a~$x$ é chamada de \emph{$x$-variante} de~$s$.  Se
 $s'$ é uma $x$-variante de~$s$ escrevemos $\varAssign{s'}{s}{x}$.
 \end{defn}
@@ -85,7 +85,7 @@ como uma $x$-variante de si mesma.
 \end{explain}
 
 \begin{defn}
-  Se $s$ é uma atribuição de variáveis para !!a{structure}~$\Struct M$
+  Se $s$ é uma atribuição de !!{variable}s para !!a{structure}~$\Struct M$
   e $m \in \Domain{M}$, então a atribuição~$\Subst{s}{m}{x}$ é a
   atribuição de variáveis definida por
   \[\Subst{s}{m}{x}(y) = \begin{cases}
@@ -101,7 +101,7 @@ coisas às !!{variable}s diferentes de~$x$ que $s$ atribui.
 \begin{defn}[Satisfação]
 \ollabel{defn:satisfaction}
 A satisfação de !!a{formula}~$!A$ em !!a{structure}~$\Struct M$
-relativamente a uma atribuição de variáveis~$s$, em símbolos:
+relativamente a uma atribuição de !!{variable}s~$s$, em símbolos:
 $\Sat{M}{!A}[s]$, é definida recursivamente como segue. (Escrevemos
 $\Sat/{M}{!A}[s]$ para significar ``não $\Sat{M}{!A}[s]$''.)
 \begin{enumerate}
@@ -135,8 +135,8 @@ $\Sat/{M}{!A}[s]$ para significar ``não $\Sat{M}{!A}[s]$''.)
     ou $\Sat{M}{!C}[s]$ (ou ambos).}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\Sat{M}{\indfrm}[s]$ sse ou ambos
-    $\Sat{M}{!B}[s]$ e $\Sat{M}{!C}[s]$, ou nem $\Sat{M}{!B}[s]$
+  \indcase{!A}{(!B \liff !C)}{$\Sat{M}{\indfrm}[s]$ sse ou tanto
+    $\Sat{M}{!B}[s]$ quanto $\Sat{M}{!C}[s]$, ou nem $\Sat{M}{!B}[s]$
     nem $\Sat{M}{!C}[s]$.}}{}
 
 \tagitem{prvAll}{%
@@ -150,8 +150,8 @@ $\Sat/{M}{!A}[s]$ para significar ``não $\Sat{M}{!A}[s]$''.)
 \end{defn}
 
 \begin{explain}
-As atribuições de variáveis são importantes nas últimas
-\iftag{notprvEx,notprvAll}{cláusula}{duas cláusulas}.\iftag{prvAll}{ Não
+As atribuições de variáveis são importantes
+\iftag{notprvEx,notprvAll}{na última cláusula}{nas duas últimas cláusulas}.\iftag{prvAll}{ Não
 podemos definir a satisfação de $\lforall[x][!B(x)]$ por ``para todo $m \in
 \Domain{M}$, $\Sat{M}{!B(m)}$''.}{}\iftag{prvEx}{ Não podemos definir a
 satisfação de $\lexists[x][!B(x)]$ por ``para pelo menos um $m \in
@@ -165,12 +165,12 @@ o conjunto de !!{constant}s é !!{denumerable}, então se
 $\Domain{M}$ não é !!{enumerable} não há sequer !!{constant}s
 suficientes para nomear cada objeto.
 
-Resolvemos esse problema introduzindo atribuições de variáveis, que
+Resolvemos esse problema introduzindo atribuições de !!{variable}s, que
 nos permitem ligar variáveis diretamente a !!{element}s do domínio.
-Então, em vez de dizer que, por exemplo,
+Então, em vez de dizer que, p.ex.,
 \iftag{prvEx}{$\lexists[x][!B(x)]$}{$\lforall[x][!B(x)]$} é satisfeita
-em~$\Struct M$ sse \iftag{prvEx}{para pelo menos um $m \in
-\Domain{M}$}{para todo $m \in \Domain{M}$, $\Sat{M}{!B(m)}$}, dizemos que ela
+em~$\Struct M$ sse $\Sat{M}{!B(m)}$ \iftag{prvEx}{para pelo menos um $m \in
+\Domain{M}$}{para todo $m \in \Domain{M}$}, dizemos que ela
 é satisfeita em~$\Struct M$ \emph{relativamente a}~$s$ sse $!B(x)$ é
 satisfeita relativamente a~$\Subst{s}{m}{x}$ \iftag{prvEx}{para pelo
 menos um}{para todo} $m \in \Domain M$.
@@ -178,7 +178,7 @@ menos um}{para todo} $m \in \Domain M$.
 
 \begin{ex}
 Seja $\Lang{L} = \{a, b, f, R\}$ onde $a$ e $b$ são !!{constant}s,
-$f$~é um !!{function} de dois lugares, e $R$~é um !!{predicate} de dois lugares.
+$f$~é um !!{function} de dois lugares e $R$~é um !!{predicate} de dois lugares.
 Considere a !!{structure}~$\Struct{M}$ definida por:
 \begin{enumerate}
 \item $\Domain M = \{1, 2, 3, 4\}$
@@ -202,17 +202,17 @@ Então
 \intertext{já que $3+1 > 3$. Como $s(x) = 1$ e $\Value{x}{M}[s] =
   s(x)$, também temos}
 \Value{f(f(a,b),x)}{M}[s] & = \Assign{f}{M}(\Value{f(a, b)}{M}[s],
-\Value{x}{M}[s]) = \Assign{f}{M}(3, 1) = 3,
+\Value{x}{M}[s]) = \Assign{f}{M}(3, 1) = 3.
 \end{align*}
 
 Uma !!{formula} atômica~$R(t_1, t_2)$ é satisfeita se a tupla de
-valores de seus argumentos, isto é, $\tuple{\Value{t_1}{M}[s],
-  \Value{t_2}{M}[s]}$, é !!a{element} de~$\Assign{R}{M}$. Assim, por exemplo,
+valores de seus argumentos, i.e., $\tuple{\Value{t_1}{M}[s],
+  \Value{t_2}{M}[s]}$, é !!a{element} de~$\Assign{R}{M}$. Assim, p.ex.,
 temos $\Sat{M}{R(b,f(a,b))}[s]$ já que $\tuple{\Value{b}{M},
   \Value{f(a,b)}{M}} = \tuple{2, 3} \in \Assign{R}{M}$, mas
-$\Sat/{M}{R(x, f(a,b))}[s]$ já que $\tuple{1, 3} \notin \Assign{R}{M}[s]$.
+$\Sat/{M}{R(x, f(a,b))}[s]$ já que $\tuple{1, 3} \notin \Assign{R}{M}$.
 
-Para determinar se uma fórmula não atômica~$!A$ é satisfeita, aplicam-se as
+Para determinar se uma fórmula não atômica~$!A$ é satisfeita, você aplica as
 cláusulas da definição indutiva que se aplicam ao conectivo
 principal. Por exemplo, o conectivo principal em $R(a, a) \lif (R(b,
 x) \lor R(x, b))$ é o~$\lif$, e
@@ -238,7 +238,7 @@ difere de $s$ no máximo no que atribui a~$x$. Para cada
   s_3 & = \Subst{s}{3}{x}, &
   s_4 & = \Subst{s}{4}{x}.
 \end{align*}
-Assim, por exemplo, $s_2(x) = 2$ e $s_2(y) = s(y) = 1$ para todas as variáveis~$y$
+Assim, p.ex., $s_2(x) = 2$ e $s_2(y) = s(y) = 1$ para todas as variáveis~$y$
 diferentes de~$x$. Estas são todas as $x$-variantes de~$s$ para a
 estrutura~$\Struct{M}$, já que $\Domain{M} = \{1, 2, 3, 4\}$. Note, em
 particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
@@ -265,7 +265,7 @@ particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
   \]
   já que $\Sat{M}{R(x,a) \lif R(a,x)}[\Subst{s}{m}{x}]$ para todo $m \in
   \Domain M$. Para $m = 1$, temos $\Sat{M}{R(a,x)}[\Subst{s}{1}{x}]$
-  então o consequente é verdadeiro; para $m = 2$, $3$, e~$4$, temos
+  então o consequente é verdadeiro; para $m = 2$, $3$ e~$4$, temos
   $\Sat/{M}{R(x,a)}[\Subst{s}{m}{x}]$, então o antecedente é falso.
   Mas,
   \[
@@ -284,11 +284,11 @@ particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
   Primeiro, $\Sat{M}{R(b,x) \lor R(x, b)}[\Subst{s}{1}{x}]$
   ($\Subst{s}{3}{x}$ também serviria).  Assim,
   $\Sat/{M}{\lnot(R(b,x) \lor R(x,b))}[\Subst{s}{1}{x}]$, logo
-  $\Sat/{M}{\lforall[x][\lnot((R(b,x) \lor R(x,b))]}[s]$, e
-  portanto $\Sat{M}{\lnot\lforall[x][\lnot((R(b,x) \lor
+  $\Sat/{M}{\lforall[x][\lnot(R(b,x) \lor R(x,b))]}[s]$, e
+  portanto $\Sat{M}{\lnot\lforall[x][\lnot(R(b,x) \lor
   R(x,b))]}[s]$. Por outro lado,
   \[
-  \Sat/{M}{\lexists[x][(R(b,x) \land R(x,b))],}[s].
+  \Sat/{M}{\lexists[x][(R(b,x) \land R(x,b))]}[s].
   \]
   Isso porque $\Sat{M}{\lforall[x][\lnot(R(b,x) \land
   R(x,b))]}[s]$, já que para nenhum $m \in \Domain M$, $\Sat{M}{R(b,x) \land
@@ -301,22 +301,22 @@ particular, que $s_1 = s$ ($s$~é sempre uma $x$-variante de si mesma).
   universalmente~$\lforall[x][!A(x)]$ é satisfeita, temos que determinar
   se $\Sat{M}{\lnot\lexists[x][\lnot !A(x)]}[s]$. Por exemplo,
   \[
-  \Sat{M}{\lforall[x][(R(x,a) \lif R(a,x))]}[s],
+  \Sat{M}{\lforall[x][(R(x,a) \lif R(a,x))]}[s].
   \]
   Primeiro, $\Sat{M}{R(x,a) \lif R(a,x)}[\Subst{s}{m}{x}]$ para todo $m \in
   \Domain M$ ($\Sat{M}{R(a,x)}[\Subst{s}{1}{x}]$ e
-  $\Sat/{M}{R(a,x)}[\Subst{s}{m}{x}]$ para $m = 2$, $3$, ou~$4$).
+  $\Sat/{M}{R(x,a)}[\Subst{s}{m}{x}]$ para $m = 2$, $3$, ou~$4$).
   Assim, não há $m \in \Domain M$ tal que
   $\Sat{M}{\lnot(R(x,a) \lif R(a,x))}[\Subst{s}{m}{x}]$ e portanto
-  $\Sat/{M}{\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Portanto,
+  $\Sat/{M}{\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Logo,
   $\Sat{M}{\lnot\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Por outro
   lado,
   \[
   \Sat/{M}{\lforall[x][(R(a,x) \lif R(x,a))]}[s],
   \]
   já que $\Sat/{M}{R(a,x) \lif R(x,a)}[\Subst{s}{2}{x}]$, e assim
-  $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$. Como você pode
-  provavelmente adivinhar a partir destes exemplos, $\Sat{M}{\lforall[x][!A(x)]}[s]$
+  $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$. Como você provavelmente
+  pode adivinhar a partir destes exemplos, $\Sat{M}{\lforall[x][!A(x)]}[s]$
   sse $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ para todo $m \in \Domain
   M$.}{}
 
@@ -327,23 +327,23 @@ Para um caso mais complicado, considere
 Como $\Sat/{M}{R(a,x)}[\Subst{s}{3}{x}]$ e
 $\Sat/{M}{R(a,x)}[\Subst{s}{4}{x}]$, os casos interessantes em que
 temos que nos preocupar com o consequente do condicional são apenas $m = 1$
-e $ = 2$. $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{1}{x}]$
+e $m = 2$. $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{1}{x}]$
 vale? Vale se há pelo menos um $n \in \Domain M$ tal que
 $\Sat{M}{R(x,y)}[\Subst{\Subst{s}{1}{x}}{n}{y}]$. De fato, se tomarmos
 $n = 1$, temos $\Subst{\Subst{s}{1}{x}}{n}{y} = \Subst{s}{1}{y} =
-s$. Como $s(x) = 1$, $s(y) = 1$, e $\tuple{1,1} \in \Assign{R}{M}$,
+s$. Como $s(x) = 1$, $s(y) = 1$ e $\tuple{1,1} \in \Assign{R}{M}$,
 a resposta é sim.
 
 Para determinar se $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{2}{x}]$,
-temos que olhar para as atribuições de variáveis
+temos que olhar para as atribuições de !!{variable}s
 $\Subst{\Subst{s}{2}{x}}{n}{y}$. Aqui, para $n = 1$, essa atribuição
 é~$s_2 = \Subst{s}{2}{x}$, que não satisfaz $R(x,y)$ ($s_2(x) =
-2$, $s_2(y) = 1$, e $\tuple{2,1}\notin \Assign{R}{M}$). No entanto,
+2$, $s_2(y) = 1$ e $\tuple{2,1}\notin \Assign{R}{M}$). No entanto,
 considere $\Subst{\Subst{s}{2}{x}}{3}{y} = \Subst{s_2}{3}{y}$.
 $\Sat{M}{R(x,y)}[\Subst{s_2}{3}{y}]$ já que $\tuple{2,3} \in
 \Assign{R}{M}$, e assim $\Sat{M}{\lexists[y][R(x,y)]}[s_2]$.
 
-Assim, para todo $n \in \Domain M$, ou
+Assim, para todo $m \in \Domain M$, ou
 $\Sat/{M}{R(a,x)}[\Subst{s}{m}{x}]$ (se $m = 3$, $4$) ou
 $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{m}{x}]$ (se $m = 1$, $2$), e assim
 \[
@@ -354,9 +354,9 @@ Por outro lado,
 \Sat/{M}{\lexists[x][(R(a,x) \land \lforall[y][R(x,y)])]}[s].
 \]
 Temos $\Sat{M}{R(a,x)}[\Subst{s}{m}{x}]$ apenas para $m = 1$ e $m =
-2$. Mas para ambos esses valores de~$m$, há por sua vez um $n \in
-\Domain M$, a saber $n = 4$, tal que
-$\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$ e assim
+2$. Mas para cada um desses valores de~$m$, há por sua vez um $n \in
+\Domain M$ tal que $\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$,
+p.ex., $n=4$ se $m=1$ e $n=1$ se $m=2$. Consequentemente, temos
 $\Sat/{M}{\lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$ para $m = 1$ e $m =
 2$. Em suma, não há $m \in \Domain M$ tal que $\Sat{M}{R(a,x)
 \land \lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$.
@@ -375,14 +375,14 @@ $\Sat{M}{\lexists[x][!B(x)]}[s]$ sse há uma $x$-variante $s'$ de $s$
 
 \tagprob{defEx}
 \begin{prob}
-  Prove \olref[fol][syn][sat]{prop:sat-ex}
+  Prove a \olref[fol][syn][sat]{prop:sat-ex}.
 \end{prob}
 \tagendprob
 
 \iftag{defAll}{%
 \begin{prop}\ollabel{prop:sat-all}
 $\Sat{M}{\lforall[x][!B(x)]}[s]$ sse para toda $x$-variante~$s'$ de $s$,
-  $\Sat{M}{!B(x)}[s']$
+  $\Sat{M}{!B(x)}[s']$.
 \end{prop}
 
 \begin{proof}
@@ -392,7 +392,7 @@ $\Sat{M}{\lforall[x][!B(x)]}[s]$ sse para toda $x$-variante~$s'$ de $s$,
 
 \tagprob{defAll}
 \begin{prob}
-  Prove \olref[fol][syn][sat]{prop:sat-all}
+  Prove a \olref[fol][syn][sat]{prop:sat-all}.
 \end{prob}
 \tagendprob
 
@@ -413,7 +413,7 @@ de um lugar e um !!{predicate} de dois lugares, e seja a
 \]
 Explique por que sim ou por que não.
 
-(b) Dê uma estrutura e uma atribuição de variáveis diferentes nas quais a
+(b) Dê uma estrutura e uma atribuição de !!{variable}s diferentes nas quais a
 !!{formula} não seja satisfeita.
 \end{prob}
 

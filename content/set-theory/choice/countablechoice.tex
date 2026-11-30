@@ -3,153 +3,157 @@
 \begin{document}
 
 \olfileid[pt]{sth}{choice}{countablechoice}
-\olsection{Escolha Enumerável}
+\olsection{Escolha Contável}
 
-É fácil provar, sem usar Escolha/Boa Ordenação, que:
+É fácil provar, sem qualquer uso de Escolha/Boa Ordenação, que:
 
 \begin{lem}[em $\Zminus$]
-Todo o conjunto finito tem uma função de escolha. 
+Todo conjunto finito tem uma função de escolha.
 \end{lem}
 
 \begin{proof}
-Seja $a = \{b_1, \ldots, b_n\}$. Suponhamos, por simplicidade, que cada $b_i
-\neq \emptyset$. Logo existem objetos $c_1, \ldots, c_n$ tais que
-$c_1 \in b_1, \ldots, c_n \in b_n$. Agora, por
+Seja $a = \{b_1, \ldots, b_n\}$. Suponha, por simplicidade, que cada $b_i
+\neq \emptyset$. Então existem objetos $c_1, \ldots, c_n$ tais que
+$c_1 \in b_1, \ldots, c_n \in b_n$. Agora, pela
 \olref[z][pairs]{prop:pairsconsequences}, o conjunto $\{\langle b_1,
-c_1\rangle , \ldots, \langle b_n, c_n\rangle\}$ existe; e isto é uma
+c_1\rangle , \ldots, \langle b_n, c_n\rangle\}$ existe; e essa é uma
 função de escolha para~$a$.
 \end{proof}
 
-Mas a situação complica-se logo que consideramos conjuntos infinitos. Por
-exemplo, considere-se esta extensão ``mínima'' do resultado acima:
+Mas as coisas ficam mais nebulosas assim que consideramos conjuntos infinitos. Por
+exemplo, considere esta extensão ``minimal'' do que foi dito acima:
 
 \begin{defish}
-\emph{Escolha Enumerável.} Todo o conjunto \emph{enumerável} tem uma função de escolha. 
+\emph{Escolha Contável.} Todo conjunto \emph{contável} tem uma função de escolha.
 \end{defish}
 
-Isto é um caso particular da Escolha. E verifica-se que este
-princípio foi invocado com alguma frequência, sem uma consciência óbvia
-do seu uso. Eis dois bons exemplos.\footnote{Devidos a
-\protect\citet[\S9.4]{Potter2004} e Luca Incurvati.}
+Esse é um caso especial da Escolha. E acontece que esse
+princípio foi invocado com bastante frequência, sem uma consciência óbvia
+de seu uso. Eis dois bons exemplos.\footnote{Devidos a
+\citet[\S9.4]{Potter2004} e Luca Incurvati.}
 
 \begin{ex}
 Eis um pensamento natural: para qualquer conjunto $A$, ou
-$\cardle{\omega}{A}$, ou $\cardeq{A}{n}$ para algum $n \in \omega$. Esta é
-uma maneira de exprimir a ideia intuitiva de que todo o conjunto é
-finito ou infinito. Cantor, e muitos outros matemáticos, fizeram esta
-afirmação sem a provar. Com a cautela que nos caracteriza, a provamos em
+$\cardle{\omega}{A}$, ou $\cardeq{A}{n}$ para algum $n \in \omega$. Essa é
+uma maneira de enunciar a ideia intuitiva de que todo conjunto é
+finito ou infinito. Cantor, e muitos outros matemáticos, fizeram essa
+alegação\ntrad{alegacao} sem prová-la. Cautelosos como somos, provamos isso no
 \olref[cardinals][classing]{generalinfinitycharacter}. Mas
-nessa prova estávamos a trabalhar em $\ZFC$, pois assumíamos que
-qualquer conjunto $A$ pode ser bem ordenado, e logo que $\card{A}$ está
-garantidamente definido. Ou seja: assumimos explicitamente a Escolha.
+nessa prova estávamos trabalhando em $\ZFC$, pois estávamos supondo que
+qualquer conjunto $A$ pode ser bem ordenado, e portanto que a existência de $\card{A}$ está
+garantida. Isto é: supusemos explicitamente a Escolha.
 
-De fato, \citet{Dedekind1888} ofereceu a sua própria prova desta
-afirmação, do seguinte modo:
+De fato, \citet{Dedekind1888} ofereceu sua própria prova dessa
+alegação, como segue:
 
-\begin{thm}[em $\Zminus + \text{Escolha Enumerável}$]
+\begin{thm}[em $\Zminus + \text{Escolha Contável}$]
 Para qualquer $A$, ou $\cardle{\omega}{A}$ ou $\cardeq{A}{n}$ para algum
 $n \in \omega$.
 \end{thm}
 
 \begin{proof}
-Suponhamos $\cardneq{A}{n}$ para todo o $n \in \omega$. Então, em particular,
+Suponha $\cardneq{A}{n}$ para todo $n \in \omega$. Então, em particular,
 para cada $n < \omega$ existe um subconjunto $A_n \subseteq A$ com exatamente
-$\cardexpo{2}{n}$ elementos. Usando esta sequência $A_0, A_1, A_2,
+$\cardexpo{2}{n}$ elementos. Usando essa sequência $A_0, A_1, A_2,
 \ldots$, definimos para cada $n$:
 \[
 	B_n = A_n \setminus \bigcup_{i < n} A_i.
 \]
-Note-se o seguinte
+Agora note o seguinte
 \begin{align*}
-	\card{\bigcup_{i < n}A_n} 
+	\card{\bigcup_{i < n}A_i}
 	&\leq \card{A_0} + \card{A_1} + \ldots + \card{A_{n-1}}\\
 	&=1 + 2 + \ldots + 2^{n-1}\\
 	& = 2^n - 1\\
 	& < 2^n = \card{A_n}
 \end{align*}
-Logo cada $B_n$ tem pelo menos um membro, $c_n$. Além disso, os $B_n$ são
-dois a dois disjuntos; assim, se $c_n = c_m$ então $n = m$. Mas cada $c_n
-\in A$. Logo a função $f(n) = c_n$ é uma injecção $\omega \to A$.
+Portanto, cada $B_n$ tem pelo menos um membro, $c_n$. Além disso, os $B_n$ são
+dois a dois disjuntos; assim, se $c_n = c_m$ então $n = m$. Mas todo $c_n
+\in A$. Logo, a função $f(n) = c_n$ é uma injeção $\omega \to A$.
 \end{proof}
-\noindent 
-Dedekind não assinalou que tinha usado a Escolha Enumerável. Mas reparou o leitor
-no seu uso? Olhe de novo. (De fato: \emph{olhe de novo}.)
+\noindent
+Dedekind não sinalizou que havia usado a Escolha Contável. Mas
+\emph{você} notou seu uso? Olhe de novo. (Sério: \emph{olhe de novo}.)
 
-A prova usou a Escolha Enumerável duas vezes. A usamos uma vez, para obter
-a nossa sequência de conjuntos $A_0$, $A_1$, $A_2$, \dots\@ Voltamos a usá-la
-para seleccionar os elementos $c_n$ de cada~$B_n$. Além disso, este uso
-da Escolha é irredutível. \citet[p.~138]{Cohen1966} provou que o
-resultado falha se não tivermos qualquer versão da Escolha. Ou seja: é
-consistente com $\ZF$ que existam conjuntos \emph{incomparáveis} com~$\omega$.
+A prova usou a Escolha Contável duas vezes. Nós a usamos uma vez, para obter
+nossa sequência de conjuntos $A_0$, $A_1$, $A_2$, \dots\@ Depois a usamos
+de novo para selecionar nossos elementos $c_n$ de cada~$B_n$. Além disso, esse uso
+da Escolha é ineliminável. \citet[p.~138]{Cohen1966} provou que o
+resultado falha se não temos nenhuma versão da Escolha. Isto é: é
+consistente com $\ZF$ que existam conjuntos que são
+\emph{incomparáveis} com~$\omega$.
 \end{ex}
 
-\begin{ex} 
-Em \citeyear{Cantor1878}, Cantor afirmou que uma união enumerável de
-conjuntos enumeráveis é enumerável. Não apresentou prova, talvez
-por considerar a prova óbvia. Agora, com a nossa cautela, provamos uma versão mais geral deste resultado em
-\olref[card-arithmetic][simp]{kappaunionkappasize}. Mas a nossa prova
-assumiu explicitamente a Escolha. E mesmo a prova do resultado menos geral
-requer a Escolha Enumerável.
+\begin{ex}
+Em \citeyear{Cantor1878}, Cantor afirmou que uma união contável de
+conjuntos contáveis é contável. Ele não apresentou uma prova, talvez
+indicando que considerava a prova óbvia. Agora, cautelosos como
+somos, provamos uma versão mais geral desse resultado na
+\olref[card-arithmetic][simp]{kappaunionkappasize}. Mas nossa prova
+supôs explicitamente a Escolha. E mesmo a prova do resultado menos geral
+requer a Escolha Contável.
 
-\begin{thm}[em $\Zminus + \text{Escolha Enumerável}$]
-Se $A_n$ é enumerável para cada $n \in \omega$, então $\bigcup_{n <
-\omega} A_n$ é enumerável.
+\begin{thm}[em $\Zminus + \text{Escolha Contável}$]
+Se $A_n$ é contável para cada $n \in \omega$, então $\bigcup_{n <
+\omega} A_n$ é contável.
 \end{thm}
 
 \begin{proof}
-Sem perda de generalidade, suponhamos que cada $A_n \neq \emptyset$. Logo,
+Sem perda de generalidade, suponha que cada $A_n \neq \emptyset$. Então,
 para cada $n \in \omega$ existe !!a{surjection} $f_n \colon \omega
-\to A_n$. Defina-se $f \colon \omega \times \omega \to \bigcup_{n <
+\to A_n$. Defina $f \colon \omega \times \omega \to \bigcup_{n <
 \omega} A_n$ por $f(m, n) = f_n(m)$. O resultado segue porque $\omega
-\times \omega$ é enumerável
+\times \omega$ é contável
 (\olref[sfr][siz][zigzag]{natsquaredenumerable}) e $f$ é
 !!a{surjection}.
 \end{proof}
 \noindent 
-Notou o uso da Escolha Enumerável? Serve para escolher a nossa
+Você notou o uso da Escolha Contável? Ela é usada para escolher nossa
 sequência de funções $f_0$, $f_1$, $f_2$, \dots\footnote{Um uso semelhante
-da Escolha ocorreu em
+da Escolha ocorreu na
 \olref[card-arithmetic][simp]{kappaunionkappasize}, quando demos a
 instrução ``Para cada $\beta \in \cardfont{a}$, fixe !!a{injection}
 $f_\beta$''.} E, de novo, o resultado falha na ausência de qualquer princípio de Escolha.
-Especificamente, \citet{FefermanLevy1963} provou que é
-consistente com $\ZF$ que uma união enumerável de conjuntos enumeráveis tenha
-cardinalidade~$\beth_1$. Mas eis uma formulação bem mais divertida do
-ponto, de Russell:
+Especificamente, \citet{FefermanLevy1963} provaram que é
+consistente com $\ZF$ que uma união contável de conjuntos contáveis tenha
+cardinalidade~$\beth_1$. Mas eis uma afirmação muito mais engraçada da
+questão, de Russell:
 \begin{quote}
-  Isto ilustra-se com o milionário que comprava um par de meias
-  sempre que comprava um par de botas, e nunca noutra ocasião, e que
-  tinha tal paixão por comprar ambos que acabou por ter
-  $\aleph_0$ pares de botas e $\aleph_0$ pares de meias\dots\@ Nas botas
-  podemos distinguir direita e esquerda, e portanto podemos fazer uma
-  seleção de uma em cada par, nomeadamente, podemos escolher todas as
-  botas direitas ou todas as esquerdas; mas com as meias não se impõe
-  qualquer princípio de seleção, e não podemos ter a certeza, a menos que
-  assumamos o axioma multiplicativo [isto é, em efeito, a Escolha], de que
-  existe alguma classe constituída por uma meia de cada par.
+  Isso é ilustrado pelo milionário que comprava um par de meias
+  sempre que comprava um par de botas, e nunca em qualquer outra ocasião, e
+  que tinha tal paixão por comprar ambos que por fim tinha
+  $\aleph_0$ pares de botas e $\aleph_0$ pares de meias\dots\@ Entre as
+  botas podemos distinguir direita e esquerda, e portanto podemos fazer uma
+  seleção de uma de cada par, a saber, podemos escolher todas as
+  botas direitas ou todas as botas esquerdas; mas com as meias nenhum princípio
+  de seleção desse tipo se apresenta, e não podemos ter certeza, a menos que
+  suponhamos o axioma multiplicativo [i.e., na prática, a Escolha], de que
+  haja alguma classe que consista em uma meia de cada par.
   \citep[p.~126]{Russell1919}
 \end{quote}
-Em suma, alguma forma de Escolha é necessária para provar o seguinte: se
-tem uma quantidade enumerável de pares de meias, então tem (apenas) uma quantidade enumerável de
-meias. E, de fato, sem a Escolha Enumerável (ou algo equivalente), uma união enumerável de conjuntos enumeráveis pode deixar de ser
-enumerável. 
+Em suma, alguma forma de Escolha é necessária para provar o seguinte: Se você
+tem uma quantidade contável de pares de meias, então você tem (apenas) uma quantidade contável de
+meias. E, de fato, sem a Escolha Contável (ou algo equivalente), uma união contável de conjuntos contáveis pode não ser
+contável.
 \end{ex}
 
-A moral é que a Escolha Enumerável foi usada repetidamente, sem grande
-consciência por parte de quem a usava. A questão filosófica é: como poderíamos
-\emph{justificar} a Escolha Enumerável? 
+A moral é que a Escolha Contável foi usada repetidamente, sem muita
+consciência por parte de seus usuários. A questão filosófica é: Como poderíamos
+\emph{justificar} a Escolha Contável?
 
-Uma tentativa de justificação intuitiva poderia apelar a uma
-super-tarefa. Suponhamos que fazemos a primeira escolha em $\nicefrac{1}{2}$ minuto, a segunda em $\nicefrac{1}{4}$ minuto, \dots, a
-$n$-ésima em $\nicefrac{1}{2^n}$ minuto, \dots\@ Então, dentro de $1$~minuto, teremos feito uma $\omega$-sequência de escolhas, e definido
-uma função de escolha. 
+Uma tentativa de justificação intuitiva poderia invocar um apelo a uma
+supertarefa. Suponha que fazemos a primeira escolha em $\nicefrac{1}{2}$ minuto, nossa segunda escolha em $\nicefrac{1}{4}$ de minuto, \dots, nossa
+$n$-ésima escolha em $\nicefrac{1}{2^n}$ de minuto, \dots\@ Então, dentro de $1$~minuto, teremos feito uma $\omega$-sequência de escolhas, e definido
+uma função de escolha.
 
-Mas que poderia realmente dizer-nos um tal experimento mental? Para
-começar, depende de tomar a ideia de ``escolher'' de modo bastante
-literal. Para além disso, parece atar a matemática a possibilidades metafísicas.
+Mas o que, realmente, um tal experimento mental poderia nos dizer? Para
+começar, ele depende de tomar essa ideia de ``escolher'' de modo bastante
+literal. Além disso, ele parece atrelar a matemática à possibilidade metafísica.
 
-Mais importante: não nos dará justificação para a Escolha \emph{sem reservas}, em vez da \emph{mera} Escolha Enumerável.
-Porque, se precisarmos que \emph{todo} o conjunto tenha função de escolha, então precisaremos de poder realizar uma ``super-tarefa de comprimento ordinal
-arbitrário.'' Sem rodeios, essa ideia é risível.
+Mais importante: ele não vai nos dar justificação alguma para a
+Escolha \emph{tout court}, em vez da \emph{mera} Escolha Contável.
+Pois, se precisamos que \emph{todo} conjunto tenha uma função de escolha, então
+precisaremos ser capazes de realizar uma ``supertarefa de comprimento ordinal
+arbitrário''. Sem rodeios, essa ideia é risível.
 
 \end{document}

@@ -13,7 +13,7 @@
 \olsection{Regras e \usetoken{P}{derivation}}
 
 \begin{explain}
-Sistemas de dedução natural pretendem ser um paralelo próximo do raciocínio
+Sistemas de dedução natural pretendem acompanhar de perto o raciocínio
 informal usado em provas matemáticas (daí serem, de certo modo,
 ``naturais''). Provas em dedução natural começam com hipóteses.
 Em seguida, aplicam-se regras de inferência. As hipóteses são ``!!{discharged}s''
@@ -25,12 +25,12 @@ clareza.
 
 \begin{defn}[Hipótese]
 Uma \emph{hipótese} é qualquer !!{sentence}
-na posição mais alta de qualquer ramo.
+na posição mais acima em qualquer ramo.
 \end{defn}
 
 !!^{derivation}s em dedução natural são certas árvores de
-!!{sentence}s, em que as !!{sentence}s no topo são hipóteses e, se
-!!a{sentence} está abaixo de um, dois ou três outros sequentes, ela deve
+!!{sentence}s, em que as !!{sentence}s mais acima são hipóteses e, se
+!!a{sentence} está abaixo de uma, duas ou três outras !!{sentence}s, ela deve
 seguir corretamente por uma regra de inferência. As !!{sentence}s no topo
 da inferência são chamadas de \emph{premissas} e a !!{sentence}
 abaixo, de \emph{conclusão} da inferência.  As regras vêm em
@@ -40,7 +40,7 @@ removem !!a{operator} de uma premissa da regra.  Algumas das regras
 permitem que uma hipótese de certo tipo seja \emph{!!{discharged}}. Para
 indicar qual hipótese é !!{discharged} por qual inferência, também
 atribuímos rótulos tanto à hipótese quanto à inferência.  Isso é
-indicado escrevendo-se a hipótese como ``$\Discharge{!A}{n}$.''
+indicado escrevendo-se a hipótese como ``$\Discharge{!A}{n}$''.
 
 % Only include this sentence is on of \land, lor, lif or lnot is defined.
 

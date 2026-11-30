@@ -20,16 +20,16 @@ universo que decaem no $n$-ésimo intervalo de 1 segundo após aquele
 momento inicial. Esta parece ser uma candidata a função que jamais
 poderemos ter esperança de computar.
 
-Mas uma coisa é não conseguir imaginar como se computaria tais
-funções, e outra bem diferente é de fato provar que elas são
-incomputáveis. Na verdade, mesmo funções que parecem irremediavelmente
-complicadas podem, em um sentido abstrato, ser computáveis. Por
+Mas uma coisa é não conseguir imaginar como se computariam tais
+funções, e outra bem diferente é provar de fato que elas são
+incomputáveis. Mesmo funções que parecem irremediavelmente
+complicadas podem, de fato, ser computáveis em um sentido abstrato. Por
 exemplo, suponha que o universo seja finito no tempo---algum dia, num
 futuro muito distante, o universo se contrairá em um único ponto, como
 preveem algumas teorias cosmológicas. Então há apenas um número finito
 (mas incrivelmente grande) de segundos a partir daquele momento
 inicial para os quais $f(n)$ está definida. E qualquer função que
-esteja definida para apenas finitas entradas é computável: poderíamos
+esteja definida para apenas um número finito de entradas é computável: poderíamos
 listar as saídas em uma grande tabela, ou codificá-la em um diagrama
 de transição de estados de máquina de Turing muito grande.
 
@@ -53,7 +53,7 @@ mostrar que há funções que ele não pode computar ou problemas que ele
 não pode decidir. Podemos mostrar, por exemplo, que nem toda função
 pode ser computada por máquinas de Turing, e nem todo problema pode ser
 decidido por máquinas de Turing. Podemos então apelar para a tese de
-Church-Turing para concluir que não apenas as máquinas de Turing não
+Church--Turing para concluir que não apenas as máquinas de Turing não
 são poderosas o suficiente para computar toda função, como também
 nenhum procedimento efetivo o é.
 
@@ -62,9 +62,9 @@ atribuir números às próprias máquinas de Turing. A maneira mais fácil
 de fazer isso é enumerá-las, talvez fixando um modo específico de
 escrever máquinas de Turing e seus programas e, em seguida,
 listando-os de maneira sistemática. Uma vez que vejamos que isso pode
-ser feito, então a existência de funções Turing-incomputáveis decorre
+ser feito, a existência de funções Turing-incomputáveis decorre
 de simples considerações de cardinalidade: o conjunto de funções de
-$\Nat$ a~$\Nat$ (na verdade, mesmo apenas de $\Nat$ a $\{0, 1\}$) é
+$\Nat$ a~$\Nat$ (de fato, mesmo apenas de $\Nat$ a $\{0, 1\}$) é
 !!{nonenumerable}, mas como podemos enumerar todas as máquinas de
 Turing, o conjunto de funções Turing-computáveis é apenas
 !!{denumerable}.
@@ -73,12 +73,12 @@ Também podemos definir funções e problemas \emph{específicos} que
 podemos provar ser incomputáveis e indecidíveis, respectivamente. Um
 desses problemas é o assim chamado \emph{Problema da Parada.} Máquinas
 de Turing podem ser finitamente descritas listando-se suas instruções.
-Tal descrição de uma máquina de Turing, isto é, um programa de máquina
-de Turing, pode é claro ser usada como entrada para outra máquina de
+Tal descrição de uma máquina de Turing, i.e., um programa de máquina
+de Turing, pode, é claro, ser usada como entrada para outra máquina de
 Turing. Assim, podemos considerar máquinas de Turing que decidem
 perguntas sobre outras máquinas de Turing. Uma pergunta
 particularmente interessante é esta: ``A máquina de Turing dada
-eventualmente para quando iniciada na entrada~$n$?'' Seria bom se
+eventualmente\ntrad{eventualmente} para quando iniciada na entrada~$n$?'' Seria bom se
 houvesse uma máquina de Turing que pudesse decidir essa pergunta:
 pense nela como uma máquina de Turing de controle de qualidade que
 garante que as máquinas de Turing não fiquem presas em laços infinitos
@@ -100,6 +100,6 @@ procedimento para resolver efetivamente esse problema foi chamada
 simplesmente de ``o'' problema da decisão; e assim dizemos que o
 problema da decisão é insolúvel. Turing e Church provaram esse
 resultado independentemente mais ou menos na mesma época, de modo que
-ele também é chamado de Teorema de Church-Turing.
+ele também é chamado de Teorema de Church--Turing.
 
 \end{document}

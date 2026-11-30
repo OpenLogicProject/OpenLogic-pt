@@ -17,7 +17,7 @@ relações em uma estrutura satisfaçam essas condições.  Por exemplo, nós
 gostaríamos de ter maneiras de distinguir aquelas !!{structure}s para uma
 linguagem que ``capturam'' o que queremos que os !!{predicate}s ``signifiquem''
 daquelas que não capturam.  É claro que somos completamente livres para especificar
-quais !!{structure}s ``pretendemos'', por exemplo, podemos especificar que a
+quais !!{structure}s ``pretendemos'', p.ex., podemos especificar que a
 interpretação do !!{predicate}~$\le$ deve ser uma ordenação, ou que
 estamos interessados apenas em interpretações de~$\Lang L$ nas quais o
 domínio consiste em conjuntos e $\Obj \in$ é interpretado pela relação ``é
@@ -37,9 +37,9 @@ de !!{sentence}s) verdadeira?
 \end{explain}
 
 \begin{defn}[Modelo de um conjunto]
-Seja $\Gamma$ um conjunto de !!{sentence}s em uma linguagem~$\Lang L$.  Nós
-dizemos que !!a{structure}~$\Struct M$ \emph{é um modelo de}~$\Gamma$ se
-$\Sat{M}{!A}$ para todo $!A \in \Gamma$.
+Seja $\Gamma$ um conjunto de !!{sentence}s em uma linguagem~$\Lang L$.
+Dizemos que !!a{structure}~$\Struct M$ \emph{é um modelo de}~$\Gamma$ se
+$\Sat{M}{!A}$ para toda $!A \in \Gamma$.
 \end{defn}
 
 \begin{ex}
@@ -58,8 +58,8 @@ sentença $\lforall[x][\lforall[y][\lforall[z][((x \le y \land y \le z)
       \land y \le z) \lif x \le z)]]] \quad \}
 \end{align*}
 são exatamente aquelas estruturas nas quais~$\Assign{\le}{M}$ é reflexiva,
-antissimétrica e transitiva, isto é, uma ordem parcial.  Portanto, podemos tomá-las
-como axiomas para a \emph{teoria de primeira ordem das ordens parciais}.
+antissimétrica e transitiva, i.e., uma ordem parcial.  Portanto, podemos tomar
+essas sentenças como axiomas para a \emph{teoria de primeira ordem das ordens parciais}.
 \end{ex}
 
 \end{document}

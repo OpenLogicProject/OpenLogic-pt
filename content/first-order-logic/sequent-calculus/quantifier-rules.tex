@@ -24,11 +24,11 @@
 \DisplayProof
 \end{defish}
 
-Em \LeftR{\lforall}, $t$ é um termo fechado (isto é, um termo sem
+Em \LeftR{\lforall}, $t$ é um termo fechado (i.e., um termo sem
 variáveis). Em \RightR{\lforall}, $a$~é !!a{constant} que não pode
 ocorrer em lugar algum do sequente inferior da regra \RightR{\lforall}.
 Chamamos $a$ de \emph{variável própria} da inferência
-\RightR{\forall}.\footnote{Usamos o termo ``variável própria'' embora $a$
+\RightR{\lforall}.\footnote{Usamos o termo ``variável própria'' embora $a$
 na regra acima seja !!a{constant}. Isso tem razões históricas.}
 
 \subsection{Regras para $\lexists$}
@@ -63,15 +63,15 @@ poderíamos também escrever a regra \RightR{\lexists} como:
   \RightLabel{\RightR{\lexists}}
   \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!A]$
 \end{prooftree}
-Note que $t$ pode já ocorrer em~$!A$, por exemplo, $!A$~poderia
+Note que $t$ pode já ocorrer em~$!A$, p.ex., $!A$~poderia
 ser~$\Atom{\Obj P}{t,x}$. Assim, inferir $\Gamma \Sequent \Delta,
 \lexists[x][\Atom{\Obj P}{t,x}]$ de~$\Gamma \Sequent \Delta,
 \Atom{\Obj P}{t,t}$ é uma aplicação correta
-de~\RightR{\lexists}---pode-se ``substituir'' uma ou mais, e não
-necessariamente todas, as ocorrências de~$t$ na premissa pela
+de~\RightR{\lexists}---você pode ``substituir'' uma ou mais
+ocorrências de~$t$ na premissa, e não necessariamente todas, pela
 !!{variable}~$x$ ligada. Contudo, as condições de variável própria em
-\RightR{\lforall} e~\LeftR{\lexists} exigem que a
-!!{constant}~$a$ não ocorra em~$!A$. Portanto, não se pode
+\RightR{\lforall} e~\LeftR{\lexists} exigem que o
+!!{constant}~$a$ não ocorra em~$!A$. Portanto, você não pode
 inferir corretamente $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$ de
 $\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$ usando~$\RightR{\lforall}$.
 \end{explain}
@@ -79,10 +79,10 @@ $\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$ usando~$\RightR{\lforall}$.
 \begin{explain}
 Em \RightR{\lexists} e \LeftR{\lforall} não há restrições sobre
 o termo~$t$. Por outro lado, nas regras \LeftR{\lexists} e
-\RightR{\lforall}, a condição de variável própria exige que a
+\RightR{\lforall}, a condição de variável própria exige que o
 !!{constant}~$a$ não ocorra em lugar algum fora de~$!A(a)$ no
 sequente superior. Isso é necessário para garantir que o sistema seja correto,
-isto é, que só !!{derive} sequentes que sejam válidos. Sem essa
+i.e., que só !!{derive} sequentes que sejam válidos. Sem essa
 condição, o seguinte seria permitido:
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$

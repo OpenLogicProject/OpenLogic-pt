@@ -11,12 +11,12 @@
 \olsection{Atribuições de Variáveis}
 
 \begin{explain}
-Uma atribuição de variáveis~$s$ fornece um valor para \emph{toda}
+Uma atribuição de !!{variable}s~$s$ fornece um valor para \emph{toda}
 variável---e há infinitas delas. Isso, é claro,
-não é necessário. Exigimos que as atribuições de variáveis atribuam valores a
+não é necessário. Exigimos que as atribuições de !!{variable}s atribuam valores a
 todas as !!{variable}s simplesmente porque isso torna as coisas muito mais fáceis.  O
-valor de um termo~$t$, e se !!a{formula}~$!A$ é
-satisfeita em !!a{structure} com respeito a~$s$, dependem apenas das
+valor de um termo~$t$ e o fato de !!a{formula}~$!A$ ser ou não
+satisfeita em !!a{structure} com respeito a~$s$ dependem apenas das
 atribuições que~$s$ faz às !!{variable}s em~$t$ e às
 !!{variable}s livres de~$!A$.  Esse é o conteúdo das próximas duas
 proposições.  Para tornar precisa a ideia de ``depende de'', mostramos
@@ -40,7 +40,7 @@ $t = x_i$, $s_1(x_i) = s_2(x_i)$ pela hipótese da proposição,
 e assim $\Value{t}{M}[s_1] = s_1(x_i) = s_2(x_i) = \Value{t}{M}[s_2]$.
 
 Para o passo indutivo, suponha que $t = \Atom{f}{t_1, \dots, t_k}$
-e que a afirmação vale para $t_1$, \dots, $t_k$. Então
+e que a alegação\ntrad{alegacao} vale para $t_1$, \dots, $t_k$. Então
 \begin{align*}
   \Value{t}{M}[s_1] & = \Value{\Atom{f}{t_1, \dots, t_k}}{M}[s_1] \\
   & = \Assign{f}{M}(\Value{t_1}{M}[s_1], \dots, \Value{t_k}{M}[s_1]).
@@ -68,7 +68,7 @@ $!A$ é atômica, $!A$ pode ser:
 $\Atom{R}{t_1, \dots, t_k}$ para um predicado $R$ de $k$ lugares e termos
 $t_1$, \dots,~$t_k$, ou $\eq[t_1][t_2]$ para termos $t_1$ e~$t_2$.
 Nos dois últimos casos, demonstramos apenas a direção direta do
-!!{biconditional}, já que a prova da recíproca é simétrica.
+!!{biconditional}, já que a prova da direção reversa é simétrica.
 
 \begin{enumerate}
 \tagitem{prvTrue}{%
@@ -87,19 +87,19 @@ Nos dois últimos casos, demonstramos apenas a direção direta do
     \in \Assign{R}{M}.
     \]
     Para $i = 1$, \dots,~$k$, $\Value{t_i}{M}[s_1] =
-    \Value{t_i}{M}[s_2]$ por \olref{prop:valindep}. Então também temos
-    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    \Value{t_i}{M}[s_2]$ pela \olref{prop:valindep}. Então também temos
+    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$, e portanto $\Sat{M}{\indfrm}[s_2]$.}
 \item
   \indcase{!A}{\eq[t_1][t_2]}{suponha $\Sat{M}{\indfrm}[s_1]$.
     Então $\Value{t_1}{M}[s_1] = \Value{t_2}{M}[s_1]$. Assim,
     \begin{align*}
       \Value{t_1}{M}[s_2] & = \Value{t_1}{M}[s_1]
-      & \text{(por \olref{prop:valindep})} \\
+      & \text{(pela \olref{prop:valindep})} \\
       & = \Value{t_2}{M}[s_1] 
       & \text{(já que $\Sat{M}{\eq[t_1][t_2]}[s_1]$)}\\
       &= \Value{t_2}{M}[s_2]
-      & \text{(por \olref{prop:valindep}),}
+      & \text{(pela \olref{prop:valindep}),}
     \end{align*}
     então $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
@@ -120,14 +120,14 @@ se aplica a~$!B$.
   \iftag{probNot}{%
     \indcase!{!A}{\lnot !B}{}}{%
     \indcase{!A}{\lnot !B}{se $\Sat{M}{\indfrm}[s_1]$, então
-      $\Sat/{M}{!B}[s_1]$, então pela hipótese de indução,
+      $\Sat/{M}{!B}[s_1]$, logo, pela hipótese de indução,
       $\Sat/{M}{!B}[s_2]$, portanto $\Sat{M}{\indfrm}[s_2]$.}}}
 
 \tagitem{defAnd}{}{%
   \iftag{probAnd}{%
     \indcase!{!A}{!B \land !C}{}}{%
     \indcase{!A}{!B \land !C}{se $\Sat{M}{\indfrm}[s_1]$, então
-      $\Sat{M}{!B}[s_1]$ e $\Sat{M}{!C}[s_1]$, então pela hipótese de
+      $\Sat{M}{!B}[s_1]$ e $\Sat{M}{!C}[s_1]$, logo, pela hipótese de
       indução, $\Sat{M}{!B}[s_2]$ e $\Sat{M}{!C}[s_2]$. Portanto,
       $\Sat{M}{\indfrm}[s_2]$.}}}
 
@@ -161,11 +161,11 @@ se aplica a~$!B$.
       um $m \in \Domain{M}$ tal que $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$.
       Sejam $s_1' = \Subst{s_1}{m}{x}$ e $s_2' =
       \Subst{s_2}{m}{x}$. As variáveis livres de~$!B$ estão entre $x_1$,
-      \dots, $x_n$, e $x$. $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e
+      \dots, $x_n$ e $x$. $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e
       $s_2'$ são $x$-variantes de $s_1$ e~$s_2$, respectivamente, e por
       hipótese $s_1(x_i) = s_2(x_i)$. $s_1'(x) = s_2'(x) = m$ pela
       forma como definimos $s_1'$ e~$s_2'$. Então a hipótese de
-      indução se aplica a $!B$ e $s_1'$, $s_2'$, então
+      indução se aplica a $!B$ e $s_1'$, $s_2'$, logo
       $\Sat{M}{!B}[s_2']$. Portanto, já que $s_2' = \Subst{s_2}{m}{x}$,
       há um $m \in \Domain{M}$ tal que
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$, e assim
@@ -178,16 +178,16 @@ se aplica a~$!B$.
       todo $m \in \Domain{M}$, $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$. Queremos
       mostrar que também, para todo $m \in \Domain{M}$,
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$. Então seja $m \in \Domain{M}$
-      arbitrário, e considere $s_1' = \Subst{s}{m}{x}$ e $s_2' =
-      \Subst{s}{m}{x}$. Temos que $\Sat{M}{!B}[s_1']$. As variáveis
-      livres de~$!B$ estão entre $x_1$, \dots, $x_n$, e $x$.
+      arbitrário, e considere $s_1' = \Subst{s_1}{m}{x}$ e $s_2' =
+      \Subst{s_2}{m}{x}$. Temos que $\Sat{M}{!B}[s_1']$. As variáveis
+      livres de~$!B$ estão entre $x_1$, \dots, $x_n$ e $x$.
       $s_1'(x_i) = s_2'(x_i)$, já que $s_1'$ e $s_2'$ são
       $x$-variantes de $s_1$ e~$s_2$, respectivamente, e por hipótese
       $s_1(x_i) = s_2(x_i)$. $s_1'(x) = s_2'(x) = m$ pela forma como
       definimos $s_1'$ e~$s_2'$. Então a hipótese de indução
       se aplica a~$!B$ e~$s_1'$, $s_2'$, e temos
       $\Sat{M}{!B}[s_2']$. Isso se aplica a todo $m \in \Domain{M}$,
-      isto é, $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ para todo~$m \in
+      i.e., $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ para todo~$m \in
       \Domain{M}$, então $\Sat{M}{\indfrm}[s_2]$.}}}
 \end{enumerate}
 Por indução, obtemos que $\Sat{M}{!A}[s_1]$ sse $\Sat{M}{!A}[s_2]$
@@ -196,14 +196,14 @@ e $s_1(x_i)=s_2(x_i)$ para $i = 1$, \dots,~$n$.
 \end{proof}
 
 \begin{probtag}{probNot,probOr,probAnd,probIf,probIff,probEx,probAll}
-Complete a prova de \olref[fol][syn][ass]{prop:satindep}.
+Complete a prova da \olref[fol][syn][ass]{prop:satindep}.
 \end{probtag}
 
 \begin{explain}
 !!^{sentence}s não têm variáveis livres, então quaisquer duas atribuições de variáveis
 atribuem as mesmas coisas a todas as (zero) variáveis livres de qualquer
-sentença. A proposição que acabamos de provar significa, então, que se
-!!a{sentence} é satisfeita ou não em uma estrutura relativamente a uma atribuição
+sentença. A proposição que acabamos de provar significa, então, que o fato de
+!!a{sentence} ser ou não satisfeita em uma estrutura relativamente a uma atribuição
 de variáveis é completamente independente da atribuição. Registraremos
 esse fato. Ele justifica a definição de satisfação de
 !!a{sentence} em !!a{structure} (sem mencionar uma atribuição de
@@ -220,8 +220,8 @@ variáveis~$s'$.
 \begin{proof}
   Seja $s'$ uma atribuição de variáveis qualquer. Como $!A$ é !!a{sentence}, ela
   não tem variáveis livres, e assim toda atribuição de variáveis~$s'$
-  trivialmente atribui as mesmas coisas a todas as variáveis livres de~$!A$ que
-  faz~$s$. Então a condição de \olref{prop:satindep} é satisfeita,
+  trivialmente atribui a todas as variáveis livres de~$!A$ as mesmas coisas
+  que~$s$. Então a condição da \olref{prop:satindep} é satisfeita,
   e temos $\Sat{M}{!A}[s]$ sse $\Sat{M}{!A}[s']$.
 \end{proof}
 
@@ -238,13 +238,13 @@ de !!{sentence}s individuais para conjuntos de !!{sentence}s.
 
 \begin{defn}
 \ollabel{defn:sat}
-Se $\Gamma$ é um conjunto de !!{sentence}s~$\Gamma$, dizemos que
+Se $\Gamma$ é um conjunto de !!{sentence}s, dizemos que
 !!a{structure}~$\Struct M$ \emph{satisfaz}~$\Gamma$,
-$\Sat{M}{\Gamma}$, sse $\Sat{M}{!A}$ para todo $!A \in \Gamma$.
+$\Sat{M}{\Gamma}$, sse $\Sat{M}{!A}$ para toda $!A \in \Gamma$.
 \end{defn}
 
 \begin{prop}\ollabel{prop:sentence-sat-true}
-  Seja $\Struct{M}$ !!a{structure}, $!A$ !!a{sentence}, e $s$ uma
+  Seja $\Struct{M}$ !!a{structure}, $!A$ !!a{sentence} e $s$ uma
   atribuição de variáveis.  $\Sat{M}{!A}$ sse $\Sat{M}{!A}[s]$.
 \end{prop}
 
@@ -253,7 +253,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][ass]{prop:sentence-sat-true}
+Prove a \olref[fol][syn][ass]{prop:sentence-sat-true}.
 \end{prob}
 
 \begin{prop}\ollabel{prop:sat-quant}
@@ -272,7 +272,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][ass]{prop:sat-quant}.
+Prove a \olref[fol][syn][ass]{prop:sat-quant}.
 \end{prob}
 
 \begin{prob}
@@ -314,7 +314,7 @@ $\Struct M \VDash !A$ para !!{sentence}s~$!A$ por:
 
 \tagitem{prvIff}{%
   \indcase{!A}{(!B \liff !C)}{$\Struct{M} \VDash {\indfrm}$ sse ou
-    ambos $\Struct{M} \VDash {!B}$ e $\Struct{M} \VDash {!C}$, ou
+    tanto $\Struct{M} \VDash {!B}$ quanto $\Struct{M} \VDash {!C}$, ou
     nem $\Struct{M} \VDash {!B}$ nem $\Struct{M} \VDash {!C}$.}}{}
 
 \tagitem{prvAll}{%
@@ -330,7 +330,7 @@ $\Struct M \VDash !A$ para !!{sentence}s~$!A$ por:
 \end{enumerate}
 Sejam $x_1$, \dots, $x_n$ todas as !!{variable}s livres em~$!A$,
 $c_1$, \dots, $c_n$ símbolos de constante não presentes em~$!A$,
-$a_1$, \dots, $a_n \in \Domain M$, e $s(x_i) = a_i$.
+$a_1$, \dots, $a_n \in \Domain M$ e $s(x_i) = a_i$.
 
 Mostre que $\Sat{M}{!A}[s]$ sse $\Struct M[a_1/c_1,\dots,a_n/c_n]
 \VDash \Subst{\Subst{!A}{c_1}{x_1}\dots}{c_n}{x_n}$.
@@ -346,7 +346,7 @@ $\Sat{M}{\lforall[x][\lexists[y][!A(x,y)]]}$ sse há uma~$\Struct
 M'$ tal que $\Sat{M'}{\lforall[x][!A(x,f(x))]}$.
 
 (Este problema é um caso especial do que é conhecido como Teorema de Skolem;
-$\lforall[x][!A(x,f(x))]$ é chamado de \emph{forma normal de Skolem} de
+$\lforall[x][!A(x,f(x))]$ é chamado de uma \emph{forma normal de Skolem} de
 $\lforall[x][\lexists[y][!A(x,y)]]$.)
 \end{prob}
 

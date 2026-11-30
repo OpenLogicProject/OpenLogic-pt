@@ -13,13 +13,13 @@
 A linguagem da lógica de segunda ordem permite quantificar não apenas
 sobre !!a{domain} de indivíduos, mas também sobre relações nesse
 !!{domain}. Dada uma linguagem de primeira ordem $\Lang{L}$, para cada
-$k$ adiciona-se !!{variable}s $R$ que variam sobre relações $k$-árias, e
+$k$ adicionam-se !!{variable}s $R$ que variam sobre relações $k$-árias, e
 permite-se quantificação sobre essas variáveis. Se $R$ é !!a{variable} para uma
 relação $k$-ária, e $t_1$, \dots,~$t_k$ são termos ordinários (de primeira ordem),
-$\Atom{R}{t_1,\dots,t_k}$ é uma !!{formula} atômica. Caso contrário, o conjunto de
+$\Atom{R}{t_1,\dots,t_k}$ é uma !!{formula} atômica. De resto, o conjunto de
 !!{formula}s é definido exatamente como no caso da lógica de primeira ordem, com
 cláusulas adicionais para quantificação de segunda ordem. Note que temos apenas
-a !!{identity} para termos de primeira ordem: se $R$ e $S$ são !!{variable}s de relação
+o !!{identity} para termos de primeira ordem: se $R$ e $S$ são !!{variable}s de relação
 de mesma aridade~$k$, podemos definir $\eq[R][S]$ como uma
 abreviação de
 \[
@@ -53,19 +53,19 @@ Mais geralmente, podemos querer permitir inferências da forma
 \]
 onde $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$ denota o resultado
 de substituir cada !!{formula} atômica da forma
-$\Obj{R}{t_1,\dots,t_k}$ em~$!A$ por $!B(t_1, \dots, t_k)$. Esta última
-regra é equivalente a ter um {\em esquema de compreensão}, isto é, um
+$\Atom{R}{t_1,\dots,t_k}$ em~$!A$ por $!B(t_1, \dots, t_k)$. Esta última
+regra é equivalente a ter um {\em esquema de compreensão}, i.e., um
 axioma da forma
 \[
 \lexists[R][\lforall[x_1, \dots, x_k][(!A(x_1, \dots, x_k) \liff
 \Atom{R}{x_1, \dots, x_k})]],
 \]
 um para cada !!{formula}~$!A$ na linguagem de segunda ordem, em que
-$R$ não é uma variável livre. (Exercício: mostre que se $R$ for permitida
+$R$ não é uma variável livre. (Exercício: mostre que, se $R$ puder ocorrer
 em~$!A$, esse esquema é inconsistente!)
 
 Quando lógicos se referem aos ``axiomas da lógica de segunda ordem'', geralmente
-querem dizer a extensão mínima da lógica de primeira ordem pelas
+querem dizer a extensão minimal da lógica de primeira ordem pelas
 regras de quantificadores de segunda ordem juntamente com o esquema de
 compreensão. Mas é frequentemente interessante estudar subsistemas mais fracos desses
 axiomas e regras. Por exemplo, note que em toda a sua generalidade
@@ -73,7 +73,7 @@ o esquema de axiomas de compreensão é \emph{impredicativo}: ele permite
 afirmar a existência de uma relação $\Atom{R}{x_1, \dots, x_k}$
 que é ``definida'' por !!a{formula} com quantificadores de segunda ordem; e
 esses quantificadores variam sobre o conjunto de todas essas relações---um conjunto
-que inclui $R$ em si!{} Por volta da virada do século XX, uma
+que inclui a própria $R$!{} Por volta da virada do século XX, uma
 reação comum ao paradoxo de Russell foi atribuir a culpa a tais
 definições e evitá-las ao desenvolver os fundamentos da
 matemática. Se se proíbe o uso de quantificadores de segunda ordem na
@@ -100,7 +100,7 @@ conteúdo da parte de segunda ordem segue disso implicitamente.
 Para resumir, há certa ambiguidade ao falar de lógica de segunda ordem.
 Em termos do sistema de !!{derivation}, pode-se ter em mente
 \begin{enumerate}
-\item Um sistema de !!{derivation} de segunda ordem ``mínimo'', juntamente com alguns
+\item Um sistema de !!{derivation} de segunda ordem ``minimal'', juntamente com alguns
   axiomas de compreensão.
 \item O sistema de !!{derivation} de segunda ordem ``padrão'', com compreensão
   plena.
@@ -116,7 +116,7 @@ Em termos da semântica, pode interessar
 Quando lógicos não especificam o sistema de !!{derivation} ou a semântica que
 têm em mente, geralmente se referem ao segundo item de cada
 lista. A vantagem de usar essa semântica é que, como veremos,
-ela nos dá descrições categóricas de muitas !!{structure}s matemáticas naturais; ao mesmo tempo, o sistema de !!{derivation} é bastante forte, e
+ela nos dá descrições categóricas de muitas estruturas matemáticas naturais; ao mesmo tempo, o sistema de !!{derivation} é bastante forte, e
 correto para essa semântica. A desvantagem é que o sistema de !!{derivation} \emph{não} é
 completo para a semântica; de fato, \emph{nenhum} sistema de !!{derivation} efetivamente
 dado é completo para a semântica plena de segunda ordem. Por
@@ -126,7 +126,7 @@ demonstrável, então há \emph{alguma} !!{structure}, não necessariamente a
 plena, na qual ela é falsa.
 
 A linguagem da lógica de segunda ordem é bastante rica. Pode-se identificar
-relações unárias com subconjuntos do !!{domain}, e assim, em particular, pode-se
+relações unárias com subconjuntos do !!{domain}, e assim, em particular, você pode
 quantificar sobre esses conjuntos; por exemplo, pode-se expressar indução
 para os números naturais com um único axioma
 \[
@@ -138,7 +138,7 @@ Se se toma a linguagem da aritmética com os símbolos $\Obj 0, \Obj \prime, +,
 comportamento:
 \begin{enumerate}
 \item $\lforall[x][\lnot x' = \Obj 0]$
-\item $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$
+\item $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$
 \item $\lforall[x][(x + \Obj 0) = x]$
 \item $\lforall[x][\lforall[y][(x + y') = (x + y)']]$
 \item $\lforall[x][(x \times \Obj 0) = \Obj 0]$
@@ -153,9 +153,9 @@ estejamos usando a semântica plena de segunda ordem. Dada qualquer
 função~$f$ de $\Nat$ para o !!{domain} de $\Struct{M}$ usando
 recursão ordinária em $\Nat$, de modo que $f(0) = \Assign{\Obj 0}{M}$ e
 $f(x+1) = \Assign{\prime}{M}(f(x))$. Usando indução ordinária
-em~$\Nat$ e o fato de que os axiomas (1) e~(2) valem em~$\Struct M$, vemos
+sobre~$\Nat$ e o fato de que os axiomas (1) e~(2) valem em~$\Struct M$, vemos
 que $f$ é !!{injective}. Para ver que $f$ é !!{surjective},
-seja~$P$ o conjunto de elementos de~$\Domain{M}$ que estão no alcance
+seja~$P$ o conjunto de elementos de~$\Domain{M}$ que estão na imagem
 de~$f$. Como $\Struct M$ é plena, $P$ está no !!{domain} de segunda ordem.
 Pela construção de~$f$, sabemos que $\Assign{\Obj
   0}{M}$ está em~$P$, e que $P$~é fechado sob
@@ -163,15 +163,15 @@ $\Assign{\prime}{M}$. O fato de que o axioma de indução vale em
 $\Struct M$ (em particular, para~$P$) garante que $P$~é igual a
 todo o !!{domain} de primeira ordem de~$\Struct M$. Isso mostra que $f$
 é !!a{bijection}. Mostrar que $f$ é um homomorfismo não é mais
-difícil, usando indução ordinária em $\Nat$ repetidamente.
+difícil, usando indução ordinária sobre $\Nat$ repetidamente.
 
-Em termos teórico-conjuntistas, uma função é apenas um tipo especial de relação;
+Em termos conjunto-teoréticos\ntrad{teoretico}, uma função é apenas um tipo especial de relação;
 por exemplo, uma função unária~$f$ pode ser identificada com uma relação
 binária~$R$ que satisfaz $\lforall[x][\lexists![y][R(x,y)]]$. Como resultado, pode-se
 também quantificar sobre funções. Usando a semântica plena, pode-se
 então definir a classe de !!{structure}s infinitas como a classe de
-!!{structure}s $\Struct M$ para as quais há uma função injetiva do
-!!{domain} de $\Struct M$ para um subconjunto próprio de si mesma:
+!!{structure}s $\Struct M$ para as quais há uma função injetora do
+!!{domain} de $\Struct M$ para um subconjunto próprio de si mesmo:
 \[
 \lexists[f][(\lforall[x][\lforall[y][(\eq[f(x)][f(y)] \lif \eq[x][y])]]
   \land \lexists[y][\lforall[x][\eq/[f(x)][y]]])].
@@ -179,14 +179,14 @@ então definir a classe de !!{structure}s infinitas como a classe de
 A negação dessa sentença define então a classe de !!{structure}s
 finitas.
 
-Além disso, pode-se definir a classe de ordens bem-fundadas, adicionando o
+Além disso, pode-se definir a classe de boas ordenações, adicionando o
 seguinte à definição de uma ordenação linear:
 \[
 \lforall[P][(\lexists[x][\Atom{P}{x}] \lif \lexists[x][(\Atom{P}{x}
     \land \lforall[y][(y < x \lif \lnot \Atom{P}{y})])])].
 \]
-Isso afirma que todo conjunto não vazio tem um elemento mínimo, módulo a
-identificação de ``conjunto'' com ``relação unária''. Como outro
+Isso afirma que todo conjunto não vazio tem um menor elemento, módulo a
+identificação de ``conjunto'' com ``relação de um lugar''. Como outro
 exemplo, pode-se expressar a noção de conexidade para grafos, dizendo
 que não há separação não trivial dos vértices em partes desconectadas:
 \[
@@ -194,7 +194,7 @@ que não há separação não trivial dos vértices em partes desconectadas:
   \land \lforall[w][\lforall[z][((\Atom{A}{w} \land \lnot \Atom{A}{z})
       \lif \lnot \Atom{R}{w,z})]])].
 \]
-Como mais um exemplo, pode-se tentar, como exercício, definir a
+Como mais um exemplo, você pode tentar, como exercício, definir a
 classe de !!{structure}s finitas cujo !!{domain} tem tamanho par. De
 modo ainda mais impressionante, pode-se fornecer uma descrição categórica dos números
 reais como um corpo ordenado completo que contém os racionais.
@@ -207,13 +207,13 @@ propriedades da lógica de primeira ordem estão ausentes, incluindo compacidade
 os teoremas de L\"owenheim--Skolem.
 
 Por outro lado, se se está disposto a abrir mão da semântica plena de segunda ordem
-em favor da mais fraca, então o sistema de !!{derivation} mínimo de segunda ordem
+em favor da mais fraca, então o sistema de !!{derivation} minimal de segunda ordem
 é completo para essa semântica. Em outras palavras, se
-lemos $\Proves$ como ``demonstra no sistema mínimo'' e $\Entails$ como
-``implica logicamente na semântica fraca'', podemos mostrar que
+lemos $\Proves$ como ``prova no sistema minimal'' e $\Entails$ como
+``implica logicamente na semântica mais fraca'', podemos mostrar que
 sempre que $\Gamma \Entails !A$, então $\Gamma \Proves !A$. Se se quer
 incluir axiomas específicos de compreensão no sistema de !!{derivation}, é preciso
-restringir a semântica a !!{structure}s de segunda ordem que satisfaçam
+restringir a semântica a estruturas de segunda ordem que satisfaçam
 esses axiomas: por exemplo, se $\Delta$ consiste em um conjunto de
 axiomas de compreensão (possivelmente todos eles), temos que, se $\Gamma
 \cup \Delta \Entails !A$, então $\Gamma \cup \Delta \Proves !A$. Em
@@ -222,18 +222,18 @@ estamos considerando, então há um modelo de $\lnot !A$ no qual esses
 axiomas de compreensão ainda assim valem.
 
 A maneira mais fácil de ver que o teorema de completude vale para a
-semântica fraca é pensar na lógica de segunda ordem como uma lógica de múltiplas ordenações,
-da seguinte forma. Uma ordenação é interpretada como o !!{domain} ordinário
+semântica mais fraca é pensar na lógica de segunda ordem como uma lógica polissortida,
+da seguinte forma. Uma sorte é interpretada como o !!{domain} ordinário
 de ``primeira ordem'', e então, para cada $k$, temos !!a{domain}
-de ``relações de aridade $k$.'' Tomamos a linguagem com símbolos de relação
+de ``relações de aridade $k$''. Tomamos a linguagem com símbolos de relação
 incorporados ``$\Atom{\Obj{verd}_k}{R,x_1,\dots,x_k}$'', destinados a
-afirmar que $R$ vale de $x_1$, \dots,~$x_k$, onde $R$ é uma
-variável da ordenação ``relação $k$-ária'' e $x_1$, \dots,~$x_k$ são
-objetos da ordenação de primeira ordem.
+afirmar que $R$ vale para $x_1$, \dots,~$x_k$, onde $R$ é uma
+variável da sorte ``relação $k$-ária'' e $x_1$, \dots,~$x_k$ são
+objetos da sorte de primeira ordem.
 
 Com essa identificação, a semântica fraca de segunda ordem é essencialmente
-a semântica usual da lógica de múltiplas ordenações; e já
-observamos que a lógica de múltiplas ordenações pode ser embutida na lógica de primeira ordem.
+a semântica usual da lógica polissortida; e já
+observamos que a lógica polissortida pode ser embutida na lógica de primeira ordem.
 Módulo as traduções de ida e volta, então, a concepção mais fraca de
 lógica de segunda ordem é realmente uma forma disfarçada de lógica de primeira ordem,
 em que o !!{domain} contém tanto ``objetos'' quanto ``relações''

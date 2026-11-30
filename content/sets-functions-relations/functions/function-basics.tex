@@ -15,7 +15,7 @@ para um !!{element} específico em algum (outro) conjunto dado. Por exemplo, a
 operação de somar~$1$ define uma função: cada número~$n$ é mapeado
 para um único número~$n+1$.
 
-Mais em geral, funções podem tomar pares, triplos, etc., como entradas e
+De modo mais geral, funções podem tomar pares, triplas, etc., como entradas e
 devolver algum tipo de saída. Muitas funções nos são familiares da
 aritmética básica. Por exemplo, a adição e a multiplicação são
 funções. Tomam dois números e devolvem um terceiro.
@@ -46,7 +46,7 @@ direita representa o \emph{contradomínio}; e uma seta
 aponta de um \emph{argumento} no domínio para o \emph{valor}
 correspondente no contradomínio.
 
-\begin{figure}[H]
+\begin{figure}
   \olasset{assets/diagrams/function.tikz}
   \caption{Uma função é um mapeamento de cada !!{element} de um conjunto para
     !!a{element} de outro. Uma seta vai de um argumento no
@@ -66,7 +66,7 @@ A multiplicação é uma função porque associa cada entrada---cada par
 de números naturais---a uma única saída: $\times \colon \Nat^2 \to
 \Nat$. Em contraste, mapear um número natural~$n$ para um real~$x$ tal
 que $x^2 = n$ não é funcional, pois cada inteiro positivo~$n$ tem duas
-raízes quadradas: $\sqrt{n}$ e~$-\sqrt{n}$. Podemos torná-la funcional
+raízes quadradas: $\sqrt{n}$ e~$-\sqrt{n}$. Podemos torná-lo funcional
 devolvendo só a raiz quadrada positiva: $\sqrt{\phantom{X}} \colon
 \Nat \to \Real$.
 \end{ex}
@@ -81,7 +81,7 @@ progenitores.
 
 \begin{explain}
 Podemos definir funções especificando de modo preciso qual é o
-valor da função para cada argumento possível. Formas de o fazer são dar uma fórmula, descrever um método para calcular
+valor da função para cada argumento possível. Diferentes formas de fazer isso são dar uma fórmula, descrever um método para computar
 o valor, ou listar os valores para cada argumento. Como quer que as funções sejam definidas, temos de garantir que, para cada argumento, especificamos um,
 e apenas um, valor.
 \end{explain}
@@ -101,7 +101,7 @@ imagem de~$f$ é o conjunto de todos os inteiros positivos, $\Int^{+}$.
 Seja $g \colon \Nat \to \Nat$ definida por $g(x) = x+2-1$. Isto
 nos diz que $g$ é uma função que toma números naturais e
 devolve números naturais. Dado um número natural~$n$, $g$ devolverá
-o predecessor do sucessor do sucessor de~$n$, isto é,
+o predecessor do sucessor do sucessor de~$n$, i.e.,
 $n+1$.
 \end{ex}
 
@@ -129,7 +129,7 @@ h(x) =
 \end{cases}
 \]
 Como todo número natural é par ou ímpar, a saída desta
-função será sempre um número natural. Basta lembrar que, se se
+função será sempre um número natural. Basta lembrar que, se você
 define uma função por casos, cada entrada possível tem de cair em
 exatamente um caso. Em alguns casos, isto exigirá uma prova de que os
 casos são exaustivos e exclusivos.

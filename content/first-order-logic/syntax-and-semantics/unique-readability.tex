@@ -12,10 +12,10 @@
 
 \begin{explain}
 A maneira como definimos !!{formula}s garante que toda !!{formula} tem
-uma \emph{leitura única}, isto é, há essencialmente apenas uma maneira de
+uma \emph{leitura única}, i.e., há essencialmente apenas uma maneira de
 construí-la de acordo com nossas regras de formação para !!{formula}s e
 apenas uma maneira de ``interpretá-la''.  Se não fosse assim, teríamos
-!!{formula}s ambíguas, isto é, !!{formula}s que têm mais de
+!!{formula}s ambíguas, i.e., !!{formula}s que têm mais de
 uma leitura ou interpretação---e isso é claramente algo que queremos
 evitar.  Mas, mais importante, sem essa propriedade, a maioria das
 definições e provas que vamos dar não funcionaria.
@@ -23,7 +23,7 @@ definições e provas que vamos dar não funcionaria.
 Talvez a melhor maneira de deixar isso claro seja ver o que aconteceria se
 tivéssemos dado regras ruins para formar !!{formula}s que não
 garantissem a leitura única.  Por exemplo, poderíamos ter esquecido
-os parênteses nas regras de formação para conectivos, por exemplo, poderíamos
+os parênteses nas regras de formação para conectivos, p.ex., poderíamos
 ter permitido isto:
 \begin{quote}
 Se $!A$ e $!B$ são !!{formula}s, então $!A \lif !B$ também é.
@@ -49,7 +49,7 @@ ocorrência indicada de~$\lif$. Mas se podemos casar a fórmula $!D
 acima, então em um caso obtemos a primeira ocorrência de $\lif$ como o
 !!{main operator}, e no segundo caso a segunda ocorrência.  Mas
 pretendemos que o !!{main operator} seja uma \emph{função} da
-!!{formula}, isto é, toda !!{formula} deve ter exatamente uma ocorrência de
+!!{formula}, i.e., toda !!{formula} deve ter exatamente uma ocorrência de
 !!{main operator}.
 \end{explain}
 
@@ -125,7 +125,7 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][unq]{lem:no-prefix}.
+Prove o \olref[fol][syn][unq]{lem:no-prefix}.
 \end{prob}
 
 \begin{prop}
@@ -136,7 +136,7 @@ das seguintes condições.
 \tagitem{prvFalse}{$!A \ident \lfalse$.}{}
 \tagitem{prvTrue}{$!A \ident \ltrue$.}{}
 \item $!A \ident \Atom{R}{t_1,\dots,t_n}$ onde $R$ é um !!{predicate}
-  de $n$ lugares, $t_1$, \dots, $t_n$ são termos, e cada um de $R$,
+  de $n$ lugares, $t_1$, \dots, $t_n$ são termos e cada um de $R$,
   $t_1$, \dots, $t_n$ é determinado de forma única.
 \item $!A \ident \eq[t_1][t_2]$ onde $t_1$ e $t_2$ são termos
   determinados de forma única.
@@ -148,8 +148,8 @@ Exercício.
 \end{proof}
 
 \begin{prob}
-Prove \olref[fol][syn][unq]{prop:unique-atomic} (Dica: Formule e
-prove uma versão de \olref[fol][syn][unq]{lem:no-prefix} para termos.)
+Prove a \olref[fol][syn][unq]{prop:unique-atomic} (Dica: Formule e
+prove uma versão do \olref[fol][syn][unq]{lem:no-prefix} para termos.)
 \end{prob}
 
 \begin{prop}[Leitura Única]
@@ -172,7 +172,7 @@ Toda !!{formula} satisfaz uma, e apenas uma, das seguintes condições.
 \tagitem{prvEx}{$!A$ é da forma $\lexists[x][!B]$.}{}
 \end{enumerate}
 Além disso, em cada caso $!B$, ou $!B$ e $!C$, são determinados de forma
-única.  Isso significa que, por exemplo, não há pares diferentes $!B$,
+única.  Isso significa que, p.ex., não há pares diferentes $!B$,
 $!C$ e $!B'$, $!C'$ tais que $!A$ seja ao mesmo tempo da forma 
 \iftag{prvIf}{$(!B \lif !C)$ e $(!B' \lif !C')$.}{
     \iftag{prvOr}{$(!B \lor !C)$ e $(!B' \lor !C')$.}{
@@ -187,7 +187,7 @@ um dos seguintes símbolos deve ser atômica: !!a{predicate}, !!a{function}, !!a
 
 Então, na verdade só temos que mostrar que se $!A$ é da forma $(!B \ast
 !C)$ e também da forma $(!B' \mathbin{\ast'} !C')$, então $!B \ident
-!B'$, $!C \ident !C'$, e $\ast = {\ast'}$.
+!B'$, $!C \ident !C'$ e $\ast = {\ast'}$.
 
 Então suponha que tanto $!A \ident (!B \ast !C)$ quanto $!A \ident (!B'
 \mathbin{\ast'} !C')$.  Então ou $!B \ident !B'$ ou não.  Se for,
@@ -195,7 +195,7 @@ claramente $\ast = {\ast'}$ e $!C \ident !C'$, pois elas então são
 subcadeias de $!A$ que começam no mesmo lugar e têm o mesmo
 comprimento.  O outro caso é $!B \not\ident !B'$.  Como $!B$ e
 $!B'$ são ambas subcadeias de $!A$ que começam no mesmo lugar, uma
-deve ser um prefixo próprio da outra.  Mas isso é impossível por
+deve ser um prefixo próprio da outra.  Mas isso é impossível pelo
 \olref{lem:no-prefix}.
 \end{proof}
 

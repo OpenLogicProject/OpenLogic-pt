@@ -6,48 +6,48 @@
 \olsection{O Truque de Tarski--Scott}
 
 Na \olref[cardinals][cardsasords]{defcardinalasordinal},
-definimos cardinais como ordinais. Para isso, assumimos o Axioma da
-Boa Ordenação. Fizemo-lo apenas porque é o
+definimos cardinais como ordinais. Para fazer isso, supusemos o Axioma da
+Boa Ordenação. Fizemos isso sem outra razão senão a de que esse é o
 ``padrão da indústria''.
 
-Antes de discutir questões filosóficas em torno da
-Boa Ordenação, importa deixar claro que \emph{podemos}
-afastar-nos desse padrão e desenvolver uma teoria de cardinais
-\emph{sem} assumir a Boa Ordenação. Continuamos a poder usar as
+Antes de discutirmos qualquer das questões filosóficas em torno da
+Boa Ordenação, então, é importante deixar claro que \emph{podemos}
+nos afastar do padrão da indústria e desenvolver uma teoria de cardinais
+\emph{sem} supor a Boa Ordenação. Ainda podemos empregar as
 definições de $\cardeq{A}{B}$, $\cardle{A}{B}$ e $\cardless{A}{B}$,
-tal como apareceram no \olref[sfr][siz][]{chap}. Só precisamos de uma nova
+tal como apareceram no \olref[sfr][siz][]{chap}. Só precisaremos de uma nova
 noção de \emph{cardinal}.
 
 Uma ideia ingênua seria tentar definir a cardinalidade de $A$ assim:
 \[
 	\Setabs{x}{\cardeq{A}{x}}.
 \]
-Talvez queira comparar isto com a definição fregeana de $\# x Fx$,
-esboçada no final de \olref[cardinals][hp]{sec}. E, pelas razões
-que ali adumbramos, esta definição falha. Qualquer conjunto singular
-é equipotente com $\{\emptyset\}$. Mas novos singulares são
-formados em cada estágio sucessor da hierarquia (basta considerar o
-singular do estágio anterior). Logo $\Setabs{x}{\cardeq{A}{x}}$ não
-existe, pois não pode ter posto.
+Talvez você queira comparar isso com a definição de Frege de $\# x Fx$,
+esboçada bem no final da \olref[cardinals][hp]{sec}. E, por razões
+que indicamos lá, essa definição falha. Qualquer conjunto unitário
+é equinumeroso com $\{\emptyset\}$. Mas novos conjuntos unitários são
+formados em todo estágio sucessor da hierarquia (basta considerar o
+conjunto unitário do estágio anterior). Logo, $\Setabs{x}{\cardeq{A}{x}}$ não
+existe, pois não pode ter um posto.
 
-Para contornar o problema, usamos um truque devido a Tarski e Scott:\footnote{Lembrete: todas as fórmulas podem ter parâmetros (salvo indicação em contrário).}
+Para contornar esse problema, usamos um truque devido a Tarski e Scott:\footnote{Um lembrete: todas as fórmulas podem ter parâmetros (salvo indicação explícita em contrário).}
 
 \begin{defn}[Tarski--Scott]
 Para qualquer fórmula $\phi(x)$, seja
-$[ x : \phi(x)] $ o conjunto de todos os $x$, de posto mínimo possível, tais que
+$[ x : \phi(x)] $ o conjunto de todos os $x$, de menor posto possível, tais que
 $\phi(x)$ (ou $\emptyset$, se não houver $\phi$s).
 \end{defn}
 
-Devemos verificar que esta definição é legítima. Trabalhando em $\ZF$,
-\olref[spine][foundation]{zfentailsregularity} garante que
-$\setrank{x}$ existe para todo o $x$. Agora, se houver entidades
-que satisfazem $\phi$, podemos deixar $\alpha$ ser o posto mínimo tal
-que  $(\exists x\subseteq V_\alpha)\phi(x)$, isto é, $(\forall \beta
+Devemos verificar que essa definição é legítima. Trabalhando em $\ZF$,
+o \olref[spine][foundation]{zfentailsregularity} garante que
+$\setrank{x}$ existe para todo $x$. Agora, se houver quaisquer entidades
+que satisfaçam $\phi$, então podemos tomar como $\alpha$ o menor posto tal
+que  $(\exists x\subseteq V_\alpha)\phi(x)$, i.e., $(\forall \beta
 \in \alpha)(\forall x \subseteq V_\beta)\lnot \phi(x)$. Podemos então
 definir $[x : \phi(x)]$ por Separação como $\Setabs{x \in
 V_{\alpha+1}}{\phi(x)}$. 
 
-Tendo justificado o truque de Tarski--Scott, podemos usá-lo para definir
+Tendo justificado o truque de Tarski--Scott, podemos agora usá-lo para definir
 uma noção de cardinalidade:
 
 \begin{defn}
@@ -55,20 +55,20 @@ A \textsc{ts}-cardinalidade de $A$ é $\text{tsc}(A) = [x :
 \cardeq{A}{x}]$.
 \end{defn}
 
-A definição de \textsc{ts}-cardinal não usa a Boa Ordenação.
+A definição de um \textsc{ts}-cardinal não usa a Boa Ordenação.
 Mas, mesmo sem esse Axioma, podemos mostrar que os
-\emph{\textsc{ts}-cardinais} se comportam de modo semelhante aos \emph{cardinais} tal como
+\emph{\textsc{ts}-cardinais} se comportam de modo bastante parecido com os \emph{cardinais} tal como
 definidos na \olref[cardinals][cardsasords]{defcardinalasordinal}.
-Por exemplo, se reformularmos
-\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} e
+Por exemplo, se reformularmos o
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} e o
 \olref[card-arithmetic][opps]{lem:SizePowerset2Exp} em termos de
-\textsc{ts}-cardinais, as provas funcionam em $\ZF$,
-sem assumir a Boa Ordenação. 
+\textsc{ts}-cardinais, as provas funcionam sem problemas em $\ZF$,
+sem supor a Boa Ordenação.
 
-Enquanto estamos no assunto, vale a pena notar que também podemos
-desenvolver uma teoria de ordinais usando o truque de Tarski--Scott. Onde
-$\tuple{A, <}$ é uma boa ordenação, seja $\text{tso}(A, <) = [\tuple{X,
-R} : \ordeq{\tuple{A, <}}{\tuple{X, R}}]$. Para mais sobre este tratamento
-de cardinais e ordinais, ver \citet[chs.~9--12]{Potter2004}.
+Já que estamos no assunto, vale notar que também podemos
+desenvolver uma teoria de ordinais usando o truque de Tarski--Scott. Sendo
+$\tuple{A, <}$ uma boa ordenação, seja $\text{tso}(A, <) = [\tuple{X,
+R} : \ordeq{\tuple{A, <}}{\tuple{X, R}}]$. Para mais sobre esse tratamento
+de cardinais e ordinais, veja \citet[caps.~9--12]{Potter2004}.
 
 \end{document}

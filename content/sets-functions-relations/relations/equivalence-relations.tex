@@ -11,7 +11,7 @@
 \olsection{Relações de Equivalência}
 
 A relação identidade num conjunto é reflexiva, simétrica e
-transitiva. Relações~$R$ que têm todas as três destas propriedades são muito
+transitiva. Relações~$R$ que têm estas três propriedades são muito
 comuns.
 
 \begin{defn}[Relação de equivalência] 
@@ -24,7 +24,7 @@ As relações de equivalência dão origem à noção de \emph{classe de
 equivalência}. Uma relação de equivalência ``reparte'' o domínio em
 partições distintas. Dentro de cada partição, todos os objetos estão
 relacionados uns com os outros; e objetos de partições diferentes não se
-relacionam entre si. Por vezes, é útil falar destas
+relacionam entre si. Às vezes, é útil falar destas
 partições \emph{diretamente}. Para esse fim, introduzimos uma
 definição:
 
@@ -32,15 +32,15 @@ definição:
 Seja $R \subseteq A^2$ uma relação de equivalência. Para cada $x \in A$, a
 \emph{classe de equivalência} de $x$ em~$A$ é o conjunto $\equivrep{x}{R}
 = \Setabs{y \in A}{Rxy}$. O \emph{quociente} de $A$ por~$R$ é
-$\equivclass{A}{R} = \Setabs{\equivrep{x}{R}}{x \in A}$, isto é, o conjunto
+$\equivclass{A}{R} = \Setabs{\equivrep{x}{R}}{x \in A}$, i.e., o conjunto
 destas classes de equivalência. 
 \end{defn}
 
-O resultado seguinte justifica a definição de classe de equivalência,
+O resultado seguinte legitima a definição de classe de equivalência,
 provando que as classes de equivalência são de fato as partições de~$A$:
 
 \begin{prop}
-Se $R \subseteq A^2$ é uma relação de equivalência, então $Rxy$ se e só se
+Se $R \subseteq A^2$ é uma relação de equivalência, então $Rxy$ sse
 $\equivrep{x}{R} = \equivrep{y}{R}$.
 \end{prop}
 
@@ -61,17 +61,17 @@ de que $\equivrep{x}{R} = \equivrep{y}{R}$. Logo $Rxy$.
 
 \begin{ex}
 Um bom exemplo de relações de equivalência vem da aritmética modular.
-Para quaisquer $a$, $b$, e $n \in \PosInt$, digamos que $a \equiv_n b$ se e só se
+Para quaisquer $a$, $b$ e $n \in \PosInt$, digamos que $a \equiv_n b$ sse
 dividir $a$ por~$n$ dá o mesmo resto que dividir $b$ por~$n$.
-(De modo um pouco mais simbólico: $a \equiv_n b$ se e só se, para algum $k \in
+(De modo um pouco mais simbólico: $a \equiv_n b$ sse, para algum $k \in
 \Int$, $a - b = kn$.) Agora, $\equiv_n$ é uma relação de equivalência, para
 qualquer~$n$. E há exatamente $n$ classes de equivalência distintas
 geradas por~$\equiv_n$; isto é, $\equivclass{\Nat}{\equiv_n}$ tem
 $n$ !!{element}s. São: o conjunto dos números divisíveis por $n$
-sem resto, isto é, $\equivrep{0}{\equiv_n}$; o conjunto dos números
-divisíveis por $n$ com resto~$1$, isto é, $\equivrep{1}{\equiv_n}$;
+sem resto, i.e., $\equivrep{0}{\equiv_n}$; o conjunto dos números
+divisíveis por $n$ com resto~$1$, i.e., $\equivrep{1}{\equiv_n}$;
 \ldots; e o conjunto dos números divisíveis por~$n$ com resto~$n-1$,
-isto é,~$\equivrep{n-1}{\equiv_n}$.
+i.e.,~$\equivrep{n-1}{\equiv_n}$.
 \end{ex}
 
 \begin{prob}

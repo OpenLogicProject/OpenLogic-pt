@@ -21,7 +21,7 @@ da máquina.
 
 \begin{defn}[Máquina de Turing]
 Uma \emph{máquina de Turing} $M$ é uma tupla $\langle Q, \Sigma, q_0,
-\delta\rangle$ consistindo de
+\delta\rangle$ que consiste em
 \begin{enumerate}
 \item um conjunto finito de \emph{estados}~$Q$,
 \item um \emph{alfabeto} finito $\Sigma$ que inclui $\TMendtape$ e
@@ -39,7 +39,7 @@ Supomos que a fita é infinita em apenas uma direção. Por essa
 razão é útil designar um símbolo especial~$\TMendtape$ como
 marcador da extremidade esquerda da fita. Isso facilita que programas de
 máquinas de Turing saibam quando estão ``em perigo'' de sair da
-fita. Poderíamos supor que esse símbolo nunca é sobrescrito, ou seja,
+fita. Poderíamos supor que esse símbolo nunca é sobrescrito, i.e.,
 que $\delta(q,\TMendtape) = \tuple{q', \TMendtape, x}$ se
 $\delta(q,\TMendtape)$ estiver definido. Alguns livros-texto fazem isso; nós não.
 Basta ter cuidado ao construir sua máquina de Turing para que
@@ -48,7 +48,7 @@ permitir tal sobrescrita oferece alguma flexibilidade conveniente.
 \end{explain}
 
 \begin{ex}
-\emph{Máquina dos pares:} A máquina dos pares é formalmente
+\emph{Máquina Par:} A máquina par é formalmente
 a quádrupla $\tuple{Q, \Sigma, q_0, \delta}$ onde
 \begin{align*}
 Q & = \{ q_0, q_1 \} \\

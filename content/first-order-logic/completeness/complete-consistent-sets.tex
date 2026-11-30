@@ -18,7 +18,7 @@
 
 \begin{defn}[Conjunto completo]
 \ollabel{def:complete-set} Um conjunto~$\Gamma$ de !!{sentence}s é
-\emph{!!{complete}} se e somente se, para qualquer !!{sentence}~$!A$, ou $!A \in
+\emph{!!{complete}} sse para qualquer !!{sentence}~$!A$, ou $!A \in
 \Gamma$ ou $\lnot !A \in \Gamma$.
 \end{defn}
 
@@ -33,28 +33,28 @@ axiomatizável, por exemplo, é sempre decidível.
 \begin{explain}
 Conjuntos consistentes !!{complete}s são importantes na prova de completude
 já que podemos garantir que todo conjunto consistente de
-!!{sentence}s~$\Gamma$ está contido em um conjunto consistente !!{complete}
-~$\Gamma^*$.  Um conjunto consistente !!{complete} contém, para cada
+!!{sentence}s~$\Gamma$ está contido em um conjunto consistente
+!!{complete}~$\Gamma^*$.  Um conjunto consistente !!{complete} contém, para cada
 !!{sentence}~$!A$, ou $!A$ ou sua negação $\lnot !A$, mas não
 ambas. Isso é verdade em particular para \iftag{FOL}{!!{sentence}s
 atômicas}{variáveis proposicionais}, de modo que, a partir de um conjunto consistente
 !!{complete}\iftag{FOL}{ em uma linguagem adequadamente expandida por
 !!{constant}s}{}, podemos construir
-\iftag{FOL}{!!a{structure}}{!!a{valuation}} onde a
-\iftag{FOL}{interpretação dos !!{predicate}s}{valor de verdade atribuído às
-variáveis proposicionais} é definida de acordo com quais
+\iftag{FOL}{!!a{structure}}{!!a{valuation}} onde
+\iftag{FOL}{a interpretação dos !!{predicate}s é definida}{o valor de verdade atribuído às
+variáveis proposicionais é definido} de acordo com quais
 \iftag{FOL}{!!{sentence}s atômicas}{!!{propositional variable}s} estão
 em~$\Gamma^*$. Pode-se então mostrar que esta
 \iftag{FOL}{!!{structure}}{!!{valuation}} torna verdadeiras todas as
 !!{sentence}s em~$\Gamma^*$ (e, portanto, também todas
 aquelas em~$\Gamma$). A prova deste último fato requer que
-$\lnot !A \in \Gamma^*$ se e somente se $!A \notin \Gamma^*$, $(!A \lor !B) \in
-\Gamma^*$ se e somente se $!A \in \Gamma^*$ ou $!B \in \Gamma^*$, etc.
+$\lnot !A \in \Gamma^*$ sse $!A \notin \Gamma^*$, $(!A \lor !B) \in
+\Gamma^*$ sse $!A \in \Gamma^*$ ou $!B \in \Gamma^*$, etc.
 \end{explain}
 
 No que se segue, usaremos com frequência, de modo tácito, as propriedades de
 reflexividade, monotonicidade e transitividade de $\Proves$ (ver
-\iftag{FOL}{%
+\iftagplural{prfSC,prfND,prfAX,prfTab}{as}{a} \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ptn:sec},prfND/{fol:ntd:ptn:sec},prfAX/{fol:axd:ptn:sec},prfTab/{fol:tab:ptn:sec}}}{%
   \tagrefs{prfSC/{pl:seq:ptn:sec},prfND/{pl:ntd:ptn:sec},prfAX/{pl:axd:ptn:sec},prfTab/{pl:tab:ptn:sec}}}).
 
@@ -66,12 +66,12 @@ Suponha que $\Gamma$ seja !!{complete} e consistente. Então:
   \Gamma$.
 
 \tagitem{prvAnd}{\ollabel{prop:ccs-and} $!A \land !B \in \Gamma$
-  se e somente se $!A \in \Gamma$ e $!B \in \Gamma$.}{}
+  sse $!A \in \Gamma$ e $!B \in \Gamma$.}{}
 
-\tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$ se e somente se
+\tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$ sse
   $!A \in \Gamma$ ou $!B \in \Gamma$.}{}
 
-\tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ se e somente se
+\tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ sse
   $!A \notin \Gamma$ ou $!B \in \Gamma$.}{}
 \end{enumerate}
 \end{prop}
@@ -84,7 +84,7 @@ consistente.
 
 Suponha que $\Gamma \Proves !A$. Suponha, ao contrário, que $!A
 \notin \Gamma$. Como $\Gamma$ é !!{complete}, $\lnot !A \in \Gamma$.
-Por
+\iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:prv:prop:explicit-inc},
     prfND/{fol:ntd:prv:prop:explicit-inc},
@@ -100,10 +100,10 @@ $\Gamma$ é consistente. Logo, não pode ser o caso que $!A \notin
 
 \tagitem{defAnd}{}{%
 \iftag{probAnd}{Exercício.}{%
-$!A \land !B \in \Gamma$ se e somente se $!A \in \Gamma$ e $!B \in \Gamma$:
+$!A \land !B \in \Gamma$ sse $!A \in \Gamma$ e $!B \in \Gamma$:
 
 Para a direção direta, suponha $!A \land !B \in \Gamma$. Então
-por
+\iftagplural{prfSC,prfND,prfAX,prfTab}{pelas}{pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-land},
     prfND/{fol:ntd:ppr:prop:provability-land},
@@ -118,7 +118,7 @@ $\Gamma \Proves !A$ e $\Gamma \Proves !B$. Por
 requerido.
 
 Para a direção reversa, sejam $!A \in \Gamma$ e $!B \in
-\Gamma$. Por
+\Gamma$. \iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-land},
     prfND/{fol:ntd:ppr:prop:provability-land},
@@ -136,7 +136,8 @@ $\Gamma \Proves !A \land !B$. Por \olref{prop:ccs-prov-in}, $!A \land
 Primeiro mostramos que, se $!A \lor !B \in \Gamma$, então $!A \in
 \Gamma$ ou $!B \in \Gamma$. Suponha $!A \lor !B \in \Gamma$ mas $!A
 \notin \Gamma$ e $!B \notin \Gamma$.  Como $\Gamma$ é
-!!{complete}, $\lnot !A \in \Gamma$ e $\lnot !B \in \Gamma$. Por
+!!{complete}, $\lnot !A \in \Gamma$ e $\lnot !B \in \Gamma$.
+\iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},
     prfND/{fol:ntd:ppr:prop:provability-lor},
@@ -150,7 +151,7 @@ item (1), $\Gamma$ é inconsistente, uma contradição. Logo, $!A
 \in \Gamma$ ou $!B \in \Gamma$.
 
 Para a direção reversa, suponha que $!A \in \Gamma$ ou $!B \in
-\Gamma$. Por
+\Gamma$. \iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},
     prfND/{fol:ntd:ppr:prop:provability-lor},
@@ -167,7 +168,8 @@ $\Gamma \Proves !A \lor !B$. Por \olref{prop:ccs-prov-in}, $!A \lor
 \iftag{probIf}{Exercício.}{%
 Para a direção direta, suponha $!A \lif !B \in \Gamma$ e suponha,
 ao contrário, que $!A \in \Gamma$ e $!B \notin \Gamma$. Sob essas
-suposições, $!A \lif !B \in \Gamma$ e $!A \in \Gamma$. Por
+suposições, $!A \lif !B \in \Gamma$ e $!A \in \Gamma$.
+\iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif},
     prfND/{fol:ntd:ppr:prop:provability-lif},
@@ -181,7 +183,8 @@ $\Gamma \Proves !B$. Mas então, por \olref{prop:ccs-prov-in}, $!B \in
 \Gamma$, contradizendo a suposição de que $!B \notin \Gamma$.
 
 Para a direção reversa, considere primeiro o caso em que $!A \notin
-\Gamma$. Como $\Gamma$ é !!{complete}, $\lnot !A \in \Gamma$.  Por
+\Gamma$. Como $\Gamma$ é !!{complete}, $\lnot !A \in \Gamma$.
+\iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif},
     prfND/{fol:ntd:ppr:prop:provability-lif},
@@ -194,7 +197,8 @@ Para a direção reversa, considere primeiro o caso em que $!A \notin
 $\Gamma \Proves !A \lif !B$. Novamente por \olref{prop:ccs-prov-in}, obtemos
 que $!A \lif !B \in \Gamma$, como requerido.
 
-Agora considere o caso em que $!B \in \Gamma$.  Por
+Agora considere o caso em que $!B \in \Gamma$.
+\iftagplural{prfSC,prfND,prfAX,prfTab}{Pelas}{Pela}
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif},
     prfND/{fol:ntd:ppr:prop:provability-lif},
@@ -211,13 +215,13 @@ item (2) novamente, $\Gamma \Proves !A \lif !B$. Por
 
 \tagprob{FOL}
 \begin{prob}
-Complete a prova de \olref[fol][com][ccs]{prop:ccs}.
+Complete a prova da \olref[fol][com][ccs]{prop:ccs}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Complete a prova de \olref[pl][com][ccs]{prop:ccs}.
+Complete a prova da \olref[pl][com][ccs]{prop:ccs}.
 \end{prob}
 \tagendprob
 

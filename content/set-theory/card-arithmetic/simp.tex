@@ -6,15 +6,15 @@
 \olsection{Simplificando Adição e Multiplicação}
 
 Acontece que a adição e a multiplicação cardinais transfinitas são
-\emph{extremamente} fáceis. Isto segue do fato de os cardinais serem
-(certos) ordinais, logo bem ordenados, e poderem ser manipulados de
-certa forma. Mostrar isto, porém, \emph{não} é tão fácil. Para começar,
-precisamos de uma definição hábil:
+\emph{extremamente} fáceis. Isto segue do fato de que os cardinais são
+(certos) ordinais, e portanto bem ordenados, e portanto podem ser
+manipulados de uma certa maneira. Mostrar isto, porém, \emph{não} é tão fácil. Para começar,
+precisamos de uma definição ardilosa:
 
 \begin{defn}
-Definimos uma \emph{ordenação canónica}, $\canonord$, em pares de
+Definimos uma \emph{ordenação canônica}, $\canonord$, em pares de
 ordinais, estipulando que $\tuple{\alpha_1, \alpha_2} \canonord
-\tuple{\beta_1, \beta_2}$ se e só se se verifica uma das seguintes condições:
+\tuple{\beta_1, \beta_2}$ sse ou:
 \begin{enumerate}
 	\item $\max(\alpha_1, \alpha_2) < \max(\beta_1, \beta_2)$; ou
 	\item $\max(\alpha_1, \alpha_2) = \max(\beta_1, \beta_2)$ e
@@ -30,24 +30,24 @@ ordinal $\alpha$.
 \end{lem}
 
 \begin{proof}
-Evidentemente $\canonord$ é conexa em $\alpha \times \alpha$. De fato,
-suponhamos que nem $\tuple{\alpha_1, \alpha_2}$ nem $\tuple{\beta_1,
-\beta_2}$ é menor do que a outra no sentido de $\canonord$. Então $\max(\alpha_1,
+Evidentemente $\canonord$ é conexa em $\alpha \times \alpha$. Pois
+suponha que nem $\tuple{\alpha_1, \alpha_2}$ nem $\tuple{\beta_1,
+\beta_2}$ é $\canonord$-menor do que o outro. Então $\max(\alpha_1,
 \alpha_2) = \max(\beta_1, \beta_2)$ e $\alpha_1 = \beta_1$ e
-$\alpha_2 = \beta_2$, pelo que $\tuple{\alpha_1, \alpha_2} =
+$\alpha_2 = \beta_2$, de modo que $\tuple{\alpha_1, \alpha_2} =
 \tuple{\beta_1,  \beta_2}$.
 
-Para mostrar que é boa ordem, seja $X \subseteq \alpha\times\alpha$ não
+Para mostrar a boa ordenação, seja $X \subseteq \alpha\times\alpha$ não
 vazio. Como $\alpha$ é um ordinal, algum $\delta$ é o menor
 membro de $\Setabs{\max(\gamma_1, \gamma_2)}{\tuple{\gamma_1,
-\gamma_2} \in X}$. Descartemos agora todos os pares de
+\gamma_2} \in X}$. Agora descarte todos os pares de
 $\Setabs{\tuple{\gamma_1,\gamma_2} \in X}{\max(\gamma_1, \gamma_2) =
-\delta}$ exceto os de primeira coordenada mínima; entre estes,
-o par de segunda coordenada mínima é o elemento $\canonord$-mínimo
+\delta}$ exceto aqueles com a menor primeira coordenada; dentre estes,
+o par com a menor segunda coordenada é o $\canonord$-menor elemento
 de $X$.
 \end{proof}
 \noindent
-Segue-se uma observação mínima, mas simples:
+Agora, uma observação pequenina e simples:
 
 \begin{prop}\ollabel{simplecardproduct}
 Se $\cardeq{\alpha}{\beta}$, então $\cardeq{\alpha \times \alpha}{\beta
@@ -67,26 +67,26 @@ $\alpha$
 
 \begin{proof}
 Por redução ao absurdo, seja $\alpha$ o menor ordinal infinito para o qual
-isto falha. \olref[sfr][siz][zigzag]{natsquaredenumerable} mostra
+isto falha. A \olref[sfr][siz][zigzag]{natsquaredenumerable} mostra
 que $\cardeq{\omega}{\omega\times\omega}$, logo $\omega \in \alpha$.
-Além disso, $\alpha$ é um cardinal: suponhamos o contrário, por redução ao absurdo;
-então $\card{\alpha} \in \alpha$, pelo que
+Além disso, $\alpha$ é um cardinal: suponha o contrário, por redução ao absurdo;
+então $\card{\alpha} \in \alpha$, de modo que
 $\cardeq{\card{\alpha}}{\card{\alpha} \times \card{\alpha}}$, por
-hipótese; e $\cardeq{\card{\alpha}}{\alpha}$ por definição; logo
-$\cardeq{\alpha}{\alpha\times\alpha}$ por
-\olref{simplecardproduct}. 
+hipótese; e $\cardeq{\card{\alpha}}{\alpha}$ por definição; de modo que
+$\cardeq{\alpha}{\alpha\times\alpha}$ pela
+\olref{simplecardproduct}.
 
-Ora, para cada $\tuple{\gamma_1, \gamma_2} \in \alpha \times \alpha$,
-consideremos o segmento:
+Agora, para cada $\tuple{\gamma_1, \gamma_2} \in \alpha \times \alpha$,
+considere o segmento:
 \begin{align*}
 	\text{Seg}(\gamma_1, \gamma_2) &= \Setabs{\tuple{\delta_1, \delta_2} \in \alpha \times \alpha}{\tuple{\delta_1, \delta_2} \canonord \tuple{\gamma_1, \gamma_2}}
 \end{align*}
-Seja $\gamma = \max(\gamma_1, \gamma_2)$; note-se que $\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$. Assim, quando $\gamma$ é infinito, observe-se:
+Tomando $\gamma = \max(\gamma_1, \gamma_2)$, note que $\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$. Assim, quando $\gamma$ é infinito, observe:
 \begin{align*}
-	\text{Seg}(\gamma_1, \gamma_2) & 
+	\text{Seg}(\gamma_1, \gamma_2) &
 	\precsim ((\gamma \ordplus 1)\ordtimes (\gamma \ordplus 1))\\
 	&\approx (\gamma \ordtimes \gamma)
-	\text{, por \olref[ord-arithmetic][using-addition]{ordinfinitycharacter} e 
+	\text{, pelo \olref[ord-arithmetic][using-addition]{ordinfinitycharacter} e pela
 	\olref{simplecardproduct}}\\
 	&\approx \gamma \text{, pela hipótese de indução}\\
 	& \prec \alpha\text{, pois $\alpha$ é um cardinal}
@@ -109,13 +109,13 @@ Se $\cardfont{a}, \cardfont{b}$ são cardinais infinitos, então:
 \end{thm}
 
 \begin{proof}
-Sem perda de generalidade, suponhamos $\cardfont{a} = \max(\cardfont{a},
-\cardfont{b})$. Então, invocando \olref{alphatimesalpha},
+Sem perda de generalidade, suponha $\cardfont{a} = \max(\cardfont{a},
+\cardfont{b})$. Então, invocando o \olref{alphatimesalpha},
 $\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
 \cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
 \cardfont{a} \cardtimes \cardfont{a}$. \end{proof}\noindent Do mesmo modo,
-se $\cardfont{a}$ é infinito, uma união de cardinalidade $\cardfont{a}$ de
-conjuntos de cardinalidade $\leq\cardfont{a}$ tem cardinalidade $\leq\cardfont{a}$:
+se $\cardfont{a}$ é infinito, uma união de tamanho $\cardfont{a}$ de
+conjuntos de tamanho $\leq\cardfont{a}$ tem tamanho $\leq\cardfont{a}$:
 
 \begin{prop}\ollabel{kappaunionkappasize}
 Seja $\cardfont{a}$ um cardinal infinito. Para cada ordinal $\beta
@@ -126,12 +126,12 @@ Seja $\cardfont{a}$ um cardinal infinito. Para cada ordinal $\beta
 
 \begin{proof}
 Para cada $\beta \in \cardfont{a}$, fixe !!a{injection} $f_\beta \colon
-X_\beta \to \cardfont{a}$.\footnote{Como são estes ``fixos''? Ver \olref[sth][choice][countablechoice]{sec}.} Defina !!a{injection} $g \colon
+X_\beta \to \cardfont{a}$.\footnote{Como estas são ``fixadas''? Ver a \olref[sth][choice][countablechoice]{sec}.} Defina !!a{injection} $g \colon
 \bigcup_{\beta \in \cardfont{a}} X_\beta \to \cardfont{a} \times
 \cardfont{a}$ por $g(v) = \tuple{\beta, f_\beta(v)}$, onde $v \in
-X_\beta$ e $v \notin X_\gamma$ para qualquer $\gamma \in \beta$. Ora,
+X_\beta$ e $v \notin X_\gamma$ para qualquer $\gamma \in \beta$. Agora,
 $\bigcup_{\beta \in \cardfont{a}} X_\beta \preceq \cardfont{a} \times
-\cardfont{a} \approx \cardfont{a}$ por \olref{cardplustimesmax}.
+\cardfont{a} \approx \cardfont{a}$ pelo \olref{cardplustimesmax}.
 \end{proof}
 
 \end{document}

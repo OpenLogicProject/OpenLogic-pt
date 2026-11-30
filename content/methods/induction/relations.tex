@@ -20,7 +20,7 @@ dar uma definição indutiva dessa relação como segue:
 
 \begin{defn}
   A relação de um termo bonito~$t_1$ ser um subtermo de~$t_2$, $t_1
-  \sqsubseteq t_2$, é definida por indução em~$t_2$ como segue:
+  \sqsubseteq t_2$, é definida por indução sobre~$t_2$ como segue:
   \begin{enumerate}
   \item Se $t_2$ é uma letra, então $t_1 \sqsubseteq t_2$ sse $t_1 = t_2$.
   \item Se $t_2$ é $[s_1 \circ s_2]$, então $t_1 \sqsubseteq t_2$ sse $t_1 =
@@ -31,7 +31,7 @@ dar uma definição indutiva dessa relação como segue:
 Esta definição, por exemplo, nos dirá que $\mathrm{a}
 \sqsubseteq [\mathrm{b} \circ \mathrm{a}]$. Pois (2) diz que
 $\mathrm{a} \sqsubseteq [\mathrm{b} \circ \mathrm{a}]$ sse $\mathrm{a}
-= [\mathrm{b} \circ \mathrm{a}]$, ou $\mathrm{a} \sqsubseteq b$, ou
+= [\mathrm{b} \circ \mathrm{a}]$, ou $\mathrm{a} \sqsubseteq \mathrm{b}$, ou
 $\mathrm{a} \sqsubseteq \mathrm{a}$. As duas primeiras são falsas:
 $\mathrm{a}$ claramente não é idêntico a $[\mathrm{b} \circ
   \mathrm{a}]$, e por~(1), $\mathrm{a} \sqsubseteq \mathrm{b}$ sse
@@ -39,7 +39,7 @@ $\mathrm{a} = \mathrm{b}$, o que também é falso. No entanto, também por~(1),
 $\mathrm{a} \sqsubseteq \mathrm{a}$ sse $\mathrm{a} = \mathrm{a}$,
 o que é verdadeiro.
 
-É importante observar que o sucesso desta definição depende de
+É importante notar que o sucesso desta definição depende de
 um fato que ainda não provamos: todo termo bonito~$t$ ou é uma
 letra isolada, ou existem termos bonitos \emph{univocamente determinados}
 $s_1$ e $s_2$ tais que $t = [s_1 \circ s_2]$.  ``Univocamente
@@ -49,7 +49,7 @@ Se este fosse o caso, então a cláusula~(2) poderia entrar em conflito
 consigo mesma: lendo $t_2$ como $[s_1 \circ s_2]$ poderíamos obter $t_1
 \sqsubseteq t_2$, mas se lermos $t_2$ como $[r_1 \circ r_2]$ poderíamos
 obter não $t_1 \sqsubseteq t_2$.  Antes de provarmos que isso não pode
-acontecer, vejamos um exemplo em que ele \emph{pode} acontecer.
+acontecer, vejamos um exemplo em que isso \emph{pode} acontecer.
 
 \begin{defn}
   Defina \emph{termos sem colchetes} indutivamente por
@@ -61,7 +61,7 @@ acontecer, vejamos um exemplo em que ele \emph{pode} acontecer.
   \end{enumerate}
 \end{defn}
 
-Termos sem colchetes são, por exemplo, $\mathrm{a}$, $\mathrm{b} \circ
+Termos sem colchetes são, p.ex., $\mathrm{a}$, $\mathrm{b} \circ
 \mathrm{d}$, $\mathrm{b} \circ \mathrm{a} \circ \mathrm{b}$. Agora, se
 definíssemos ``subtermo'' para termos sem colchetes do modo como fizemos acima, a
 segunda cláusula diria
@@ -81,8 +81,8 @@ Agora, $\mathrm{a} \circ \mathrm{b}$ é um subtermo de $\mathrm{b} \circ
 \mathrm{a} \circ \mathrm{b}$?  A resposta é sim, se seguirmos a primeira
 leitura, e não, se seguirmos a segunda.
 
-A propriedade de que o modo como um termo bonito é construído a partir de outros
-termos bonitos é único é chamada de \emph{leitura única}. Como definições
+A propriedade de ser único o modo como um termo bonito é construído a partir de
+outros termos bonitos é chamada de \emph{leitura única}. Como definições
 indutivas de relações para tais objetos definidos indutivamente são
 importantes, temos que provar que ela vale.
 
@@ -97,17 +97,17 @@ importantes, temos que provar que ela vale.
   que $t$ não é uma letra isolada. Podemos perceber, pela definição
   indutiva, que então $t$ deve ser da forma $[s_1 \circ s_2]$ para alguns
   termos bonitos $s_1$ e~$s_2$. Resta mostrar que estes são univocamente
-  determinados, isto é, se $t = [r_1 \circ r_2]$, então $s_1 = r_1$ e $s_2 = r_2$.
+  determinados, i.e., se $t = [r_1 \circ r_2]$, então $s_1 = r_1$ e $s_2 = r_2$.
 
   Então suponha $t = [s_1 \circ s_2]$ e também $t = [r_1 \circ r_2]$ para termos bonitos
   $s_1$, $s_2$, $r_1$, $r_2$. Temos que mostrar que $s_1 = r_1$ e $s_2 = r_2$.
   Primeiro, $s_1$ e $r_1$ devem ser idênticos, pois, caso contrário, um é um
-  segmento inicial próprio do outro. Mas, por \olref[sti]{prop:initial}, isso
+  segmento inicial próprio do outro. Mas, pela \olref[sti]{prop:initial}, isso
   é impossível se $s_1$ e~$r_1$ são ambos termos bonitos.  Mas se $s_1 = r_1$,
   então claramente também $s_2 = r_2$.
 \end{proof}
 
-Também podemos definir funções indutivamente: por exemplo, podemos definir a
+Também podemos definir funções indutivamente: p.ex., podemos definir a
 função~$f$ que mapeia qualquer termo bonito na profundidade máxima de aninhamento de
 $[\dots]$ nele como segue:
 
@@ -146,12 +146,12 @@ definimos antes. A ``definição'' correspondente seria:
 \]
 Agora considere o termo sem colchetes $\mathrm{a} \circ \mathrm{b} \circ
 \mathrm{c} \circ \mathrm{d}$. Ele pode ser lido de mais de um modo,
-por exemplo, como $s_1 \circ s_2$ com 
+p.ex., como $s_1 \circ s_2$ com 
 \begin{align*}
   s_1 & = \mathrm{a} \text{ e} & 
   s_2 & = \mathrm{b} \circ \mathrm{c} \circ \mathrm{d},
 \intertext{ou como $r_1 \circ r_2$ com}
-  r_1 & = \mathrm{a} \circ b \text{ e} & 
+  r_1 & = \mathrm{a} \circ \mathrm{b} \text{ e} & 
   r_2 &= \mathrm{c} \circ \mathrm{d}.
 \end{align*}
 Calcular $g$ de acordo com o primeiro modo de lê-lo daria
@@ -175,7 +175,7 @@ de~$g$ não define função alguma.
 \begin{prob}
   Prove, por indução estrutural sobre termos bonitos $t$, que $f(t) < l(t)$ (em que
   $l(t)$ é o número de símbolos em~$t$ e $f(t)$ é a profundidade de
-  $t$ tal como definida em \olref[mth][ind][rel]{defn:depth}).
+  $t$ tal como definida na \olref[mth][ind][rel]{defn:depth}).
 \end{prob}
 
 \end{document}

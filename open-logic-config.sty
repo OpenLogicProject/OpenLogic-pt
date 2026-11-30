@@ -1,67 +1,221 @@
-% Overrides de tokens !!{…} para o livro Teoria dos Conjuntos (PT).
-% Carregado automaticamente via \oljobname-config.sty quando \oljobname=settheory.
+% open-logic-config.sty (localização PT-BR)
+%
+% Fonte única do vocabulário e das convenções da edição em português.
+% É carregado por open-logic.sty depois do open-logic-config.sty inglês e
+% antes do ficheiro de configuração de cada livro (\oljobname-config.sty).
+%
+% Traduz os tokens e as macros do open-logic-config.sty inglês. Os
+% ficheiros de configuração de cada livro guardam apenas as substituições
+% que o livro inglês correspondente faz (p.ex., o SLC inglês troca
+% «enumerable» por «countable»; o SLC português troca «enumerável» por
+% «contável»).
 
-% Tokens de texto PT-BR (sobrepõe definições de open-logic-config.sty)
-\settexttoken{enumerable}{enumerável}{enumeráveis}
-\settexttoken{nonenumerable}{não enumerável}{não enumeráveis}
-\settexttoken{denumerable}{infinito enumerável}{infinitos enumeráveis}
+% ----------------------------------------------------------------------
+% Tokens !!{...}
+% ----------------------------------------------------------------------
+%
+% Cada token é a tradução do valor por omissão do open-logic-config.sty
+% inglês. \settexttoken repõe sempre o artigo inglês «a»/«A» usado por
+% !!a{...} e !!^a{...}; por isso o artigo português é definido logo a
+% seguir, conforme o gênero do termo.
 
-% Traduções globais de tokens lógicos para Português (PT-BR)
+% -- Sintaxe
+
 \settexttoken{language}{linguagem}{linguagens}
+\definetoken{a}{language}{uma}\definetoken{A}{language}{Uma}
 \settexttoken{formula}{fórmula}{fórmulas}
+\definetoken{a}{formula}{uma}\definetoken{A}{formula}{Uma}
 \settexttoken{subformula}{subfórmula}{subfórmulas}
+\definetoken{a}{subformula}{uma}\definetoken{A}{subformula}{Uma}
 \settexttoken{sentence}{sentença}{sentenças}
+\definetoken{a}{sentence}{uma}\definetoken{A}{sentence}{Uma}
 \settexttoken{variable}{variável}{variáveis}
+\definetoken{a}{variable}{uma}\definetoken{A}{variable}{Uma}
 \settexttoken{propositional variable}{variável proposicional}{variáveis proposicionais}
+\definetoken{a}{propositional variable}{uma}\definetoken{A}{propositional variable}{Uma}
 \settexttoken{constant}{símbolo de constante}{símbolos de constante}
+\definetoken{a}{constant}{um}\definetoken{A}{constant}{Um}
 \settexttoken{predicate}{símbolo de predicado}{símbolos de predicado}
+\definetoken{a}{predicate}{um}\definetoken{A}{predicate}{Um}
 \settexttoken{function}{símbolo de função}{símbolos de função}
+\definetoken{a}{function}{um}\definetoken{A}{function}{Um}
 \settexttoken{operator}{operador lógico}{operadores lógicos}
+\definetoken{a}{operator}{um}\definetoken{A}{operator}{Um}
 \settexttoken{main operator}{operador principal}{operadores principais}
+\definetoken{a}{main operator}{um}\definetoken{A}{main operator}{Um}
 \settexttoken{free for}{livre para}{livres para}
-\settexttoken{identity}*{predicado de identidade}{predicados de identidade}
+\settexttoken{identity}{predicado de identidade}{predicados de identidade}
+\definetoken{a}{identity}{um}\definetoken{A}{identity}{Um}
 \settexttoken{conditional}{condicional}{condicionais}
+\definetoken{a}{conditional}{um}\definetoken{A}{conditional}{Um}
 \settexttoken{biconditional}{bicondicional}{bicondicionais}
+\definetoken{a}{biconditional}{um}\definetoken{A}{biconditional}{Um}
 \settexttoken{falsity}{falsidade}{falsidades}
+\definetoken{a}{falsity}{uma}\definetoken{A}{falsity}{Uma}
 \settexttoken{truth}{verdade}{verdades}
+\definetoken{a}{truth}{uma}\definetoken{A}{truth}{Uma}
+\settexttoken{argument}{argumento}{argumentos}
+\definetoken{a}{argument}{um}\definetoken{A}{argument}{Um}
+\settexttoken{parameter}{parâmetro}{parâmetros}
+\definetoken{a}{parameter}{um}\definetoken{A}{parameter}{Um}
+
+% -- Semântica
+
 \settexttoken{structure}{estrutura}{estruturas}
+\definetoken{a}{structure}{uma}\definetoken{A}{structure}{Uma}
 \settexttoken{valuation}{valoração}{valorações}
+\definetoken{a}{valuation}{uma}\definetoken{A}{valuation}{Uma}
 \settexttoken{domain}{domínio}{domínios}
+\definetoken{a}{domain}{um}\definetoken{A}{domain}{Um}
 \settexttoken{value}{valor}{valores}
+\definetoken{a}{value}{um}\definetoken{A}{value}{Um}
 \settexttoken{relational model}{modelo relacional}{modelos relacionais}
+\definetoken{a}{relational model}{um}\definetoken{A}{relational model}{Um}
+
+% -- Derivações. Como no inglês, `proof`, `prove`, etc. valem por
+%    omissão o mesmo que `derivation`, `derive`, etc.
+%    Tokens verbais: !!{derive} é a forma do singular («deriva») e
+%    !!{derive}s a do plural («derivam»). As outras formas do verbo têm
+%    tokens próprios (ver «Formas conjugadas de derivar», mais abaixo).
+
 \settexttoken{derivation}{derivação}{derivações}
-\settexttoken{derive}{deriva}{deriva}
+\definetoken{a}{derivation}{uma}\definetoken{A}{derivation}{Uma}
+\settexttoken{derive}{deriva}{derivam}
 \settexttoken{derivable}{derivável}{deriváveis}
 \settexttoken{derivability}{derivabilidade}{derivabilidades}
+\definetoken{a}{derivability}{uma}\definetoken{A}{derivability}{Uma}
 \settexttoken{nonderivability}{não derivabilidade}{não derivabilidades}
+\definetoken{a}{nonderivability}{uma}\definetoken{A}{nonderivability}{Uma}
 \settexttoken{proof}{derivação}{derivações}
-\settexttoken{prove}{deriva}{deriva}
+\definetoken{a}{proof}{uma}\definetoken{A}{proof}{Uma}
+\settexttoken{prove}{deriva}{derivam}
 \settexttoken{proving}{derivando}{derivando}
 \settexttoken{provable}{derivável}{deriváveis}
 \settexttoken{provability}{derivabilidade}{derivabilidades}
+\definetoken{a}{provability}{uma}\definetoken{A}{provability}{Uma}
 \settexttoken{nonprovability}{não derivabilidade}{não derivabilidades}
-\settexttoken{tableau}{tableau}{tableaux}
-\settexttoken{signed formula}{fórmula assinada}{fórmulas assinadas}
-\settexttoken{complete}{completo}{completos}
-\settexttoken{axiomatizable}*{axiomatizável}{axiomatizáveis}
-\settexttoken{axiomatized}*{axiomatizado}{axiomatizados}
-\settexttoken{axiomatizability}*{axiomatizabilidade}{axiomatizabilidades}
-\settexttoken{represents}{representa}{representam}
-\settexttoken{representable}{representável}{representáveis}
+\definetoken{a}{nonprovability}{uma}\definetoken{A}{nonprovability}{Uma}
+
+% -- Formas conjugadas de derivar. Onde o inglês cola um sufixo ao token
+%    (!!{derive}d, !!{prove}d) ou o usa no infinitivo («to !!{derive}»),
+%    o português precisa de uma forma que !!{derive} não dá. Cada forma
+%    é um token próprio desta edição; a chave é a palavra que o token
+%    imprime por omissão e o segundo valor é o plural (!!{derivada}s
+%    imprime «derivadas»). Os livros cujo original troca `derive` e
+%    `prove` trocam também estes (p.ex., o spt-config.sty põe «provar»,
+%    «provou», «provada»).
+
+\settexttoken{derivar}{derivar}{derivar}
+\settexttoken{derivou}{derivou}{derivaram}
+\settexttoken{derivamos}{derivamos}{derivamos}
+\settexttoken{derivaria}{derivaria}{derivariam}
+\settexttoken{derivada}{derivada}{derivadas}
+\settexttoken{derivá-la}{derivá-la}{derivá-las}
+\settexttoken{derivá-lo}{derivá-lo}{derivá-los}
+
+\settexttoken{introduction}{introdução}{introduções}
+\definetoken{a}{introduction}{uma}\definetoken{A}{introduction}{Uma}
+\settexttoken{elimination}{eliminação}{eliminações}
+\definetoken{a}{elimination}{uma}\definetoken{A}{elimination}{Uma}
 \settexttoken{discharge}{descarrega}{descarregam}
 \settexttoken{discharged}{descarregada}{descarregadas}
 \settexttoken{undischarged}{não descarregada}{não descarregadas}
+\settexttoken{tableau}{tableau}{tableaux}
+\definetoken{a}{tableau}{um}\definetoken{A}{tableau}{Um}
+\settexttoken{signed formula}{fórmula assinada}{fórmulas assinadas}
+\definetoken{a}{signed formula}{uma}\definetoken{A}{signed formula}{Uma}
+\settexttoken{height}{altura}{alturas}
+\definetoken{a}{height}{uma}\definetoken{A}{height}{Uma}
+\settexttoken{depth}{profundidade}{profundidades}
+\definetoken{a}{depth}{uma}\definetoken{A}{depth}{Uma}
+\settexttoken{hp}{hp}{hp}
+
+% -- Metateoria
+
+\settexttoken{complete}{completo}{completos}
+\settexttoken{axiomatizable}{axiomatizável}{axiomatizáveis}
+\settexttoken{axiomatized}{axiomatizado}{axiomatizados}
+\settexttoken{axiomatizability}{axiomatizabilidade}{axiomatizabilidades}
+\definetoken{a}{axiomatizability}{uma}\definetoken{A}{axiomatizability}{Uma}
+\settexttoken{represents}{representa}{representam}
+\settexttoken{representable}{representável}{representáveis}
 \settexttoken{decidable}{decidível}{decidíveis}
 \settexttoken{computably enumerable}{computavelmente enumerável}{computavelmente enumeráveis}
-\settexttoken{c.e.}{c.e.}{c.e.}
-\settexttoken{argument}{argumento}{argumentos}
-\settexttoken{parameter}{parâmetro}{parâmetros}
+\settexttoken{c.e.}{c.e.\@}{c.e.\@}
 \settexttoken{lambda define}{\ensuremath{\lambda}-define}{\ensuremath{\lambda}-definem}
 \settexttoken{lambda defined}{\ensuremath{\lambda}-definido}{\ensuremath{\lambda}-definidos}
 \settexttoken{lambda definable}{\ensuremath{\lambda}-definível}{\ensuremath{\lambda}-definíveis}
 
-% Princípios «Stages-*» / Limitation-of-size (OpenLogic-config, Tim Button):
-% Mesmo padrão que o original — rótulos com hífens; «estágio» = Stage (não «nível»).
+% -- Conjuntos e funções
+
+\settexttoken{element}{elemento}{elementos}
+\definetoken{a}{element}{um}\definetoken{A}{element}{Um}
+\settexttoken{enumerable}{enumerável}{enumeráveis}
+\settexttoken{nonenumerable}{não enumerável}{não enumeráveis}
+\settexttoken{denumerable}{infinito enumerável}{infinitos enumeráveis}
+\settexttoken{injective}{injetora}{injetoras}
+\settexttoken{injection}{injeção}{injeções}
+\definetoken{a}{injection}{uma}\definetoken{A}{injection}{Uma}
+\settexttoken{surjective}{sobrejetora}{sobrejetoras}
+\settexttoken{surjection}{sobrejeção}{sobrejeções}
+\definetoken{a}{surjection}{uma}\definetoken{A}{surjection}{Uma}
+\settexttoken{bijective}{bijetora}{bijetoras}
+\settexttoken{bijection}{bijeção}{bijeções}
+\definetoken{a}{bijection}{uma}\definetoken{A}{bijection}{Uma}
+
+% -- Cores usadas em exemplos
+
+\settexttoken{colorC}{vermelho}{vermelhos}
+\definetoken{a}{colorC}{um}\definetoken{A}{colorC}{Um}
+\settexttoken{colorD}{azul}{azuis}
+\definetoken{a}{colorD}{um}\definetoken{A}{colorD}{Um}
+\settexttoken{colorE}{verde}{verdes}
+\definetoken{a}{colorE}{um}\definetoken{A}{colorE}{Um}
+
+% Os tokens adjetivos e verbais (enumerable, derivable, injective, derive,
+% ...) não têm artigo próprio: em português o adjetivo vem depois do nome,
+% e por isso não se usa !!a{...} com eles («uma função !!{surjective}», e
+% não «!!a{surjective} função»).
+
+% ----------------------------------------------------------------------
+% Rótulos e textos produzidos por macros do open-logic-config.sty
+% ----------------------------------------------------------------------
+
+% - `\TAss`: rótulo de justificação de hipótese em tableaux
+%   (o valor inglês é «Assumption»).
+\DeclareDocumentMacro \TAss {Hipótese}
+
+% - `\Hyp`: abreviatura de «hipótese» em derivações axiomáticas
+%   (o valor inglês é «Hyp»).
+\DeclareDocumentMacro \Hyp {\textsc{Hip}}
+
+% - `\Cut`, `\CutCS`: rótulos da regra de corte do cálculo de sequentes
+%   (os valores ingleses são «Cut» e «Cut_CS»).
+\DeclareDocumentMacro \Cut {\ensuremath{\mathrm{Corte}}}
+\DeclareDocumentMacro \CutCS {\ensuremath{\mathrm{Corte}_\mathrm{CS}}}
+
+% - `\PL`: rótulo da lógica proposicional nas derivações modais
+%   (o valor inglês é \textsc{pl}); «ool», de «lógica de ordem 0».
+\DeclareDocumentMacro \PL {\textsc{ool}}
+
+% - `\indcase`: casos das provas por indução sobre fórmulas
+%   («is atomic» / «exercise.» no inglês).
+\RenewDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}
+     {$#3$ é atômica: }{$#3 \ident #4$: }
+  \IfBooleanTF{#2}
+     {exercício.}
+     {#5}}
+
+% - Diagramas de autômatos e máquinas de Turing: os nós «initial» mostram
+%   «start» por omissão da biblioteca TikZ automata.
+\tikzset{initial text={início}}
+
+% - Princípios «Stages-*» / Limitation-of-size (Tim Button): mesmo padrão
+%   do original, rótulos com hífens; «estágio» = stage.
 \renewcommand\stageshier{\emph{Estágios-são-chave}}
 \renewcommand\stagesord{\emph{Estágios-são-ordenados}}
 \renewcommand\stagesacc{\emph{Estágios-acumulam}}
@@ -70,58 +224,219 @@
 \renewcommand\limofsize{\emph{Limitação-de-tamanho}}
 \renewcommand\stagesinex{\emph{Estágios-são-inesgotáveis}}
 \renewcommand\stagescofin{\emph{Estágios-são-supercofinais}}
-% Notação matemática: «posto» (secção 11.6), não \mathrm{rank}
+
+% ----------------------------------------------------------------------
+% Notação
+% ----------------------------------------------------------------------
+
+% - Posto de um conjunto: «posto», não \mathrm{rank}.
 \renewcommand\setrank[1]{\mathrm{posto}(#1)}
 
-% \settexttoken repõe o artigo inglês «a»/«A» em !!a{…}; em PT há de se
-% definir explicitamente (open-logic-tokenize.sty).
-\settexttoken{injective}{injetiva}{injetivas}
-\definetoken{a}{injective}{uma}
-\definetoken{A}{injective}{Uma}
-\settexttoken{injection}{injeção}{injeções}
-\definetoken{a}{injection}{uma}
-\definetoken{A}{injection}{Uma}
-\settexttoken{surjective}{sobrejetiva}{sobrejetivas}
-\definetoken{a}{surjective}{uma}
-\definetoken{A}{surjective}{Uma}
-\settexttoken{surjection}{sobrejeção}{sobrejeções}
-\definetoken{a}{surjection}{uma}
-\definetoken{A}{surjection}{Uma}
-\settexttoken{bijective}{bijetiva}{bijetivas}
-\definetoken{a}{bijective}{uma}
-\definetoken{A}{bijective}{Uma}
-\settexttoken{bijection}{bijeção}{bijeções}
-\definetoken{a}{bijection}{uma}
-\definetoken{A}{bijection}{Uma}
-% Paridade com OpenLogic EN (courses/set-theory): lá !!{element} renderiza
-% «member(s)», não «element(s)» — ver settheory-config.sty do original.
-\settexttoken{element}{membro}{membros}
-\definetoken{a}{element}{um}
-\definetoken{A}{element}{Um}
-\settexttoken{colorC}{vermelho}{vermelhos}
-\definetoken{a}{colorC}{um}
-\definetoken{A}{colorC}{Um}
-\settexttoken{colorD}{azul}{azuis}
-\definetoken{a}{colorD}{um}
-\definetoken{A}{colorD}{Um}
-\settexttoken{colorE}{verde}{verdes}
-\definetoken{a}{colorE}{um}
-\definetoken{A}{colorE}{Um}
-
-% Imagem de uma função: no OLP original $\ran{f}$ imprime «ran» (de *range*).
-% No PDF deste curso em PT usamos a notação habitual $\operatorname{Im}(f)$.
+% - Imagem de uma função: no original $\ran{f}$ imprime «ran» (de
+%   *range*); em português usa-se a notação habitual $\operatorname{Im}(f)$.
 \RenewDocumentCommand \ran { m } {\operatorname{Im}(#1)}
 
+% ----------------------------------------------------------------------
+% Referências cruzadas (cleveref)
+% ----------------------------------------------------------------------
 
+% Seções, capítulos, partes, apêndices e problemas com maiúscula também
+% a meio de frase, como no inglês; as formas dos ambientes (Teorema,
+% Definição, ...) estão em open-logic-locale.sty.
+\AtBeginDocument{%
+  \crefname{section}{Seção}{Seções}%
+  \Crefname{section}{Seção}{Seções}%
+  \crefname{chapter}{Capítulo}{Capítulos}%
+  \Crefname{chapter}{Capítulo}{Capítulos}%
+  \crefname{part}{Parte}{Partes}%
+  \Crefname{part}{Parte}{Partes}%
+  \crefname{appendix}{Apêndice}{Apêndices}%
+  \Crefname{appendix}{Apêndice}{Apêndices}%
+  \crefname{prob}{Problema}{Problemas}%
+  \Crefname{prob}{Problema}{Problemas}%
+}
 
+% - \tagrefs imprime uma ou várias referências, conforme as tags ativas
+%   («Proposição 6.3» ou «Proposições 6.3 e 7.4»); o artigo que as precede
+%   tem de concordar em número. \iftagplural{tags}{plural}{singular}
+%   imprime o segundo argumento se duas ou mais tags da lista estiverem
+%   ativas e o terceiro caso contrário:
+%     \iftagplural{prfSC,prfND}{Pelas}{Pela}
+%     \tagrefs{prfSC/{...},prfND/{...}}
+\newcounter{oltagsativas}
+\newcommand{\iftagplural}[3]{%
+  \setcounter{oltagsativas}{0}%
+  \def\do##1{\iftoggle{##1}{\stepcounter{oltagsativas}}{}}%
+  \docsvlist{#1}%
+  \ifnumgreater{\value{oltagsativas}}{1}{#2}{#3}}
 
-% Figuras com \olasset nos capítulos importados pelo settheory: [H] mantém
-% diagramas na ordem do texto (evita saltarem para o topo da página seguinte).
-\RequirePackage{float}
+% - Rodapé de revisão do pacote gitinfo2 (estilos giplain, giruled,
+%   giheadings): «Versão» em vez de «Release». Só se aplica quando o
+%   pacote está carregado.
+\ifcsname @gitFootRev\endcsname
+  \expandafter\renewcommand\csname @gitFootRev\endcsname
+    {Versão\gitRels: \gitAbbrevHash{} (\gitAuthorDate)}
+\fi
+
+% ----------------------------------------------------------------------
+% Notas do tradutor
+% ----------------------------------------------------------------------
+%
+% \definentrad{chave}{texto} guarda o texto de uma nota (acrescenta
+% «(N. do T.)»); \ntrad{chave} imprime-a em rodapé uma só vez por livro:
+% na primeira chamada do documento, e nunca mais. Se o termo aparecer no
+% prefácio, é aí que a nota sai.
+
+\newcommand{\definentrad}[2]{%
+  \expandafter\gdef\csname olnt:texto:#1\endcsname{#2 (N.~do~T.)}%
+  \expandafter\gdef\csname olnt:feita:#1\endcsname{0}}
+\newcommand{\ntrad}[1]{%
+  \ifcsname olnt:texto:#1\endcsname
+    \ifnum\csname olnt:feita:#1\endcsname=0
+      \expandafter\gdef\csname olnt:feita:#1\endcsname{1}%
+      \footnote{\csname olnt:texto:#1\endcsname}%
+    \fi
+  \fi}
+
+% \ntradmarca{chave} e \ntradtexto{chave} dividem a nota em duas partes,
+% para termos que aparecem dentro de uma caixa (definições, teoremas):
+% \ntradmarca põe só a marca (\footnotemark) e deixa o texto pendente;
+% \ntradtexto, escrito depois do fim da caixa, põe o texto
+% (\footnotetext) com o mesmo número e dá a nota por feita. A marca usa
+% sempre o contador footnote, mesmo dentro da caixa. Se a nota já saiu
+% neste documento, nenhuma das duas faz nada; \ntrad também não a
+% imprime depois. Entre parágrafos, \ntradtexto conserva o espaço
+% vertical que vem do fim da caixa.
+
+\newskip\olntsalto
+\newcommand{\ntradmarca}[1]{%
+  \ifcsname olnt:texto:#1\endcsname
+    \ifnum\csname olnt:feita:#1\endcsname=0
+      \expandafter\gdef\csname olnt:feita:#1\endcsname{2}%
+      \stepcounter{footnote}%
+      \expandafter\xdef\csname olnt:num:#1\endcsname{\the\value{footnote}}%
+      \footnotemark[\csname olnt:num:#1\endcsname]%
+    \fi
+  \fi}
+\newcommand{\ntradtexto}[1]{%
+  \ifcsname olnt:texto:#1\endcsname
+    \ifnum\csname olnt:feita:#1\endcsname=2
+      \expandafter\gdef\csname olnt:feita:#1\endcsname{1}%
+      \ifvmode
+        \global\olntsalto\lastskip
+        \ifdim\olntsalto=0pt\else\unskip\fi
+        \footnotetext[\csname olnt:num:#1\endcsname]%
+          {\csname olnt:texto:#1\endcsname}%
+        \ifdim\olntsalto=0pt\else\vskip\olntsalto\fi
+      \else
+        \footnotetext[\csname olnt:num:#1\endcsname]%
+          {\csname olnt:texto:#1\endcsname}%
+      \fi
+    \fi
+  \fi}
+
+\definentrad{eventualmente}{Neste texto, ``eventualmente'' traduz o inglês
+  \emph{eventually}: em algum momento, mais cedo ou mais tarde. Não
+  significa ``possivelmente'' nem ``ocasionalmente''.}
+\definentrad{conjuntando}{``Conjuntando'' e ``disjuntando'' traduzem os
+  ingleses \emph{conjunct} e \emph{disjunct}: cada uma das fórmulas
+  ligadas por uma conjunção ou por uma disjunção. ``Disjunto'' fica
+  reservado para \emph{disjoint}.}
+\definentrad{ool}{``OOL'' abrevia ``lógica de ordem 0'': a lógica
+  proposicional (verofuncional), vista como o fragmento da lógica de
+  predicados em que todos os predicados têm aridade 0. O original usa PL
+  (\emph{propositional logic}). Segue o padrão de FOL, SOL e HOL.}
+\definentrad{teoretico}{Os adjetivos em ``-teorético'' traduzem os
+  ingleses em \emph{-theoretic}: ``prova-teorético'' quer dizer ``da
+  teoria da prova'', ``conjunto-teorético'' quer dizer ``da teoria dos
+  conjuntos'', e assim por diante.}
+\definentrad{quadro}{``Quadro'' traduz o inglês \emph{frame}. Na
+  literatura em português encontra-se também o termo inglês sem
+  tradução.}
+\definentrad{conversa}{``Conversa'' traduz o inglês \emph{converse}: a
+  conversa de ``se $A$, então $B$'' é ``se $B$, então $A$''; a conversa de
+  uma relação $R$ relaciona $y$ com $x$ quando $R$ relaciona $x$ com $y$.
+  Também se diz ``recíproca''.}
+\definentrad{potencia}{``Conjunto potência'' traduz o inglês \emph{power
+  set}. Também se chama ``conjunto das partes''.}
+\definentrad{mundoatual}{``Mundo atual'' traduz o inglês \emph{actual
+  world}: o mundo que efetivamente se dá, por oposição aos meramente
+  possíveis. Não significa ``o mundo de hoje''.}
+\definentrad{temposverbais}{``Lógica dos tempos verbais'' traduz o inglês
+  \emph{tense logic}. ``Lógica temporal'' fica para \emph{temporal
+  logic}.}
+\definentrad{alegacao}{``Alegação'' traduz o inglês \emph{claim}: o que se
+  afirma e se vai provar. Também se diz ``afirmação''.}
+\definentrad{sorte}{``Sorte'' traduz o inglês \emph{sort}: um tipo de
+  objetos de um domínio. Não significa ``acaso''.}
+
+% ----------------------------------------------------------------------
+% Montagem
+% ----------------------------------------------------------------------
+
+% - Cabeçalho corrente dos livros (estilo de página OLPpage, definido pela
+%   classe open-logic-book no início do documento): os títulos em
+%   português são mais longos e alcançavam o número de página em \small;
+%   \footnotesize dá folga. Só se aplica quando o estilo existe.
+\AtBeginDocument{%
+  \ifcsname ps@OLPpage\endcsname
+    \makeoddhead{OLPpage}{\footnotesize\sffamily\color{OLPcolor}\leftmark}{}%
+      {\color{OLPcolor}\sffamily\bfseries\thepage}%
+    \makeevenhead{OLPpage}{\footnotesize\sffamily\color{OLPcolor}\leftmark}{}%
+      {\color{OLPcolor}\sffamily\bfseries\thepage}%
+  \fi
+}
+
+% - Título da lista «Créditos das Imagens»: no corpo 44pt dos livros o
+%   título ocupa duas linhas e, justificado, a primeira ficava esticada de
+%   margem a margem. Alinha-se à esquerda.
+%   (A lista é criada por open-logic.sty depois de este ficheiro ser lido,
+%   daí o \AtBeginDocument.)
+\AtBeginDocument{%
+  \ifdefined\printpcrtitle
+    \renewcommand*{\printpcrtitle}[1]{{\raggedright\printchaptertitle{#1}\par}}%
+  \fi
+}
+
+% - As frases em português são mais longas e fórmulas longas no meio do
+%   texto passavam a margem direita. Uma folga de emergência deixa o TeX
+%   espaçar um pouco mais só os parágrafos que, sem ela, ficariam com uma
+%   linha a passar a margem; os outros não mudam.
+\AtBeginDocument{\setlength{\emergencystretch}{2em}}
+
 \RequirePackage{needspace}
 
-% open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Com [H], isso cola
-% o diagrama ao parágrafo anterior; igualamos ao espaço diagrama→legenda.
+% - Livros: o título de uma seção ou subseção seguido de uma caixa
+%   (definição, teorema) ou de uma fotografia ficava às vezes sozinho no fim
+%   da página. Antes de cada título reserva-se espaço para ele e para umas
+%   linhas a seguir (não logo depois de outro título, para não os separar).
+\@ifclassloaded{open-logic-book}{%
+  \AddToHook{cmd/section/before}{\if@nobreak\else\Needspace{6\baselineskip}\fi}%
+  \AddToHook{cmd/subsection/before}{\if@nobreak\else\Needspace{6\baselineskip}\fi}%
+}{}
+
+% - Títulos de capítulo dos livros (44pt): o TeX nunca hifeniza a primeira
+%   palavra de um parágrafo, e «Representabilidade em Q» e «Computabilidade
+%   e Incompletude» passavam a margem. Um espaço nulo antes do título deixa
+%   hifenizar a primeira palavra quando não cabe na linha. Num título de
+%   uma só palavra («Indecidibilidade») não se faz: partir a única palavra
+%   fica pior do que deixá-la tocar a margem.
+\AtBeginDocument{%
+  \ifdefined\printchaptertitle
+    \let\olpt@printchaptertitle\printchaptertitle
+    \renewcommand*{\printchaptertitle}[1]{%
+      \in@{ }{#1}%
+      \ifin@
+        \olpt@printchaptertitle{\hspace{0pt}#1}%
+      \else
+        \olpt@printchaptertitle{#1}%
+      \fi}%
+  \fi
+}
+
+% - open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Nas figuras
+%   colocadas no meio do texto, isso cola o diagrama ao parágrafo anterior;
+%   igualamos ao espaço diagrama→legenda.
 \AtBeginDocument{%
   \setlength{\intextsep}{\abovecaptionskip}%
   \makeatletter
@@ -139,16 +454,3 @@
   }%
   \makeatother
 }
-
-% Secção Patologias (grelha Hilbert): interlinhado só um pouco abaixo de 1,0 para
-% ganhar altura sem parecer «esmagado»; o resto reparte-se com \vspace mínimos em
-% pathologies.tex. Se a grelha voltar a saltar, baixar para 0,972 ou subir
-% \enlargethispage antes do center.
-\newcommand{\PatologiaCompactSpread}{0.976}
-\newenvironment{patologiascompactas}{%
-  \begingroup
-  \linespread{\PatologiaCompactSpread}\selectfont
-}{%
-  \endgroup
-}
-

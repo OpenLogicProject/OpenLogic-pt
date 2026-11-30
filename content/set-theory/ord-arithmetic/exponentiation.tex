@@ -5,31 +5,32 @@
 \olfileid[pt]{sth}{ord-arithmetic}{expo}
 \olsection{Exponenciação Ordinal}
 
-Passamos agora à exponenciação ordinal. Infelizmente, não há uma definição
-\emph{simpática} sintética para a exponenciação ordinal.
+Agora passamos à exponenciação ordinal. Infelizmente, não há nenhuma
+definição sintética \emph{boa} para a exponenciação ordinal.
 
-Certo que \emph{existem} definições sintéticas explícitas. Eis uma.
+Claro, \emph{existem} definições sintéticas explícitas. Eis uma.
 Seja $\text{finfun}(\alpha,\beta)$ o conjunto de todas as funções $f
 \colon \alpha \to \beta$ tais que $\Setabs{\gamma \in
-\alpha}{f(\gamma) \neq 0}$ é equipotente a algum número natural.
-Defina-se um bom ordenamento em $\text{finfun}(\alpha,\beta)$ por $f
+\alpha}{f(\gamma) \neq 0}$ é equinumeroso com algum número natural.
+Defina uma boa ordenação em $\text{finfun}(\alpha,\beta)$ por $f
 \sqsubset g$ sse $f \neq g$ e $f(\gamma_0) < g(\gamma_0)$, onde
 $\gamma_0 = \text{max}\Setabs{\gamma \in \alpha}{f(\gamma) \neq
-g(\gamma)}$. Então pode definir-se $\ordexpo{\alpha}{\beta}$ como
-$\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$. Potter usa
-esta definição explícita e explica de seguida:
+g(\gamma)}$. Então podemos definir $\ordexpo{\alpha}{\beta}$ como
+$\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$. Potter emprega
+essa definição explícita, e então imediatamente explica:
 \begin{quote}
-	A escolha desta ordenação determina-se unicamente pelo desejo de
-	obter uma definição da exponenciação ordinal que obedeça à
-	condição recursiva adequada\ldots, e é muito mais difícil de
-	visualizar do que a soma ou o produto ordenados.
+	A escolha dessa ordenação é determinada puramente por nosso desejo de
+	obter uma definição de exponenciação ordinal que obedeça à
+	condição recursiva apropriada\ldots, e ela é muito mais difícil de
+	visualizar do que a soma ordenada ou o produto ordenado.
 	\citep[p.~199]{Potter2004}
 \end{quote}
 Exatamente. Explicamos a adição como ``uma cópia de $\alpha$ seguida de uma
-cópia de $\beta$'', e a multiplicação como ``uma $\beta$-sucessão de
-cópias de $\alpha$''. Mas não temos nada de sucinto a dizer sobre
-$\text{finfun}(\alpha, \gamma)$. Por isso, apresentaremos a
-definição da exponenciação ordinal apenas \emph{por} recursão transfinita, isto é:
+cópia de $\beta$'', e a multiplicação como ``uma $\beta$-sequência de
+cópias de $\alpha$''. Mas não temos nada de conciso a dizer sobre
+$\text{finfun}(\alpha, \beta)$. Então, em vez disso, ofereceremos a
+definição de exponenciação ordinal simplesmente \emph{por} recursão
+transfinita, i.e.:
 
 \begin{defn}\ollabel{ordexporecursion}
 \begin{align*}
@@ -39,18 +40,19 @@ definição da exponenciação ordinal apenas \emph{por} recursão transfinita, 
 \end{align*}
 \end{defn}
 
-Se trabalhássemos \emph{como} teoristas de conjuntos, poderíamos querer explorar
-algumas propriedades da exponenciação ordinal. Mas pouco mais temos a acrescentar,
-salvo notar o fato pouco surpreendente de que a exponenciação ordinal não comuta.
-Assim $\ordexpo{2}{\omega} =
-\bigcup_{\delta < \omega}\ordexpo{2}{\delta} = \omega$, enquanto
-$\ordexpo{\omega}{2} = \omega \ordtimes \omega$. Mas então não se deve
-\emph{esperar} que comute, pois já não comuta nos naturais: $\ordexpo{2}{3} = 8 < 9 = \ordexpo{3}{2}$.
+Se estivéssemos trabalhando \emph{como} teóricos de conjuntos, poderíamos querer explorar
+algumas das propriedades da exponenciação ordinal. Mas não temos muito mais a acrescentar,
+exceto notar o fato nada surpreendente de que a exponenciação ordinal não comuta.
+Assim, $\ordexpo{2}{\omega} =
+\bigcup_{\delta < \omega}\ordexpo{2}{\delta} = \omega$, ao passo que
+$\ordexpo{\omega}{2} = \omega \ordtimes \omega$. Mas, afinal, não deveríamos
+\emph{esperar} que a exponenciação comutasse, já que ela não comuta
+com números naturais: $\ordexpo{2}{3} = 8 < 9 = \ordexpo{3}{2}$.
 
 \begin{prob}
-Usando indução transfinita, prove que, se se define
+Usando Indução Transfinita, prove que, se definirmos
 $\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\alpha, \beta),
-\sqsubset}$, obtêm-se as equações recursivas de
+\sqsubset}$, obtemos as equações de recursão da
 \olref[sth][ord-arithmetic][expo]{ordexporecursion}.
 \end{prob}
 

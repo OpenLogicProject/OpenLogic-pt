@@ -16,9 +16,9 @@ elas. A mais simples destas é a noção de \emph{validade} de
 uma sentença. Uma sentença é válida se é satisfeita em toda
 !!{structure}. Sentenças válidas são aquelas que são satisfeitas independentemente de
 como os símbolos não lógicos nela são interpretados. Sentenças válidas
-são, portanto, também chamadas de \emph{verdades lógicas}---elas são verdadeiras, isto é,
-satisfeitas, em qualquer !!{structure} e, portanto, sua verdade depende apenas dos
-símbolos lógicos que nelas ocorrem e de sua !!{structure} sintática, mas não
+são, portanto, também chamadas de \emph{verdades lógicas}---elas são verdadeiras, i.e.,
+satisfeitas, em qualquer !!{structure} e, assim, sua verdade depende apenas dos
+símbolos lógicos que nelas ocorrem e de sua estrutura sintática, mas não
 dos símbolos não lógicos ou de sua interpretação.
 \end{explain}
 
@@ -36,7 +36,7 @@ $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$.
 
 \begin{defn}[Satisfatibilidade]
 Um conjunto de sentenças~$\Gamma$ é \emph{satisfatível} se $\Sat{M}{\Gamma}$
-para alguma !!{structure}~$\Struct M$. Se $\Gamma$ não é satisfatível ele é
+para alguma !!{structure}~$\Struct M$. Se $\Gamma$ não é satisfatível, ele é
 chamado de \emph{insatisfatível}.
 \end{defn}
 
@@ -81,8 +81,8 @@ $\Struct M$ com $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$, então $\Gamma \Entails
 
 \begin{prob}
 \begin{enumerate}
-\item Mostre que $\Gamma \Entails \bot$ sse $\Gamma$ é insatisfatível.
-\item Mostre que $\Gamma \cup \{!A\} \Entails \bot$ sse $\Gamma \Entails \lnot !A$.
+\item Mostre que $\Gamma \Entails \lfalse$ sse $\Gamma$ é insatisfatível.
+\item Mostre que $\Gamma \cup \{!A\} \Entails \lfalse$ sse $\Gamma \Entails \lnot !A$.
 \item Suponha que $c$ não ocorre em $!A$ nem em $\Gamma$. Mostre que
   $\Gamma \Entails \lforall[x][!A]$ sse $\Gamma \Entails
   \Subst{!A}{c}{x}$.
@@ -110,20 +110,20 @@ $\Gamma \cup \{!A\} \Entails !B$ sse $\Gamma \Entails !A \lif !B$.
 \begin{proof}
 Para a direção direta, seja $\Gamma \cup \{ !A \} \Entails !B$ e
 seja $\Struct M$ !!a{structure} tal que $\Sat{M}{\Gamma}$. Se
-$\Sat{M}{!A}$, então $\Sat{M}{\Gamma \cup \{ !A \} }$, então, como $!B$ é consequência de $\Gamma
+$\Sat{M}{!A}$, então $\Sat{M}{\Gamma \cup \{ !A \} }$, logo, como $!B$ é consequência de $\Gamma
 \cup \{ !A \}$, obtemos $\Sat{M}{!B}$. Portanto,
 $\Sat{M}{!A \lif !B}$, então $\Gamma \Entails !A \lif !B$.
 
 Para a direção reversa, seja $\Gamma \Entails !A \lif !B$ e
 $\Struct M$ !!a{structure} tal que $\Sat{M}{\Gamma \cup \{ !A
-  \}}$. Então $\Sat{M}{\Gamma}$, então $\Sat{M}{!A \lif !B}$, e como
+  \}}$. Então $\Sat{M}{\Gamma}$, logo $\Sat{M}{!A \lif !B}$, e como
 $\Sat{M}{!A}$, $\Sat{M}{!B}$. Portanto, sempre que $\Sat{M}{\Gamma \cup \{
   !A \} }$, $\Sat{M}{!B}$, então $\Gamma \cup \{ !A \} \Entails !B$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
   Seja $\Struct{M}$ !!a{structure}, e $!A(x)$ !!a{formula} com
-  uma variável livre~$x$, e $t$~um termo fechado. Então:
+  uma só variável livre~$x$, e $t$~um termo fechado. Então:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t) \Entails \lexists[x][!A(x)]$}{}
     \tagitem{prvAll}{$\lforall[x][!A(x)] \Entails !A(t)$}{}
@@ -135,23 +135,23 @@ $\Sat{M}{!A}$, $\Sat{M}{!B}$. Portanto, sempre que $\Sat{M}{\Gamma \cup \{
     \tagitem{prvEx}{%
       \iftag{probEx}{Exercício.}{Suponha $\Sat{M}{!A(t)}$. Seja $s$ uma
         atribuição de variáveis com $s(x) = \Value{t}{M}$. Então
-        $\Sat{M}{!A(t)}[s]$ já que $!A(t)$ é !!a{sentence}. Por
-        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(x)}[s]$. Por
+        $\Sat{M}{!A(t)}[s]$ já que $!A(t)$ é !!a{sentence}. Pela
+        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(x)}[s]$. Pela
         \olref[ass]{prop:sat-quant},
         $\Sat{M}{\lexists[x][!A(x)]}$.}}{}
     \tagitem{prvAll}{%
       \iftag{probAll}{Exercício.}{Suponha
         $\Sat{M}{\lforall[x][!A(x)]}$. Seja $s$ uma atribuição de
-        variáveis com $s(x) = \Value{t}{M}$. Por
-        \olref[ass]{prop:sat-quant}, $\Sat{M}{!A(x)}[s]$.  Por
-        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(t)}[s]$. Por
+        variáveis com $s(x) = \Value{t}{M}$. Pela
+        \olref[ass]{prop:sat-quant}, $\Sat{M}{!A(x)}[s]$.  Pela
+        \olref[ext]{prop:ext-formulas}, $\Sat{M}{!A(t)}[s]$. Pela
         \olref[ass]{prop:sentence-sat-true}, $\Sat{M}{!A(t)}$ já que
         $!A(t)$ é !!a{sentence}.}}{}
   \end{tagenumerate}
 \end{proof}
 
 \begin{probtag}{probEx,probAll}
-  Complete a prova de \olref[fol][syn][sem]{prop:quant-terms}.
+  Complete a prova da \olref[fol][syn][sem]{prop:quant-terms}.
 \end{probtag} 
 
 \end{document}

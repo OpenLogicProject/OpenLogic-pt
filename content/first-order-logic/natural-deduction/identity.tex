@@ -10,7 +10,7 @@
 
 \olsection{\usetoken{P}{derivation} com \usetoken{S}{identity}}
 
-As !!^{derivation}s com !!{identity} requerem regras de inferência
+As !!{derivation}s com !!{identity} requerem regras de inferência
 adicionais.
 
 \begin{defish}
@@ -46,12 +46,12 @@ Se $s$ e $t$ são termos fechados, então $!A(s), \eq[s][t] \Proves !A(t)$:
 \RightLabel{$\Elim{\eq}$}
 \BinaryInfC{$!A(t)$}
 \end{prooftree}
-Isto pode ser familiar como o ``princípio da substituibilidade dos
-identicos'', ou Lei de Leibniz.
+Talvez você conheça isto como o ``princípio da substituibilidade dos
+idênticos'', ou Lei de Leibniz.
 \end{ex}
 
 \begin{prob}
-Prove que $=$ é simétrica e transitiva, isto é, dê
+Prove que $=$ é simétrica e transitiva, i.e., dê
 !!{derivation}s de $\lforall[x][\lforall[y][(\eq[x][y] \lif
     \eq[y][x])]]$ e $\lforall[x][\lforall[y][\lforall[z]((\eq[x][y]
     \land \eq[y][z]) \lif \eq[x][z])]]$
@@ -81,7 +81,7 @@ existencial, usamos \Elim{\lexists} para derivar a conclusão
 intermediária $\eq[a][b]$.
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]$}
-\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$}
+\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c])]}{2}$}
 \noLine
 \UnaryInfC{$\Discharge{!A(a) \land !A(b)}{1}$}
 \DeduceC{$\eq[a][b]$}
@@ -99,7 +99,7 @@ hipóteses para mostrar que $\eq[a][c]$ e $\eq[b][c]$. Isso requer duas
 !!{derivation}s separadas. A !!{derivation} para $\eq[a][c]$ é a
 seguinte:
 \begin{prooftree}
-\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$}
+\AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c])]}{2}$}
 \RightLabel{\Elim{\lforall}}
 \UnaryInfC{$!A(a) \lif \eq[a][c]$}
 \AxiomC{$\Discharge{!A(a) \land !A(b)}{1}$}

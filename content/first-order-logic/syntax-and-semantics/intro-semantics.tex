@@ -16,21 +16,21 @@ conceito central em semântica é o de satisfação em
 da linguagem: !!a{domain} é um conjunto não vazio de objetos. Os
 quantificadores são interpretados como variando sobre esse domínio, aos !!{constant}s
 são atribuídos elementos no domínio, aos !!{function}s são atribuídas
-funções do !!{domain} para si mesmo, e aos !!{predicate}s são
+funções do !!{domain} para si mesmo e aos !!{predicate}s são
 atribuídas relações sobre o !!{domain}. O !!{domain} junto com as
 atribuições ao vocabulário básico constitui !!a{structure}.
 !!^{variable}s podem aparecer em !!{formula}s, e para dar uma
 semântica, também temos que atribuir !!{element}s do !!{domain} a
-elas---isto é uma atribuição de variáveis. A relação de satisfação,
+elas---isso é uma atribuição de variáveis. A relação de satisfação,
 finalmente, reúne tudo isso. !!^a{formula} pode ser satisfeita em
-!!a{structure}~$\Struct{M}$ relativamente a uma atribuição de variáveis~$s$,
+!!a{structure}~$\Struct{M}$ relativamente a uma atribuição de !!{variable}s~$s$,
 escrita como $\Sat{M}{!A}[s]$. Essa relação também é definida por
-indução sobre a estrutura de~$!A$, usando as tabelas de verdade para os
+indução sobre a estrutura de~$!A$, usando as tabelas de verdade dos
 conectivos lógicos para definir, por exemplo, a satisfação de $(!A \land !B)$ em
 termos da satisfação (ou não) de $!A$ e~$!B$. Acontece então
-que a atribuição de variáveis é irrelevante se !!a{formula}~$!A$
-é !!a{sentence}, isto é, não tem variáveis livres, e assim podemos falar de
-!!{sentence}s sendo simplesmente satisfeitas (ou não) em !!{structure}s.
+que a atribuição de !!{variable}s é irrelevante se a !!{formula}~$!A$
+é !!a{sentence}, i.e., não tem variáveis livres, e assim podemos dizer que
+!!{sentence}s são simplesmente satisfeitas (ou não) em !!{structure}s.
 
 Com base na relação de satisfação $\Sat{M}{!A}$ para !!{sentence}s
 podemos então definir as noções semânticas básicas de validade, consequência

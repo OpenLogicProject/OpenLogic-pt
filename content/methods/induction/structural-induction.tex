@@ -20,16 +20,16 @@ Em geral, uma definição indutiva é dada por (a)~uma lista de
 !!{element}s ``iniciais'' do conjunto e (b)~uma lista de operações que
 produzem novos !!{element}s do conjunto a partir de antigos. No caso dos termos
 bonitos, por exemplo, os objetos iniciais são as letras. Temos apenas
-uma operação: as operações são
+uma operação: a operação é
 \begin{align*}
   o(s_1, s_2) = & [s_1 \circ s_2]
 \end{align*}
 Você pode até pensar nos próprios números naturais~$\Nat$ como sendo
 dados por uma definição indutiva: o objeto inicial é~$0$, e a
-operação é a função sucessor~$x + 1$.
+operação é a função sucessora~$x + 1$.
 
 Para provar algo sobre todos os elementos de um conjunto definido
-indutivamente, isto é, que todo !!{element} do conjunto tem uma
+indutivamente, i.e., que todo !!{element} do conjunto tem uma
 propriedade~$P$, devemos:
 \begin{enumerate}
 \item Provar que os objetos iniciais têm~$P$
@@ -38,7 +38,7 @@ propriedade~$P$, devemos:
 \end{enumerate}
 Por exemplo, para provar algo sobre todos os termos bonitos, nós
 provaríamos que é verdadeiro para todas as letras, e que é verdadeiro
-para $[s_1 \circ s_2]$ desde que seja verdadeiro de $s_1$ e $s_2$
+para $[s_1 \circ s_2]$ desde que seja verdadeiro para $s_1$ e $s_2$
 individualmente.
 
 \begin{prop}
@@ -50,10 +50,10 @@ Usamos a indução estrutural.  Os termos bonitos são definidos indutivamente, 
 as letras como objetos iniciais e a operação $o$ para construir novos
 termos bonitos a partir de antigos.
 \begin{enumerate}
-\item A afirmação é verdadeira para toda letra, já que o número de $[$ em uma
+\item A alegação é verdadeira para toda letra, já que o número de $[$ em uma
   letra isolada é~$0$ e o número de $]$ nela também é~$0$.
 \item Suponha que o número de $[$ em $s_1$ é igual ao número de $]$, e
-  o mesmo é verdadeiro para $s_2$. O número de $[$ em $o(s_1, s_2)$, isto é, em
+  o mesmo é verdadeiro para $s_2$. O número de $[$ em $o(s_1, s_2)$, i.e., em
     $[s_1 \circ s_2]$, é a soma do número de $[$ em $s_1$ e
       $s_2$ mais um. O número de $]$ em $o(s_1, s_2)$ é a soma do número
     de $]$ em $s_1$ e $s_2$ mais um. Assim, o número de $[$ em $o(s_1, s_2)$
@@ -68,9 +68,9 @@ termos bonitos a partir de antigos.
 Vamos dar outra prova por indução estrutural: um segmento inicial próprio
 de uma cadeia~$t$ de símbolos é qualquer cadeia~$s$ que concorda com
 $t$ símbolo por símbolo, lida da esquerda, mas $t$ é mais longa. Assim,
-por exemplo, $[a \circ {}$ é um segmento inicial próprio de $[a \circ b]$, mas
-nem $[b \circ {}$ (discordam no segundo símbolo) nem $[a
-\circ b]$ (têm o mesmo comprimento) o são.
+p.ex., $[\mathrm{a} \circ {}$ é um segmento inicial próprio de $[\mathrm{a} \circ \mathrm{b}]$, mas
+nem $[\mathrm{b} \circ {}$ (discordam no segundo símbolo) nem $[\mathrm{a}
+\circ \mathrm{b}]$ (têm o mesmo comprimento) o são.
 
 \begin{prop}\ollabel{prop:initial}
   Todo segmento inicial próprio de um termo bonito~$t$ tem mais $[$ do que
@@ -78,7 +78,7 @@ nem $[b \circ {}$ (discordam no segundo símbolo) nem $[a
 \end{prop}
 
 \begin{proof}
-  Por indução em~$t$:
+  Por indução sobre~$t$:
   \begin{enumerate}
   \item $t$ é uma letra isolada: Então $t$ não tem segmentos iniciais próprios.
   \item $t = [s_1 \circ s_2]$ para alguns termos bonitos $s_1$ e~$s_2$. Se $r$ é
@@ -99,7 +99,7 @@ nem $[b \circ {}$ (discordam no segundo símbolo) nem $[a
       é maior do que o número de~$]$.
     \item $r$ é $[s_1 \circ s_2$: Pelo resultado anterior, o número de
       $[$ e $]$ em $s_1$ é igual, e o mesmo para~$s_2$. Então há
-      um $[$ a mais em $[s_1 \circ s_2$ do que há~$]$.
+      um $[$ a mais em $[s_1 \circ s_2$ do que~$]$.
     \end{enumerate}
   \end{enumerate}
 \end{proof}

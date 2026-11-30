@@ -1,0 +1,44 @@
+Para mostrar que $\Th{Q}$ representa todas as funções computáveis,
+precisamos de um modelo preciso de computabilidade que possamos tomar como base
+para uma prova.  Há, é claro, muitos modelos de computabilidade, como
+as máquinas de Turing. Um modelo que desempenha um papel significativo
+historicamente---é um dos primeiros modelos propostos, e é também o
+usado pelo próprio G\"odel---é o das \textbf{funções
+recursivas}.  As funções recursivas são uma classe de funções
+aritméticas---isto é, seu domínio e sua imagem são os números
+naturais---que podem ser definidas a partir de algumas funções básicas usando algumas
+operações. As funções básicas são a função constante zero~$\Zero$
+($\Zero(x) = 0$), a função sucessora imediata~$\Succ$ ($\Succ(x)
+= x+1$) e as funções de projeção. As operações são
+\textbf{composição}, \textbf{recursão primitiva} e
+\textbf{minimização regular}. A composição é simplesmente uma versão geral
+de ``encadear'' funções: primeiro aplique uma, depois aplique a
+outra ao resultado. A recursão primitiva define uma nova função~$f$
+a partir de duas funções $g$, $h$ já definidas, estipulando que o
+valor de $f$ para $0$ é dado por~$g$, e o valor para qualquer número
+$n+1$ é dado por $h$ aplicada a $f(n)$. As funções que podem ser definidas
+usando apenas esses dois princípios são chamadas de \textbf{recursivas
+primitivas}. Uma relação é recursiva primitiva sse sua função
+característica o é. Verifica-se que toda uma lista de funções
+e relações interessantes são recursivas primitivas (como a adição,
+a multiplicação, a exponenciação, a divisibilidade), e que podemos definir
+novas funções e relações recursivas primitivas a partir de antigas usando
+princípios como a quantificação limitada e a minimização limitada. Em
+particular, isso nos permitiu mostrar que podemos lidar com
+\emph{sequências} de números de maneiras recursivas primitivas. Isto é,
+há uma maneira de ``codificar'' sequências de números como números individuais de
+tal modo que podemos computar o $i$-ésimo elemento, o comprimento, a
+concatenação de duas sequências, etc., tudo isso usando funções recursivas
+primitivas que operam sobre esses códigos.  Para obter todas as funções
+computáveis, por fim acrescentamos a definição por \textbf{minimização
+regular} à composição e à recursão primitiva.  Uma
+função~$g(x, y)$ é \textbf{regular} sse, para todo~$y$, ela assume o
+valor~$0$ para pelo menos um~$x$. Se $f$ é regular, o menor $x$ tal
+que $g(x, y) = 0$ sempre existe, e pode ser encontrado simplesmente computando
+todos os valores de $g(0, y)$, $g(1, y)$, etc., até que um deles seja $=
+0$. A função resultante~$f(y) = \umin{x}{g(x, y) = 0}$ é a
+função definida por minimização regular a partir de $g$. Ela é sempre total
+e computável. As funções do conjunto resultante são chamadas de
+\textbf{recursivas gerais}.  Uma versão da Tese de Church-Turing
+diz que as funções aritméticas computáveis são exatamente as
+recursivas gerais.

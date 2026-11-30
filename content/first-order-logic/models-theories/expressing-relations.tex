@@ -12,12 +12,12 @@
   \printtoken{S}{structure}}
 
 \begin{explain}
-Um uso principal que se pode dar às !!{formula}s é expressar propriedades e
+Um dos principais usos que se pode dar às !!{formula}s é expressar propriedades e
 relações em !!a{structure}~$\Struct M$ em termos dos primitivos da
 linguagem~$\Lang L$ de~$\Struct M$.  Com isso queremos dizer o seguinte:
 o !!{domain} de $\Struct M$ é um conjunto de objetos.  Os !!{constant}s,
 !!{function}s e !!{predicate}s são interpretados em~$\Struct M$ por
-alguns objetos em~$\Domain M$, funções sobre~$\Domain M$, e relações
+alguns objetos em~$\Domain M$, funções sobre~$\Domain M$ e relações
 sobre~$\Domain M$.  Por exemplo, se $\Obj A^2_0$ está em $\Lang L$, então
 $\Struct M$ atribui a ele uma relação~$R = \Assign{{\Obj
   A^2_0}}{M}$. Então a fórmula $\Atom{\Obj A^2_0}{\Obj v_1, \Obj v_2}$
@@ -27,7 +27,7 @@ $\Obj v_2$ para $b \in \Domain M$, então
 \[
 Rab \text{\quad sse\quad} \Sat{M}{\Atom{\Obj A^2_0}{\Obj v_1, \Obj v_2}}[s].
 \]
-Note que temos que envolver atribuições de variáveis aqui: não podemos simplesmente
+Note que temos que recorrer a atribuições de variáveis aqui: não podemos simplesmente
 dizer ``$Rab$ sse $\Sat{M}{\Atom{\Obj A^2_0}{a, b}}$'' porque $a$ e
   $b$ não são símbolos da nossa linguagem: eles são !!{element}s
   de~$\Domain{M}$.
@@ -56,12 +56,12 @@ para qualquer atribuição de variáveis~$s$ com $s(\Obj v_i) = a_i$ ($i = 1,
 No modelo padrão da aritmética~$\Struct N$, a !!{formula} $\Obj
 v_1 < \Obj v_2 \lor \eq[\Obj v_1][\Obj v_2]$ expressa a relação $\le$
 sobre~$\Nat$. A !!{formula} $\eq[\Obj v_2][\Obj v_1']$
-expressa a relação sucessora, isto é, a relação $R \subseteq
+expressa a relação sucessora, i.e., a relação $R \subseteq
 \Nat^2$ onde $Rnm$ vale se $m$ é o sucessor de~$n$. A fórmula
 $\eq[\Obj v_1][\Obj v_2']$ expressa a relação predecessora.  As
 !!{formula}s $\lexists[\Obj v_3][(\eq/[\Obj v_3][\Obj 0] \land
   \eq[\Obj v_2][(\Obj v_1 + \Obj v_3)])]$ e $\lexists[\Obj
-  v_3][\eq[(\Obj v_1 + {\Obj v_3}')][v_2]]$ ambas expressam a relação $\Obj <$.
+  v_3][\eq[(\Obj v_1 + {\Obj v_3}')][\Obj v_2]]$ expressam ambas a relação $\Obj <$.
 Isso significa que o símbolo de predicado~$<$ é, na verdade,
 supérfluo na linguagem da aritmética; ele pode ser definido.
 \end{ex}
@@ -69,9 +69,9 @@ supérfluo na linguagem da aritmética; ele pode ser definido.
 \begin{explain}
 Essa ideia não é interessante apenas em !!{structure}s específicas, mas
 geralmente sempre que usamos uma linguagem para descrever um modelo ou
-modelos pretendidos, isto é, quando consideramos teorias.  Essas teorias frequentemente
-contêm apenas alguns !!{predicate}s como símbolos básicos, mas no domínio que elas
-são usadas para descrever muitas outras relações frequentemente desempenham um
+modelos pretendidos, i.e., quando consideramos teorias.  Essas teorias frequentemente
+contêm apenas alguns !!{predicate}s como símbolos básicos, mas, no domínio que elas
+são usadas para descrever, muitas outras relações frequentemente desempenham um
 papel importante.  Se essas outras relações podem ser sistematicamente expressas pelas
 relações que interpretam os !!{predicate}s básicos da linguagem, nós
 dizemos que podemos \emph{defini-las} na linguagem.
@@ -81,8 +81,8 @@ dizemos que podemos \emph{defini-las} na linguagem.
 Encontre !!{formula}s em $\Lang L_A$ que definam as seguintes relações:
 \begin{enumerate}
 \item $n$ está entre $i$ e $j$;
-\item $n$ divide $m$ exatamente (isto é, $m$ é um múltiplo de $n$);
-\item $n$ é um número primo (isto é, nenhum número além de $1$ e $n$ divide~$n$
+\item $n$ divide $m$ exatamente (i.e., $m$ é um múltiplo de $n$);
+\item $n$ é um número primo (i.e., nenhum número além de $1$ e $n$ divide~$n$
   exatamente).
 \end{enumerate}
 \end{prob}

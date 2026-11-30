@@ -19,7 +19,7 @@ muitos sistemas de !!{derivation} também tomam a forma de árvores finitas.
 para a lógica proposicional e de primeira ordem, e são usadas
 em toda a lógica matemática.
 
-O conceito de árvore da teoria dos conjuntos está intimamente relacionado à noção
+O conceito conjunto-teorético\ntrad{teoretico} de árvore está intimamente relacionado à noção
 de árvore na teoria dos grafos. Aqui está uma figura de uma árvore (finita):
 
 \begin{center}
@@ -34,13 +34,13 @@ de árvore na teoria dos grafos. Aqui está uma figura de uma árvore (finita):
 \end{tikzpicture}
 \end{center}
 
-O nó mais baixo~$r$ é a raiz. Todo nó diferente de $r$ tem
+O nó mais abaixo~$r$ é a raiz. Todo nó diferente de $r$ tem
 exatamente um nó pai imediatamente abaixo dele. Podemos pensar na relação
 em que um nó~$x$ está para um nó~$y$ se $y$ pode ser alcançado a partir de~$x$
-seguindo arestas para cima como $x$ sendo um \emph{ancestral} de~$y$.
+seguindo arestas para cima como a de $x$ ser um \emph{ancestral} de~$y$.
 
 A relação de ancestralidade em uma árvore é uma ordem parcial estrita. Isso
-motiva a definição teórico-conjuntista. Para enunciá-la, precisamos de dois
+motiva a definição conjunto-teorética. Para enunciá-la, precisamos de dois
 conceitos. Um \emph{menor elemento} em um conjunto~$A$ parcialmente ordenado
 por~$\le$ é !!a{element} $x \in A$ tal que para todo $y \in A$ temos
 que~$x \le y$. Um conjunto é \emph{bem ordenado} por~$\le$ se cada um de
@@ -54,7 +54,7 @@ o conjunto $\Setabs{y}{y \le x}$ é bem ordenado por~$\le$.
 \end{defn}
 
 \begin{defn}[Sucessores]
-Suponha $T = \tuple{A, \le}$ é uma árvore.
+Suponha que $T = \tuple{A, \le}$ é uma árvore.
 Se $x,y \in A$, $x < y$, e não existe $z \in A$ tal que
 $x < z < y$, então dizemos que $y$ é um \emph{sucessor} de~$x$.
 \end{defn}
@@ -89,9 +89,9 @@ $x \in A$ tem apenas um número finito de sucessores, então dizemos que $T$ é
 
 \begin{defn}[Ramos]
 Dada uma árvore $T = \tuple{A, \le}$, um \emph{ramo} de~$T$ é uma
-cadeia maximal em~$T$, isto é, um conjunto $B \subseteq A$ tal que
+cadeia maximal em~$T$, i.e., um conjunto $B \subseteq A$ tal que
 para quaisquer $x, y \in B$ ou $x \le y$ ou $y \le x$, e para qualquer
-$z \in X \setminus B$ existe $u \in B$ tal que nem
+$z \in A \setminus B$ existe $u \in B$ tal que nem
 $z \le u$ nem $u \le z$.
 %
 Usamos $[T]$ para denotar o conjunto de todos os ramos de $T$.
@@ -109,7 +109,7 @@ elementos: todo elemento~$s$ tem exatamente dois sucessores, $s0$ e~$s1$. Sua ra
 
 \begin{ex}
 De maneira um pouco mais geral, o conjunto de sequências finitas de números naturais~$\Nat^*$ com a relação de extensão~$\sqsubseteq$ também é uma
-árvore. É obviamente não finitamente ramificada: todo $s \in \Nat^*$ tem
+árvore. Obviamente não é finitamente ramificada: todo $s \in \Nat^*$ tem
 infinitos sucessores~$sn$, um para cada $n \in \Nat$. Todo $A
 \subseteq \Nat^*$ que é fechado sob~$\sqsubseteq$ é uma
 \emph{subárvore} de~$\Nat^*$. (Isto é, $A$ é tal que se $s \in A$
@@ -122,8 +122,8 @@ Se $T = \tuple{A,\le}$ é uma árvore infinita finitamente ramificada,
 então $T$ tem um ramo infinito.
 \end{prop}
 
-Um caso especial do Lema de K\H{o}nig amplamente usado em teoria da
-computabilidade, conhecido como \emph{Lema Fraco de K\H{o}nig}, é o seguinte: qualquer
+Um caso especial do lema de K\H{o}nig amplamente usado em teoria da
+computabilidade, conhecido como \emph{lema fraco de K\H{o}nig}, é o seguinte: qualquer
 subárvore infinita de $\{0,1\}^*$ tem um ramo infinito.
 
 \end{document}

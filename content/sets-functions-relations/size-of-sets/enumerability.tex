@@ -28,7 +28,7 @@ Discutamos agora, de maneira mais geral, como e quando podemos listar os
 Informalmente, uma \emph{enumeração} de um conjunto~$A$ é uma lista (possivelmente
 infinita) de !!{element}s de~$A$ tal que todo !!{element} de $A$
 aparece na lista em alguma posição finita. Se $A$ tem uma
-enumeração, então diz-se que $A$ é \emph{!!{enumerable}}.
+enumeração, então se diz que $A$ é \emph{!!{enumerable}}.
 \end{defn}
 
 \begin{explain}
@@ -43,7 +43,7 @@ Alguns pontos sobre enumerações:
   !!{element} tem posição~$1$, o segundo posição~$2$, etc.
 \item Podemos ter enumerações diferentes do mesmo conjunto~$A$ que
   diferem pela ordem em que os !!{element}s aparecem: $4$, $1$,
-  $25$, $16$,~$9$ enumera os (conjunto dos) cinco primeiros quadrados
+  $25$, $16$,~$9$ enumera (o conjunto d)os cinco primeiros quadrados
   tão bem quanto $1$, $4$, $9$, $16$,~$25$.
 \item Enumerações redundantes ainda são enumerações: $1$, $1$, $2$,
   $2$, $3$, $3$,~\dots{} enumera o mesmo conjunto que $1$, $2$,
@@ -61,7 +61,7 @@ Alguns pontos sobre enumerações:
   $1$, $3$, $5$, \dots, $2$, $4$, $6$, \dots\@ O problema é que os
   números pares ocorrem nas posições $\infty + 1$, $\infty + 2$, $\infty +
   3$, em vez de em posições finitas.
-\item O conjunto vazio é !!{enumerable}: é enumerado pela lista vazia!{}
+\item O conjunto vazio é enumerável: é enumerado pela lista vazia!{}
 \end{enumerate}
 \end{explain}
 
@@ -80,7 +80,7 @@ Alguns pontos sobre enumerações:
   $x_1$, \dots,~$x_{i-1}$.
 \end{proof}
 
-O último argumento mostra que, para obter um bom controle sobre
+O último argumento mostra que, para lidar bem com
 enumerações e conjuntos !!{enumerable}s e provar coisas sobre eles,
 precisamos de uma definição mais precisa. O seguinte a fornece.
 
@@ -103,7 +103,7 @@ observado acima).
 
 Por outro lado, dada uma lista que enumera todos os !!{element}s
 de~$A$, podemos definir uma função !!{surjective} $f\colon \PosInt \to A$
-fazendo $f(n)$ ser o $n$-ésimo !!{element} da lista, ou o último
+tomando como $f(n)$ o $n$-ésimo !!{element} da lista, ou o último
 !!{element} da lista se não há $n$-ésimo !!{element}. O único
 caso em que isso não produz uma função !!{surjective} é quando $A$ é
 vazio, e portanto a lista é vazia. Assim, toda lista não vazia
@@ -148,7 +148,7 @@ inteiros~$\Int$. Note como $f$ gera os valores de $\Int$
 f(1) & f(2) & f(3) & f(4) & f(5) & f(6) & f(7) & \dots \\ \\
 - \lceil \tfrac{0}{2} \rceil & \lceil \tfrac{1}{2}\rceil & - \lceil \tfrac{2}{2} \rceil & \lceil \tfrac{3}{2} \rceil & - \lceil \tfrac{4}{2} \rceil  & \lceil \tfrac{5}{2}
 \rceil & - \lceil \tfrac{6}{2} \rceil & \dots \\ \\
-0 & 1 & -1 & 2 & -2 & 3 & \dots
+0 & 1 & -1 & 2 & -2 & 3 & -3 & \dots
 \end{array}
 \]
 Você também pode pensar em $f$ como definida por casos da seguinte forma:
@@ -165,26 +165,26 @@ f(n) = \begin{cases}
   Mostre que se $A$ e $B$ são !!{enumerable}s, então $A \cup B$ também é. Para
   isso, suponha que há funções !!{surjective}s $f\colon \PosInt \to
   A$ e $g\colon \PosInt \to B$, e defina uma função
-  !!{surjective}~$h\colon \PosInt \to A \cup B$ e mostre que ela é
+  !!{surjective}~$h\colon \PosInt \to A \cup B$ e prove que ela é
   !!{surjective}. Considere também os casos em que $A$ ou~$B = \emptyset$.
 \end{prob}
 
 \begin{prob}
   Mostre que se $B \subseteq A$ e $A$ é !!{enumerable}, então $B$ também é. Para
   isso, suponha que há uma função !!{surjective} $f\colon \PosInt \to
-  A$. Defina uma função !!{surjective}~$g\colon \PosInt \to B$ e mostre
+  A$. Defina uma função !!{surjective}~$g\colon \PosInt \to B$ e prove
   que ela é !!{surjective}. O que acontece se $B = \emptyset$?
 \end{prob}
 
 \begin{prob}
-  Mostre por indução em $n$ que se $A_1$, $A_2$, \dots, $A_n$ são todos
-  !!{enumerable}s, então $A_1 \cup \dots \cup A_n$ também é. Você pode assumir o
+  Mostre por indução sobre $n$ que se $A_1$, $A_2$, \dots, $A_n$ são todos
+  !!{enumerable}s, então $A_1 \cup \dots \cup A_n$ também é. Você pode supor o
   fato de que se dois conjuntos $A$ e~$B$ são !!{enumerable}s, então $A \cup
   B$ também é.
 \end{prob}
 
-Embora seja talvez mais natural ao listar os !!{element}s de um
-conjunto começar a contar a partir do $1$º !!{element}, os matemáticos gostam
+Embora seja talvez mais natural, ao listar os !!{element}s de um
+conjunto, começar a contar a partir do $1$º !!{element}, os matemáticos gostam
 de usar os números naturais~$\Nat$ para contar coisas. Eles
 falam do $0$º, $1$º, $2$º, e assim por diante, !!{element} de uma lista.
 Correspondentemente, podemos definir uma enumeração como uma função
@@ -199,7 +199,7 @@ equivalentes.
 \begin{proof}
   Dada !!a{surjection} $f\colon \PosInt \to A$, podemos definir $g(n) =
   f(n+1)$ para todo $n \in \Nat$. É fácil ver que $g\colon \Nat
-  \to A$ é !!{surjective}. Reciprocamente, dada !!a{surjection} $g\colon
+  \to A$ é !!{surjective}. Conversamente\ntrad{conversa}, dada !!a{surjection} $g\colon
   \Nat \to A$, defina $f(n) = g(n-1)$.
 \end{proof}
 
@@ -216,7 +216,7 @@ enumerações, mas é um pouco mais difícil de formular e provar rigorosamente.
 função $f\colon \PosInt \to A$ deve estar definida para todo $n \in
 \PosInt$. Se há apenas um número finito de !!{element}s em~$A$, então claramente não podemos ter uma função definida nos infinitos
 !!{element}s de~$\PosInt$ que toma como valores todos os !!{element}s
-de~$A$ mas nunca toma o mesmo valor duas vezes. Nesse caso, isto é, no
+de~$A$ mas nunca toma o mesmo valor duas vezes. Nesse caso, i.e., no
 caso em que a lista sem repetições é finita, devemos escolher
 um domínio diferente para~$f$, um com apenas um número finito de !!{element}s.
 Não ter repetições significa que $f$ deve ser !!{injective}. Como também é
@@ -224,7 +224,7 @@ Não ter repetições significa que $f$ deve ser !!{injective}. Como também é
 conjunto finito $\{1, \dots, n\}$ ou $\PosInt$ e~$A$.
 
 \begin{prop}\ollabel{prop:enum-bij}
-Se $f\colon \PosInt \to A$ é !!{surjective} (isto é, uma enumeração
+Se $f\colon \PosInt \to A$ é !!{surjective} (i.e., uma enumeração
 de~$A$), há !!a{bijection} $g\colon Z \to A$ onde $Z$ é
 $\PosInt$ ou $\{1, \dots, n\}$ para algum~$n \in \PosInt$.
 \end{prop}
@@ -242,7 +242,7 @@ $\PosInt$ ou $\{1, \dots, n\}$ para algum~$n \in \PosInt$.
 
   A função $g$ é !!{surjective}, já que qualquer elemento de~$A$ está
   entre $f(1)$, $f(2)$, \dots{} (pois $f$ é !!{surjective}) e assim
-  eventualmente será um valor de~$g(i)$ para algum~$i$. Também é
+  eventualmente\ntrad{eventualmente} será um valor de~$g(i)$ para algum~$i$. Também é
   !!{injective}, já que se houvesse $j < i$ tal que $g(j) = g(i)$,
   então $g(i)$ já estaria entre $g(1)$, \dots, $g(i-1)$, contrariamente
   à forma como definimos~$g$.
@@ -255,7 +255,7 @@ algum $n \in \Nat$.
 \end{cor}
 
 \begin{proof}
-$A$ é !!{enumerable} sse $A$ é vazio ou há !!a{surjective}
+$A$ é !!{enumerable} sse $A$ é vazio ou há uma função !!{surjective}
 $f\colon \PosInt \to A$. Pela \olref{prop:enum-bij}, o último vale
 sse há uma função !!{bijective}~$f\colon Z \to A$ onde $Z =
 \PosInt$ ou $Z = \{1, \dots, n\}$ para algum $n \in \PosInt$. Pelo
@@ -266,13 +266,13 @@ $N = \Nat$ ou $N = \{0, \dots, n-1\}$.
 
 \begin{prob}
   De acordo com a \olref[sfr][siz][enm]{defn:enumerable}, um conjunto $A$ é
-  !!{enumerable} sse $A = \emptyset$ ou há !!a{surjective} $f\colon
+  enumerável sse $A = \emptyset$ ou há uma função !!{surjective} $f\colon
   \PosInt \to A$. Também é possível definir ``conjunto !!{enumerable}''
-  precisamente por: um conjunto é !!{enumerable} sse há uma função
+  precisamente por: um conjunto é enumerável sse há uma função
   !!{injective} $g\colon A \to \PosInt$. Mostre que as definições são
-  equivalentes, isto é, mostre que há uma função !!{injective}
+  equivalentes, i.e., mostre que há uma função !!{injective}
   $g\colon A \to \PosInt$ sse $A = \emptyset$ ou há
-  !!a{surjective} $f\colon \PosInt \to A$.
+  uma função !!{surjective} $f\colon \PosInt \to A$.
 \end{prob}
 
 \end{document}

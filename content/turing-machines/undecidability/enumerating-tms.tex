@@ -11,18 +11,18 @@
 
 \begin{explain}
 Podemos mostrar que o conjunto de todas as máquinas de Turing é
-!!{enumerable}. Isso decorre do fato de que cada máquina de Turing
+!!{enumerable}. Isso segue do fato de que cada máquina de Turing
 pode ser finitamente descrita. O conjunto de estados e o vocabulário
 da fita são conjuntos finitos. A função de transição é uma função
 parcial de $Q \times \Sigma$ a $Q \times \Sigma \times \{\TMleft,
 \TMright, \TMstay\}$ e, portanto, também pode ser especificada
-listando-se seus valores para os finitos pares de argumentos para os
+listando-se seus valores para o número finito de pares de argumentos para os
 quais está definida.
 
 Isso é verdade até certo ponto, mas há uma diferença sutil. A
 definição de máquinas de Turing não fez restrição alguma sobre quais
 !!{element}s o conjunto de estados e o alfabeto da fita podem ter.
-Assim, por exemplo, para todo número real, há tecnicamente uma máquina
+Assim, p.ex., para todo número real, há tecnicamente uma máquina
 de Turing que usa esse número como um estado. Contudo, o
 \emph{comportamento} da máquina de Turing é independente de quais
 objetos servem como estados e vocabulário. Considere as duas máquinas
@@ -60,14 +60,14 @@ de fita $\Sigma = \{\TMendtape,\TMblank,\TMstroke\}$ e conjunto de
 estados $\{q_0,q_1\}$, e $M'$ com alfabeto $\Sigma' =
 \{\TMendtape,\TMblank,A\}$ e estados $\{s,h\}$. Mas, quanto ao resto,
 suas instruções são as mesmas: $M$ para em uma sequência de
-$n$ $\TMstroke$ se, e somente se, $n$ é par, e $M'$ para em uma
-sequência de $n$ $A$ se, e somente se, $n$ é par. Tudo o que fizemos
+$n$ $\TMstroke$ sse $n$ é par, e $M'$ para em uma
+sequência de $n$ $A$ sse $n$ é par. Tudo o que fizemos
 foi renomear $\TMstroke$ para~$A$, $q_0$ para~$s$ e $q_1$ para~$h$.
-Esse exemplo se generaliza: podemos considerar máquinas de Turing como
+Esse exemplo se generaliza: podemos considerar duas máquinas de Turing como
 sendo a mesma desde que uma resulte da outra por tal renomeação de
-símbolos e estados. Na verdade, podemos simplesmente pensar nos
+símbolos e estados. De fato, podemos simplesmente pensar nos
 símbolos e estados de uma máquina de Turing como inteiros positivos:
-em vez de $\sigma_0$ pense~$1$, em vez de $\sigma_1$ pense~$2$, etc.;
+em vez de $\sigma_0$ pense em~$1$, em vez de $\sigma_1$ pense em~$2$, etc.;
 $\TMendtape$ é~$1$, $\TMblank$ é~$2$, etc. Dessa forma, a máquina
 \emph{Par} torna-se a máquina representada na
 \olref{fig:standard-even}.
@@ -101,7 +101,7 @@ inteiros positivos? Primeiro listaremos o número de estados, os
 próprios estados, o número de símbolos, os próprios símbolos e o
 estado inicial. (Lembre-se, todos esses são inteiros positivos, já que
 $M$ é uma máquina padrão.) E quanto a~$\delta$? O conjunto de
-argumentos possíveis, isto é, pares $\tuple{q,\sigma}$, é finito, já
+argumentos possíveis, i.e., pares $\tuple{q,\sigma}$, é finito, já
 que $Q$ e~$\Sigma$ são finitos. Assim, a informação em~$\delta$ é
 simplesmente a lista finita de todas as $5$-uplas $\tuple{q, \sigma,
 q', \sigma', d}$ em que $\delta(q,\sigma) = \tuple{q', \sigma', D}$, e
@@ -109,7 +109,7 @@ $d$ é um número que codifica a direção~$D$ (digamos, $1$ para~$\TMleft$,
 $2$ para~$\TMright$ e $3$ para~$\TMstay$).
 
 Dessa forma, toda máquina de Turing padrão pode ser descrita por uma
-lista finita de inteiros positivos, isto é, como uma sequência $s_M \in
+lista finita de inteiros positivos, i.e., como uma sequência $s_M \in
 (\PosInt)^*$. Por exemplo, a máquina \emph{Par} padrão é codificada
 pela sequência
 \[
@@ -128,14 +128,14 @@ Sabemos que o conjunto de sequências finitas de inteiros
 positivos~$(\PosInt)^*$ é !!{enumerable}
 (\cref{sfr:siz:zigzag:prob:posint-star}). Isso nos dá que o conjunto
 de descrições de máquinas de Turing padrão, como um subconjunto
-de~$(\PosInt)^*$, é ele próprio enumerável. Toda função
-Turing-computável de $\Nat$ a~$\Nat$ é computada por alguma (na
-verdade, muitas) máquina de Turing. Renomeando seus estados e símbolos
+de~$(\PosInt)^*$, é ele próprio !!{enumerable}. Toda função
+Turing-computável de $\Nat$ a~$\Nat$ é computada por alguma máquina
+de Turing (de fato, por muitas). Renomeando seus estados e símbolos
 para inteiros positivos (em particular, $\TMendtape$ como~$1$,
 $\TMblank$ como~$2$ e $\TMstroke$ como~$3$), podemos ver que toda
 função Turing-computável é computada por uma máquina de Turing padrão.
 Isso significa que o conjunto de todas as funções Turing-computáveis de
-$\Nat$ a~$\Nat$ é também enumerável.
+$\Nat$ a~$\Nat$ é também !!{enumerable}.
 
 Por outro lado, o conjunto de todas as funções de $\Nat$ a~$\Nat$ não
 é !!{enumerable} (\cref{sfr:siz:red:prob:nat-nat}). Se todas as funções

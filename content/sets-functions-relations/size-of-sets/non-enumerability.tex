@@ -14,26 +14,26 @@
   Esta seção prova a não enumerabilidade de $\Bin^\omega$ e
   $\Pow{\PosInt}$ usando a definição na \olref[enm]{sec}. Foi
   concebida para ser um pouco mais elementar e um pouco mais detalhada
-  que a versão na \olref[enm-alt]{sec}
+  que a versão na \olref[nen-alt]{sec}.
 \end{editorial}
 
 Alguns conjuntos, como o conjunto $\PosInt$ dos inteiros positivos, são
 infinitos. Até agora vimos exemplos de conjuntos infinitos que eram todos
-!!{enumerable}. Contudo, há também conjuntos infinitos que não
-têm essa propriedade. Tais conjuntos são chamados de \emph{!!{nonenumerable}}.
+!!{enumerable}s. Contudo, há também conjuntos infinitos que não
+têm essa propriedade. Tais conjuntos são chamados de \emph{!!{nonenumerable}s}.
 
 Em primeiro lugar, talvez já seja surpreendente que existam
-conjuntos !!{nonenumerable}. Para qualquer conjunto !!{enumerable}~$A$ há
+conjuntos !!{nonenumerable}s. Para qualquer conjunto !!{enumerable}~$A$ há
 uma função !!{surjective} $f \colon \PosInt \to A$. Se um conjunto é
 !!{nonenumerable}, não há tal função. Isto é, nenhuma função
-mapeando os infinitos !!{element}s de~$\PosInt$ para~$A$ pode
+que mapeie os infinitos !!{element}s de~$\PosInt$ para~$A$ pode
 esgotar todo~$A$. Assim, há ``mais'' !!{element}s em~$A$ do que
 os infinitos inteiros positivos.
 
 Como se provaria que um conjunto é !!{nonenumerable}? É preciso mostrar
-que nenhuma tal função sobrejetora pode existir. Equivalentemente, é preciso
+que não pode existir nenhuma função sobrejetora desse tipo. Equivalentemente, é preciso
 mostrar que os elementos de~$A$ não podem ser enumerados em uma lista
-infinita unidirecional. A melhor maneira de fazer isso é mostrar que toda lista de
+infinita em uma direção. A melhor maneira de fazer isso é mostrar que toda lista de
 !!{element}s de~$A$ deve deixar de fora pelo menos um elemento; ou que nenhuma
 função $f\colon \PosInt \to A$ pode ser !!{surjective}. Podemos fazer isso
 usando o \emph{método diagonal} de Cantor. Dada uma lista de !!{element}s
@@ -50,7 +50,7 @@ $\Bin^\omega$~é !!{nonenumerable}.
 
 \begin{proof}
 Suponha, por absurdo, que $\Bin^\omega$ é
-!!{enumerable}, isto é, suponha que há uma lista $s_{1}$, $s_{2}$,
+!!{enumerable}, i.e., suponha que há uma lista $s_{1}$, $s_{2}$,
 $s_{3}$, $s_{4}$, \dots{} de todos os !!{element}s de~$\Bin^\omega$. Cada
 um desses $s_i$ é em si uma sequência infinita de $0$s e~$1$s.
 Chamemos o $j$-ésimo elemento da $i$-ésima sequência nessa lista de
@@ -74,7 +74,7 @@ em uma matriz:
 Os rótulos ao lado indicam o número da sequência na lista
 $s_1$, $s_2$, \dots; os números no topo rotulam os !!{element}s
 das sequências individuais. Por exemplo, $s_{1}(1)$ é um nome para
-qualquer número, um $0$ ou um~$1$, que é o primeiro !!{element} na
+o número, um $0$ ou um~$1$, que for o primeiro !!{element} na
 sequência $s_{1}$, e assim por diante.
 
 Agora construímos uma sequência infinita, $\overline{s}$, de $0$s e
@@ -85,12 +85,12 @@ uma sequência infinita~$\overline{s}$ que está garantidamente fora
 da lista.
 
 Para definir $\overline{s}$, especificamos todos os seus !!{element}s,
-isto é, especificamos $\overline{s}(n)$ para todo $n \in \PosInt$. Fazemos isso
+i.e., especificamos $\overline{s}(n)$ para todo $n \in \PosInt$. Fazemos isso
 lendo a diagonal da matriz acima (daí o nome
 ``método diagonal'') e depois trocando cada $1$ por $0$ e cada
 $0$ por~$1$. De maneira mais abstrata, definimos $\overline{s}(n)$ como $0$
 ou $1$ conforme o $n$-ésimo !!{element} da diagonal,
-$s_n(n)$, é $1$ ou $0$.
+$s_n(n)$, seja $1$ ou $0$.
 \[
 \overline{s}(n) =
 \begin{cases}
@@ -115,7 +115,7 @@ elemento: se $s_2(2)$ é $0$, $\overline{s}(2)$ é $1$, e vice-versa. E assim po
 
 Mais precisamente: se $\overline{s}$ estivesse na lista, haveria
 algum $k$ tal que $\overline{s} = s_{k}$. Duas sequências são idênticas
-sse concordam em toda posição, isto é, para qualquer~$n$, $\overline{s}(n) =
+sse concordam em toda posição, i.e., para qualquer~$n$, $\overline{s}(n) =
 s_{k}(n)$. Em particular, tomando $n = k$ como caso especial,
 $\overline{s}(k) = s_{k}(k)$ teria de valer. $s_k(k)$ é $0$
 ou~$1$. Se é $0$, então $\overline{s}(k)$ deve ser~$1$---é assim
@@ -126,10 +126,10 @@ os casos $\overline{s}(k) \neq s_{k}(k)$.
 Começamos supondo que há uma lista de !!{element}s de
 $\Bin^\omega$, $s_1$, $s_2$, \dots{} A partir dessa lista construímos uma
 sequência~$\overline{s}$ que provamos não poder estar na lista. Mas ela
-definitivamente é uma sequência de $0$s e $1$s se todos os $s_i$ são
-sequências de $0$s e $1$s, isto é, $\overline{s} \in
+certamente é uma sequência de $0$s e $1$s se todos os $s_i$ são
+sequências de $0$s e $1$s, i.e., $\overline{s} \in
 \Bin^\omega$. Isso mostra em particular que não pode haver lista de
-\emph{todos} os !!{element}s de~$\Bin^\omega$, já que para qualquer tal lista
+\emph{todos} os !!{element}s de~$\Bin^\omega$, já que para qualquer lista desse tipo
 também poderíamos construir uma sequência~$\overline{s}$ garantidamente fora
 da lista, de modo que a suposição de que há uma lista de todas as sequências
 em~$\Bin^\omega$ leva a uma contradição.
@@ -139,7 +139,7 @@ em~$\Bin^\omega$ leva a uma contradição.
 Esse método de prova é chamado de ``diagonalização'' porque usa a
 diagonal da matriz para definir~$\overline{s}$. A diagonalização não
 precisa envolver a presença de uma matriz: podemos mostrar que conjuntos não são
-!!{enumerable} usando uma ideia semelhante mesmo quando não há matriz nem
+!!{enumerable}s usando uma ideia semelhante mesmo quando não há matriz nem
 diagonal propriamente dita.
 \end{explain}
 
@@ -177,7 +177,7 @@ na lista $Z_1$, $Z_2$, \dots
 
 \begin{explain}
 A prova precedente não mencionou uma diagonal, mas você pode pensar nela
-como envolvendo uma diagonal se a imaginar assim: imagine os
+como envolvendo uma diagonal se a visualizar assim: imagine os
 conjuntos $Z_1$, $Z_2$, \dots, escritos em uma matriz, onde cada
 !!{element}~$j \in Z_i$ é listado na~$j$-ésima coluna. Digamos que os primeiros
 quatro conjuntos nessa lista são $\{1,2,3,\dots\}$, $\{2, 4, 6, \dots\}$,

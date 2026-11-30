@@ -32,17 +32,17 @@ Uma regra aplicada a uma !!{signed formula} complexa resulta na adição
 de !!{signed formula}s que são sub-!!{formula}s imediatas. Elas vêm
 em pares, uma regra para cada um dos dois sinais.  Por exemplo, a
 regra $\TRule{\True}{\land}$ se aplica a $\sFmla{\True}{!A \land !B}$,
-e permite a adição tanto das duas !!{signed formula}s
-$\sFmla{\True}{!A}$ quanto de~$\sFmla{\True}{!B}$ ao final de qualquer ramo
+e permite a adição das duas !!{signed formula}s
+$\sFmla{\True}{!A}$ e~$\sFmla{\True}{!B}$ ao final de qualquer ramo
 que contém $\sFmla{\True}{!A \land !B}$, e a regra
-$\TRule{\False}{!A \land !B}$ permite que um ramo seja dividido
+$\TRule{\False}{\land}$ permite que um ramo seja dividido
 adicionando $\sFmla{\False}{!A}$ e $\sFmla{\False}{!B}$ lado a lado.
 !!^a{tableau} é fechado se cada um de seus ramos contém um
 par correspondente de !!{signed formula}s $\sFmla{\True}{!A}$ e
 $\sFmla{\False}{!A}$.
 
 A relação $\Proves$ baseada em !!{tableau}s é definida da seguinte
-forma: $\Gamma \Proves !A$ se, e somente se, há algum conjunto
+forma: $\Gamma \Proves !A$ sse há algum conjunto
 finito~$\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ tal que há
 um !!{tableau} fechado para as hipóteses
 \[
@@ -54,8 +54,8 @@ Por exemplo, aqui está um !!{tableau} fechado que mostra que $\Proves
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -69,7 +69,7 @@ um !!{tableau} fechado para hipóteses
 \]
 para algum $!B_i \in \Gamma$.
 
-Os !!^{tableau}s foram inventados na década de 1950 independentemente
+Os !!{tableau}s foram inventados na década de 1950 independentemente
 por Evert Beth e Jaakko Hintikka, e simplificados e popularizados por
 Raymond Smullyan. São muito fáceis de usar, pois construir um
 !!{tableau} é um procedimento muito sistemático. Por causa da natureza
@@ -77,11 +77,11 @@ sistemática dos !!{tableau}s, eles também se prestam à implementação
 por computador. No entanto, um !!{tableau} é frequentemente difícil de
 ler e sua conexão com provas às vezes não é fácil de ver. A abordagem
 também é bastante geral, e muitas lógicas diferentes têm sistemas de
-!!{tableau}. Os !!^{tableau}s também nos ajudam a encontrar
+!!{tableau}. Os !!{tableau}s também nos ajudam a encontrar
 !!{structure}s que satisfazem !!{sentence}s (ou conjuntos de
 !!{sentence}s) dadas: se o conjunto é satisfatível, ele não terá um
-!!{tableau} fechado, isto é, qualquer !!{tableau} terá um ramo aberto.
-A !!{structure} satisfatória pode ser ``lida'' de um ramo aberto,
+!!{tableau} fechado, i.e., qualquer !!{tableau} terá um ramo aberto.
+A !!{structure} que satisfaz o conjunto pode ser ``lida'' de um ramo aberto,
 desde que toda regra que seja possível aplicar tenha sido aplicada
 naquele ramo.  Há também uma conexão muito estreita com o cálculo de
 sequentes: essencialmente, um !!{tableau} fechado é uma

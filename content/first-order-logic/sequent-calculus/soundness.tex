@@ -14,23 +14,23 @@
 
 \begin{explain}
 Um sistema de !!{derivation}, tal como o cálculo de sequentes, é
-\emph{correto} se não pode derivar coisas que de fato não valem.  A
+\emph{correto} se não pode !!{derivar} coisas que não valem de fato.  A
 correção é, assim, uma espécie de propriedade de segurança garantida
-para sistemas de !!{derivation}.  Dependendo de qual propriedade da
-teoria da prova está em questão, gostaríamos de saber, por exemplo, que
+para sistemas de !!{derivation}.  Dependendo de qual propriedade
+prova-teorética está em questão, gostaríamos de saber, por exemplo, que
 \begin{enumerate}
-\item todo~$!A$ !!{derivable} é \iftag{FOL}{válido}{uma tautologia};
+\item toda~$!A$ !!{derivable} é \iftag{FOL}{válida}{uma tautologia};
 \item se !!a{sentence} é !!{derivable} de algumas outras, ela também é
   consequência delas;
 \item se um conjunto de !!{sentence}s é inconsistente, ele é insatisfatível.
 \end{enumerate}
 Essas são propriedades importantes de um sistema de !!{derivation}.  Se
 alguma delas não vale, o sistema de !!{derivation} é deficiente---ele
-!!{derive} demais.  Consequentemente, estabelecer a correção de um
+!!{derivaria} demais.  Consequentemente, estabelecer a correção de um
 sistema de !!{derivation} é da máxima importância.
 
-Como todas essas propriedades da teoria da prova são definidas via
-!!{derivability} no cálculo de sequentes de certos sequentes, provar
+Como todas essas propriedades prova-teoréticas são definidas via
+!!{derivability} de certos sequentes no cálculo de sequentes, provar
 (1)--(3) acima requer provar algo sobre as propriedades semânticas dos
 sequentes !!{derivable}s.  Primeiro definiremos o que significa um
 sequente ser \emph{válido}, e então mostraremos que todo sequente
@@ -41,11 +41,11 @@ desse resultado.
 \begin{defn}
 \iftag{FOL}{!!^a{structure}~$\Struct
   M$}{!!^a{valuation}~$\pAssign{v}$} \emph{satisfaz} um sequente
-$\Gamma \Sequent \Delta$ se, e somente se, ou
+$\Gamma \Sequent \Delta$ sse ou
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ para algum $!A \in \Gamma$ ou
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para algum $!A \in \Delta$.
 
-Um sequente é \emph{válido} se, e somente se, toda \iftag{FOL}{!!{structure}~$\Struct
+Um sequente é \emph{válido} sse toda \iftag{FOL}{!!{structure}~$\Struct
   M$}{!!{valuation}~$\pAssign{v}$} o satisfaz.
 \end{defn}
 
@@ -65,7 +65,7 @@ $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ ou
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 
 Se o número de inferências é maior que~0, distinguimos casos de acordo
-com o tipo da inferência mais inferior. Pela hipótese de indução,
+com o tipo da inferência mais abaixo. Pela hipótese de indução,
 podemos supor que as premissas dessa inferência são válidas, já que o
 número de inferências na !!{derivation} de qualquer premissa é menor
 que~$n$.
@@ -87,7 +87,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     \RightLabel{\RightR{\Weakening}}
     \UnaryInf$\Gamma \fCenter \Delta, !A$
   \end{prooftree}
-  Pela hipótese de indução, $\Gamma \Sequent \Delta$ é válido, isto é,
+  Pela hipótese de indução, $\Gamma \Sequent \Delta$ é válido, i.e.,
   para toda
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
   ou há algum $!C \in \Gamma$ tal que
@@ -102,7 +102,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   algum $!C \in \Xi$. Consequentemente, $\Theta \Sequent \Xi$ é válido.
 \item A última inferência é \LeftR{\lnot}: Então a premissa da última
   inferência é $\Gamma \Sequent \Delta, !A$ e a conclusão é
-  $\lnot !A, \Gamma \Sequent \Delta$, isto é, a !!{derivation} termina em
+  $\lnot !A, \Gamma \Sequent \Delta$, i.e., a !!{derivation} termina em
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
@@ -112,7 +112,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   e $\Theta = \lnot !A, \Gamma$ enquanto $\Xi = \Delta$.
 
   A hipótese de indução nos diz que $\Gamma \Sequent \Delta, !A$
-  é válido, isto é, para toda \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
+  é válido, i.e., para toda \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
   ou (a) para algum $!C \in \Gamma$,
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, ou (b) para algum $!C \in
   \Delta$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, ou (c)
@@ -153,10 +153,10 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, e $!C \in \Xi$ também,
   já que $\Xi = \Delta$. Assim, em cada caso, \iftag{FOL}{$\Struct
     M$}{$\pAssign{v}$} satisfaz $!A \land !B, \Gamma \Sequent
-  \Delta$.  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era
-  arbitrário, $\Gamma \Sequent \Delta$ é válido.  O caso em que $!A
+  \Delta$, i.e., $\Theta \Sequent \Xi$.  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era
+  arbitrária, $\Theta \Sequent \Xi$ é válido.  O caso em que $!A
   \land !B$ é inferido a partir de $!B$ é tratado da mesma forma,
-  mudando $!A$ para $!B$.
+  mudando $!A$ para~$!B$.
 \item A última inferência é \RightR{\lor}: Há duas variantes: $!A
   \lor !B$ pode ser inferido à direita a partir de $!A$ ou de $!B$ no
   lado direito da premissa.  No primeiro caso, $\pi$ termina em
@@ -177,10 +177,10 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$.  No caso (c), há $!C
   \in \Delta$ tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Assim, em
   cada caso, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz
-  $\Gamma \Sequent \Delta, !A \lor !B$, isto é, $\Theta \Sequent \Xi$.
-  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrário,
+  $\Gamma \Sequent \Delta, !A \lor !B$, i.e., $\Theta \Sequent \Xi$.
+  Como \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrária,
   $\Theta \Sequent \Xi$ é válido.  O caso em que $!A \lor !B$ é
-  inferido a partir de $!B$ é tratado da mesma forma, mudando $!A$ para $!B$.
+  inferido a partir de $!B$ é tratado da mesma forma, mudando $!A$ para~$!B$.
 \item A última inferência é \RightR{\lif}: Então $\pi$ termina em
   \begin{prooftree}
     \AxiomC{}
@@ -190,21 +190,22 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \end{prooftree}
   Novamente, a hipótese de indução diz que a premissa é válida;
   queremos mostrar que a conclusão também é válida. Seja
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} arbitrário. Como $!A,
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} arbitrária. Como $!A,
   \Gamma \Sequent \Delta, !B$ é válido, ao menos um dos seguintes
-  casos ocorre: (a) $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, (c)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum~$~!C \in \Gamma$, ou
-  (d) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in \Delta$.
-  Nos casos (a) e (b), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$
+  casos ocorre: (a)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$,
+  (b)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$,
+  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum~$!C \in \Gamma$, ou
+  (d)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in \Delta$.
+  Nos casos (a) e~(b), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$
   e assim há um $!C \in \Delta, !A \lif !B$ tal que
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  No caso (c), para algum $!C \in
-  \Gamma$, $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. No caso (d), para
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  No caso~(c), para algum $!C \in
+  \Gamma$, $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. No caso~(d), para
   algum $!C \in \Delta$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  Em cada
   caso, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz $\Gamma
-  \Sequent \Delta, !A \lif !B$.  Como
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrário, $\Gamma
-  \Sequent \Delta, !A \lif !B$ é válido.  \iftag{FOL}{%
+  \Sequent \Delta, !A \lif !B$, i.e., $\Theta \Sequent
+  \Xi$.  Como
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} era arbitrária, $\Theta
+  \Sequent \Xi$ é válido.  \iftag{FOL}{%
 \item A última inferência é \LeftR{\lforall}: Então há
   !!a{formula}~$!A(x)$ e um termo fechado~$t$ tais que $\pi$ termina em
   \begin{prooftree}
@@ -215,15 +216,16 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \end{prooftree}
   Queremos mostrar que a conclusão $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ é válida.  Considere !!a{structure}~$\Struct M$.
-  Como a premissa $!A(t), \Gamma \Sequent \Delta$ é válida, (a)
-  $\Sat/{M}{!A(t)}$, (b) $\Sat/{M}{!C}$ para algum $!C \in \Gamma$, ou
-  (c)~$\Sat{M}{!C}$ para algum $!C \in \Delta$.  No caso (a), por
+  Como a premissa $!A(t), \Gamma \Sequent \Delta$ é válida,
+  (a)~$\Sat/{M}{!A(t)}$, (b)~$\Sat/{M}{!C}$ para algum $!C \in \Gamma$,
+  ou (c)~$\Sat{M}{!C}$ para algum $!C \in \Delta$.  No caso~(a), pela
   \olref[syn][sem]{prop:quant-terms}, se
   $\Sat{M}{\lforall[x][!A(x)]}$, então $\Sat{M}{!A(t)}$. Como
-  $\Sat/{M}{!A(t)}$, $\Sat/{M}{\lforall[x][!A(x)]}$ . Nos casos (b) e
-  (c), $\Struct{M}$ também satisfaz $\lforall[x][!A(x)], \Gamma
-  \Sequent \Delta$.  Como $\Struct M$ era arbitrário,
-  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ é válido.
+  $\Sat/{M}{!A(t)}$, $\Sat/{M}{\lforall[x][!A(x)]}$. Nos casos (b)
+  e~(c), $\Struct{M}$ também satisfaz $\lforall[x][!A(x)], \Gamma
+  \Sequent \Delta$.  Como $\Struct M$ era arbitrária,
+  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, i.e., $\Theta \Sequent
+  \Xi$, é válido.
 \item A última inferência é \RightR{\lexists}: Exercício.
 \item A última inferência é \RightR{\lforall}: Então há
   !!a{formula}~$!A(x)$ e !!a{constant}~$a$ tais que $\pi$ termina em
@@ -233,34 +235,34 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     \RightLabel{\RightR{\lforall}}
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
   \end{prooftree}
-  em que a condição de variável própria é satisfeita, isto é, $a$ não
+  em que a condição de variável própria é satisfeita, i.e., $a$ não
   ocorre em $!A(x)$, $\Gamma$ ou $\Delta$.  Pela hipótese de indução,
   a premissa da última inferência é válida.  Temos de mostrar que
-  a conclusão também é válida, isto é, que para qualquer
-  !!{structure}~$\Struct M$, (a) $\Sat{M}{\lforall[x][!A(x)]}$, (b)
-  $\Sat/{M}{!C}$ para algum $!C \in \Gamma$, ou (c)~$\Sat{M}{!C}$ para
+  a conclusão também é válida, i.e., que para qualquer
+  !!{structure}~$\Struct M$, (a)~$\Sat{M}{\lforall[x][!A(x)]}$,
+  (b)~$\Sat/{M}{!C}$ para algum $!C \in \Gamma$, ou (c)~$\Sat{M}{!C}$ para
   algum $!C \in \Delta$.
 
-  Suponha que $\Struct{M}$ seja !!a{structure} arbitrária. Se (b) ou (c)
-  vale, terminamos, então suponha que nenhuma vale: para todo $!C \in
+  Suponha que $\Struct{M}$ seja !!a{structure} arbitrária. Se (b) ou~(c)
+  vale, terminamos, então suponha que nenhuma valha: para todo $!C \in
   \Gamma$, $\Sat{M}{!C}$, e para todo $!C \in \Delta$,
-  $\Sat/{M}{!C}$. Temos de mostrar que (a) vale, isto é,
-  $\Sat{M}{\lforall[x][!A(x)]}$.  Por
+  $\Sat/{M}{!C}$. Temos de mostrar que (a)~vale, i.e.,
+  $\Sat{M}{\lforall[x][!A(x)]}$.  Pela
   \olref[syn][ass]{prop:sat-quant}, basta mostrar que
   $\Sat{M}{!A(x)}[s]$ para toda atribuição de variáveis~$s$.  Então seja $s$
   uma atribuição de variáveis arbitrária. Considere a
   estrutura~$\Struct{M'}$ que é exatamente como~$\Struct{M}$ exceto que
-  $\Assign{a}{M'} = s(x)$. Por
+  $\Assign{a}{M'} = s(x)$. Pelo
   \olref[syn][ext]{cor:extensionality-sent}, para qualquer $!C \in \Gamma$,
   $\Sat{M'}{!C}$ já que $a$ não ocorre em~$\Gamma$, e para qualquer
   $!C \in \Delta$, $\Sat/{M'}{!C}$. Mas a premissa é válida, então
-  $\Sat{M'}{!A(a)}$. Por \olref[syn][ass]{prop:sentence-sat-true},
+  $\Sat{M'}{!A(a)}$. Pela \olref[syn][ass]{prop:sentence-sat-true},
   $\Sat{M'}{!A(a)}[s]$, já que $!A(a)$ é uma sentença. Agora $\varAssign{s}{s}{x}$
   com $s(x) = \Value{a}{M'}[s]$, já que definimos $\Struct{M'}$
-  exatamente desse modo. Assim \olref[syn][ext]{prop:ext-formulas} se aplica, e
-  obtemos $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, por
+  exatamente desse modo. Assim a \olref[syn][ext]{prop:ext-formulas} se aplica, e
+  obtemos $\Sat{M'}{!A(x)}[s]$. Como $a$ não ocorre em~$!A(x)$, pela
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Como
-  $s$ era arbitrário, completamos a prova de que
+  $s$ era arbitrária, completamos a prova de que
   $\Sat{M}{!A(x)}[s]$ para toda atribuição de variáveis.
 \item A última inferência é \LeftR{\lexists}: Exercício.
 }{}
@@ -279,13 +281,13 @@ Agora consideremos as inferências possíveis com duas premissas.
   Seja \iftag{FOL}{$\Struct{M}$ !!a{structure}}{$\pAssign{v}$
     !!a{valuation}}.  Pela hipótese de indução, as premissas são válidas,
   então \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz ambas as premissas.
-  Distinguimos dois casos: (a) $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$
-  e (b) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.  No caso (a), para que
+  Distinguimos dois casos: (a)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$
+  e (b)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.  No caso~(a), para que
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaça a premissa
   esquerda, ela deve satisfazer $\Gamma \Sequent \Delta$.  Mas então
-  também satisfaz a conclusão.  No caso (b), para que
+  também satisfaz a conclusão.  No caso~(b), para que
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaça a premissa
-  direita, ela deve satisfazer $\Pi \setminus \Lambda$.  Novamente,
+  direita, ela deve satisfazer $\Pi \Sequent \Lambda$.  Novamente,
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz a conclusão.
 \item A última inferência é \RightR{\land}.  Então $\pi$ termina em
   \begin{prooftree}
@@ -299,7 +301,7 @@ Agora consideremos as inferências possíveis com duas premissas.
   Considere \iftag{FOL}{!!a{structure}~$\Struct
     M$}{!!a{valuation}~$\pAssign{v}$}. Se
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz $\Gamma \Sequent
-  \Delta$, terminamos. Então suponha que não. Como $\Gamma \fCenter
+  \Delta$, terminamos. Então suponha que não. Como $\Gamma \Sequent
   \Delta, !A$ é válido pela hipótese de indução,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Analogamente, como $\Gamma
   \Sequent \Delta, !B$ é válido,
@@ -333,19 +335,19 @@ Agora consideremos as inferências possíveis com duas premissas.
 
 \tagprob{FOL}
 \begin{prob}
-Complete a prova de \olref[fol][seq][sou]{thm:sequent-soundness}.
+Complete a prova do \olref[fol][seq][sou]{thm:sequent-soundness}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Complete a prova de \olref[pl][seq][sou]{thm:sequent-soundness}.
+Complete a prova do \olref[pl][seq][sou]{thm:sequent-soundness}.
 \end{prob}
 \tagendprob
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-Se $\Proves !A$, então $!A$ é \iftag{FOL}{válido}{uma tautologia}.
+Se $\Proves !A$, então $!A$ é \iftag{FOL}{válida}{uma tautologia}.
 \end{cor}
 
 \begin{cor}
@@ -355,10 +357,10 @@ Se $\Gamma \Proves !A$, então $\Gamma \Entails !A$.
 
 \begin{proof}
 Se $\Gamma \Proves !A$, então, para algum subconjunto finito $\Gamma_0
-\subseteq \Gamma$, há !!a{derivation} de $\Gamma_0 \Sequent !A$.  Por
+\subseteq \Gamma$, há !!a{derivation} de $\Gamma_0 \Sequent !A$.  Pelo
 \olref{thm:sequent-soundness}, toda
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-ou torna algum $!B \in \Gamma_0$ falso ou torna $!A$ verdadeiro.  Logo,
+ou torna alguma $!B \in \Gamma_0$ falsa ou torna $!A$ verdadeira.  Logo,
 se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, então também
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{proof}
@@ -371,7 +373,7 @@ Se $\Gamma$ é satisfatível, então é consistente.
 \begin{proof}
 Provamos a contrapositiva.  Suponha que $\Gamma$ não seja consistente.
 Então há um $\Gamma_0 \subseteq \Gamma$ finito e !!a{derivation}
-de $\Gamma_0 \Sequent \quad$.  Por \olref{thm:sequent-soundness},
+de $\Gamma_0 \Sequent \quad$.  Pelo \olref{thm:sequent-soundness},
 $\Gamma_0 \Sequent \quad$ é válido.  Em outras palavras, para toda
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
 há $!C \in \Gamma_0$ tal que

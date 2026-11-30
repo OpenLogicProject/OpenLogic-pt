@@ -84,7 +84,7 @@ As definições do conjunto de termos e do conjunto de !!{formula}s são
 \emph{definições indutivas}.  Essencialmente, construímos o conjunto de
 !!{formula}s em infinitos estágios.  No estágio inicial,
 declaramos que todas as fórmulas atômicas são fórmulas; isso corresponde aos
-primeiros casos da definição, isto é, os casos para
+primeiros casos da definição, i.e., os casos para
 \iftag{prvTrue}{$\ltrue$, }{}%
 \iftag{prvFalse}{$\lfalse$, }{}%
 $\Atom{R}{t_1,\dots,t_n}$ e $\Atom{\eq}{t_1,t_2}$. ``!!^{formula}
@@ -95,12 +95,12 @@ Os outros casos da definição dão regras para construir novas
 estágio, podemos usá-los para construir !!{formula}s a partir de
 !!{formula}s atômicas.  No terceiro estágio, construímos novas fórmulas a partir das
 fórmulas atômicas e daquelas obtidas no segundo estágio, e assim por diante.  Uma
-!!{formula} é qualquer coisa que seja eventualmente construída em tal
+!!{formula} é qualquer coisa que seja eventualmente\ntrad{eventualmente} construída em tal
 estágio, e nada mais.
 \end{explain}
 
 Por convenção, escrevemos $\eq$ entre seus argumentos e omitimos os
-parênteses: $\eq[t_1][t_2]$ é uma abreviação para
+parênteses: $\eq[t_1][t_2]$ é uma abreviação de
 $\Atom{\eq}{t_1,t_2}$.  Além disso, $\lnot \Atom{\eq}{t_1,t_2}$ é
 abreviado como $\eq/[t_1][t_2]$. Ao escrever uma fórmula $(!B \ast !C)$
 construída a partir de $!B$, $!C$ usando um conectivo de dois lugares~$\ast$,
@@ -108,12 +108,12 @@ frequentemente omitiremos o par de parênteses mais externo e escreveremos
 simplesmente~$!B \ast !C$.
 
 \begin{intro}
-Alguns textos de lógica exigem que a !!{variable}~$x$ deva ocorrer em~$!A$
+Alguns textos de lógica exigem que a !!{variable}~$x$ ocorra em~$!A$
 para que
 \iftag{prvEx}{$\lexists[x][!A]$ }{}%
 \iftag{notprvEx,notprvAll}{}{e }%
 \iftag{prvAll}{$\lforall[x][!A]$ }{}%
-contem como
+\iftag{notprvEx,notprvAll}{conte}{contem} como
 \iftag{notprvEx,notprvAll}{!!a{formula}}{!!{formula}s}.
 Nada de ruim acontece se você não exigir isso, e isso torna as coisas
 mais fáceis.
@@ -145,7 +145,7 @@ como segue:
     \lnot !B)$}.}{}
 
 \tagitem{defIf}{$!A \lif !B$ abrevia
-  \iftag{prvOr}{$\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}.}{}
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}.}{}
 
 \tagitem{defIff}{$!A \liff !B$ abrevia $(!A \lif !B) \land (!B
   \lif !A)$.}{}
@@ -159,25 +159,25 @@ como segue:
 
 Se trabalhamos em uma linguagem para uma aplicação específica, frequentemente
 escreveremos !!{predicate}s e !!{function}s de dois lugares entre os
-respectivos termos, por exemplo, $t_1 < t_2$ e $(t_1 + t_2)$ na linguagem
+respectivos termos, p.ex., $t_1 < t_2$ e $(t_1 + t_2)$ na linguagem
 da aritmética e $t_1 \in t_2$ na linguagem da teoria dos conjuntos.  A
 função sucessora na linguagem da aritmética é até escrita
 convencionalmente \emph{depois} de seu argumento:~$t'$.  Oficialmente, no entanto,
 estas são apenas abreviações convencionais para $\Atom{\Obj A^2_0}{t_1, t_2}$,
-$\Obj f^2_0(t_1, t_2)$, $\Atom{\Obj A^2_0}{t_1, t_2}$ e $f^1_0(t)$,
+$\Obj f^2_0(t_1, t_2)$, $\Atom{\Obj A^2_0}{t_1, t_2}$ e $\Obj f^1_0(t)$,
 respectivamente.
 
 \begin{defn}[Identidade sintática]
 O símbolo $\ident$ expressa a identidade sintática entre cadeias de
-símbolos, isto é, $!A \ident !B$ sse $!A$ e $!B$ são cadeias de símbolos
+símbolos, i.e., $!A \ident !B$ sse $!A$ e $!B$ são cadeias de símbolos
 do mesmo comprimento e que contêm o mesmo símbolo em cada posição.
 \end{defn}
 
 O símbolo $\ident$ pode ser ladeado por cadeias obtidas por
-concatenação, por exemplo, $!A \ident (!B \lor !C)$ significa: a cadeia de
+concatenação, p.ex., $!A \ident (!B \lor !C)$ significa: a cadeia de
 símbolos~$!A$ é a mesma cadeia que aquela obtida concatenando
 um parêntese de abertura, a cadeia $!B$, o símbolo $\lor$, a
-cadeia~$!C$, e um parêntese de fechamento, nesta ordem. Se este é o
+cadeia~$!C$ e um parêntese de fechamento, nesta ordem. Se este é o
 caso, então sabemos que o primeiro símbolo de~$!A$ é um parêntese de
 abertura, $!A$ contém $!B$ como uma subcadeia (começando no segundo
 símbolo), essa subcadeia é seguida por~$\lor$, etc.
@@ -205,7 +205,7 @@ coisas sobre eles.
 \end{lem}
 
 \begin{prob}
-    Prove \olref[fol][syn][frm]{lem:trmind}.
+    Prove o \olref[fol][syn][frm]{lem:trmind}.
 \end{prob}
 
 \begin{lem}[\emph{Princípio de indução sobre !!{formula}s}]

@@ -22,7 +22,7 @@ axiomatizada pelo conjunto
 \end{align*}
 Ela captura completamente as !!{structure}s pretendidas: toda ordem linear
 estrita é um modelo deste sistema de axiomas e, vice-versa, se $R$
-é uma ordem linear sobre um conjunto $X$, então a estrutura $\Struct M$ com
+é uma ordem linear estrita sobre um conjunto $X$, então a estrutura $\Struct M$ com
 $\Domain M = X$ e $\Assign{<}{M} = R$ é um modelo desta teoria.
 \end{ex}
 
@@ -65,14 +65,14 @@ A teoria dos conjuntos puros desempenha um papel importante nos fundamentos
 !!{element}s são também conjuntos puros.  O conjunto vazio conta, portanto, como
 puro, mas um conjunto que tem como !!a{element} algo que não é um conjunto
 não seria puro.  Então os conjuntos puros são aqueles que são formados apenas
-a partir do conjunto vazio e sem ``urelementos'', isto é, objetos que não são,
+a partir do conjunto vazio e sem ``urelementos'', i.e., objetos que não são,
 eles próprios, conjuntos.
 
 O seguinte poderia ser considerado um sistema de axiomas para uma teoria dos
 conjuntos puros:
 \begin{align*}
 & \lexists[x][\lnot \lexists[y][y \in x]]\\
-& \lforall[x][\lforall[y][(\lforall[z](z \in x \liff z \in y) \lif 
+& \lforall[x][\lforall[y][(\lforall[z][(z \in x \liff z \in y)] \lif 
 \eq[x][y])]]\\
 & \lforall[x][\lforall[y][\lexists[z][\lforall[u][(u \in z \liff
 (\eq[u][x] \lor \eq[u][y]))]]]]\\
@@ -81,7 +81,7 @@ conjuntos puros:
 \intertext{mais todas as sentenças da forma} &
 \lexists[x][\lforall[y][(y \in x \liff !A(y))]]
 \end{align*}
-O primeiro axioma diz que há um conjunto sem !!{element}s (isto é,
+O primeiro axioma diz que há um conjunto sem !!{element}s (i.e.,
 $\emptyset$ existe); o segundo diz que conjuntos são extensionais; o
 terceiro que, para quaisquer conjuntos $X$ e $Y$, o conjunto $\{X, Y\}$ existe; o
 quarto que, para qualquer conjunto $X$, o conjunto $\cup X$ existe, onde $\cup X$ é a 
@@ -112,7 +112,7 @@ para essa linguagem é chamada de \emph{estrutura de parte}.  É claro que
 nem toda estrutura para um único predicado de dois lugares realmente
 merecerá esse nome.  Para ter uma chance de capturar ``parte'',
 $\Assign{\Obj P}{M}$ deve satisfazer algumas condições, que podemos
-estabelecer como axiomas para uma teoria de parte.  Por exemplo, a parte é uma
+estabelecer como axiomas para uma teoria de parte.  Por exemplo, a relação de parte é uma
 ordem parcial sobre objetos: todo objeto é uma parte (ainda que uma
 parte \emph{imprópria}) de si mesmo; dois objetos diferentes não podem ser partes
 um do outro; uma parte de uma parte de um objeto é, ela própria, parte daquele

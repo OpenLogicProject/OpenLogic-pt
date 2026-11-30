@@ -132,6 +132,7 @@ sympy-plots-for-*.tex/
 *~
 *#
 *.pcr
+*.xmpi
 
 # html etc. files
 *.html

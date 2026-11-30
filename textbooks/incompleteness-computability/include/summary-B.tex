@@ -1,0 +1,47 @@
+Uma \emph{linguagem de primeira ordem} consiste em símbolos de \emph{constante},
+\emph{função} e \emph{predicado}. Os símbolos de função e de constante
+recebem um número especificado de argumentos. Na \emph{linguagem
+  da aritmética}, p.ex., temos um único símbolo de constante~$\Obj 0$, um
+símbolo de função de 1 lugar $\prime$, dois símbolos de função de 2 lugares~$+$ e
+$\times$ e um símbolo de predicado de 2 lugares~$<$. A partir de \emph{variáveis}
+e de símbolos de constante e de função, formamos os \emph{termos} de uma
+linguagem. A partir dos termos de uma linguagem junto com seus símbolos de
+predicado, bem como o \emph{símbolo de identidade}~$\eq$, formamos as
+  \emph{fórmulas atômicas}. E, por sua vez, a partir delas, usando os conectivos
+  lógicos $\lnot$, $\lor$, $\land$, $\lif$, $\liff$ e os
+  quantificadores $\lforall$ e $\lexists$, formamos suas fórmulas. Como
+  temos o cuidado de sempre incluir os parênteses necessários no
+  processo de formação de termos e fórmulas, há sempre exatamente um
+  modo de ler uma fórmula. Isso torna possível definir coisas por
+  indução sobre a estrutura das fórmulas.
+
+As ocorrências de variáveis em fórmulas são às vezes governadas por um
+quantificador correspondente: se uma variável ocorre no \emph{escopo} de
+um quantificador, ela é considerada \emph{ligada}; caso contrário,
+\emph{livre}. Esses conceitos têm todos definições indutivas, e
+também definimos indutivamente a operação de \emph{substituição} de uma
+variável por um termo em uma fórmula. As fórmulas sem ocorrências de variáveis
+livres são chamadas de \emph{sentenças}.
+
+A \emph{semântica} de uma linguagem de primeira ordem é dada por uma
+\emph{estrutura} para essa linguagem. Ela consiste em um \emph{domínio} e,
+a cada símbolo de constante, são atribuídos elementos desse domínio. Os símbolos
+de função são interpretados por funções e os símbolos de relação por relações
+sobre o domínio. Uma função do conjunto das variáveis para o domínio é
+uma \emph{atribuição de variáveis}. A relação de \emph{satisfação}
+relaciona estruturas, atribuições de variáveis e fórmulas;
+$\Sat{M}{!A}[s]$ é definida por indução sobre a estrutura de~$!A$.
+$\Sat{M}{!A}[s]$ depende apenas da interpretação dos símbolos
+que ocorrem de fato em~$!A$, e, em particular, não depende de $s$
+se $!A$ não contém variáveis livres. Assim, se $!A$ é uma sentença,
+$\Sat{M}{!A}$ se $\Sat{M}{!A}[s]$ para algum (ou todo)~$s$.
+
+A relação de satisfação é a base de todas as noções semânticas. Uma
+sentença é \emph{válida}, $\Sat{{}}{!A}$, se é satisfeita em toda
+estrutura. Uma sentença $!A$ é \emph{consequência} de um conjunto de
+sentenças~$\Gamma$, $\Gamma \Entails !A$, sse $\Sat{M}{!A}$ para todas as
+$\Struct{M}$ que satisfazem toda sentença em~$\Gamma$. Um conjunto~$\Gamma$
+é \emph{satisfatível} sse há alguma estrutura que satisfaz toda
+sentença em~$\Gamma$; caso contrário, insatisfatível. Essas noções estão
+inter-relacionadas; p.ex., $\Gamma \Entails !A$ sse $\Gamma \cup \{\lnot
+!A\}$ é insatisfatível.

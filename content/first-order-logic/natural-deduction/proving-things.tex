@@ -26,8 +26,8 @@ Em seguida, precisamos descobrir que tipo de inferência poderia resultar em
 !!a{sentence} desta forma. O !!{main operator} da
 conclusão é $\lif$, então tentaremos chegar à
 conclusão usando a regra \Intro{\lif}. O melhor é anotar
-as suposições envolvidas e rotular as regras de inferência conforme
-avançamos, para que seja fácil ver se todas as suposições foram
+as hipóteses envolvidas e rotular as regras de inferência conforme
+você avança, para que seja fácil ver se todas as hipóteses foram
 !!{discharged}s ao final da prova.
 \begin{prooftree}
 \AxiomC{$\Discharge{!A \land !B}{1}$}
@@ -36,7 +36,7 @@ avançamos, para que seja fácil ver se todas as suposições foram
 \UnaryInfC{$(!A\land !B) \lif !A$}
 \end{prooftree}
 
-Agora precisamos preencher os passos da suposição $!A \land !B$ até $!A$.
+Agora precisamos preencher os passos da hipótese $!A \land !B$ até $!A$.
 Como só temos um conectivo com o qual lidar, $\land$, devemos
 usar a regra $\land$ elim. Isso nos dá a seguinte prova:
 \begin{prooftree}
@@ -74,14 +74,14 @@ regra \Intro{\lif}.  Uma aplicação correta deve ser assim:
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-Isso nos deixa com duas possibilidades para continuar. Podemos
+Isso nos deixa com duas possibilidades para prosseguir. Podemos
 continuar trabalhando de baixo para cima e procurar outra aplicação
 da regra \Intro{\lif}, ou podemos trabalhar de cima para baixo e aplicar a
-regra \Elim{\lor}. Vamos adotar a segunda opção. Usaremos a suposição
+regra \Elim{\lor}. Vamos adotar a segunda opção. Usaremos a hipótese
 $\lnot !A \lor !B$ como a premissa mais à esquerda de \Elim{\lor}.  Para uma
 aplicação válida de \Elim{\lor}, as outras duas premissas devem ser idênticas
 à conclusão $!A \lif !B$, mas cada uma pode ser derivada, por sua vez, de
-outra suposição, a saber, um dos dois disjuntos de $\lnot !A \lor !B$.
+outra hipótese, a saber, um dos dois disjuntandos\ntrad{conjuntando} de $\lnot !A \lor !B$.
 Nossa !!{derivation} ficará, então, assim:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -95,8 +95,8 @@ Nossa !!{derivation} ficará, então, assim:
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
 
-Em cada um dos dois ramos à direita, queremos derivar $!A
-\lif !B$, o que é melhor feito usando \Intro{\lif}.
+Em cada um dos dois ramos à direita, queremos !!{derivar} $!A
+\lif !B$, o que se faz melhor usando \Intro{\lif}.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}, \Discharge{!A}{3}$}
@@ -115,7 +115,7 @@ Em cada um dos dois ramos à direita, queremos derivar $!A
 
 Nas duas partes que faltam na !!{derivation}, precisamos de
 !!{derivation}s de $!B$ a partir de $\lnot !A$ e $!A$ no meio, e
-a partir de $!A$ e $!B$ à esquerda.  Comecemos pelo primeiro caso. $\lnot
+a partir de $!A$ e $!B$ à direita.  Comecemos pelo primeiro caso. $\lnot
 !A$ e $!A$ são as duas premissas de \Elim{\lnot}:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
@@ -130,7 +130,7 @@ completar o ramo.
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
 \AxiomC{$\Discharge{!A}{3}$}
-\RightLabel{\Intro{\lfalse}}
+\RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \RightLabel{\FalseInt}
 \UnaryInfC{$!B$}
@@ -149,10 +149,10 @@ completar o ramo.
 Vejamos agora o ramo mais à direita.  Aqui é importante
 perceber que a definição de !!{derivation} \emph{permite que hipóteses
   sejam descarregadas} mas \emph{não exige} que o sejam.  Em outras
-palavras, se pudermos derivar $!B$ a partir de uma das suposições $!A$ e $!B$
-sem usar a outra, tudo bem.  E para derivar $!B$ a partir de~$!B$
-é trivial: $!B$ por si só é tal !!a{derivation}, e nenhuma inferência
-é necessária.  Portanto, podemos simplesmente eliminar a suposição~$!A$.
+palavras, se pudermos derivar $!B$ a partir de uma das hipóteses $!A$ e $!B$
+sem usar a outra, tudo bem.  E !!{derivar} $!B$ a partir de~$!B$
+é trivial: $!B$ por si só é uma tal !!{derivation}, e nenhuma inferência
+é necessária.  Portanto, podemos simplesmente apagar a hipótese~$!A$.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
@@ -171,22 +171,22 @@ sem usar a outra, tudo bem.  E para derivar $!B$ a partir de~$!B$
 \DischargeRule{\Intro{\lif}}{1} 
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-Observe que, na !!{derivation} concluída, a inferência \Intro{\lif}
-mais à direita na verdade não descarrega nenhuma hipótese.
+Note que, na !!{derivation} concluída, a inferência \Intro{\lif}
+mais à direita não descarrega de fato nenhuma hipótese.
 \end{ex}
 
 \begin{ex}
 Até agora não precisamos da regra \FalseCl{}. Ela é especial porque
 nos permite descarregar uma hipótese que não é uma sub-!!{formula} da
 conclusão da regra.  Está intimamente relacionada à regra \FalseInt{}.
-Na verdade, a regra \FalseInt{} é um caso especial da
+De fato, a regra \FalseInt{} é um caso especial da
 regra \FalseCl{}---existe uma lógica chamada ``lógica intuicionista'' na
 qual apenas \FalseInt{} é permitida.  A regra \FalseCl{} é um último
 recurso quando nada mais funciona.  Por exemplo, suponha que queiramos
-derivar $!A \lor \lnot !A$. Nossa estratégia usual seria tentar
-derivar $!A \lor \lnot !A$ usando $\Intro{\lor}$. Mas isso
-exigiria derivar $!A$ ou $\lnot !A$ a partir de nenhuma
-suposição, e isso não pode ser feito. \FalseCl{} ao resgate!
+!!{derivar} $!A \lor \lnot !A$. Nossa estratégia usual seria tentar
+!!{derivar} $!A \lor \lnot !A$ usando $\Intro{\lor}$. Mas isso
+exigiria !!{derivar} $!A$ ou $\lnot !A$ sem nenhuma
+hipótese, e isso não pode ser feito. \FalseCl{} ao resgate!
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
   \DeduceC{$\lfalse$}
@@ -221,8 +221,8 @@ aplicação de~$\Intro{\lnot}$:
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
 Aqui, podemos obter $\lfalse$ facilmente aplicando $\Elim{\lnot}$ à
-suposição $\lnot(!A \lor \lnot !A)$ e a $!A \lor \lnot !A$, que
-segue da nossa nova suposição $!A$ por~$\Intro{\lor}$:
+hipótese $\lnot(!A \lor \lnot !A)$ e a $!A \lor \lnot !A$, que
+segue da nossa nova hipótese $!A$ por~$\Intro{\lor}$:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
   \AxiomC{$\Discharge{!A}{2}$}
@@ -304,7 +304,7 @@ Dê !!{derivation}s que mostrem o seguinte:
 \item $(!A \lif !B) \lif !A \Proves !A$.
 \item $\Proves (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(Todos exigem a regra $\FalseCl$~.)
+(Todas exigem a regra~$\FalseCl$.)
 \end{prob}
 
 \end{document}

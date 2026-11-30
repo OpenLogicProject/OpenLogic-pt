@@ -2,9 +2,16 @@
 
 \usepackage{subfiles}
 
-% Open Logic main path is 4 directory levels up; parts live in content/*/
-\newcommand{\olpath}{../../../..}
+% Open Logic main path is two directory levels up; parts live in content/*/
+% \newcommand{\olpath}{../..}
 
+% For a localization, put this file in `locale/<langid>/include/`
+% Comment out the line above, and uncomment the following line
+\newcommand*{\olpath}{../../../..}
+
+% For a localization, uncomment the following lines and replace
+% <langid> by the two-character language code and <language> by the
+% babel language name of your translation
 \newcommand*{\ollangid}{pt}
 \newcommand*{\ollanguage}{brazilian}
 

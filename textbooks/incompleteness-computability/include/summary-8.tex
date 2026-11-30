@@ -1,0 +1,45 @@
+A \textbf{lógica de segunda ordem} é uma extensão da lógica de primeira ordem por
+variáveis para relações e funções, que podem ser
+quantificadas. As estruturas para a lógica de segunda ordem são exatamente como
+as estruturas de primeira ordem e dão as interpretações de todos os símbolos
+não lógicos da linguagem.  As atribuições de variáveis, porém, também atribuem
+relações e funções sobre o domínio às variáveis de
+segunda ordem. A relação de satisfação é definida para
+!!{formula}s de segunda ordem exatamente como no caso de primeira ordem, mas estendida para lidar
+com variáveis e quantificadores de segunda ordem.
+
+Os quantificadores de segunda ordem tornam a lógica de segunda ordem \textbf{mais
+  expressiva} do que a lógica de primeira ordem.  Por exemplo, a relação de
+identidade sobre o domínio de uma estrutura pode ser definida sem~$\eq$, por
+$\lforall[X][(X(x) \liff X(y))]$. A lógica de segunda ordem pode expressar o
+\textbf{fecho transitivo} de uma relação, que não é expressável na
+lógica de primeira ordem.  Os quantificadores de segunda ordem também podem expressar
+propriedades do domínio, que ele é finito ou infinito,
+!!{enumerable} ou !!{nonenumerable}. Isso significa que, p.ex., há uma
+!!{sentence} de segunda ordem~$\fn{Inf}$ tal que $\Sat{M}{\fn{Inf}}$ sse
+$\Domain{M}$ é infinito. O importante é que essas são sentenças de segunda ordem
+\textbf{puras}, i.e., não contêm símbolos
+não lógicos. Por causa dos teoremas da compacidade e de L\"owenheim-Skolem,
+não há sentenças de primeira ordem que tenham essas propriedades.  Isso
+também mostra que \textbf{os teoremas da compacidade e de L\"owenheim-Skolem
+  falham para a lógica de segunda ordem}.
+
+A quantificação de segunda ordem também torna possível substituir
+esquemas de primeira ordem por sentenças individuais. Por exemplo,
+a \textbf{aritmética de segunda ordem}~$\Th{PA^2}$ compõe-se dos
+axiomas de~$\Th{Q}$ mais um único \textbf{axioma de indução}
+\[
+\lforall[X][((X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif
+  \lforall[x][X(x)])].
+\]
+Em contraste com a~$\Th{PA}$ de primeira ordem, todos os modelos de segunda ordem
+de~$\Th{PA^2}$ são isomorfos ao modelo padrão. Em outras palavras,
+$\Th{PA^2}$ \textbf{não tem modelos não padrão}.
+
+Como a lógica de segunda ordem inclui a lógica de primeira ordem, ela é
+indecidível. A lógica de primeira ordem é ao menos axiomatizável, i.e., tem
+um sistema de !!{derivation} correto e completo. A lógica de segunda ordem não tem; ela
+\textbf{não é axiomatizável}. Assim, o conjunto das validades da
+lógica de segunda ordem é altamente não computável. De fato, a lógica pura de
+segunda ordem pode expressar alegações\ntrad{alegacao} conjunto-teoréticas\ntrad{teoretico} como a \textbf{hipótese do
+  contínuo}, que são independentes da teoria dos conjuntos.

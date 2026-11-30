@@ -13,8 +13,8 @@
 As máquinas de Turing trabalham sobre sequências de símbolos escritos em sua fita.
 Dependendo do alfabeto que uma máquina de Turing usa, essas sequências de
 símbolos podem representar diversas entradas e saídas.  De particular
-interesse, é claro, estão as máquinas de Turing que computam
-funções \emph{aritméticas}, isto é, funções de números naturais.  Uma
+interesse, é claro, são as máquinas de Turing que computam
+funções \emph{aritméticas}, i.e., funções de números naturais.  Uma
 maneira simples de representar inteiros positivos é codificá-los como
 sequências de um único símbolo~$\TMstroke$.  Se $n \in \Nat$, seja
 $\TMstroke^n$ a sequência vazia se $n = 0$, e caso contrário a
@@ -23,7 +23,7 @@ sequência composta de exatamente $n$ $\TMstroke$.
 
 \begin{defn}[Computação]
 Uma máquina de Turing~$M$ \emph{computa} a função $f\colon \Nat^k \to \Nat$ sse
-$M$~para com a entrada
+$M$~para na entrada
 \[
 \TMstroke^{n_1} \TMblank \TMstroke^{n_2} \TMblank \dots \TMblank \TMstroke^{n_k}
 \]
@@ -31,7 +31,7 @@ produzindo a saída $\TMstroke^{f(n_1, \dots, n_k)}$.
 \end{defn}
 
 \begin{prob}
-  Dê uma definição para quando uma máquina de Turing~$M$ computa a
+  Dê uma definição de quando uma máquina de Turing~$M$ computa a
   função $f\colon \Nat^k \to \Nat^m$.
 \end{prob}
 
@@ -64,25 +64,25 @@ quadrado que contém o $\TMblank$, e apagar o último~$\TMstroke$.
 \end{ex}
 
 \begin{prob}
-Rastreie as configurações da máquina de
+Rastreie as configurações da máquina do
 \olref[tur][mac][una]{ex:adder} para a entrada~$\tuple{3,2}$. O que acontece
 se a máquina computa $0+0$?
 \end{prob}
 
 \begin{explain}
-Em \olref[rep]{ex:doubler}, demos um exemplo de uma máquina de Turing
+No \olref[rep]{ex:doubler}, demos um exemplo de uma máquina de Turing
 que recebe como entrada uma sequência de~$\TMstroke$ e para com uma sequência
-de duas vezes mais~$\TMstroke$ na fita---a máquina duplicadora.
+com o dobro de~$\TMstroke$ na fita---a máquina duplicadora.
 No entanto, como a saída contém $\TMblank$ à esquerda do
-bloco duplicado de~$\TMstroke$, ela não computa de fato a
+bloco duplicado de~$\TMstroke$, ela na verdade não computa a
 função $f(x) = 2x$, como você poderia ter suposto. Descreveremos duas
 maneiras de corrigir isso.
 \end{explain}
 
 \begin{ex}
-A máquina em \olref{fig:doubler-disc} computa a função $f(x) =
+A máquina na \olref{fig:doubler-disc} computa a função $f(x) =
 2x$. Em vez de apagar a entrada e escrever dois $\TMstroke$ na
-extremidade direita para cada $\TMstroke$ da entrada, como faz a máquina de
+extremidade direita para cada $\TMstroke$ da entrada, como faz a máquina do
 \olref[rep]{ex:doubler}, esta máquina adiciona um único~$\TMstroke$
 à direita para cada~$\TMstroke$ da entrada. Ela precisa rastrear
 onde a entrada termina, então deixa um~$\TMblank$ entre a entrada
@@ -132,16 +132,16 @@ substituímos temporariamente um~$\TMstroke$ do bloco de entrada por um~$\TMblan
 Uma segunda possibilidade para computar $f(x) = 2x$ é manter a máquina
 duplicadora original, mas adicionar estados e instruções ao final que movam
 o bloco duplicado de traços para a extremidade esquerda da fita.  A máquina
-em \olref{fig:mover} faz exatamente esta última parte: iniciada em uma fita
+na \olref{fig:mover} faz exatamente esta última parte: iniciada em uma fita
 composta de um bloco de~$\TMblank$ seguido de um bloco
-de~$\TMstroke$ (e com a cabeça posicionada em qualquer lugar do bloco
+de~$\TMstroke$ (e com o cabeçote posicionado em qualquer lugar do bloco
 de~$\TMblank$), ela apaga os $\TMstroke$ um a um e os escreve
 no início da fita. Para conseguir saber quando ela
 termina, primeiro marca o fim do bloco de $\TMstroke$ com
 um símbolo~$\TMendtape$, que é apagado ao final. Começamos a
 numerar os estados em~$q_6$, de modo que possam ser adicionados à máquina
 duplicadora. Tudo de que você precisará é uma instrução adicional $\delta(q_0,
-\TMblank) = \tuple{q_6,\TMblank,\TMstay}$, isto é, uma seta de~$q_0$
+\TMblank) = \tuple{q_6,\TMblank,\TMstay}$, i.e., uma seta de~$q_0$
 para~$q_6$ rotulada~$\TMtrans{\TMblank}{\TMblank}{\TMstay}$. (Há
 um problema sutil: a máquina resultante não funciona para a
 entrada~$x=0$. Deixaremos isso como exercício.)
@@ -185,11 +185,11 @@ entrada~$x=0$. Deixaremos isso como exercício.)
 \end{ex}
 
 \begin{prob}
-Em \olref[tur][mac][una]{ex:mover} descrevemos uma máquina composta
-de uma combinação da máquina duplicadora de
-\olref[tur][mac][una]{fig:doubler-disc} e da máquina movedora de
+No \olref[tur][mac][una]{ex:mover} descrevemos uma máquina composta
+de uma combinação da máquina duplicadora da
+\olref[tur][mac][una]{fig:doubler-disc} e da máquina movedora da
 \olref[tur][mac][una]{fig:mover}. O que acontece se você inicia essa
-máquina combinada com a entrada~$x=0$, isto é, em uma fita vazia?  Como você
+máquina combinada na entrada~$x=0$, i.e., em uma fita vazia?  Como você
 corrigiria a máquina de modo que, nesse caso, ela parasse com
 saída~$2x=0$? (Você deve conseguir fazer isso adicionando um estado e
 uma transição.)
@@ -220,14 +220,14 @@ $\TMstroke$ separadas por um $\TMblank$. Você pode usar símbolos
 adicionais no alfabeto da máquina.
 
 A função $\min$ seleciona o menor valor entre seus argumentos, de modo que
-$\min(3,5)=3$, $\min(20,16)=16$, e $\min(4,4)=4$, e assim por diante.
+$\min(3,5)=3$, $\min(20,16)=16$ e $\min(4,4)=4$, e assim por diante.
 \end{prob}
 
 \begin{defn}
   Uma máquina de Turing~$M$ computa a função parcial $f\colon \Nat^k
   \pto \Nat$ sse, 
   \begin{enumerate}
-    \item $M$ para com a entrada $\TMstroke^{n_1}\concat\TMblank\concat
+    \item $M$ para na entrada $\TMstroke^{n_1}\concat\TMblank\concat
     \dots \concat\TMblank\concat\TMstroke^{n_k}$ produzindo a saída $\TMstroke^{m}$ se $f(n_1, \dots, n_k) = m$.
     \item $M$ não para de modo algum, ou para com uma saída que não é um
     único bloco de~$\TMstroke$ se $f(n_1, \dots, n_k)$ é indefinida.

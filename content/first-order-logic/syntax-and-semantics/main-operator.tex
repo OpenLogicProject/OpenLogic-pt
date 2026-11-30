@@ -49,7 +49,7 @@ definido como segue:
 \end{enumerate}
 \end{defn}
 
-Em cada caso, pretendemos a \emph{ocorrência} específica indicada do
+Em cada caso, temos em vista a \emph{ocorrência} específica indicada do
 !!{main operator} na fórmula. Por exemplo, como a fórmula
 $((!D \lif !E) \lif (!E \lif !D))$ é da forma $(!B \lif !C)$ onde
 $!B$ é $(!D \lif !E)$ e $!C$ é $(!E \lif !D)$, a segunda
@@ -59,7 +59,7 @@ ocorrência de $\lif$ é o !!{main operator}.
 Esta é uma definição \emph{recursiva} de uma função que mapeia todas as
 !!{formula}s não atômicas para sua ocorrência de !!{main operator}. Por causa
 da maneira como as !!{formula}s são definidas indutivamente, toda
-!!{formula}~$!A$ satisfaz um dos casos em \olref{def:main-op}.
+!!{formula}~$!A$ satisfaz um dos casos na \olref{def:main-op}.
 Isso garante que, para cada !!{formula}~$!A$ não atômica, existe um !!{main
   operator}. Como cada !!{formula} satisfaz apenas uma dessas
 condições, e como as !!{formula}s menores a partir das quais $!A$ é
@@ -68,18 +68,17 @@ construída são determinadas de forma única em cada caso, a ocorrência de
 função.
 \end{explain}
 
-Chamamos as !!{formula}s pelos nomes em \olref{tab:main-op} dependendo de
-qual símbolo é seu !!{main operator}.%
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+Chamamos as !!{formula}s pelos nomes na \olref{tab:main-op} dependendo de
+qual símbolo é seu !!{main operator}.\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
 { Lembre-se, no entanto, de que os operadores definidos não aparecem oficialmente em
 !!{formula}s. Eles são apenas abreviações, então oficialmente não podem
 ser o operador principal de uma fórmula. Em provas sobre todas as !!{formula}s,
-eles, portanto, não precisam ser tratados separadamente.}
+eles, portanto, não precisam ser tratados separadamente.}{}
 
 \begin{table}[!h]
 \centering
 \begin{tabular}{c | c | c}
-!!^{main operator} & Tipo de !!{formula} & Exemplo\\
+\parbox[b]{4.5em}{\centering !!^{main operator}} & Tipo de !!{formula} & Exemplo\\
 \hline
 nenhum & (!!{formula}) atômica &
 \iftag{prvFalse}{$\lfalse$,}{}
@@ -87,9 +86,9 @@ nenhum & (!!{formula}) atômica &
 $\Atom{R}{t_1, \dots, t_n}$,
 $\eq[t_1][t_2]$\\
 $\lnot$ & negação & $\lnot !A$ \\
-$\land$ & conjunção & $(!A \land !B$) \\
-$\lor$ & disjunção & $(!A \lor !B$) \\
-$\lif$ & !!{conditional} & $(!A \lif !B$) \\
+$\land$ & conjunção & $(!A \land !B)$ \\
+$\lor$ & disjunção & $(!A \lor !B)$ \\
+$\lif$ & !!{conditional} & $(!A \lif !B)$ \\
 $\liff$ & !!{biconditional} & $(!A \liff !B)$ \\
 $\lforall[][]$ & (!!{formula}) universal & $\lforall[x][!A]$ \\
 $\lexists[][]$ & (!!{formula}) existencial & $\lexists[x][!A]$

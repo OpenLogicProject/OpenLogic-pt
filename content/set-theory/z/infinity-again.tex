@@ -5,12 +5,12 @@
 \olfileid[pt]{sth}{z}{infinity-again}	
 \olsection{Infinito}
 
-Já temos axiomas suficientes para garantir que há infinitamente muitos
-conjuntos (se é que existe algum). De fato, suponhamos que algum conjunto existe; então
-$\emptyset$ existe (por \olref[sth][z][sep]{prop:emptyexists}). Agora, para
-qualquer conjunto~$x$, o conjunto $x \cup \{x\}$ existe por
-\olref[sth][z][pairs]{prop:pairsconsequences}. Logo, aplicando isto algumas
-vezes, obtemos conjuntos como se segue:
+Já temos axiomas suficientes para garantir que há infinitos
+conjuntos (se é que há algum). Pois suponha que algum conjunto existe, e portanto
+$\emptyset$ existe (pela \olref[sth][z][sep]{prop:emptyexists}). Agora, para
+qualquer conjunto~$x$, o conjunto $x \cup \{x\}$ existe pela
+\olref[sth][z][pairs]{prop:pairsconsequences}. Assim, aplicando isso algumas
+vezes, obteremos conjuntos como os seguintes:
 \begin{enumerate}
 	\item[0.] $\emptyset$ %& $0$ & stage $0$\\
 	\item[1.] $ \{\emptyset\}$ %& $1$ & stage $1$\\
@@ -18,21 +18,21 @@ vezes, obtemos conjuntos como se segue:
 	\item[3.] $\{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}$ %&$3$ & stage $3$\\
 	\item[4.] $\{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}, \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}\}$% & $4$ & stage $4$ 
 \end{enumerate}
-e podemos verificar que cada um destes conjuntos é distinto. 
+e podemos verificar que cada um desses conjuntos é distinto dos demais.
 
-Começamos a numeração em $0$, por várias razões. Mas uma delas é esta. Não é
-difícil verificar que o conjunto que rotulamos ``$n$'' tem exatamente $n$ membros e que (intuitivamente) se forma no $n$-ésimo estágio. 
+Começamos a numeração a partir de $0$, por algumas razões. Mas uma delas é esta. Não é
+tão difícil verificar que o conjunto que rotulamos ``$n$'' tem exatamente $n$ membros, e (intuitivamente) é formado no $n$-ésimo estágio.
 
-Contudo. Isto nos dá \emph{infinitamente muitos} conjuntos, mas não
-garante que exista um conjunto \emph{infinito}, isto é, um conjunto com
-infinitamente muitos membros. E isto importa deveras: a menos que encontremos um
-conjunto infinito de Dedekind, não podemos construir uma álgebra de Dedekind. Mas
-queremos uma álgebra de Dedekind, para a podermos tratar como o conjunto dos
-números naturais. (Compare-se com
+Mas. Isso nos dá \emph{infinitos} conjuntos, mas não
+garante que haja um \emph{conjunto infinito}, i.e., um conjunto com
+infinitos membros. E isso realmente importa: a menos que possamos encontrar um
+conjunto infinito (de Dedekind), não podemos construir uma álgebra de Dedekind. Mas
+queremos uma álgebra de Dedekind, para que possamos tratá-la como o conjunto dos
+números naturais. (Compare com a
 \olref[sfr][infinite][dedekindsproof]{sec}.)
 
-Importa que os axiomas que estabelecemos até aqui \emph{não}
-garantem a existência de nenhum conjunto infinito. Por isso temos de enunciar um
+É importante notar que os axiomas que estabelecemos até agora \emph{não}
+garantem a existência de nenhum conjunto infinito. Assim, temos que estabelecer um
 novo axioma:
 
 \begin{axiom}[Infinito]
@@ -44,24 +44,24 @@ Existe um conjunto, $I$, tal que $\emptyset \in I$ e $x \cup \{x\} \in I$ sempre
 \end{axiom}
 
 É fácil ver que o conjunto $I$ que nos é dado pelo Axioma do
-Infinito é infinito de Dedekind. O seu elemento distinguido é
+Infinito é infinito de Dedekind. Seu elemento distinguido é
 $\emptyset$, e a injeção em $I$ é dada por $s(x) = x\cup
-\{x\}$. Agora,
+\{x\}$. Ora, o
 \olref[sfr][infinite][dedekind]{thm:DedekindInfiniteAlgebra} mostrou
 como extrair uma álgebra de Dedekind de um conjunto infinito de Dedekind; e
-trataremos isso como o nosso conjunto de números naturais. Mais precisamente:
+a trataremos como nosso conjunto de números naturais. Mais precisamente:
 \begin{defn}\ollabel{defnomega}
 Seja $I$ qualquer conjunto que nos seja dado pelo Axioma do Infinito. Seja $s$
 a função $s(x) = x \cup \{x\}$. Seja $\omega =
-\closureofunder{s}{\emptyset}$. Chamamos \emph{números naturais} aos membros de $\omega$,
-e dizemos que $n$ é o resultado de $n$ aplicações de $s$ a $\emptyset$.
+\closureofunder{s}{\emptyset}$. Chamamos os membros de $\omega$ de
+\emph{números naturais}, e dizemos que $n$ é o resultado de $n$ aplicações de $s$ a $\emptyset$.
 \end{defn}
 
-Pode agora voltar atrás e verificar que o conjunto rotulado ``$n$'', há uns
-parágrafos, será tratado \emph{como} o número $n$. 
+Você pode agora olhar para trás e verificar que o conjunto rotulado ``$n$'', alguns
+parágrafos antes, será tratado \emph{como} o número $n$.
 
-Discutiremos o significado desta estipulação na
-\olref[sth][z][nat]{sec}. Por ora, permite-nos provar um
+Discutiremos o significado dessa estipulação na
+\olref[sth][z][nat]{sec}. Por ora, ela nos permite provar um
 resultado intuitivo:
 
 \begin{prop}\ollabel{naturalnumbersarentinfinite}
@@ -69,20 +69,20 @@ Nenhum número natural é infinito de Dedekind.
 \end{prop}
 
 \begin{proof}
-A prova é por indução, isto é,
+A prova é por indução, i.e., o
 \olref[sfr][infinite][induction]{thm:dedinfiniteinduction}. Claramente $0
-= \emptyset$ não é infinito de Dedekind. Para o passo indutivo, estabeleceremos a contrapositiva: se (absurdamente) $s(n)$ for infinito de
-Dedekind, então $n$ é infinito de Dedekind. 
+= \emptyset$ não é infinito de Dedekind. Para o passo de indução, estabeleceremos a contrapositiva: se (absurdamente) $s(n)$ é infinito de
+Dedekind, então $n$ é infinito de Dedekind.
 
-Suponhamos, pois, que $s(n)$ é infinito de Dedekind, isto é, que existe alguma
+Então suponha que $s(n)$ é infinito de Dedekind, i.e., há alguma
 !!{injection} $f$ com $\ran{f}\subsetneq \dom{f} = s(n) = n \cup
-\{n\}$. Há dois casos a considerar. 
+\{n\}$. Há dois casos a considerar.
 
 \emph{Caso 1: $n \notin \ran{f}$.} Então $\ran{f} \subseteq n$, e $f(n) \in n$. Seja $g = \funrestrictionto{f}{n}$; agora $\ran{g} =
 \ran{f} \setminus \{f(n)\} \subsetneq n = \dom{g}$. Logo $n$ é
 infinito de Dedekind. 
 
-\emph{Caso 2: $n \in \ran{f}$.} Fixemos $m \in \dom{f} \setminus \ran{f}$, e definamos uma função $h$ com domínio $s(n) = n \cup \{n\}$:
+\emph{Caso 2: $n \in \ran{f}$.} Fixe $m \in \dom{f} \setminus \ran{f}$, e defina uma função $h$ com domínio $s(n) = n \cup \{n\}$:
 \[
 h(x) = 
 	\begin{cases}
@@ -90,44 +90,44 @@ h(x) =
 		m & \text{se }f(x)=n
 	\end{cases}
 \]
-Assim $h$ e $f$ coincidem em toda a parte, exceto que $h(f^{-1}(n)) = m
-\neq n = f(f^{-1}(n))$. Uma vez que $f$ é !!a{injection}, $n \notin
-\ran{h}$; e $\ran{h} \subsetneq \dom{h} = s(n)$. Logo $n$ é
-infinito de Dedekind, pelo argumento do Caso~1.
+Assim, $h$ e $f$ coincidem em toda parte, exceto que $h(f^{-1}(n)) = m
+\neq n = f(f^{-1}(n))$. Como $f$ é !!a{injection}, $n \notin
+\ran{h}$; e $\ran{h} \subsetneq \dom{h} = s(n)$. Agora $n$ é
+infinito de Dedekind, usando o argumento do Caso 1.
 \end{proof}
 
-A questão que permanece é como poderíamos \emph{justificar} o Axioma
-do Infinito. A resposta curta é que precisaremos de acrescentar outro
-princípio à história que vamos contando. Esse princípio é o
+Permanece, porém, a questão de como poderíamos \emph{justificar} o Axioma
+do Infinito. A resposta curta é que precisaremos acrescentar outro
+princípio à história que vimos contando. Esse princípio é o
 seguinte:
 \begin{enumerate}
-	\item[] \stagesinf. Há um estágio infinito. Isto é, há um estágio que (a) não é o primeiro estágio, e que (b) tem alguns estágios antes de si, mas que (c) não tem predecessor imediato.
+	\item[] \stagesinf. Há um estágio infinito. Isto é, há um estágio que (a) não é o primeiro estágio, e que (b) tem alguns estágios antes dele, mas que (c) não tem predecessor imediato.
 \end{enumerate}
-O Axioma do Infinito segue-se diretamente deste princípio.
-Sabemos que o número natural $n$ se forma no estágio $n$. Logo o conjunto
-$\omega$ forma-se no primeiro estágio infinito. E o próprio $\omega$
-testemunha o Axioma do Infinito. 
+O Axioma do Infinito segue-se diretamente desse princípio.
+Sabemos que o número natural $n$ é formado no estágio $n$. Logo, o conjunto
+$\omega$ é formado no primeiro estágio infinito. E o próprio $\omega$
+testemunha o Axioma do Infinito.
 
-Isto, porém, apenas nos leva de volta à questão de como justificar
-\stagesinf. Tal como \stagessucc, não fazia parte explícita
-da história que contamos sobre a hierarquia cumulativa iterativa. Mas
-mais do que isso: nada na própria ideia de uma hierarquia iterativa, em
-que os conjuntos se formam estágio a estágio, nos obriga a pensar que o
+Isso, porém, simplesmente nos empurra de volta à questão de como poderíamos
+justificar \stagesinf. Assim como \stagessucc, ele não era uma parte explícita
+da história que contamos sobre a hierarquia cumulativo-iterativa. Mas
+mais do que isso: nada na própria ideia de uma hierarquia iterativa, na
+qual os conjuntos são formados estágio por estágio, nos força a pensar que o
 processo envolve um estágio \emph{infinito}. Parece perfeitamente coerente
-pensar que os estágios estão ordenados como os números naturais. 
+pensar que os estágios são ordenados como os números naturais.
 
-Isto, contudo, levanta um problema óbvio. Na
+Isso, contudo, dá origem a um problema óbvio. Na
 \olref[sfr][infinite][dedekindsproof]{sec}, consideramos a
-``prova'' de Dedekind de que existe um conjunto infinito de Dedekind (de
-pensamentos). Isto poderá não lhe ter parecido muito satisfatório. Mas se
+``prova'' de Dedekind de que há um conjunto infinito de Dedekind (de
+pensamentos). Isso pode não lhe ter parecido muito satisfatório. Mas, se
 \stagesinf{} não nos é ``imposto'' pela concepção iterativa de
-conjunto (nem pelas ``leis do pensamento''), continuamos sem uma
-justificação intrínseca para a afirmação de que existe um conjunto infinito de
+conjunto (ou pelas ``leis do pensamento''), então ainda ficamos sem uma
+justificação intrínseca para a alegação\ntrad{alegacao} de que há um conjunto infinito de
 Dedekind.
 
-Há muito mais a dizer aqui, naturalmente. Mas esperamos que esteja agora
-num ponto em que possa começar a refletir sobre o que poderá \emph{custar}
-justificar um axioma (ou um princípio). No que se segue tomaremos simplesmente
-\stagesinf{} como concedido.
+Há muito mais a dizer aqui, é claro. Mas esperamos que você esteja agora
+em condições de começar a pensar sobre o que pode ser \emph{necessário}
+para justificar um axioma (ou princípio). No que se segue, simplesmente tomaremos
+\stagesinf{} como dado.
 
 \end{document}

@@ -22,15 +22,15 @@ indutivamente como segue:
   de $\indfrm$ são exatamente as de $!B$.}}{}
 
 \item \indcase{!A}{(!B \ast !C)}{as ocorrências livres de
-  !!{variable} de $\indfrm$ são as em $!B$
-  juntamente com as em~$!C$.}
+  !!{variable} de $\indfrm$ são as de $!B$
+  juntamente com as de~$!C$.}
 
 \tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{as ocorrências livres de !!{variable}
-  em $\indfrm$ são todas as em~$!B$ exceto as
+  em $\indfrm$ são todas as de~$!B$ exceto as
   ocorrências de~$x$.}}{}
 
 \tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{as ocorrências livres de !!{variable}
-  em $\indfrm$ são todas as em~$!B$ exceto as
+  em $\indfrm$ são todas as de~$!B$ exceto as
   ocorrências de~$x$.}}{}
 \end{enumerate}
 \end{defn}
@@ -41,8 +41,8 @@ não é livre.
 \end{defn}
 
 \begin{prob}
-Dê uma definição indutiva das ocorrências de variáveis ligadas nos
-moldes de \olref[fol][syn][fvs]{defn:free-occ}.
+Dê uma definição indutiva das ocorrências ligadas de variáveis nos
+moldes da \olref[fol][syn][fvs]{defn:free-occ}.
 \end{prob}
 
 \begin{defn}[Escopo]
@@ -83,10 +83,10 @@ Agora podemos ver como isso poderia funcionar em uma
   v_1][\underbrace{(\Atom{\Obj A^2_1}{\Obj v_0, \Obj v_1} \lor \lforall[\Obj v_0][\overbrace{\lnot \Atom{\Obj A^1_1}{\Obj v_0}}^{!D}])}_{!C}]
 \]
 $!B$ é o escopo do primeiro $\lforall[\Obj v_0]$, $!C$ é o escopo
-de $\lexists[\Obj v_1]$, e $!D$ é o escopo do segundo
+de $\lexists[\Obj v_1]$ e $!D$ é o escopo do segundo
 $\lforall[\Obj v_0]$.  O primeiro $\lforall[\Obj v_0]$ liga as
 ocorrências de $\Obj v_0$ em~$!B$, $\lexists[\Obj v_1]$ liga a ocorrência
-de $\Obj v_1$ em $!C$, e o segundo $\lforall[\Obj v_0]$ liga a
+de $\Obj v_1$ em $!C$ e o segundo $\lforall[\Obj v_0]$ liga a
 ocorrência de $\Obj v_0$ em~$!D$.  A primeira ocorrência de $\Obj v_1$
 e a quarta ocorrência de $\Obj v_0$ são livres em~$!A$. A última
 ocorrência de $\Obj v_0$ é livre em $!D$, mas ligada em $!C$ e~$!A$.
