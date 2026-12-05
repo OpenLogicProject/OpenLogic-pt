@@ -24,13 +24,16 @@
 %   seguinte; ou, com a página quase cheia, muda de página logo depois do
 %   título, que fica sozinho no fundo.
 %   \olphotolines{ficheiro}{n}, escrito antes da seção, diz que a
-%   fotografia ocupa exatamente n linhas estreitas: fica na página em que
+%   fotografia ocupa n linhas estreitas: fica na página em que
 %   a seção começa desde que caibam o título e essas n linhas; se não
 %   couberem, a seção começa na página seguinte. A fotografia sobe
 %   \intextsep (fica à altura que tem no cimo de uma página), para a
 %   legenda acabar dentro das n linhas. (3.9\baselineskip: o título de
-%   seção com os seus espaços.) As condições são as de \olphoto: sem
-%   fotografia, o comando não faz nada.
+%   seção com os seus espaços.) Num documento com entrelinha menor, em
+%   que a fotografia e a legenda não caibam em n linhas, as linhas
+%   estreitas são as necessárias para a linha seguinte não tocar na
+%   legenda. As condições são as de \olphoto: sem fotografia, o comando
+%   não faz nada.
 \let\olpt@photolines\@empty
 \newcommand*{\olphotolines}[2]{%
   \iftag{olphotos}{%
@@ -40,8 +43,13 @@
 \AddToHook{env/wrapfigure/after}{%
   \ifx\olpt@photolines\@empty\else
     \global\setbox\WF@box\vtop{\vskip-\intextsep\unvbox\WF@box}%
-    \global\WF@size=\olpt@photolines\baselineskip
-    \xdef\WF@wli{\olpt@photolines}%
+    \@tempdima=\dimexpr\dp\WF@box+\ht\strutbox+\baselineskip-1sp\relax
+    \@tempcnta=\@tempdima \divide\@tempcnta\baselineskip
+    \ifnum\@tempcnta<\olpt@photolines\relax
+      \@tempcnta=\olpt@photolines\relax
+    \fi
+    \global\WF@size=\@tempcnta\baselineskip
+    \xdef\WF@wli{\the\@tempcnta}%
     \global\let\olpt@photolines\@empty
   \fi}
 
