@@ -255,24 +255,35 @@
 \RenewDocumentCommand \ran { m } {\operatorname{Im}(#1)}
 
 % ----------------------------------------------------------------------
-% Referências cruzadas (cleveref)
+% Referências cruzadas
 % ----------------------------------------------------------------------
 
-% Seções, capítulos, partes, apêndices e problemas com maiúscula também
-% a meio de frase, como no inglês; as formas dos ambientes (Teorema,
-% Definição, ...) estão em open-logic-locale.sty.
-\AtBeginDocument{%
-  \crefname{section}{Seção}{Seções}%
-  \Crefname{section}{Seção}{Seções}%
-  \crefname{chapter}{Capítulo}{Capítulos}%
-  \Crefname{chapter}{Capítulo}{Capítulos}%
-  \crefname{part}{Parte}{Partes}%
-  \Crefname{part}{Parte}{Partes}%
-  \crefname{appendix}{Apêndice}{Apêndices}%
-  \Crefname{appendix}{Apêndice}{Apêndices}%
-  \crefname{prob}{Problema}{Problemas}%
-  \Crefname{prob}{Problema}{Problemas}%
-}
+% Os nomes que as referências imprimem (Seção, Capítulo, Parte,
+% Apêndice, Problema, Teorema, Definição, ...), sempre com maiúscula,
+% estão em open-logic-locale.sty. Aqui fica o que tem de vir depois de
+% sty/open-logic-referencing.sty.
+
+% - Equações: «Eq. (4.2)», «Eqs. (4.2) e (4.3)». O ficheiro
+%   sty/open-logic-referencing.sty deixa o tipo `equation` sem nome; a
+%   prosa desta edição conta com ele («pela Eq. (4.2)»).
+\zcRefTypeSetup{equation}{
+  Name-sg = Eq.,
+  name-sg = Eq.,
+  Name-pl = Eqs.,
+  name-pl = Eqs.}
+
+% - Seções dos apêndices: «Seção A.1», e não «Apêndice A.1». Depois de
+%   \appendix, o zref-clever dá o tipo `appendix` aos capítulos e também
+%   às seções; aqui as seções voltam ao tipo `section`. (O zref-clever
+%   faz a troca no gancho cmd/appendix/before; esta vem depois, em
+%   cmd/appendix/after.)
+\AddToHook{cmd/appendix/after}{%
+  \zcsetup{countertype = {
+    section = section,
+    subsection = section,
+    subsubsection = section,
+    paragraph = paragraph,
+    subparagraph = paragraph}}}
 
 % - \tagrefs imprime uma ou várias referências, conforme as tags ativas
 %   («Proposição 6.3» ou «Proposições 6.3 e 7.4»); o artigo que as precede
