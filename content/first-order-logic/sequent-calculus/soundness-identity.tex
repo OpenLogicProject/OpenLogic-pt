@@ -25,10 +25,10 @@ Suponha que a última inferência em !!a{derivation} seja $\eq$. Então a premis
 é $\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_2)$. Considere
 !!a{structure}~$\Struct M$. Precisamos mostrar que a conclusão é
 válida, i.e., se $\Sat{M}{\eq[t_1][t_2]}$ e $\Sat{M}{\Gamma}$, então
-ou $\Sat{M}{!C}$ para algum $!C \in \Delta$ ou $\Sat{M}{!A(t_2)}$.
+ou $\Sat{M}{!C}$ para alguma $!C \in \Delta$ ou $\Sat{M}{!A(t_2)}$.
 
 Pela hipótese de indução, a premissa é válida. Isso significa que, se
-$\Sat{M}{\eq[t_1][t_2]}$ e $\Sat{M}{\Gamma}$, então ou (a) para algum $!C
+$\Sat{M}{\eq[t_1][t_2]}$ e $\Sat{M}{\Gamma}$, então ou (a) para alguma $!C
 \in \Delta$, $\Sat{M}{!C}$, ou (b) $\Sat{M}{!A(t_1)}$. No caso (a),
 terminamos. Considere o caso (b).  Seja $s$ uma atribuição de variáveis com
 $s(x) = \Value{t_1}{M}$.  Pela \olref[syn][ass]{prop:sentence-sat-true},

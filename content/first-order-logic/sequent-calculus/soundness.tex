@@ -42,8 +42,8 @@ desse resultado.
 \iftag{FOL}{!!^a{structure}~$\Struct
   M$}{!!^a{valuation}~$\pAssign{v}$} \emph{satisfaz} um sequente
 $\Gamma \Sequent \Delta$ sse ou
-$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ para algum $!A \in \Gamma$ ou
-$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para algum $!A \in \Delta$.
+$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ para alguma $!A \in \Gamma$ ou
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para alguma $!A \in \Delta$.
 
 Um sequente é \emph{válido} sse toda \iftag{FOL}{!!{structure}~$\Struct
   M$}{!!{valuation}~$\pAssign{v}$} o satisfaz.
@@ -90,16 +90,16 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   Pela hipótese de indução, $\Gamma \Sequent \Delta$ é válido, i.e.,
   para toda
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
-  ou há algum $!C \in \Gamma$ tal que
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ ou há algum $!C \in
+  ou há alguma $!C \in \Gamma$ tal que
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ ou há alguma $!C \in
   \Delta$ tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.
   
-  Se $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum $!C \in \Gamma$,
+  Se $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$,
   então $!C \in \Theta$ também, já que $\Theta = !A, \Gamma$, e assim
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum $!C \in \Theta$.
-  Analogamente, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Theta$.
+  Analogamente, se $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in
   \Delta$, como $!C \in \Xi$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para
-  algum $!C \in \Xi$. Consequentemente, $\Theta \Sequent \Xi$ é válido.
+  alguma $!C \in \Xi$. Consequentemente, $\Theta \Sequent \Xi$ é válido.
 \item A última inferência é \LeftR{\lnot}: Então a premissa da última
   inferência é $\Gamma \Sequent \Delta, !A$ e a conclusão é
   $\lnot !A, \Gamma \Sequent \Delta$, i.e., a !!{derivation} termina em
@@ -113,8 +113,8 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
 
   A hipótese de indução nos diz que $\Gamma \Sequent \Delta, !A$
   é válido, i.e., para toda \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
-  ou (a) para algum $!C \in \Gamma$,
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, ou (b) para algum $!C \in
+  ou (a) para alguma $!C \in \Gamma$,
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, ou (b) para alguma $!C \in
   \Delta$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, ou (c)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Queremos mostrar que $\Theta
   \Sequent \Xi$ também é válido.  Seja \iftag{FOL}{$\Struct{M}$
@@ -143,8 +143,8 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     M$}{!!a{valuation}~$\pAssign{v}$}.  Como, pela hipótese de indução,
   $!A, \Gamma \Sequent \Delta$ é válido, (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum $!C \in \Gamma$, ou
-  (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in \Delta$.
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$, ou
+  (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in \Delta$.
   No caso (a), $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \land !B}$, então
   há $!C \in \Theta$ (a saber, $!A \land !B$) tal que
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$.  No caso (b), há $!C
@@ -170,8 +170,8 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
   Como $\Gamma \Sequent \Delta, !A$ é válido, (a)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum $!C \in \Gamma$, ou
-  (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in \Delta$.
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$, ou
+  (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in \Delta$.
   No caso (a), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$.  No caso
   (b), há $!C \in \Gamma$ tal que
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$.  No caso (c), há $!C
@@ -194,13 +194,13 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \Gamma \Sequent \Delta, !B$ é válido, ao menos um dos seguintes
   casos ocorre: (a)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$,
   (b)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$,
-  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para algum~$!C \in \Gamma$, ou
-  (d)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para algum $!C \in \Delta$.
+  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma~$!C \in \Gamma$, ou
+  (d)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in \Delta$.
   Nos casos (a) e~(b), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$
-  e assim há um $!C \in \Delta, !A \lif !B$ tal que
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  No caso~(c), para algum $!C \in
+  e assim há uma $!C \in \Delta, !A \lif !B$ tal que
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  No caso~(c), para alguma $!C \in
   \Gamma$, $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. No caso~(d), para
-  algum $!C \in \Delta$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  Em cada
+  alguma $!C \in \Delta$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.  Em cada
   caso, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz $\Gamma
   \Sequent \Delta, !A \lif !B$, i.e., $\Theta \Sequent
   \Xi$.  Como
@@ -217,8 +217,8 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   Queremos mostrar que a conclusão $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ é válida.  Considere !!a{structure}~$\Struct M$.
   Como a premissa $!A(t), \Gamma \Sequent \Delta$ é válida,
-  (a)~$\Sat/{M}{!A(t)}$, (b)~$\Sat/{M}{!C}$ para algum $!C \in \Gamma$,
-  ou (c)~$\Sat{M}{!C}$ para algum $!C \in \Delta$.  No caso~(a), pela
+  (a)~$\Sat/{M}{!A(t)}$, (b)~$\Sat/{M}{!C}$ para alguma $!C \in \Gamma$,
+  ou (c)~$\Sat{M}{!C}$ para alguma $!C \in \Delta$.  No caso~(a), pela
   \olref[syn][sem]{prop:quant-terms}, se
   $\Sat{M}{\lforall[x][!A(x)]}$, então $\Sat{M}{!A(t)}$. Como
   $\Sat/{M}{!A(t)}$, $\Sat/{M}{\lforall[x][!A(x)]}$. Nos casos (b)
@@ -240,12 +240,12 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   a premissa da última inferência é válida.  Temos de mostrar que
   a conclusão também é válida, i.e., que para qualquer
   !!{structure}~$\Struct M$, (a)~$\Sat{M}{\lforall[x][!A(x)]}$,
-  (b)~$\Sat/{M}{!C}$ para algum $!C \in \Gamma$, ou (c)~$\Sat{M}{!C}$ para
-  algum $!C \in \Delta$.
+  (b)~$\Sat/{M}{!C}$ para alguma $!C \in \Gamma$, ou (c)~$\Sat{M}{!C}$ para
+  alguma $!C \in \Delta$.
 
   Suponha que $\Struct{M}$ seja !!a{structure} arbitrária. Se (b) ou~(c)
-  vale, terminamos, então suponha que nenhuma valha: para todo $!C \in
-  \Gamma$, $\Sat{M}{!C}$, e para todo $!C \in \Delta$,
+  vale, terminamos, então suponha que nenhuma valha: para toda $!C \in
+  \Gamma$, $\Sat{M}{!C}$, e para toda $!C \in \Delta$,
   $\Sat/{M}{!C}$. Temos de mostrar que (a)~vale, i.e.,
   $\Sat{M}{\lforall[x][!A(x)]}$.  Pela
   \olref[syn][ass]{prop:sat-quant}, basta mostrar que
@@ -378,7 +378,7 @@ $\Gamma_0 \Sequent \quad$ é válido.  Em outras palavras, para toda
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
 há $!C \in \Gamma_0$ tal que
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, e como $\Gamma_0
-\subseteq \Gamma$, esse $!C$ também está em~$\Gamma$.  Assim, nenhuma
+\subseteq \Gamma$, essa $!C$ também está em~$\Gamma$.  Assim, nenhuma
 \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} satisfaz~$\Gamma$, e
 $\Gamma$ não é satisfatível.
 \end{proof}
