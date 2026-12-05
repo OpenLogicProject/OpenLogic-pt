@@ -14,7 +14,7 @@
 \emph{!!{propositional
     variable}s}\iftag{prvFalse}{\iftag{prvTrue}{,}{ e} da constante
   proposicional~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{
-    e}{} da constante proposicional~$\ltrue$}{} usando \emph{conectivos
+    e}{ e} da constante proposicional~$\ltrue$}{} usando \emph{conectivos
   lógicos}.
 
 \begin{enumerate}
@@ -44,9 +44,9 @@ seguintes símbolos \emph{definidos}:
   \iftag{defIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (!!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
-  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}}{}.
+  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 Um símbolo definido não faz parte oficialmente da linguagem, mas é
 introduzido como uma abreviação informal: ele nos permite abreviar
@@ -130,12 +130,12 @@ Ao escrever uma fórmula $(!B \ast !C)$ construída a partir de $!B$,
 $!C$ usando um conectivo de dois lugares~$\ast$, frequentemente omitiremos
 o par de parênteses mais externo e escreveremos simplesmente~$!B \ast !C$.
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 As fórmulas construídas usando os operadores definidos devem ser
 entendidas como segue:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$ abrevia
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$ para alguma

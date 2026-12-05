@@ -258,7 +258,7 @@ de $\delta$ e~$!A$.
   sub!!{derivation}s termina em uma inferência correta. Assim,
   $\fn{Deriv}(d)$ sse
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
+  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}.
   \]
 \end{proof}
 
@@ -326,7 +326,6 @@ de $\delta$ e~$!A$.
   dedução natural, é recursiva primitiva. Assim, podemos definir
   $\Prf[\Gamma](x, y)$ por
   \begin{align*}
-    \Prf[\Gamma](x, y) \defiff {}
     & \fn{Deriv}(x) \land \fn{EndFmla}(x) = y \land {} \\
     & \bforall{z < x}{(\fn{OpenAssum}(z, x) \lif R_\Gamma(z))}.
   \end{align*}
