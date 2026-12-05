@@ -64,10 +64,10 @@ mostrar o seguinte:
 \item Se $\Gamma^* \Proves \eq[t][t']$ e $\Gamma^* \Proves
   \eq[t'][t'']$, então $\Gamma^* \Proves \eq[t][t'']$.
 \item Se $\Gamma^* \Proves \eq[t][t']$, então
-\[
-\Gamma^* \Proves
-\eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
-\]
+\begin{align*}
+\Gamma^* \Proves {} & \Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n} \eq {} \\
+& \Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}
+\end{align*}
 para todo !!{function}~$f$ de $n$ lugares e termos fechados $t_1$, \dots,
 $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$.
 \item Se $\Gamma^* \Proves \eq[t][t']$ e

@@ -60,8 +60,8 @@ $l_2$, $l_3$) seria codificada por $\tuple{2,
     definir $\fn{hSubtreeSeq}$ por
     \begin{align*}
       \fn{hSubtreeSeq}(t, 0) & = \tuple{t} \\
-      \fn{hSubtreeSeq}(t, n+1) & = \fn{hSubtreeSeq}(t, n) \concat
-      h(\fn{hSubtreeSeq}(t, n)).
+      \fn{hSubtreeSeq}(t, n+1) & = \fn{hSubtreeSeq}(t, n) \concat {} \\
+      & \qquad h(\fn{hSubtreeSeq}(t, n)).
     \end{align*}
     O nível máximo das subárvores em uma árvore codificada por~$t$,
     i.e., a distância máxima entre a raiz e um nó folha, é limitado

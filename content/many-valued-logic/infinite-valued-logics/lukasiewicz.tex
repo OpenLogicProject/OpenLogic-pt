@@ -27,7 +27,8 @@
     \tf{\lnot}[\LogLuk](x) & = 1 - x\\
     \tf{\land}[\LogLuk](x,y) & = \min(x,y)\\
     \tf{\lor}[\LogLuk](x,y) & = \max(x,y)\\
-    \tf{\lif}[\LogLuk](x,y) & = \min(1,1-(x-y)) = \begin{cases}
+    \tf{\lif}[\LogLuk](x,y) & = \min(1,1-(x-y)) \\
+    & = \begin{cases}
       1 & \text{se } x \le y\\
       1-(x-y) & \text{caso contrário.}
     \end{cases}

@@ -122,8 +122,8 @@ recursivas primitivas.
   número de G\"odel da fórmula na linha~$j$:
   \begin{multline*}
     \fn{QR}_1(d, i) \defiff \bexists{j < i}{\bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}}
-    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
+        (d)_i}{\bexists{a < (d)_i}{}}}}
+    \\ \bexists{c < (d)_j}{(} \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
     \concat \Gn{)} \land {}\\
