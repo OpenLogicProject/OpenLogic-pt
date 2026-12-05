@@ -4,7 +4,7 @@
 [![Capa do livro](https://bd.openlogicproject.org/pt/bd.png)](https://bd.openlogicproject.org/pt/bd-screen.pdf)
 
 _Caixas e Diamantes: Uma Introdução Aberta à Lógica Modal_ é a
-**tradução e adaptação para o português (pt-BR), de Pedro Lima**, de
+**tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _Boxes and Diamonds: An Open Introduction to Modal Logic_, de Richard
 Zach: um livro-texto de lógica modal e de outras lógicas intensionais
 baseado no _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_.
@@ -86,7 +86,7 @@ O original inglês (e os PDFs públicos) está em
 
 _[Boxes and Diamonds](https://bd.openlogicproject.org/)_, de [Richard
 Zach](https://richardzach.org/), traduzido e adaptado para o português
-por Pedro Lima, está licenciado sob uma [Licença Creative Commons
+por Pedro Sá de Lima, está licenciado sob uma [Licença Creative Commons
 Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/).
 Baseia-se em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
 do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma

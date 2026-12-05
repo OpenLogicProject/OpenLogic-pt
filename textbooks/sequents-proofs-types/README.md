@@ -4,7 +4,7 @@
 [![Capa do livro](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/pt/sp.png)](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/pt/spt-screen.pdf)
 
 _Sequentes, Provas, Tipos: Uma Introdução Aberta à Teoria da Prova_ é a
-**tradução e adaptação para o português (pt-BR), de Pedro Lima**, de
+**tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _Sequents, Proofs, Types: An Open Introduction to Proof Theory_, de
 Richard Zach: um livro-texto de teoria da prova baseado no _[Open Logic
 Text](https://github.com/OpenLogicProject/OpenLogic/)_. Ainda é, em
@@ -84,7 +84,7 @@ O original inglês (e os PDFs públicos) está em
 
 _[Sequents, Proofs, Types](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)_,
 de [Richard Zach](https://richardzach.org/), traduzido e adaptado para o
-português por Pedro Lima, está licenciado sob uma [Licença Creative
+português por Pedro Sá de Lima, está licenciado sob uma [Licença Creative
 Commons Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/).
 Baseia-se em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
 do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma

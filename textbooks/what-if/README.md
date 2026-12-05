@@ -4,7 +4,7 @@
 [![Capa do livro](https://builds.openlogicproject.org/textbooks/what-if/pt/wi.png)](https://builds.openlogicproject.org/textbooks/what-if/pt/wi-screen.pdf)
 
 _E Se? Uma Introdução Aberta às Lógicas Não Clássicas_ é a
-**tradução e adaptação para o português (pt-BR), de Pedro Lima**, de
+**tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _What If? An Open Introduction to Non-Classical Logics_, de Audrey Yap e
 Richard Zach: um livro-texto de lógicas não clássicas baseado no
 _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_. É um
@@ -86,7 +86,7 @@ O original inglês (e os PDFs públicos) está em
 _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_, de
 [Audrey Yap](https://audreysh.wordpress.com/) e [Richard
 Zach](https://richardzach.org/), traduzido e adaptado para o português
-por Pedro Lima, está licenciado sob uma [Licença Creative Commons
+por Pedro Sá de Lima, está licenciado sob uma [Licença Creative Commons
 Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/).
 Baseia-se em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
 do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma

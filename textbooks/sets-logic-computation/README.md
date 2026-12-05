@@ -4,7 +4,7 @@
 [![Book Cover](https://slc.openlogicproject.org/pt/slc.png)](https://slc.openlogicproject.org/pt/slc-screen.pdf)
 
 _Conjuntos, Lógica, Computação_ is the Portuguese (pt-BR) **translation
-and adaptation, by Pedro Lima**, of _Sets, Logic, Computation_ by Richard
+and adaptation, by Pedro Sá de Lima**, of _Sets, Logic, Computation_ by Richard
 Zach — itself a remix of the _[Open Logic
 Text](https://github.com/OpenLogicProject/OpenLogic/)_. It is an
 introductory textbook on metalogic: naive set theory, first-order logic,
@@ -85,7 +85,7 @@ The English original (and public PDFs) are at
 [![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 _Sets, Logic, Computation_ by [Richard Zach](https://richardzach.org/),
-translated and adapted into Portuguese by Pedro Lima, is licensed under a
+translated and adapted into Portuguese by Pedro Sá de Lima, is licensed under a
 [Creative Commons Attribution 4.0 International
 License](https://creativecommons.org/licenses/by/4.0/). It is based on
 _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by
