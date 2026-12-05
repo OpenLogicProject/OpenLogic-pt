@@ -2,6 +2,9 @@
 
 all: bd-screen.pdf bd-print.pdf bd-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+bd-print-cover.pdf: bd-print.pdf
+
 print: bd-print.pdf
 
 %.pdf: %.tex FORCE_MAKE

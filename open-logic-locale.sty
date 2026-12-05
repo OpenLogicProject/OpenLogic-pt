@@ -144,6 +144,21 @@
       classe mudou: a entrada desta edição não foi acrescentada}}
 \fi
 
+% Capas de impressão: a largura da lombada depende do número de páginas.
+% \setOLPpagenumberfrom{<pdf>}{<n>} lê esse número do PDF de impressão do
+% livro, que por isso se compila antes da capa; se o PDF não existir (ou
+% se o motor não o souber ler), vale <n>.
+
+\newcommand*{\setOLPpagenumberfrom}[2]{%
+  \IfFileExists{#1}%
+    {\ifdefined\pdfximage
+       \pdfximage{#1}%
+       \edef\OLPpagenumber{\the\pdflastximagepages}%
+     \else
+       \setOLPpagenumber{#2}%
+     \fi}%
+    {\setOLPpagenumber{#2}}}
+
 \renewcommand*{\olacknowledgements}
   {O Projeto Open Logic gostaria de agradecer o generoso apoio do
   \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute for

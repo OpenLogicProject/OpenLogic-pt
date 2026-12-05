@@ -2,6 +2,9 @@
 
 all: il-screen.pdf il-print.pdf il-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+il-print-cover.pdf: il-print.pdf
+
 print: il-print.pdf
 
 %.pdf: %.tex FORCE_MAKE

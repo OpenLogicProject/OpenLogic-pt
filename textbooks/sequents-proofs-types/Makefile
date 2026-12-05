@@ -2,6 +2,9 @@
 
 all: spt-screen.pdf spt-print.pdf spt-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+spt-print-cover.pdf: spt-print.pdf
+
 print: spt-print.pdf
 
 %.pdf: %.tex FORCE_MAKE

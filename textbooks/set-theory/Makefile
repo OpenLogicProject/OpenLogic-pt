@@ -2,6 +2,9 @@
 
 all: settheory-screen.pdf settheory-print.pdf settheory-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+settheory-print-cover.pdf: settheory-print.pdf
+
 print: settheory-print.pdf
 
 %.pdf: %.tex FORCE_MAKE
