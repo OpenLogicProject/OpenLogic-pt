@@ -114,16 +114,16 @@ conjunto decidível (de fato, recursivo primitivo) de axiomas.
   de $!A_n \land \dots \land !A_n$ ($n+1$ cópias de $!A_n$), que
   é o $(n+1)$-ésimo elemento de $\Gamma$. $\Gamma$ é também decidível: para
   testar se $!A \in \Gamma$, determine se ela é da forma $!B \land
-  (!B \land \dots \land !B)\dots)$ e, em caso afirmativo, quantos conjuntandos\ntrad{conjuntando}
-  de~$!B$ ela contém. Seja $n$ esse número. Se $!A$ não é uma
+  (!B \land (\dots \land !B)\dots)$ e, em caso afirmativo, quantos conjuntandos\ntrad{conjuntando}
+  de~$!B$ ela contém. Seja $n+1$ esse número. Se $!A$ não é uma
   conjunção de conjuntandos idênticos, seja $n=0$ e $!B \ident !A$.
   Então $!A \in \Gamma$ sse $!B \ident !A_{n}$.
 
   Mais formalmente, podemos proceder como segue. Seja  $f(n) = \Gn{!A_n}$
   uma enumeração recursiva primitiva de~$\Th{T}$. Verifique que as
-  funções~$i$ e $b$ tais que $i(\Gn{A}) = n$ e $b(\Gn{A}) =
-  \Gn{B}$ são recursivas primitivas. $!A \in \Gamma$ sse $b(\Gn{A}) =
-  f(i(\Gn{A}))$. Esta última expressão define um predicado recursivo
+  funções~$i$ e $b$ tais que $i(\Gn{!A}) = n$ e $b(\Gn{!A}) =
+  \Gn{!B}$ são recursivas primitivas. $!A \in \Gamma$ sse $b(\Gn{!A}) =
+  f(i(\Gn{!A}))$. Esta última expressão define um predicado recursivo
   primitivo.
 \end{proof}
 

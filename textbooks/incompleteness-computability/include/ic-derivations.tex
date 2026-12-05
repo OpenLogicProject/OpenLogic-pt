@@ -110,11 +110,11 @@ $(b'+a) = \Obj 0$ e dos axiomas de~$\Th{Q}$. $Q_2$ diz que $\Obj 0$
 não pode ser o sucessor de nenhum número, de modo que uma maneira de fazer isso seria
 mostrar que $(b' + a)$ é igual ao sucessor de algum número.
 Como essa expressão é ela própria uma soma, os axiomas para a adição têm de
-entrar em jogo. Se $\eq[a][\Obj 0]$, $Q_5$ nos diria que $\eq[(b'
+entrar em jogo. Se $\eq[a][\Obj 0]$, $Q_4$ nos diria que $\eq[(b'
 + a)][b']$, i.e., $b' + a$ é o sucessor de algum número, a saber,
 de~$b$. Por outro lado, se $\eq[a][c']$ para algum $c$, então
 $\eq[(b'+a)][(b'+c')]$ por \Elim\eq, e $\eq[(b'+c')][(b'+c)']$
-por~$Q_6$. Assim, novamente, $b'+a$ é o sucessor de um número---neste
+por~$Q_5$. Assim, novamente, $b'+a$ é o sucessor de um número---neste
 caso, $b'+c$. Portanto, a estratégia é dividir a tarefa nesses dois
 casos. Também temos de verificar que $\Th{Q}$ prova que um desses
 casos vale, i.e., $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$,
@@ -122,7 +122,7 @@ mas isso segue diretamente de $Q_3$ por \Elim\lforall. Eis os
 dois casos:
 
 Caso 1: Provar $\lfalse$ a partir de $\eq[a][\Obj 0]$ e $\eq[(b'+a)][\Obj
-  0]$ (e dos axiomas $Q_2$, $Q_5$):
+  0]$ (e dos axiomas $Q_2$, $Q_4$):
 \begin{prooftree}\footnotesize
   \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
   \RightLabel{\Elim\lforall}
@@ -147,7 +147,7 @@ $\Obj 0 = (b' + \Obj 0)$ a partir de $(b' + \Obj 0) = \Obj 0$ por uma linha
 de inferência dupla.)
 
 Caso 2: Provar $\lfalse$ a partir de $\lexists[y][a = y']$ e
-$\eq[(b'+a)][\Obj 0]$ (e dos axiomas $Q_2$, $Q_6$). Primeiro mostramos como
+$\eq[(b'+a)][\Obj 0]$ (e dos axiomas $Q_2$, $Q_5$). Primeiro mostramos como
 derivar $\lfalse$ a partir de $\eq[a][c']$ e $\eq[(b'+a)][\Obj 0]$.
 \begin{prooftree}\footnotesize
   \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
@@ -157,7 +157,7 @@ derivar $\lfalse$ a partir de $\eq[a][c']$ e $\eq[(b'+a)][\Obj 0]$.
   \AxiomC{$(b'+a) = \Obj 0$}
   \RightLabel{\Elim=}
           \insertBetweenHyps{\hskip -.3em}
-  \BinaryInfC{$\Obj (b'+c') = \Obj 0$}
+  \BinaryInfC{$(b'+c') = \Obj 0$}
   \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
   \RightLabel{\Elim\lforall}
   \UnaryInfC{$\lforall[y][(b'+y') = (b'+y)']$}
@@ -187,7 +187,7 @@ Juntando tudo, a prova completa fica assim:
   \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
   \AxiomC{$\begin{gathered}
   \lforall[x][(x = 0 \lor {}]\\
-  \lexists[y][(a = y')])
+  \lexists[y][(x = y')])
   \end{gathered}$}
   \RightLabel{\Elim\lforall}
   \UnaryInfC{$\begin{gathered}a = 0 \lor {}\\
@@ -300,15 +300,15 @@ $\ORProv(\gn{!R})$:
 
     \insertBetweenHyps{\hskip -5pt}
   \RightLabel{\Intro\land}
-  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(\num{z}, \gn{!R}))]$}
+  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
   \RightLabel{\Intro\lexists}
   \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
 \end{prooftree}
 (Abreviamos acima múltiplas aplicações de $\Elim\lor$ por
 $\Elim\lor^*$.)  Mostramos que, se $\Th{T} \Proves !R$, haveria
-!!a{derivation} de~$\ORProv(\gn{!R})$.  Então, como $\Th{T} \Proves R \liff
+!!a{derivation} de~$\ORProv(\gn{!R})$.  Então, como $\Th{T} \Proves !R \liff
 \lnot \ORProv(\gn{!R})$, também $\Th{T} \Proves \ORProv(\gn{!R}) \lif
-\lnot R$, teríamos $\Th{T} \Proves \lnot !R$ e $\Th{T}$ seria
+\lnot !R$, teríamos $\Th{T} \Proves \lnot !R$ e $\Th{T}$ seria
 inconsistente.
 
 Agora vamos mostrar que $\Th{T} \Proves/ \lnot !R$. Novamente, suponha que
