@@ -119,7 +119,7 @@ as conclusões da regra, continua satisfatível. Se a regra produz
 a divisão do ramo, precisamos mostrar que pelo menos um dos dois
 ramos resultantes é satisfatível.
 \begin{enumerate}
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\lnot}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\lnot}$ a
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Então o ramo estendido
   contém as !!{signed formula}s $\Gamma \cup
   \{\sFmla{\False}{!B}[\sigma.{*}]\}$. Suponha $\mSat{M}{\Gamma}[f]$.
@@ -127,9 +127,9 @@ ramos resultantes é satisfatível.
   $\mSat/{M}{!B}[w]$ para qualquer $w$ tal que $Rf(\sigma)w$, e isso
   inclui $f(\sigma.{*})$. Portanto, $\mModel{M}$ satisfaz
   $\sFmla{\False}{!B}[\sigma.{*}]$ com respeito a~$f$.
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\lnot}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\lnot}$ a
   $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$: Exercício.
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\land}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\land}$ a
   $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$, o que produz
   duas novas !!{signed formula}s no ramo:
   $\sFmla{\True}{!B}[\sigma]$ e $\sFmla{\True}{!C}[\sigma]$. Suponha
@@ -138,9 +138,9 @@ ramos resultantes é satisfatível.
   $\mSat{M}{!C}[f(\sigma)]$. Isso significa que $\mModel{M}$ satisfaz
   tanto $\sFmla{\True}{!B}[\sigma]$ quanto $\sFmla{\True}{!C}[\sigma]$
   com respeito a~$f$.
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\lor}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\lor}$ a
   $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Exercício.
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\lif}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\lif}$ a
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Isso produz duas
   novas !!{signed formula}s no ramo: $\sFmla{\True}{!B}[\sigma.n]$ e
   $\sFmla{\False}{!C}[\sigma.n]$, em que $\sigma.n$ é um
@@ -166,7 +166,7 @@ ramos resultantes é satisfatível.
 \end{enumerate}
 Consideremos agora as inferências possíveis com duas conclusões.
 \begin{enumerate}
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\land}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\land}$ a
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, o que produz
   dois ramos: um à esquerda, que continua por
   $\sFmla{\False}{!B}[\sigma]$, e outro à direita, por
@@ -177,9 +177,9 @@ Consideremos agora as inferências possíveis com duas conclusões.
   i.e., o ramo esquerdo é satisfatível. No segundo, $\mModel{M}, f$
   satisfaz $\sFmla{\False}{!C}[\sigma]$, i.e., o ramo direito é
   satisfatível.
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\lor}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\lor}$ a
     $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$: Exercício.
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\lif}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\lif}$ a
     $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$: Exercício.
 \end{enumerate}
 \end{proof}
