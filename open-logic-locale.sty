@@ -44,36 +44,59 @@
 \setlocalecaption{brazilian}{bib}{Bibliografia}
 
 
-% These are the names of the environments that `\cref` adds
-% automatically. `thmtools` should do that as well, but sometimes it
-% doesn't work, and it can't do it automatically in languages other
-% than brazilian, so we set them explicitly.  Redefine, e.g., if you
-% want references to "Prop. 5.4"
+% These are the names of the environments that `\zcref` adds
+% automatically. The reference type of each environment is set by
+% `countertype`; the names of the types come from the language file of
+% `zref-clever` (Teorema, Lema, Proposição, Corolário, Definição,
+% Exemplo, Observação, Figura, Tabela, Seção, Capítulo, Parte,
+% Apêndice). The types that file does not have, or for which another
+% form is wanted, are set here with `\zcLanguageSetup`.
+% `rangetopair = false`: a range of two consecutive items is printed as
+% a range («Capítulos 3 a 4»), not as a pair.
+% `counterresetby`: the environments that share the counter of `thm`
+% are numbered within chapters like `thm`, but `zref-clever` cannot see
+% that by itself; without it, a list of references is sorted by the
+% last number only («Proposições E.16 e D.23»).
 
-% If you are working on a translation, change the command
-% `\addto\extrasbrazilian` to `\addto\extras<language>` where
-% `<language>` is the babel name for your language. Then change the
-% names of the environments to the appropriate translations, e.g.,
-% `\crefname{thm}{Satz}{Sätze}` for German.
+% If you are working on a translation, change `brazilian` in
+% `\zcLanguageSetup{brazilian}` to the babel name for your language.
 
-\addto\extrasbrazilian{%
-% execute whenever the language switches to brazilian
-\Crefname{page}{p.}{pp.}%
-\Crefname{thm}{Teorema}{Teoremas}%
-\Crefname{ex}{Exemplo}{Exemplos}%
-\Crefname{defn}{Definição}{Definições}%
-\Crefname{lem}{Lema}{Lemas}%
-\Crefname{prop}{Proposição}{Proposições}%
-\Crefname{cor}{Corolário}{Corolários}%
-\Crefname{prob}{Problema}{Problemas}%
-\Crefname{rem}{Observação}{Observações}%
-\Crefname{axiom}{Axioma}{Axiomas}%
-\Crefname{note}{Nota}{Notas}%
-\Crefname{case}{Caso}{Casos}%
-\Crefname{conv}{Convenção}{Convenções}%
-\Crefname{figure}{Figura}{Figuras}%
-\Crefname{table}{Tabela}{Tabelas}%
+\zcsetup{
+  cap,
+  rangetopair = false,
+  countertype = {
+    ex = example ,
+    defn = definition,
+    lem = lemma,
+    prop = proposition,
+    thm = theorem,
+    cor = corollary,
+    prob = problem,
+    probd = problem,
+    rem = remark
+  },
+  counterresetby = {
+    ex = chapter,
+    defn = chapter,
+    lem = chapter,
+    prop = chapter,
+    cor = chapter
+}}
+
+\zcLanguageSetup{brazilian}{
+  type = problem,
+    gender = m,
+    Name-sg = Problema,
+    name-sg = problema,
+    Name-pl = Problemas,
+    name-pl = problemas,
 }
+\zcLanguageSetup{brazilian}{
+  type = page,
+    Name-sg = p.,
+    name-sg = p.,
+    Name-pl = pp.,
+    name-pl = pp.}
 
 % Boilerplate texts for licenses, etc. You can customize these for
 % your translation. In that case, change each `\newcommand` to
