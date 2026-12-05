@@ -526,8 +526,8 @@ implicitamente~$R$. A conversa não é óbvia, mas ainda assim vale:
   \intertext{para encontrar uma~$!A \ident !A(x_1, \dots, x_n)$ tal que}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{tenham !!{proof}s. Como $\Lang L(!A) = \Lang L_1 \cap
-  \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$, $!A$ não contém~$R$.
+  \intertext{tenham !!{proof}s. Como $\Lang L(!A) \subseteq
+  (\Lang L(\Gamma) \setminus \{R\}) \cup \{c_1, \dots, c_n\}$, $!A$ não contém~$R$.
   Substitua $R'$ por~$R$ em toda a !!{proof} do segundo sequente para
   obter !!a{proof} de}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
