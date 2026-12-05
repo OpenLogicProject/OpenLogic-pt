@@ -277,11 +277,11 @@ y$. O lado esquerdo do sequente final de $\pi$ é, claro,
 automaticamente finito; só precisamos expressar que toda sentença nele
 pertence a~$\Gamma$. Assim, podemos definir $\Prf[\Gamma](x, y)$ por
 \begin{align*}
-& \Prf[\Gamma](x, y) \defiff
+&
 \fn{Deriv}(x) \land {} \\
-& \qquad \bforall{i <
+& \bforall{i <
   \len{(\fn{EndSequent}(x))_0}}{R_\Gamma(((\fn{EndSequent}(x))_0)_i)} \land {}\\
-& \qquad \len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = y.
+& \len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = y.
 \end{align*}
 \end{proof}
 
