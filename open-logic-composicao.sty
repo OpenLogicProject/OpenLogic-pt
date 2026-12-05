@@ -20,7 +20,7 @@
 \AtBeginDocument{%
   \@ifpackageloaded{glossaries}{%
     \ifdefined\hypertarget
-      \renewcommand*{\glstarget}[2]{\hypertarget{\glolinkprefix##1}{##2}}%
+      \renewcommand*{\glstarget}[2]{\hypertarget{\glolinkprefix#1}{#2}}%
     \fi
   }{}%
 }
