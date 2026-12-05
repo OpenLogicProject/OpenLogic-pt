@@ -87,25 +87,25 @@
 \end{thm}
 
 \begin{proof}
-Chamamos um ramo de !!a{tableau} de satisfatível sse o conjunto das
-!!{signed formula}s nele é satisfatível, e chamamos !!a{tableau} de
-satisfatível se contém ao menos um ramo satisfatível.
+Chamamos um ramo de !!a{tableau} de satisfatível sse o conjunto de
+!!{signed formula}s nele é satisfatível, e vamos chamar !!a{tableau} de
+satisfatível se contém pelo menos um ramo satisfatível.
 
 Mostramos o seguinte: Estender um !!{tableau} satisfatível por uma das
 regras de inferência sempre produz um !!{tableau} satisfatível. Isso
-provará o teorema: todo !!{tableau} fechado resulta da aplicação de
-regras de inferência ao !!{tableau} que consiste apenas em hipóteses
-de~$\Gamma$. Assim, se $\Gamma$ fosse satisfatível, todo !!{tableau} para
+provará o teorema: qualquer !!{tableau} fechado resulta da aplicação de
+regras de inferência ao !!{tableau} formado apenas por hipóteses
+de~$\Gamma$. Portanto, se $\Gamma$ fosse satisfatível, qualquer !!{tableau} para
 ele seria satisfatível. Um !!{tableau} fechado, porém, claramente não é
-satisfatível, pois todos os seus ramos são fechados, e ramos fechados são
+satisfatível, pois todos os seus ramos são fechados e ramos fechados são
 insatisfatíveis.
 
 Suponha que tenhamos um !!{tableau} satisfatível, i.e., !!a{tableau}
-com ao menos um ramo satisfatível. Aplicar uma regra de inferência ou
+com pelo menos um ramo satisfatível. A aplicação de uma regra de inferência ou
 acrescenta !!{signed formula}s a um ramo, ou divide um ramo em dois. Se
 o !!{tableau} tem um ramo satisfatível que não é estendido pela aplicação
 da regra em questão, ele permanece um ramo satisfatível no !!{tableau}
-estendido; logo, o tableau estendido é satisfatível. Portanto, precisamos
+estendido, de modo que o tableau estendido é satisfatível. Assim, precisamos
 considerar apenas o caso em que uma regra é aplicada a um ramo satisfatível.
 
 Seja $\Gamma$ o conjunto das !!{signed formula}s nesse ramo, e seja
@@ -218,8 +218,8 @@ Consideremos agora as inferências possíveis com duas premissas.
 \begin{enumerate}
 \item O ramo é expandido pela aplicação de $\TRule{\False}{\land}$ a
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, o que produz dois
-  ramos: um ramo esquerdo que continua por
-  $\sFmla{\False}{!B}[\sigma]$ e um ramo direito que continua por
+  ramos: um à esquerda, que continua por
+  $\sFmla{\False}{!B}[\sigma]$, e outro à direita, por
   $\sFmla{\False}{!C}[\sigma]$. Suponha $\mSat{M}{\Gamma}[f]$, em
   particular $\mSat/{M}{!B \land !C}[f(\sigma)]$. Então
   $\mSat/{M}{!B}[f(\sigma)]$ ou $\mSat/{M}{!C}[f(\sigma)]$. No primeiro
