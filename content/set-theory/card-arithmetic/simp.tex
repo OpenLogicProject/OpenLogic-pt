@@ -32,7 +32,7 @@ ordinal $\alpha$.
 \begin{proof}
 Evidentemente $\canonord$ é conexa em $\alpha \times \alpha$. Pois
 suponha que nem $\tuple{\alpha_1, \alpha_2}$ nem $\tuple{\beta_1,
-\beta_2}$ é $\canonord$-menor do que o outro. Então $\max(\alpha_1,
+\beta_2}$ seja $\canonord$-menor do que o outro. Então $\max(\alpha_1,
 \alpha_2) = \max(\beta_1, \beta_2)$ e $\alpha_1 = \beta_1$ e
 $\alpha_2 = \beta_2$, de modo que $\tuple{\alpha_1, \alpha_2} =
 \tuple{\beta_1,  \beta_2}$.
@@ -100,7 +100,8 @@ Schr\"oder-Bernstein.
 Finalmente, chegamos ao nosso resultado simplificador:
 
 \begin{thm}\ollabel{cardplustimesmax}
-Se $\cardfont{a}, \cardfont{b}$ são cardinais infinitos, então:
+Se $\cardfont{a}, \cardfont{b}$ são cardinais diferentes de~$0$, e pelo
+menos um deles é infinito, então:
 \[
 	\cardfont{a}
 \cardtimes \cardfont{b} = \cardfont{a} \cardplus \cardfont{b} =
@@ -110,10 +111,17 @@ Se $\cardfont{a}, \cardfont{b}$ são cardinais infinitos, então:
 
 \begin{proof}
 Sem perda de generalidade, suponha $\cardfont{a} = \max(\cardfont{a},
-\cardfont{b})$. Então, invocando o \olref{alphatimesalpha},
-$\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
-\cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
-\cardfont{a} \cardtimes \cardfont{a}$. \end{proof}\noindent Do mesmo modo,
+\cardfont{b})$. Então $\cardfont{a}$ é infinito e $1 \leq \cardfont{b}
+\leq \cardfont{a}$. Logo, invocando a \olref[opps]{cardopsmonotone} e o
+\olref{alphatimesalpha}:
+\begin{align*}
+	\cardfont{a} &\leq \cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardplus \cardfont{a} \leq \cardfont{a} \cardtimes
+	\cardfont{a} = \cardfont{a}\\
+	\cardfont{a} &= \cardfont{a} \cardtimes 1 \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}
+\end{align*}
+\end{proof}\noindent Do mesmo modo,
 se $\cardfont{a}$ é infinito, uma união de tamanho $\cardfont{a}$ de
 conjuntos de tamanho $\leq\cardfont{a}$ tem tamanho $\leq\cardfont{a}$:
 

@@ -20,7 +20,7 @@ essa ideia.
   A \emph{$\eta$-contração} ($\eredone$) é a menor relação compatível sobre
   termos que satisfaz a seguinte condição:
   \[
-    \lambd[x][M x] \eredone M \text{ desde que } x \notin FV(M)
+    \lambd[x][M x] \eredone M \text{ desde que } x \notin \FV{M}
   \]
 \end{defn}
 
@@ -49,7 +49,7 @@ dos termos lambda:
 \begin{defn}[Extensionalidade]
   Estendemos a relação de equivalência $\equal$ com a regra~(\ext):
   \begin{center}
-  Se $Mx \equal Nx$, então $M \equal N$, desde que $x \notin FV(MN)$.
+  Se $Mx \equal Nx$, então $M \equal N$, desde que $x \notin \FV{MN}$.
   \end{center}
   e denotamos a relação estendida por $\equal[\ext]$.
 \end{defn}
@@ -78,7 +78,7 @@ nada mais.
   lados, obtemos $M \equal[\eta] N$.
 
   De modo análogo, provamos que a regra~$\eta$ está contida em
-  $\equal[\ext]$. Para quaisquer $\lambd[x][Mx]$ e $M$ com $x \notin FV(M)$,
+  $\equal[\ext]$. Para quaisquer $\lambd[x][Mx]$ e $M$ com $x \notin \FV{M}$,
   temos $(\lambd[x][Mx])x \equal[\ext] Mx$, o que nos dá
   $\lambd[x][Mx] \equal[\ext] M$ pela regra~\ext{}.
 \end{proof}

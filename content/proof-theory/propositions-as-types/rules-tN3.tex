@@ -1,12 +1,13 @@
 % Part: proof-theory
-% Chapter: natural-deduction
-% Section: rules-N2
+% Chapter: propositions-as-types
+% Section: rules-tN3
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
 \begin{document}
 
 \begin{table}
+\begin{adjustbox}{max width=\textwidth}
 \begin{tabular}{@{}c@{}c@{}}
 \multicolumn{2}{l}{\textbf{Axiomas:}}\\
 \multicolumn{2}{c}{$\Gamma \Sequent x:!A$ se $x:!A \in \Gamma$}\\[3ex]
@@ -64,6 +65,7 @@
 \UnaryInf$\Gamma \fCenter \abort{!A}{N} : !A$
 \DisplayProof}
 \end{tabular}
+\end{adjustbox}
 \caption{Regras do sistema intuicionista proposicional de dedução natural
 rotulado por termos \Log{tN3ip}, que serve de sistema de atribuição de
 tipos.}

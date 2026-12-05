@@ -4,7 +4,7 @@
 [![Book Cover](https://st.openlogicproject.org/pt/settheory.png)](https://st.openlogicproject.org/pt/settheory-screen.pdf)
 
 _Teoria dos Conjuntos_ is the Portuguese (pt-BR) **translation and
-adaptation, by Pedro Lima**, of _Set Theory: An Open Introduction_ by Tim
+adaptation, by Pedro Sá de Lima**, of _Set Theory: An Open Introduction_ by Tim
 Button — a brief introduction to the philosophy of set theory, built on the
 _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_.
 
@@ -80,7 +80,7 @@ The English original (and public PDFs) are at
 [![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 _Set Theory_ by [Tim Button](http://nottub.com/), translated and adapted
-into Portuguese by Pedro Lima, is licensed under a [Creative Commons
+into Portuguese by Pedro Sá de Lima, is licensed under a [Creative Commons
 Attribution 4.0 International
 License](https://creativecommons.org/licenses/by/4.0/). It is based on
 _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by

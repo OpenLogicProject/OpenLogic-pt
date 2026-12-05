@@ -19,7 +19,7 @@ premissas possuem construções, a conclusão também possui.
 Como as !!{derivation}s de dedução natural têm hipóteses não
 descarregadas, devemos considerar uma tal !!{derivation}, digamos, de
 $!A$ a partir de hipóteses !!{undischarged}s~$\Gamma$, como uma função
-que transforma construções de todos os $!B \in \Gamma$ em uma construção
+que transforma construções de todas as $!B \in \Gamma$ em uma construção
 de~$!A$. Se existe !!a{derivation} de~$!A$ a partir de nenhuma hipótese
 !!{undischarged}, então existe uma construção de~$!A$ no sentido da
 interpretação BHK. Para os fins da discussão, porém, suprimiremos
@@ -30,6 +30,7 @@ hipótese !!{undischarged}~$!A$. Isso está de acordo com a interpretação
 BHK: a função identidade sobre construções transforma qualquer
 construção de~$!A$ em uma construção de~$!A$.
 
+\needspace{8\baselineskip}
 \subsection{Conjunção}
 
 \begin{defish}
@@ -90,6 +91,7 @@ transforma construções de $!A$ em construções de~$!B$. Portanto,
 $f(N)$ é uma construção de~$!B$, i.e., a conclusão de $\Elim\lif$
 possui uma construção.
 
+\needspace{14\baselineskip}
 \subsection{Disjunção}
 
 \begin{defish}
@@ -136,7 +138,7 @@ Se temos !!a{derivation} de~$\lfalse$ a partir de hipóteses
 !!{undischarged}s~$!B_1$, \dots, $!B_n$, então existe uma
 função~$f(M_1, \dots, M_n)$ que transforma construções de $!B_1$,
 \dots, $!B_n$ em uma construção de~$\lfalse$. Como $\lfalse$ não possui
-construção, também não podem existir construções de todos os $!B_1$,
+construção, também não podem existir construções de todas as $!B_1$,
 \dots, $!B_n$. Logo, $f$ também possui a propriedade de que \emph{se}
 $M_1$, \dots, $M_n$ são construções de $!B_1$, \dots, $!B_n$,
 respectivamente, \emph{então} $f(M_1, \dots, M_n)$ é uma construção
@@ -214,7 +216,7 @@ teriam a seguinte forma:
 
 \item $\Proves \lnot\lnot(!A \lor \lnot !A)$, i.e., $\Proves ((!A \lor
   (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$
-  \begin{prooftree}\hskip-3em
+  \begin{center}\begin{adjustbox}{max width=\linewidth}
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}
     \AxiomC{$\Discharge{!A}{1}$}
@@ -231,7 +233,8 @@ teriam a seguinte forma:
     \BinaryInfC{$\lfalse$}
     \DischargeRule{\Intro\lif}{2}
     \UnaryInfC{$((!A \lor (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$}
-  \end{prooftree}
+    \DisplayProof
+  \end{adjustbox}\end{center}
 \end{enumerate}
 
 \begin{prop}

@@ -30,7 +30,7 @@ $N'$ tem tipo~$!A$ relativo a~$\Gamma$.
   Por indução sobre~$N$ e sobre a altura das !!{proof}s~$\delta$ de
   $\Gamma \Sequent N : !A$, podemos estabelecer facilmente o seguinte:
   se $M$ é um subtermo de~$N$, então $\delta$ contém uma
-  sub-!!{proof}~$\delta_1$ que termina em $\Gamma' \Sequent M : !B$. Se
+  sub!!{proof}~$\delta_1$ que termina em $\Gamma' \Sequent M : !B$. Se
   $M$ é um redex, então uma conversão se aplica a~$\delta_1$. Aplicando a
   redução a $\delta_1$, obtemos !!a{proof}~$\delta_1'$ de
   $\Gamma' \Sequent M' : !B$. Pela inspeção das conversões de
@@ -77,7 +77,7 @@ $N'$ tem tipo~$!A$ relativo a~$\Gamma$.
   \RightLabel{\Elim{\lif}}
   \BinaryInf$\Gamma \fCenter (\lambd[\typeof{x}{!B_1}][N] M) : !B_2$
   \DisplayProof
-  \quad\redone\\
+  \;\redone\\
   \bottomAlignProof
   \AxiomC{}
   \RightLabel{$\delta_3$}
@@ -100,7 +100,7 @@ A estreita correspondência entre !!{proof}s e $\lambd$-termos tem outra
 consequência. Se $N$ é um $\lambd$-termo de tipo $!A$ relativo a um
 contexto~$\Gamma$ e contém um redex~$M$ (i.e., não é uma forma
 normal), então a prova~$\delta$ correspondente em \Log{tN3i} de
-$\Gamma \Sequent N : !A$ contém uma sub-!!{proof} (que termina em
+$\Gamma \Sequent N : !A$ contém uma sub!!{proof} (que termina em
 $\Gamma' \Sequent M: !B$) à qual se pode aplicar uma conversão. Se
 $N \redone N'$ pela substituição de $M$ por seu \emph{reductum}, o resultado
 correspondente da aplicação da redução a~$\delta$ é !!a{proof} de

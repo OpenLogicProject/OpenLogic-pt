@@ -13,6 +13,9 @@
 
 all: slc-screen.pdf slc-print.pdf slc-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+slc-print-cover.pdf: slc-print.pdf
+
 %.pdf: %.tex FORCE_MAKE
 	latexmk -pdf -dvi- -ps- $<
 

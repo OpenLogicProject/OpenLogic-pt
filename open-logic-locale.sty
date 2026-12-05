@@ -39,7 +39,7 @@
 \setlocalecaption{brazilian}{license}{Licença Creative Commons
   Atribuição 4.0 Internacional}
 \setlocalecaption{brazilian}{instigator}{Instigador}
-\setlocalecaption{brazilian}{editorialboard}{Conselho editorial}
+\setlocalecaption{brazilian}{editorialboard}{Conselho Editorial}
 \setlocalecaption{brazilian}{contributors}{Colaboradores}
 \setlocalecaption{brazilian}{bib}{Bibliografia}
 
@@ -109,6 +109,56 @@
 
 \renewcommand*{\olremixedby}
   {Remixado por \OLPauthor}
+
+% Crédito da tradução nos livros. \oltranslationcredit põe o nome do
+% tradutor por baixo do autor na página de rosto e no texto da licença
+% (página de créditos e contracapa). Chama-se na configuração de cada
+% livro e no ficheiro da capa de impressão, que não carrega essa
+% configuração.
+
+\newcommand*{\oltranslatorname}{Pedro Sá de Lima}
+\newcommand*{\oltranslationcredit}{%
+  \renewcommand*{\olremixedby}{%
+    Remixado por \OLPauthor\\[.5ex]
+    {\fontsize{12pt}{14pt}\selectfont
+     Tradução e adaptação de \oltranslatorname}}%
+  \renewcommand*{\ollicensetext}[3]{%
+    \textit{##1}, de ##2, tradução e adaptação de \oltranslatorname,
+    está licenciado sob uma ##3.}}
+
+% Lista «Colaboradores» das páginas iniciais dos livros. A lista está
+% escrita na classe open-logic-book (\OLPfrontmatter); a entrada desta
+% edição acrescenta-se aqui, por ordem alfabética, sem tocar na classe.
+% Se a lista da classe mudar e a entrada deixar de entrar, fica um aviso
+% no registo da compilação. (O SLC tem páginas iniciais próprias, em
+% slc-config.sty, com a mesma lista.)
+
+\RequirePackage{etoolbox}
+\ifdefined\OLPfrontmatter
+  \patchcmd{\OLPfrontmatter}
+    {Zesen Qian, \emph{Carnegie Mellon University}}
+    {KokunoYumeto\par
+     Zesen Qian, \emph{Carnegie Mellon University}}
+    {}
+    {\PackageWarningNoLine{open-logic}{A lista de colaboradores da
+      classe mudou: a entrada desta edição não foi acrescentada}}
+\fi
+
+% Capas de impressão: a largura da lombada depende do número de páginas.
+% \setOLPpagenumberfrom{<pdf>}{<n>} lê esse número do PDF de impressão do
+% livro, que por isso se compila antes da capa; se o PDF não existir (ou
+% se o motor não o souber ler), vale <n>.
+
+\newcommand*{\setOLPpagenumberfrom}[2]{%
+  \IfFileExists{#1}%
+    {\ifdefined\pdfximage
+       \pdfximage{#1}%
+       \edef\OLPpagenumber{\the\pdflastximagepages}%
+     \else
+       \setOLPpagenumber{#2}%
+     \fi}%
+    {\setOLPpagenumber{#2}}}
+
 \renewcommand*{\olacknowledgements}
   {O Projeto Open Logic gostaria de agradecer o generoso apoio do
   \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute for

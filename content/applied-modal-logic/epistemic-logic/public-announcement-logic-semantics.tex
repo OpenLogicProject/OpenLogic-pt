@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
 % Section: public-announcement-logic-semantics
 
@@ -20,7 +20,7 @@ porém, é algo novo.
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Nunca $\mSat{M}{\lfalse}[w]$}.}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{Sempre $\mSat{M}{\ltrue}[w]$}.}{}
-  \item $\mSat{M}{p}[w]$ sse $w \in V(p)$
+  \item $\mSat{M}{p}[w]$ sse $w \in V(p)$.
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ sse
     $\mSat/{M}{!B}[w]$}.}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ sse
@@ -34,10 +34,10 @@ porém, é algo novo.
     nem $\mSat{M}{!B}[w]$ nem $\mSat{M}{!C}[w]$}.}{}
   \item\ollabel{defn:sub:mmodels-box}
     \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ sse
-    $\mSat{M}{!B}[w']$ para todo $w' \in W$ tal que $R_a ww'$}
+    $\mSat{M}{!B}[w']$ para todo $w' \in W$ tal que $R_a ww'$.}
   \item\ollabel{defn:sub:mmodels-pal}
     \indcase{!A}{[!B] !C}{$\mSat{M}{\indfrm}[w]$ sse
-    $\mSat{M}{!B}[w]$ implica $\mSat{M \mid !B}{!C}[w]$}
+    $\mSat{M}{!B}[w]$ implica $\mSat{M \mid !B}{!C}[w]$.}
 
   
   Em que $\mModel M \mid !B = \tuple{W', R', V'}$ é definido da

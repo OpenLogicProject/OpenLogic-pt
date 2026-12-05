@@ -147,7 +147,7 @@ então existe !!a{formula}~$!C$ na !!{language}~$\Lang L(!C)
     \Gamma_1 & \Sequent \Delta_1, \lnot !A, !C &&\text{e} &
     !C, \Gamma_2 & \Sequent \Delta_2
     \end{align*}
-    É claro que podemos simplesmente tomar $!C \ident !C_1$: a hipótese
+    Claramente, podemos simplesmente tomar $!C \ident !C_1$: a hipótese
     indutiva já nos disse que o sequente à direita é !!{provable}, e o
     sequente à esquerda segue, por~$\RightR{\lnot}$, do sequente obtido
     pela hipótese indutiva. A hipótese indutiva também nos diz que
@@ -502,13 +502,13 @@ que não contém~$R$ tal que}
 \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1,
 \dots, x_n))]].
 \end{align*}
-É claro que, se $\Gamma$ define explicitamente $R$, ela define
+Claramente, se $\Gamma$ define explicitamente $R$, ela define
 implicitamente~$R$. A conversa não é óbvia, mas ainda assim vale:
 
-\begin{lem}[Teorema da Definibilidade de Beth]
+\begin{thm}[Teorema da Definibilidade de Beth]
   Se $\Gamma$ define implicitamente~$R$, então também o define
   explicitamente.
-\end{lem}
+\end{thm}
 
 \begin{proof}
   Suponha que $\Gamma$ defina implicitamente~$R$. Sejam $R'$ e $\Gamma'$
@@ -526,8 +526,8 @@ implicitamente~$R$. A conversa não é óbvia, mas ainda assim vale:
   \intertext{para encontrar uma~$!A \ident !A(x_1, \dots, x_n)$ tal que}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{tenham !!{proof}s. Como $\Lang L(!A) = \Lang L_1 \cap
-  \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$, $!A$ não contém~$R$.
+  \intertext{tenham !!{proof}s. Como $\Lang L(!A) \subseteq
+  (\Lang L(\Gamma) \setminus \{R\}) \cup \{c_1, \dots, c_n\}$, $!A$ não contém~$R$.
   Substitua $R'$ por~$R$ em toda a !!{proof} do segundo sequente para
   obter !!a{proof} de}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
@@ -567,7 +567,7 @@ que apresentamos aqui prova-teoreticamente usando o Lema de
 Maehara.
 
 \begin{thm}[Teorema da Consistência Conjunta de Robinson]
-Suponha que $\Gamma_1$, $\Gamma_2$ sejam teorias consistentes e que, para
+\olthmbreak Suponha que $\Gamma_1$, $\Gamma_2$ sejam teorias consistentes e que, para
 nenhuma~$!A$ na !!{language} $\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$,
 tenhamos $\Gamma_1 \Entails !A$ e $\Gamma_2 \Entails \lnot !A$. Então
 $\Gamma_1 \cup \Gamma_2$ é consistente.

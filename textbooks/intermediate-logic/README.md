@@ -4,7 +4,7 @@
 [![Capa do livro](https://builds.openlogicproject.org/textbooks/intermediate-logic/pt/il.png)](https://builds.openlogicproject.org/textbooks/intermediate-logic/pt/il-screen.pdf)
 
 _Lógica Intermediária: Uma Introdução Aberta_ é a **tradução e
-adaptação para o português (pt-BR), de Pedro Lima**, de _Intermediate
+adaptação para o português (pt-BR), de Pedro Sá de Lima**, de _Intermediate
 Logic: An Open Introduction_, de Michael Hallett e Richard Zach: um
 livro-texto de teoria básica dos conjuntos, lógica de primeira ordem e
 teoremas da incompletude de Gödel, desenvolvido para o curso
@@ -89,7 +89,7 @@ Logic](https://builds.openlogicproject.org/textbooks/intermediate-logic/)_,
 de [Michael
 Hallett](https://www.mcgill.ca/philosophy/michael-frank-hallett) e
 [Richard Zach](https://richardzach.org/), traduzido e adaptado para o
-português por Pedro Lima, está licenciado sob uma [Licença Creative
+português por Pedro Sá de Lima, está licenciado sob uma [Licença Creative
 Commons Atribuição 4.0
 Internacional](https://creativecommons.org/licenses/by/4.0/). Baseia-se
 em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,

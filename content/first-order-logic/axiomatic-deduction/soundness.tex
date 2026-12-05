@@ -40,7 +40,7 @@ sistema de !!{derivation} é da maior importância.
 
 \begin{proof}
 \iftag{FOL}{Temos que verificar que todos os axiomas são válidos. Por
-  exemplo, aqui está o caso da \olref[qua]{ax:q1}: suponha que $t$ é
+  exemplo, aqui está o caso da \olref[qua]{ax:q1}: suponha que $t$ seja
   !!{free for} $x$ em $!A$, e suponha
   $\Sat{M}{\lforall[x][!A]}[s]$. Então, por definição de satisfação,
   para cada $\varAssign{s'}{s}{x}$, também $\Sat{M}{!A}[s']$ e, em
@@ -90,8 +90,8 @@ Considere alguma estrutura~$\Struct{M}$ tal que $\Sat{M}{\Gamma \cup
 $\lforall[x][!B(x)]$ é !!a{sentence}, isto significa que temos que
 mostrar que para toda atribuição de variáveis~$s$, $\Sat{M}{!B(x)}[s]$
 (\olref[syn][ass]{prop:sat-quant}). Como $\Gamma \cup \{!C\}$
-consiste inteiramente em sentenças, $\Sat{M}{!D}[s]$ para todo $!D \in
-\Gamma$ pela \olref[syn][sat]{defn:satisfaction}.  Seja $\Struct{M'}$
+consiste inteiramente em sentenças, $\Sat{M}{!D}[s]$ para toda $!D \in
+\Gamma$ pela \olref[syn][ass]{defn:sat} e pela \olref[syn][ass]{defn:satisfaction}.  Seja $\Struct{M'}$
 como $\Struct{M}$, exceto que $\Assign{c}{M'} = s(x)$.  Como $c$ não
 ocorre em~$\Gamma$ ou~$!C$, $\Sat{M'}{\Gamma \cup \{!C\}}$ pelo
 \olref[syn][ext]{cor:extensionality-sent}. Como $\Gamma \cup \{!C\}
@@ -128,7 +128,7 @@ Se $\Gamma$ é satisfatível, então é consistente.
 \end{cor}
 
 \begin{proof}
-Provamos a contrapositiva.  Suponha que $\Gamma$ não é consistente.
+Provamos a contrapositiva.  Suponha que $\Gamma$ não seja consistente.
 Então $\Gamma \Proves \lfalse$, i.e., há !!a{derivation} de
 $\lfalse$ a partir de~$\Gamma$. Pelo \olref{thm:soundness}, qualquer
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}

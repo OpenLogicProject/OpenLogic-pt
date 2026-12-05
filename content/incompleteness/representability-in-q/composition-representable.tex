@@ -12,7 +12,7 @@
 Suponha que $h$ seja definida por
 \[
 h(x_0,\dots,x_{l-1}) = f(g_0(x_0,\dots,x_{l-1}), \dots,
-g_{k-1}(x_0,\dots,x_{l-1})).
+g_{k-1}(x_0,\dots,x_{l-1})),
 \]
 em que já encontramos !!{formula}s $!A_f, !A_{g_0}, \dots,
 !A_{g_{k-1}}$ que representam, respectivamente, as funções $f$, $g_0$,
@@ -64,7 +64,7 @@ Suponha que $h(n) = m$, i.e., $f(g(n)) = m$. Seja $k = g(n)$. Então
   \intertext{pois $!A_f$ representa~$f$. Usando apenas um pouco de
     lógica, podemos mostrar também que}
   \Th{Q} & \Proves \lforall[z][(\lexists[y][(!A_g(\num{n}, y) \land
-      !A_f(y, z))] \lif \eq[z][\num{m}])].
+      !A_f(y, z))] \lif \eq[z][\num{m}])],
 \end{align*}
 i.e., $\Th{Q} \Proves \lforall[y][(!A_h(\num n, y) \lif \eq[y][\num m])]$.
 \end{proof}

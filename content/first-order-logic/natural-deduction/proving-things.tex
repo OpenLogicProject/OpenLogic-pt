@@ -177,7 +177,7 @@ mais à direita não descarrega de fato nenhuma hipótese.
 
 \begin{ex}
 Até agora não precisamos da regra \FalseCl{}. Ela é especial porque
-nos permite descarregar uma hipótese que não é uma sub-!!{formula} da
+nos permite descarregar uma hipótese que não é uma sub!!{formula} da
 conclusão da regra.  Está intimamente relacionada à regra \FalseInt{}.
 De fato, a regra \FalseInt{} é um caso especial da
 regra \FalseCl{}---existe uma lógica chamada ``lógica intuicionista'' na
@@ -240,7 +240,7 @@ segue da nossa nova hipótese $!A$ por~$\Intro{\lor}$:
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
 No lado direito usamos a mesma estratégia, exceto que obtemos $!A$ por~\FalseCl:
-\begin{prooftree}
+\begin{maxwidth}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
   \AxiomC{$\Discharge{!A}{2}$}
   \RightLabel{\Intro{\lor}}
@@ -261,7 +261,8 @@ No lado direito usamos a mesma estratégia, exceto que obtemos $!A$ por~\FalseCl
   \BinaryInfC{$\lfalse$}
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
-\end{prooftree}
+  \DisplayProof
+\end{maxwidth}
 \end{ex}
 
 \begin{prob}

@@ -13,11 +13,19 @@
 
 \input{slc-metadata.tex}
 
-\setOLPpagenumber{436}
+% Crédito da tradução na contracapa.
+\oltranslationcredit
+
+% Lombada: número de páginas lido de slc-print.pdf (compila-se antes).
+\setOLPpagenumberfrom{slc-print.pdf}{458}
 
 \definecolor{OLPcolor}{RGB}{248,154,14}
 \definecolor{OLPdkcolor}{RGB}{104,65,6}
 \definecolor{OLPltcolor}{RGB}{248,203,137}
+
+% Título em três linhas: corpo menor, para o subtítulo ficar acima da
+% faixa de cor.
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{50pt}{54pt}\sffamily\bfseries}
 
 \begin{document}
 

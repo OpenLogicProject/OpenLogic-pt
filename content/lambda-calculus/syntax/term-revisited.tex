@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: introduction
+% Chapter: syntax
 % Section: term-revisited
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -57,7 +57,7 @@ Isso também está bem definido, como mostrado no \olref[alp]{cor:sub}.
 Note como essa definição simplifica significativamente nosso raciocínio.
 Por exemplo:
 \begin{align}
-  \Subst{\lambd[x][x]}{y}{x} & =\ollabel{eq:1}\\
+  \Subst{\lambd[x][x]}{y}{x} & \ollabel{eq:1}\\
   &= \Subst{\lambd[z][z]}{y}{x} \ollabel{eq:2}\\
   &= \lambd[z][\Subst{z}{y}{x}] \\
   &= \lambd[z][z]

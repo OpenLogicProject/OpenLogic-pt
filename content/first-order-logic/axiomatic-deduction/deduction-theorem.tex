@@ -36,9 +36,9 @@ simples, uma versão ``meta'' do modus ponens:
 \begin{proof}
   Temos que $\{!A, !A \lif !B\} \Proves !B$:
   \begin{derivation}
-    1. & $!A$ & Hip.\\
-    2. & $!A \lif !B$ & Hip.\\
-    3. & $!B$ & 1, 2, MP
+    1. & $!A$ & \Hyp\\
+    2. & $!A \lif !B$ & \Hyp\\
+    3. & $!B$ & 1, 2, \MP
   \end{derivation}
   Pela \olref[ptn]{prop:transitivity}, $\Gamma \Proves !B$.
 \end{proof}
@@ -115,19 +115,19 @@ deixamos como exercícios.
 \item  $\{ \lnot\lnot!A\} \Proves
   !A$ (Eliminação da Dupla Negação);\ollabel{derivfacts:d}
 \item Se $\Gamma \Proves \lnot\lnot!A$, então $\Gamma \Proves
-  !A$;\ollabel{derivfacts:e}
+  !A$.\ollabel{derivfacts:e}
 \end{enumerate}
 \end{prop}
 
 \tagprob{FOL}
 \begin{prob}
-  Prove a \olref[fol][axd][ded]{prop:derivfacts}
+  Prove a \olref[fol][axd][ded]{prop:derivfacts}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-  Prove a \olref[pl][axd][ded]{prop:derivfacts}
+  Prove a \olref[pl][axd][ded]{prop:derivfacts}.
 \end{prob}
 \tagendprob
 

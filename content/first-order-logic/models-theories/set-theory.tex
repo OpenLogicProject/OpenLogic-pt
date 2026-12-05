@@ -122,8 +122,8 @@ função de $X$ em $Y$'' pode ser escrito como:
       Y \land \tuple{x, y} = u)]]) \land {}\\
  \lforall[x][(x \in X \lif {}] &
       (\lexists[y][(y \in Y \land \mathrm{mapeia}(f, x, y))] \land {}\\
-& (\lforall[y][\lforall[y'][((\mathrm{mapeia}(f, x, y) \land
-    \mathrm{mapeia}(f, x, y')) \lif y = y')]]))
+& (\lforall[y][\lforall[y'][((\mathrm{mapeia}(f, x, y) \land {}]]\\
+& \qquad \mathrm{mapeia}(f, x, y')) \lif y = y'))))
 \end{align*}
 onde $\mathrm{mapeia}(f, x, y)$ abrevia $\lexists[v][(v \in f \land
   \tuple{x, y} = v)]$ (esta !!{formula} expressa ``$f(x) = y$'').
@@ -167,7 +167,7 @@ Paradoxo de Russell.  $\Log{ZFC}$, de fato, contém uma versão restrita---e
 consistente---deste princípio, o princípio da separação:
 \[
 \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land
-      !A(x))]]].
+      !A(x)))]]].
 \]
 
 \begin{prob}

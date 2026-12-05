@@ -2,6 +2,9 @@
 
 all: ic-screen.pdf ic-print.pdf ic-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+ic-print-cover.pdf: ic-print.pdf
+
 print: ic-print.pdf
 
 %.pdf: %.tex FORCE_MAKE

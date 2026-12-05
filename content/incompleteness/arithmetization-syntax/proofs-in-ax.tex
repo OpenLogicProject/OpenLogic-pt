@@ -41,7 +41,7 @@ $!A_1$, \dots,~$!A_n$, então $\Gn{\delta}$ é
 \end{ex}
 
 \begin{explain}
-Depois de fixar uma representação de !!{derivation}s, também precisamos
+Escolhida uma representação de !!{derivation}s, também precisamos
 mostrar que podemos manipular tais !!{derivation}s de modo recursivo
 primitivo e expressar assim suas propriedades e relações essenciais.
 Algumas operações são simples: p.ex., dado um número de
@@ -83,7 +83,7 @@ recursivas primitivas.
   $n$ de~$!A$, pois a concatenação de sequências é recursiva primitiva
   e os números de G\"odel de $!B$ e $!C$ devem ser menores que o
   número de G\"odel de~$!A$, já que, quando a relação vale, tanto $!B$
-  quanto $!C$ são sub-!!{formula}s de~$!A$. Portanto, podemos definir:
+  quanto $!C$ são sub!!{formula}s de~$!A$. Portanto, podemos definir:
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
     \bexists{c < n}{(\fn{Sent}(b) \land \fn{Sent}(c) \land {}}}\\ n =
@@ -122,8 +122,8 @@ recursivas primitivas.
   número de G\"odel da fórmula na linha~$j$:
   \begin{multline*}
     \fn{QR}_1(d, i) \defiff \bexists{j < i}{\bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}}
-    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
+        (d)_i}{\bexists{a < (d)_i}{}}}}
+    \\ \bexists{c < (d)_j}{(} \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
     \concat \Gn{)} \land {}\\
@@ -209,7 +209,7 @@ sentenças como antecedentes e uma dada !!{sentence} como consequente:
   &\qquad\fn{Deriv}(x)).
 \end{align*}
 A cota para~$s$ é dada pela observação de que cada $(s)_i$ é o número
-de G\"odel de uma sub-!!{formula} da última linha da !!{derivation},
+de G\"odel de uma sub!!{formula} da última linha da !!{derivation},
 i.e., é menor que $(x)_{\len{x}-1}$. O número de antecedentes $!B
 \in \Gamma$, i.e., o comprimento de~$s$, é menor que o comprimento
 da última linha de~$x$.

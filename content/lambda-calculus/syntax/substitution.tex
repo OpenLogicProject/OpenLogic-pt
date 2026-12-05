@@ -75,7 +75,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
     $\lambd[y][\Subst{P}{N}{x}]$. Então $\Subst{P}{N}{x}$ deve estar
     definida; além disso, $x \neq y$ e $y \notin \FV{N}$. Logo:
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{por \olref{defn:substitution-4}}\\
@@ -112,7 +112,7 @@ corretamente, primeiro teríamos de ``renomear'' a variável ligada~$y$.
     definida, $x \neq y$ e $y \notin \FV{N}$; além disso, como $x \in
     \FV{\lambd[y][P]}$, também temos $x \in \FV{P}$. Agora:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\

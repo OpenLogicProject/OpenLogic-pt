@@ -12,9 +12,9 @@
 
 \olsection{\usetoken{S}{derivability} e Consistência}
 
-Estabeleceremos agora uma série de propriedades da relação de
+Estabeleceremos agora várias propriedades da relação de
 !!{derivability}.  Elas são interessantes por si mesmas, mas cada uma
-terá um papel na prova do teorema da completude.
+desempenhará um papel na prova do teorema da completude.
 
 \begin{prop}\ollabel{prop:provability-contr}
   Se $\Gamma \Proves !A$ e $\Gamma \cup \{!A\}$ é inconsistente,
@@ -48,7 +48,7 @@ Primeiro, suponha $\Gamma \Proves !A$, i.e., há um
 !!{tableau} fechado para
 \[
 \{\sFmla{\False}{!A},
-\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
 \]
 Usando a regra $\TRule{\True}{\lnot}$, ele pode ser transformado em um
 !!{tableau} fechado para
@@ -126,8 +126,8 @@ $\Gamma \cup \{!A\}$ é inconsistente.
   $\sFmla{\True}{!A}$, está disponível. Assim, todo ramo abaixo de
   $\sFmla{\True}{!A}$ se fecha. 
   
-  No lado direito, acrescente a parte do segundo !!{tableau} abaixo de sua
-  hipótese, removendo os resultados de quaisquer aplicações
+  No lado direito, acrescente a parte do segundo !!{tableau} abaixo de suas
+  hipóteses, removendo os resultados de quaisquer aplicações
   de~$\TRule{\True}{\lnot}$ a $\sFmla{\True}{\lnot !A}$. A conclusão de
   $\TRule{\True}{\lnot}$ aplicada a $\sFmla{\True}{\lnot !A}$ é
   $\sFmla{\False}{!A}$, que, não obstante, está disponível, pois é a

@@ -80,7 +80,7 @@
 
 \iftag{notprvBox,notprvDiamond}{}{
   Eis !!a{derivation} de~\Dual.
-  \begin{prooftree}
+  \begin{maxwidth}
     \Axiom$!A \fCenter !A$
     \RightLabel{\LeftR{\lnot}}
     \UnaryInf$\lnot !A, !A \fCenter $
@@ -105,7 +105,8 @@
     \UnaryInf$\fCenter \lnot \Diamond \lnot !A \lif \Box !A$
     \RightLabel{\RightR{\land}}
     \BinaryInf$\fCenter \Box !A \liff \lnot\Diamond\lnot !A$ 
-  \end{prooftree} 
+    \DisplayProof
+  \end{maxwidth}
 
 % this does not work if problems are deferred
 % \begin{prob}

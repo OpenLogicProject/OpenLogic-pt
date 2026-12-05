@@ -2,6 +2,9 @@
 
 all: wi-screen.pdf wi-print.pdf wi-print-cover.pdf
 
+# a capa lê o número de páginas do PDF de impressão
+wi-print-cover.pdf: wi-print.pdf
+
 print: wi-print.pdf
 
 %.pdf: %.tex FORCE_MAKE

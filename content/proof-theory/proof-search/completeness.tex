@@ -13,8 +13,8 @@
 Mostramos agora que o algoritmo de busca de provas é infalível, i.e.,
 que, se ele abortar ou nunca parar, não haverá !!{proof} do sequente
 de partida~$\Gamma \Sequent \Delta$. Para isso, definimos
-!!a{structure}~$\Struct M$ tal que, para todo $!A \in \Gamma$,
-$\Sat{M}{!A}$, e, para todo~$!A \in \Delta$, $\Sat/{M}{!A}$. Em outras
+!!a{structure}~$\Struct M$ tal que, para toda $!A \in \Gamma$,
+$\Sat{M}{!A}$, e, para toda~$!A \in \Delta$, $\Sat/{M}{!A}$. Em outras
 palavras, todas as !!{formula}s de~$\Gamma$ são verdadeiras e todas as
 !!{formula}s de~$\Delta$ são falsas em~$\Struct M$, i.e., $\Gamma
 \Sequent \Delta$ não é válido. Como \Log{G3c} é correto, $\Gamma
@@ -71,7 +71,7 @@ $\Assign{R}{M}$ de modo a garantir que $\Sat{M}{R(t_1, \dots, t_m)}$
 sse $R(t_1, \dots, t_m) \in \Theta$.
 
 \begin{lem}\ollabel{lem:truth}
-Para todo $!A \in \Theta \cup \Xi$:
+Para toda $!A \in \Theta \cup \Xi$:
 \begin{enumerate}
   \item Se $!A \in \Theta$, então $\Sat{M}{!A}$.
   \item Se $!A \in \Xi$, então $\Sat/{M}{!A}$.
@@ -172,7 +172,7 @@ partida~$\Gamma \Sequent \Delta$ não será válido e, portanto, não terá
 \begin{proof}
   Se o algoritmo abortar ou nunca parar, haverá um ramo de falha a
   partir do qual $\Struct{M}$ poderá ser definida. Pelo \olref{lem:truth},
-  para todo $!A \in \Gamma$, $\Sat{M}{!A}$ e, para todo $!A \in \Delta$,
+  para toda $!A \in \Gamma$, $\Sat{M}{!A}$ e, para toda $!A \in \Delta$,
   $\Sat/{M}{!A}$. (Lembre-se de que $\Pi_0 = \Gamma$ e $\Lambda_0 =
   \Delta$, logo $\Gamma \subseteq \Theta$ e $\Delta \subseteq \Xi$.)
   Portanto, $\Gamma \Sequent \Delta$ não será válido. Pela correção

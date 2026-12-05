@@ -180,7 +180,7 @@ o seguinte:
 Suponha que $\mathrm{Tr}(x)$ seja um predicado de verdade para uma teoria
 apropriada $\Th{T}$, e que a definição de verdade
 \begin{equation}\label{eqn:loeb-td}
-\Th{T}\Proves A \liff \mathrm{Tr}(\gn{A})\tag{\textit{Tr}}
+\Th{T}\Proves !A \liff \mathrm{Tr}(\gn{!A})\tag{\textit{Tr}}
 \end{equation}
 valha. Então é claro, usando isso, que todas as condições de
 derivabilidade valem para $\mathrm{Tr}(x)$, o que significa que temos de ter um
@@ -197,7 +197,7 @@ temos $\Th{T} \Proves !A$. Assim, \emph{qualquer} sentença seria demonstrável 
 $\Th{T}$ se $\Th{T}$ estivesse equipada com uma definição de verdade, o que,
 é claro, tornaria $\Th{T}$ inconsistente. Assim, uma condição suficiente para
 que uma sentença~$!A$ seja demonstrável é que $\Th{T} \Proves
-\mathrm{Tr}(\gn{A}) \lif A$, mas \eqref{eqn:loeb-td} diz que isso
+\mathrm{Tr}(\gn{!A}) \lif !A$, mas \eqref{eqn:loeb-td} diz que isso
 tem de ser o caso para qualquer sentença.
 %\footnote{Part of what we're saying here is that, as far as L\"ob's
 %Theorem goes, the only thing that's really important about
@@ -310,7 +310,7 @@ Vamos desenvolver um pouco alguns desses pontos.
 O primeiro ponto. Tome um exemplo como ``$2+2=5$''. Certamente não podemos
 admitir que $\Th{PA}$ possa provar $2+2=5$, o que significa (seguindo
 o Teorema de L\"ob) que não pode ser o caso que $\Th{PA} \Proves
-\OProv(\gn{2+2=5}) \to 2+2=5$!{} Em outras palavras, $\Th{PA}$ não pode
+\OProv(\gn{2+2=5}) \lif 2+2=5$!{} Em outras palavras, $\Th{PA}$ não pode
 nos dizer que tudo o que ela prova é verdadeiro, ou que a noção de prova
 que ela reconhece é uma boa noção!{} E não a projetamos de modo que o
 predicado formal de demonstrabilidade ``$\OProv(x)$'' (para $\Th{PA}$)
@@ -321,18 +321,18 @@ Conjectura de Goldbach (\textit{GC\/}) ou a Conjectura dos Primos Gêmeos
 (\textit{TPC\/}), proposições que não sabemos serem demonstráveis
 em~$\Th{PA}$. Esperaríamos que $\Th{PA}$ fosse capaz de provar de
 tais proposições, pelo menos algumas vezes, que
-$\OProv(\gn{\textit{GC\/}}) \to \textit{GC}$ ou
-$\OProv(\gn{\textit{TPC\/}}) \to \textit{TPC}$, i.e., que ela sabe que uma
+$\OProv(\gn{\textit{GC\/}}) \lif \textit{GC}$ ou
+$\OProv(\gn{\textit{TPC\/}}) \lif \textit{TPC}$, i.e., que ela sabe que uma
 prova em $\Th{PA}$ de $\textit{TPC}$ mostraria que $\textit{TPC}$ é
 correta. Mas o Teorema de L\"ob nos diz que ela não pode fazer isso, ou melhor, que
 só pode fazer isso se \emph{já} há uma prova em $\Th{PA}$ de
 \textit{GC} ou de~\textit{TPC}!{}
 
 Pense em quão diferente isso é da verdade. Para uma definição de verdade
-(se temos uma), tem de ser o caso que $\mathrm{Tr}(\gn{A})
-\liff A$ vale independentemente de $A$ ser verdadeira, falsa, contraditória
-ou ridícula: e, portanto, $\mathrm{Tr}(\gn{A}) \lif A$ também vale,
-independentemente do que $A$ afirma. Em outras palavras (passando para o português)
+(se temos uma), tem de ser o caso que $\mathrm{Tr}(\gn{!A})
+\liff !A$ vale independentemente de $!A$ ser verdadeira, falsa, contraditória
+ou ridícula: e, portanto, $\mathrm{Tr}(\gn{!A}) \lif !A$ também vale,
+independentemente do que $!A$ afirma. Em outras palavras (passando para o português)
 ``{}`A lua é feita de queijo verde' é verdadeira $\Leftrightarrow$ [ou
 mesmo apenas $\Rightarrow$] a lua é feita de queijo verde'', ainda
 que a sentença envolvida aqui não seja verdadeira, e seja até levemente
@@ -345,7 +345,7 @@ alguns equivalentes aritméticos. Isso nos mostra (Teorema de Tarski) que
 não podemos ter uma definição de verdade para $\Th{PA}$ em que (T$_{\Th{PA}}$) seja
 demonstrável em $\Th{PA}$. Mas, se ``demonstrável'' é um substituto de ``é
 verdadeira'', então certamente esperaríamos que $\Th{PA}$ fosse capaz de
-provar ``$\OProv(\gn{A}) \lif A$'' em geral. Isso é ressaltado no
+provar ``$\OProv(\gn{!A}) \lif !A$'' em geral. Isso é ressaltado no
 Ponto 5.
 
 Por último, considere o segundo ponto. Como Boolos assinala, suponha que
@@ -361,5 +361,5 @@ não como uma afirmação, de modo algum, mas realmente mais como uma
 \emph{negação}, como na prova de~``$S$'' dada provando-se ``$\lnot S
 \lif S$''!{} Assim, parece que não pode ser o caso, de modo algum, que
 ``$\OProv(\gn{S})$'' seja como uma \emph{afirmação} forte de $S$
-(``ser verdadeira e mais''), e que ela é, na verdade, mais como um
+(``ser verdadeira e mais''), e parece, antes, que ela é mais como um
 \emph{desmentido} de~$S$.

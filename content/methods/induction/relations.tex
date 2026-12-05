@@ -24,7 +24,7 @@ dar uma definição indutiva dessa relação como segue:
   \begin{enumerate}
   \item Se $t_2$ é uma letra, então $t_1 \sqsubseteq t_2$ sse $t_1 = t_2$.
   \item Se $t_2$ é $[s_1 \circ s_2]$, então $t_1 \sqsubseteq t_2$ sse $t_1 =
-    t_2$, $t_1 \sqsubseteq s_1$, ou $t_1 \sqsubseteq s_2$.
+    t_2$, $t_1 \sqsubseteq s_1$ ou $t_1 \sqsubseteq s_2$.
   \end{enumerate}
 \end{defn}
 
@@ -67,7 +67,7 @@ definíssemos ``subtermo'' para termos sem colchetes do modo como fizemos acima,
 segunda cláusula diria
 \begin{center}
   Se $t_2 = s_1 \circ s_2$, então $t_1 \sqsubseteq t_2$ sse $t_1 = t_2$, $t_1
-  \sqsubseteq s_1$, ou $t_1 \sqsubseteq s_2$.
+  \sqsubseteq s_1$ ou $t_1 \sqsubseteq s_2$.
 \end{center}
 
 Agora, $\mathrm{b} \circ \mathrm{a} \circ \mathrm{b}$ é da forma $s_1
@@ -87,14 +87,14 @@ indutivas de relações para tais objetos definidos indutivamente são
 importantes, temos que provar que ela vale.
 
 \begin{prop}
-  Suponha que $t$ é um termo bonito. Então ou $t$ é uma letra isolada,
+  Suponha que $t$ seja um termo bonito. Então ou $t$ é uma letra isolada,
   ou existem termos bonitos univocamente determinados $s_1$, $s_2$ tais que~$t =
   [s_1 \circ s_2]$.
 \end{prop}
 
 \begin{proof}
   Se $t$ é uma letra isolada, a condição é satisfeita. Então suponha
-  que $t$ não é uma letra isolada. Podemos perceber, pela definição
+  que $t$ não seja uma letra isolada. Podemos perceber, pela definição
   indutiva, que então $t$ deve ser da forma $[s_1 \circ s_2]$ para alguns
   termos bonitos $s_1$ e~$s_2$. Resta mostrar que estes são univocamente
   determinados, i.e., se $t = [r_1 \circ r_2]$, então $s_1 = r_1$ e $s_2 = r_2$.

@@ -50,7 +50,7 @@ Uma vez que tenhamos a linguagem montada, listamos os ``axiomas'' de
 $!T(M, w)$, i.e., as !!{sentence}s que, tomadas em conjunto,
 descrevem o comportamento de~$M$ quando executada na entrada~$w$.
 Haverá !!{sentence}s que estabelecem condições sobre $\Obj 0$,
-$\prime$ e $<$, !!{sentence}s que descrevem a configuração de entrada,
+$\prime$ e $<$, !!{sentence}s que descrevem a configuração de entrada
 e !!{sentence}s que descrevem qual é a configuração de $M$ após
 executar uma instrução particular.
 \end{explain}
@@ -62,7 +62,7 @@ linguagem~$\Lang L_M$ consiste em:
 \begin{enumerate}
 \item Um !!{predicate} de dois lugares $\Obj Q_q(x, y)$ para todo
   estado~$q \in Q$.  Intuitivamente, $\Obj Q_q(\num{m}, \num{n})$
-  exprime ``após $n$ passos, $M$ está no estado~$q$ examinando o
+  expressa ``após $n$ passos, $M$ está no estado~$q$ examinando o
   $m$-ésimo quadrado''.
 \item Um !!{predicate} de dois lugares $\Obj S_\sigma(x, y)$ para todo
   símbolo~$\sigma\in \Sigma$.  Intuitivamente, $\Obj S_\sigma(\num{m},
@@ -119,7 +119,7 @@ Para o que segue, seja $!A(x, y)$ a conjunção de todas as
   (((z < x \lor x < z) \land \Obj S_\sigma(z, y))
   \lif \Obj S_\sigma(z, y'))]
 \]
-em que $\sigma \in \Sigma$.  Usamos $!A(\num{m},\num{n})$ para exprimir
+em que $\sigma \in \Sigma$.  Usamos $!A(\num{m},\num{n})$ para expressar
 ``exceto no quadrado~$m$, a fita após $n+1$ passos é a mesma que após
 $n$ passos''.
 \begin{enumerate}

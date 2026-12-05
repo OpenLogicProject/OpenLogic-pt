@@ -5,7 +5,7 @@
 
 _Incompletude e Computabilidade: Uma Introdução Aberta aos Teoremas de
 Gödel_ é a **tradução e adaptação para o português (pt-BR), de Pedro
-Lima**, de _Incompleteness and Computability: An Open Introduction to
+Sá de Lima**, de _Incompleteness and Computability: An Open Introduction to
 Gödel's Theorems_, de Richard Zach: um livro-texto sobre os teoremas da
 incompletude de Gödel e a teoria da computabilidade, desenvolvido para o
 curso Logic III de Calgary e baseado no _[Open Logic
@@ -97,7 +97,7 @@ ser encomendado na Amazon
 
 _[Incompleteness and Computability](https://ic.openlogicproject.org/)_,
 de [Richard Zach](https://richardzach.org/), traduzido e adaptado para o
-português por Pedro Lima, está licenciado sob uma [Licença Creative
+português por Pedro Sá de Lima, está licenciado sob uma [Licença Creative
 Commons Atribuição 4.0
 Internacional](https://creativecommons.org/licenses/by/4.0/). Baseia-se
 em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,

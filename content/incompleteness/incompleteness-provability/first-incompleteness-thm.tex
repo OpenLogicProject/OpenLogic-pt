@@ -54,7 +54,7 @@ estende~$\Th{Q}$, então $\Th{T} \Proves/ !G_\Th{T}$.
 \end{lem}
 
 \begin{proof}
-Suponha que $\Th{T}$ !!{derive} $!G_\Th{T}$. Então \emph{existe}
+Suponha que $\Th{T}$ !!{derive-subj} $!G_\Th{T}$. Então \emph{existe}
 !!a{derivation} e, portanto, para algum número $m$, vale a relação
 $\Prf[\Th{T}](m, \Gn{!G_\Th{T}})$. Mas então $\Th{Q}$ !!{derive} a sentença
 $\OPrf[\Th{T}](\num m, \gn{!G_\Th{T}})$. Logo $\Th{Q}$ !!{derive}
@@ -75,7 +75,7 @@ não prova $\lexists[x][!A(x)]$.
 
 Note que toda teoria $\omega$-consistente também é consistente. Isso
 decorre simplesmente do fato de que, se $\Th{T}$ é inconsistente, então
-$\Th{T} \Proves !A$ para todo~$!A$. Em particular, se $\Th{T}$ é
+$\Th{T} \Proves !A$ para toda~$!A$. Em particular, se $\Th{T}$ é
 inconsistente, ela tanto !!{derive} $\lnot !A(\num n)$ para todo~$n$ quanto
 !!{derive}~$\lexists[x][!A(x)]$. Assim, se $\Th{T}$ é inconsistente, ela é
 $\omega$-inconsistente. Por contraposição, se $\Th{T}$ é
@@ -88,7 +88,7 @@ estende~$\Th{Q}$, então $\Th{T} \Proves/ \lnot !G_\Th{T}$.
 
 \begin{proof}
 Mostramos que, se $\Th{T}$ !!{derive} $\lnot !G_\Th{T}$, então ela é
-$\omega$-inconsistente. Suponha que $\Th{T}$ !!{derive}
+$\omega$-inconsistente. Suponha que $\Th{T}$ !!{derive-subj}
 $\lnot !G_\Th{T}$. Se $\Th{T}$ é inconsistente, ela é
 $\omega$-inconsistente, e terminamos. Caso contrário, $\Th{T}$ é
 consistente, logo não !!{derive} $!G_\Th{T}$ pelo

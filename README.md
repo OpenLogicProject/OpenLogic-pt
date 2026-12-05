@@ -2,7 +2,7 @@
 # Open Logic Project (Portuguese)
 
 This is the Portuguese (pt-BR) translation of the content files of the
-[Open Logic Project](https://openlogicproject.org/) by Pedro Lima.
+[Open Logic Project](https://openlogicproject.org/) by Pedro Sá de Lima.
 
 To compile you first have to install the [main
 repository](https://github.com/OpenLogicProject/OpenLogic). Once that
@@ -28,9 +28,9 @@ This repository also contains complete Portuguese editions of Open Logic
 textbooks, under `textbooks/`:
 
 - `textbooks/sets-logic-computation/` — _Conjuntos, Lógica, Computação_
-  (translated and adapted by Pedro Lima)
+  (translated and adapted by Pedro Sá de Lima)
 - `textbooks/set-theory/` — _Teoria dos Conjuntos_ (translated and adapted
-  by Pedro Lima)
+  by Pedro Sá de Lima)
 
 Each course has its own `README.md` with full build instructions. In short:
 clone the English `OpenLogic` repo, clone this repo into its `locale/pt`,
@@ -71,6 +71,27 @@ wiki</a>.
 
 This repository contains LaTeX source files only. Head to the <a
 href="https://builds.openlogicproject.org/">builds site to download PDFs</a>.
+
+## Credits and provenance
+
+**Translation and adaptation:** Pedro Sá de Lima.
+
+Part of the text started from draft translations offered to the project
+by Floris (KokunoYumeto): AI translations produced with OpenAI Codex —
+mostly GPT-5.6 Sol (August 2026), reviewed by GPT-6 Astra, with 30 files
+updated on 15 November by GPT-6.1 Sol (OpenAI API) — with the workflows
+organized and directed by him. The details are in the description of
+[PR #1](https://github.com/OpenLogicProject/OpenLogic-pt/pull/1) and in
+his
+[release](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/tag/v2026-09-25-reader722-r2).
+The drafts, first proposed in PR #1, came in through PRs #2–#20 and were
+fully revised, reworked and unified in the current edition.
+
+The edition follows version 26.12 of the Open Logic Text. Apart from the
+translator's notes, the credits and the page layout, where the Portuguese
+text differs from the original, the difference corresponds to a recorded
+error or inconsistency in the English, in the great majority confirmed by
+two independent checks or already corrected in the original.
 
 Author(s): The Open Logic Project
 

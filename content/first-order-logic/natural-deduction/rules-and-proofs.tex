@@ -17,7 +17,7 @@ Sistemas de dedução natural pretendem acompanhar de perto o raciocínio
 informal usado em provas matemáticas (daí serem, de certo modo,
 ``naturais''). Provas em dedução natural começam com hipóteses.
 Em seguida, aplicam-se regras de inferência. As hipóteses são ``!!{discharged}s''
-pelas regras de inferência \Intro{\lnot}, \Intro{\lif}, \iftag{FOL}{\Elim{\lor} e
+pelas regras de inferência \Intro{\lnot}, \Intro{\lif}\iftag{FOL}{, \Elim{\lor} e
   \Elim{\lexists}}{ e \Elim{\lor}}, e o rótulo da
 hipótese !!{discharged} é colocado ao lado da inferência para maior
 clareza.
@@ -42,10 +42,10 @@ indicar qual hipótese é !!{discharged} por qual inferência, também
 atribuímos rótulos tanto à hipótese quanto à inferência.  Isso é
 indicado escrevendo-se a hipótese como ``$\Discharge{!A}{n}$''.
 
-% Only include this sentence is on of \land, lor, lif or lnot is defined.
+% Only include this sentence if one of \land, lor, lif or lnot is defined.
 
-\iftag{notprvNot,notprvAnd,notprvOr,notprvIf}{}%
-	{É costume considerar regras para todos os !!{operator}s $\land$, $\lor$, $\lif$, $\lnot$ e $\lfalse$, mesmo que alguns deles sejam definidos.}
+\iftag{defNot,defAnd,defOr,defIf}%
+  {É costume considerar regras para todos os !!{operator}s $\land$, $\lor$, $\lif$, $\lnot$ e $\lfalse$, mesmo que alguns deles sejam definidos.}{}
 
 
 

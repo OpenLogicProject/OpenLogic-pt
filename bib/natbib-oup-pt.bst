@@ -316,6 +316,78 @@ MACRO {toois} {"ACM Transactions on Office Information Systems"}
 MACRO {toplas} {"ACM Transactions on Programming Languages and Systems"}
 
 MACRO {tcs} {"Theoretical Computer Science"}
+
+ % --- Edicao portuguesa: traducao de expressoes fixas vindas do .bib ingles
+ % pt.substitui: texto busca troca -> texto (troca todas as ocorrencias)
+STRINGS { pt.txt pt.busca pt.troca pt.res pt.nota }
+INTEGERS { pt.n }
+FUNCTION {pt.substitui}
+{ 'pt.troca :=
+  'pt.busca :=
+  'pt.txt :=
+  % comprimento em caracteres brutos (text.length$ nao conta chavetas)
+  #0 'pt.n :=
+  pt.busca 'pt.res :=
+    { pt.res "" = not }
+    { pt.n #1 + 'pt.n :=
+      pt.res #2 global.max$ substring$ 'pt.res :=
+    }
+  while$
+  "" 'pt.res :=
+    { pt.txt "" = not }
+    { pt.txt #1 pt.n substring$ pt.busca =
+        { pt.res pt.troca * 'pt.res :=
+          pt.txt pt.n #1 + global.max$ substring$ 'pt.txt :=
+        }
+        { pt.res pt.txt #1 #1 substring$ * 'pt.res :=
+          pt.txt #2 global.max$ substring$ 'pt.txt :=
+        }
+      if$
+    }
+  while$
+  pt.res
+}
+ % pt.igual: texto busca troca -> texto (so se o campo for exatamente busca)
+FUNCTION {pt.igual}
+{ 'pt.troca :=
+  'pt.busca :=
+  duplicate$ pt.busca =
+    { pop$ pt.troca }
+    'skip$
+  if$
+}
+ % campos note: expressoes no inicio ou no meio, e descritores do tipo de obra
+FUNCTION {pt.traduz.note}
+{ "{E}nglish translation in" "Tradu\c{c}\~ao inglesa em" pt.substitui
+  "English translation in" "Tradu\c{c}\~ao inglesa em" pt.substitui
+  "Reprinted and translated in" "Reimpresso e traduzido em" pt.substitui
+  "Translation in" "Tradu\c{c}\~ao em" pt.substitui
+  "Corrected reprint of" "Reimpress\~ao corrigida de" pt.substitui
+  "Corrected reprint" "Reimpress\~ao corrigida" pt.substitui
+  "July--August 1967" "julho--agosto de 1967" pt.substitui
+  "July 1963" "julho de 1963" pt.substitui
+  "Interview" "Entrevista" pt.igual
+  "Video Interview" "Entrevista em v{\'\i}deo" pt.igual
+  "Video Lecture" "Palestra em v{\'\i}deo" pt.igual
+  "Podcast audio" "{\'A}udio de podcast" pt.igual
+  "Audio Recording" "Grava\c{c}\~ao de {\'a}udio" pt.igual
+  "Motion picture" "Filme" pt.igual
+  "Collection of public domain audiobooks"
+    "Cole\c{c}\~ao de audiolivros em dom{\'\i}nio p{\'u}blico" pt.igual
+}
+ % campo type (teses)
+FUNCTION {pt.traduz.type}
+{ "Dissertation" "Tese de doutorado" pt.igual }
+ % campo edition (ja em minusculas)
+FUNCTION {pt.traduz.edition}
+{ "2nd" "2\textordfeminine{}" pt.igual
+  "3rd" "3\textordfeminine{}" pt.igual
+}
+ % campo year
+FUNCTION {pt.traduz.year}
+{ "n.d." "s.d." pt.igual }
+ % --- fim
+
 FUNCTION {bibinfo.check}
 { swap$
   duplicate$ missing$
@@ -385,7 +457,7 @@ FUNCTION {format.names}
             { ", " * t * }
             {
               numnames #2 >
-                { "," * }
+                'skip$
                 'skip$
               if$
               s nameptr "{ll}" format.name$ duplicate$ "others" =
@@ -433,7 +505,7 @@ FUNCTION {format.names.ed}
             { ", " * t * }
             {
               numnames #2 >
-                { "," * }
+                'skip$
                 'skip$
               if$
               s nameptr "{ll}" format.name$ duplicate$ "others" =
@@ -488,7 +560,8 @@ FUNCTION {format.note}
 {
  note empty$
     { "" }
-    { note #1 #1 substring$
+    { note pt.traduz.note 'pt.nota :=
+      pt.nota #1 #1 substring$
       duplicate$ "{" =
         'skip$
         { output.state mid.sentence =
@@ -498,7 +571,7 @@ FUNCTION {format.note}
         change.case$
         }
       if$
-      note #2 global.max$ substring$ * "note" bibinfo.check
+      pt.nota #2 global.max$ substring$ * "note" bibinfo.check
     }
   if$
 }
@@ -535,7 +608,7 @@ FUNCTION {format.full.names}
                 }
                 {
                   numnames #2 >
-                    { "," * }
+                    'skip$
                     'skip$
                   if$
                   bbl.and
@@ -650,7 +723,7 @@ FUNCTION {word.in}
   " " * }
 
 FUNCTION {format.date}
-{ year "year" bibinfo.check duplicate$ empty$
+{ year pt.traduz.year "year" bibinfo.check duplicate$ empty$
     {
       "empty year in " cite$ * "; set to ????" * warning$
        pop$ "????"
@@ -717,7 +790,7 @@ FUNCTION {format.edition}
       output.state mid.sentence =
         { "l" }
         { "t" }
-      if$ change.case$
+      if$ change.case$ pt.traduz.edition
       "edition" bibinfo.check
       " " * bbl.edition *
     }
@@ -836,7 +909,7 @@ FUNCTION {format.thesis.type}
 { type duplicate$ empty$
     'pop$
     { swap$ pop$
-      "t" change.case$ "type" bibinfo.check
+      pt.traduz.type "t" change.case$ "type" bibinfo.check
     }
   if$
 }
@@ -1318,7 +1391,7 @@ FUNCTION {calc.label}
   short.list
   "("
   *
-  year duplicate$ empty$
+  year pt.traduz.year duplicate$ empty$
   short.list key field.or.null = or
      { pop$ "" }
      'skip$

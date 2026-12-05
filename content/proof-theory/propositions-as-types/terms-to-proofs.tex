@@ -41,7 +41,7 @@ deve terminar com \Intro{\land}. Ainda não sabemos o que é $!C$, mas,
 como é a conclusão de~\Intro{\land}, sabemos que deve ser uma
 conjunção, i.e., $!C \ident (!C_1 \land !C_2)$. Prosseguimos com a
 reconstrução:
-  \[
+  \begin{maxwidth}
   \Axiom$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
   \Axiom$x : !A\land !B \fCenter \proj{1}{x} : !C_2$
   \RightLabel{\Intro\land}
@@ -51,13 +51,13 @@ reconstrução:
   \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
-  \]
+  \end{maxwidth}
 O termo de prova $\pi_2(x)$ significa que o sequente no topo à esquerda
 foi obtido por \Elim{\land}[2], i.e., a premissa tem a forma $!D
 \land !C_1$. À direita, podemos determinar que a inferência que leva
 a $!C_2$ deve ser \Elim{\land}[1] e que a premissa tem a forma
 $!C_2 \land !E$.
-  \[
+  \begin{maxwidth}
   \Axiom$x : !A\land !B \fCenter x: !D\land !C_1$
   \RightLabel{\Elim\land[2]}
   \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
@@ -71,14 +71,14 @@ $!C_2 \land !E$.
   \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
-  \]
+  \end{maxwidth}
 Como os termos de prova dos sequentes mais acima agora são variáveis,
 sabemos que eles devem ser axiomas. Isso determina $!C_1$, $!C_2$, $!D$ e
 $!E$: $!D \ident !A$ e $!C_1 \ident !B$, caso contrário o sequente à
 esquerda não seria um axioma, e $!C_2 \ident !A$ e $!E \ident !B$,
 caso contrário o sequente à direita não seria um axioma. Recuperamos
 completamente a prova:
-  \[
+  \begin{maxwidth}
   \Axiom$x : !A\land !B \fCenter x: !A\land !B$
   \RightLabel{\Elim\land[2]}
   \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
@@ -92,7 +92,7 @@ completamente a prova:
   \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
   \DisplayProof
-  \]
+  \end{maxwidth}
 
 
 \end{document}

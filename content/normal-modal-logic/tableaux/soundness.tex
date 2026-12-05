@@ -87,25 +87,25 @@
 \end{thm}
 
 \begin{proof}
-Chamamos um ramo de !!a{tableau} de satisfatível sse o conjunto das
-!!{signed formula}s nele é satisfatível, e chamamos !!a{tableau} de
-satisfatível se contém ao menos um ramo satisfatível.
+Chamamos um ramo de !!a{tableau} de satisfatível sse o conjunto de
+!!{signed formula}s nele é satisfatível, e vamos chamar !!a{tableau} de
+satisfatível se contém pelo menos um ramo satisfatível.
 
 Mostramos o seguinte: Estender um !!{tableau} satisfatível por uma das
 regras de inferência sempre produz um !!{tableau} satisfatível. Isso
-provará o teorema: todo !!{tableau} fechado resulta da aplicação de
-regras de inferência ao !!{tableau} que consiste apenas em hipóteses
-de~$\Gamma$. Assim, se $\Gamma$ fosse satisfatível, todo !!{tableau} para
+provará o teorema: qualquer !!{tableau} fechado resulta da aplicação de
+regras de inferência ao !!{tableau} formado apenas por hipóteses
+de~$\Gamma$. Portanto, se $\Gamma$ fosse satisfatível, qualquer !!{tableau} para
 ele seria satisfatível. Um !!{tableau} fechado, porém, claramente não é
-satisfatível, pois todos os seus ramos são fechados, e ramos fechados são
+satisfatível, pois todos os seus ramos são fechados e ramos fechados são
 insatisfatíveis.
 
 Suponha que tenhamos um !!{tableau} satisfatível, i.e., !!a{tableau}
-com ao menos um ramo satisfatível. Aplicar uma regra de inferência ou
+com pelo menos um ramo satisfatível. A aplicação de uma regra de inferência ou
 acrescenta !!{signed formula}s a um ramo, ou divide um ramo em dois. Se
 o !!{tableau} tem um ramo satisfatível que não é estendido pela aplicação
 da regra em questão, ele permanece um ramo satisfatível no !!{tableau}
-estendido; logo, o tableau estendido é satisfatível. Portanto, precisamos
+estendido, de modo que o tableau estendido é satisfatível. Assim, precisamos
 considerar apenas o caso em que uma regra é aplicada a um ramo satisfatível.
 
 Seja $\Gamma$ o conjunto das !!{signed formula}s nesse ramo, e seja
@@ -117,16 +117,16 @@ um dos dois ramos resultantes é satisfatível.
 \tagfalse{prvDiamond}
 Primeiro, consideramos as inferências possíveis com apenas uma premissa.
 \begin{enumerate}
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\lnot}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\lnot}$ a
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. O ramo estendido contém,
   então, as !!{signed formula}s $\Gamma \cup
   \{\sFmla{\False}{!B}[\sigma]\}$. Suponha $\mSat{M}{\Gamma}[f]$. Em
   particular, $\mSat{M}{\lnot !B}[f(\sigma)]$. Logo,
   $\mSat/{M}{!B}[f(\sigma)]$, i.e., $\mModel{M}$ satisfaz
   $\sFmla{\False}{!B}[\sigma]$ com respeito a~$f$.
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\lnot}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\lnot}$ a
   $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$: Exercício.
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\land}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\land}$ a
   $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$, o que produz duas
   novas !!{signed formula}s no ramo: $\sFmla{\True}{!B}[\sigma]$ e
   $\sFmla{\True}{!C}[\sigma]$. Suponha $\mSat{M}{\Gamma}[f]$, em
@@ -134,9 +134,9 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   $\mSat{M}{!B}[f(\sigma)]$ e $\mSat{M}{!C}[f(\sigma)]$. Isso significa
   que $\mModel{M}$ satisfaz tanto $\sFmla{\True}{!B}[\sigma]$ quanto
   $\sFmla{\True}{!C}[\sigma]$ com respeito a~$f$.
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\lor}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\lor}$ a
   $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Exercício.
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\lif}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\lif}$ a
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Isso produz duas
   novas !!{signed formula}s no ramo: $\sFmla{\True}{!B}[\sigma]$ e
   $\sFmla{\False}{!C}[\sigma]$. Suponha $\mSat{M}{\Gamma}[f]$, em
@@ -146,7 +146,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   $\sFmla{\False}{!C}[\sigma]$.
 
 \iftag{prvBox}{%
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\Box}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\Box}$ a
   $\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Exercício.}{Isso produz uma nova !!{signed
       formula}~$\sFmla{\True}{!B}[\sigma.n]$ no ramo, para algum
@@ -157,7 +157,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     $Rf(\sigma)f(\sigma.n)$. Logo, $\mSat{M}{!B}[f(\sigma.n)]$, i.e.,
     $\mModel{M}, f$ satisfaz $\sFmla{\True}{!B}[\sigma.n]$.}
 
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\Box}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\Box}$ a
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Exercício.}{Isso produz uma nova !!{signed
       formula}~$\sFmla{\False}{!B}[\sigma.n]$, em que $\sigma.n$ é um
@@ -181,7 +181,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   }{}
 
 \iftag{prvDiamond}{%
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\Diamond}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\Diamond}$ a
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Exercício.}{Isso produz uma nova !!{signed
       formula}~$\sFmla{\True}{!B}[\sigma.n]$, em que $\sigma.n$ é um
@@ -202,7 +202,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   todos os prefixos $\sigma' \in P(\Gamma)$, $\mSat{M}{\Gamma}[f']$.
   Portanto, $\mModel{M}, f'$ satisfaz $\Gamma \cup
   \{\sFmla{\True}{!B}[\sigma.n]\}$.}
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\Diamond}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\Diamond}$ a
   $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Exercício.}{Isso produz uma nova !!{signed
       formula}~$\sFmla{\False}{!B}[\sigma.n]$ no ramo, para algum
@@ -214,21 +214,21 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     $\mModel{M}, f$ satisfaz $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Consideremos agora as inferências possíveis com duas premissas.
+Consideremos agora as inferências possíveis com duas conclusões.
 \begin{enumerate}
-\item O ramo é expandido pela aplicação de $\TRule{\False}{\land}$ a
+\item O ramo é expandido aplicando-se $\TRule{\False}{\land}$ a
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, o que produz dois
-  ramos: um ramo esquerdo que continua por
-  $\sFmla{\False}{!B}[\sigma]$ e um ramo direito que continua por
+  ramos: um à esquerda, que continua por
+  $\sFmla{\False}{!B}[\sigma]$, e outro à direita, por
   $\sFmla{\False}{!C}[\sigma]$. Suponha $\mSat{M}{\Gamma}[f]$, em
   particular $\mSat/{M}{!B \land !C}[f(\sigma)]$. Então
   $\mSat/{M}{!B}[f(\sigma)]$ ou $\mSat/{M}{!C}[f(\sigma)]$. No primeiro
   caso, $\mModel{M}, f$ satisfaz $\sFmla{\False}{!B}[\sigma]$, i.e.,
   o ramo esquerdo é satisfatível. No segundo, $\mModel{M}, f$ satisfaz
   $\sFmla{\False}{!C}[\sigma]$, i.e., o ramo direito é satisfatível.
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\lor}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\lor}$ a
     $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$: Exercício.
-\item O ramo é expandido pela aplicação de $\TRule{\True}{\lif}$ a
+\item O ramo é expandido aplicando-se $\TRule{\True}{\lif}$ a
     $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$: Exercício.
 \end{enumerate}
 \end{proof}
@@ -243,9 +243,9 @@ Se $\Gamma \Proves !A$, então $\Gamma \Entails !A$.
 \end{cor}
 
 \begin{proof}
-  Se $\Gamma \Proves !A$, então, para alguns $!B_1$, \dots, $!B_n \in
-  \Gamma$, $\Delta = \{\sFmla{\False}{!A}[1], \sFmla{\True}{!B_1}[1],
-  \dots, \sFmla{\True}{!B_n}[1]\}$ tem um !!{tableau} fechado. Queremos
+  Se $\Gamma \Proves !A$, então, para algumas $!B_1$, \dots, $!B_n \in
+  \Gamma$, $\Delta = \{\sFmla{\False}{!A}[1],\allowbreak \sFmla{\True}{!B_1}[1],\allowbreak
+  \dots,\allowbreak \sFmla{\True}{!B_n}[1]\}$ tem um !!{tableau} fechado. Queremos
   mostrar que $\Gamma \Entails !A$. Suponha que não; então, para algum
   $\mModel{M}$ e algum $w$, $\mSat{M}{!B_i}[w]$ para $i=1$, \dots,~$n$,
   mas $\mSat/{M}{!A}[w]$. Seja $f(1) = w$; então $f$ é uma interpretação

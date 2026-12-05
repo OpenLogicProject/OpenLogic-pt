@@ -29,7 +29,7 @@ substituindo ``consistente'' por ``finitamente satisfatível''.
 
 \begin{prop}
 \ollabel{prop:fsat-ccs}
-Suponha que $\Gamma$ é !!{complete} e finitamente satisfatível. Então:
+Suponha que $\Gamma$ seja !!{complete} e finitamente satisfatível. Então:
 \begin{enumerate}
 \tagitem{prvAnd}{$(!A \land !B) \in \Gamma$
   sse tanto $!A \in \Gamma$ quanto $!B \in \Gamma$.}{}
@@ -71,7 +71,7 @@ Prove o \olref[fol][com][cpd]{lem:fsat-henkin}. (Dica: o passo crucial
 
 \iftag{FOL}{
 \begin{prop}\ollabel{prop:fsat-instances}
-Suponha que $\Gamma$ é completo, finitamente satisfatível e saturado.
+Suponha que $\Gamma$ seja completo, finitamente satisfatível e saturado.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ sse $!A(t) \in \Gamma$
   para pelo menos um termo fechado~$t$.}{}
@@ -119,12 +119,12 @@ finitamente satisfatível.)
 \begin{proof}
 Se $\Gamma$ é satisfatível, então há
 \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para todo $!A \in \Gamma$.
+tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para toda $!A \in \Gamma$.
 É claro que esta \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} também
 satisfaz todo subconjunto finito de~$\Gamma$, de modo que $\Gamma$ é finitamente
 satisfatível.
 
-Agora suponha que $\Gamma$ é finitamente satisfatível.\iftag{FOL}{ Pelo
+Agora suponha que $\Gamma$ seja finitamente satisfatível.\iftag{FOL}{ Pelo
   \olref{lem:fsat-henkin}, há um conjunto finitamente satisfatível e saturado
   $\Gamma' \supseteq \Gamma$.}{} Pelo \olref{lem:fsat-lindenbaum},
 $\iftag{FOL}{\Gamma'}{\Gamma}$ pode ser estendido a um conjunto !!{complete} e
@@ -136,8 +136,8 @@ como na \olref[mod]{defn:termmodel}.\iftag{FOL}{ Note que a
 $\Gamma^*$ é consistente (ou !!{complete} ou saturado, aliás), mas apenas do fato de que $\Struct{M(\Gamma^*)}$ é coberto.}{}
 A prova do Lema da Verdade (\olref[mod]{lem:truth}) funciona se
 substituirmos referências à \olref[ccs]{prop:ccs}\iftag{FOL}{ e à
-\olref[hen]{prop:saturated-instances} por referências à
-\olref{prop:fsat-ccs} e à \olref{prop:fsat-instances}}{ por referências à \olref{prop:fsat-ccs}}.
+\olref[hen]{prop:saturated-instances}}{} por referências à
+\olref{prop:fsat-ccs}\iftag{FOL}{ e à \olref{prop:fsat-instances}, respectivamente}{}.
 \end{proof}
 
 \tagprob{FOL}

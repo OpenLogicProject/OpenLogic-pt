@@ -37,6 +37,8 @@
 \settexttoken{enumerable}{contável}{contáveis}
 
 \settexttoken{nonenumerable}{incontável}{incontáveis}
+\definetoken{T}{nonenumerable}{Incontável}\definetoken{TP}{nonenumerable}{Incontáveis}
+\settexttoken{infinita enumerável}{infinita contável}{infinitas contáveis}
 
 \settexttoken{denumerable}{infinito contável}{infinitos contáveis}
 
@@ -60,18 +62,10 @@
 
 % -- Próprio desta edição -----------------------------------------------------
 
-% Crédito de tradução (página de rosto + caixa de licença).
-% \olremixedby e \ollicensetext são definidos em
-% locale/pt/open-logic-locale.sty; este ficheiro é carregado depois
-% (open-logic.sty), por isso estas redefinições prevalecem. O crédito
-% aparece por baixo do autor na página de rosto e dentro da caixa de
-% licença (página de copyright e contracapa); nunca na capa frontal, que
-% só mostra título, subtítulo e ilustração.
+% Crédito de tradução (página de rosto + caixa de licença): aparece por
+% baixo do autor na página de rosto e dentro da caixa de licença (página
+% de créditos e contracapa); nunca na capa frontal, que só mostra título,
+% subtítulo e ilustração. \oltranslationcredit é definido em
+% locale/pt/open-logic-locale.sty, carregado antes deste ficheiro.
 
-\renewcommand*{\olremixedby}{%
-  Remixado por \OLPauthor\\[.5ex]
-  {\fontsize{12pt}{14pt}\selectfont Tradução e adaptação de Pedro Lima}}
-
-\renewcommand*{\ollicensetext}[3]{%
-  \textit{#1}, de #2, tradução e adaptação de Pedro Lima,
-  está licenciado sob uma #3.}
+\oltranslationcredit

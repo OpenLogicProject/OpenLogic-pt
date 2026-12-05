@@ -16,7 +16,7 @@ códigos. Usaremos sequências e seus códigos para isso. Uma árvore pode
 ser um único nó (possivelmente com um rótulo) ou então um nó (possivelmente
 com um rótulo) ligado a um certo número de subárvores. O nó é chamado de
 \emph{raiz} da árvore, e as subárvores às quais ele está ligado são
-suas \emph{subárvores imediatas}.
+chamadas de suas \emph{subárvores imediatas}.
 
 Codificamos árvores recursivamente como uma sequência
 $\tuple{k, d_1, \dots, d_k}$, em que $k$ é o número de subárvores
@@ -60,8 +60,8 @@ $l_2$, $l_3$) seria codificada por $\tuple{2,
     definir $\fn{hSubtreeSeq}$ por
     \begin{align*}
       \fn{hSubtreeSeq}(t, 0) & = \tuple{t} \\
-      \fn{hSubtreeSeq}(t, n+1) & = \fn{hSubtreeSeq}(t, n) \concat
-      h(\fn{hSubtreeSeq}(t, n)).
+      \fn{hSubtreeSeq}(t, n+1) & = \fn{hSubtreeSeq}(t, n) \concat {} \\
+      & \qquad h(\fn{hSubtreeSeq}(t, n)).
     \end{align*}
     O nível máximo das subárvores em uma árvore codificada por~$t$,
     i.e., a distância máxima entre a raiz e um nó folha, é limitado

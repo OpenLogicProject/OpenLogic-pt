@@ -18,6 +18,13 @@
 % inglês. \settexttoken repõe sempre o artigo inglês «a»/«A» usado por
 % !!a{...} e !!^a{...}; por isso o artigo português é definido logo a
 % seguir, conforme o gênero do termo.
+%
+% Forma de título. \settexttoken define as formas S e P com maiúscula só
+% na primeira palavra. Para os tokens de mais de uma palavra que entram
+% em títulos, esta edição define ainda as formas T (singular) e TP
+% (plural), com maiúscula em todas as palavras de conteúdo; os títulos
+% usam \usetoken{T}{...} ou \printtoken{TP}{...}. Um livro que troque um
+% desses tokens redefine também T e TP.
 
 % -- Sintaxe
 
@@ -43,9 +50,11 @@
 \definetoken{a}{operator}{um}\definetoken{A}{operator}{Um}
 \settexttoken{main operator}{operador principal}{operadores principais}
 \definetoken{a}{main operator}{um}\definetoken{A}{main operator}{Um}
+\definetoken{T}{main operator}{Operador Principal}
 \settexttoken{free for}{livre para}{livres para}
 \settexttoken{identity}{predicado de identidade}{predicados de identidade}
 \definetoken{a}{identity}{um}\definetoken{A}{identity}{Um}
+\definetoken{T}{identity}{Predicado de Identidade}
 \settexttoken{conditional}{condicional}{condicionais}
 \definetoken{a}{conditional}{um}\definetoken{A}{conditional}{Um}
 \settexttoken{biconditional}{bicondicional}{bicondicionais}
@@ -71,6 +80,7 @@
 \definetoken{a}{value}{um}\definetoken{A}{value}{Um}
 \settexttoken{relational model}{modelo relacional}{modelos relacionais}
 \definetoken{a}{relational model}{um}\definetoken{A}{relational model}{Um}
+\definetoken{TP}{relational model}{Modelos Relacionais}
 
 % -- Derivações. Como no inglês, `proof`, `prove`, etc. valem por
 %    omissão o mesmo que `derivation`, `derive`, etc.
@@ -112,6 +122,10 @@
 \settexttoken{derivada}{derivada}{derivadas}
 \settexttoken{derivá-la}{derivá-la}{derivá-las}
 \settexttoken{derivá-lo}{derivá-lo}{derivá-los}
+% presente do subjuntivo («suponha que $T$ derive»). A palavra que o
+% token imprime coincide com a chave inglesa `derive`, que dá o
+% indicativo; por isso a chave é `derive-subj`.
+\settexttoken{derive-subj}{derive}{derivem}
 
 \settexttoken{introduction}{introdução}{introduções}
 \definetoken{a}{introduction}{uma}\definetoken{A}{introduction}{Uma}
@@ -152,7 +166,11 @@
 \definetoken{a}{element}{um}\definetoken{A}{element}{Um}
 \settexttoken{enumerable}{enumerável}{enumeráveis}
 \settexttoken{nonenumerable}{não enumerável}{não enumeráveis}
+\definetoken{T}{nonenumerable}{Não Enumerável}\definetoken{TP}{nonenumerable}{Não Enumeráveis}
 \settexttoken{denumerable}{infinito enumerável}{infinitos enumeráveis}
+% forma feminina de `denumerable` (token próprio desta edição), para
+% quando o termo qualifica um substantivo feminino («ordenação»)
+\settexttoken{infinita enumerável}{infinita enumerável}{infinitas enumeráveis}
 \settexttoken{injective}{injetora}{injetoras}
 \settexttoken{injection}{injeção}{injeções}
 \definetoken{a}{injection}{uma}\definetoken{A}{injection}{Uma}
@@ -315,7 +333,7 @@
       \expandafter\gdef\csname olnt:feita:#1\endcsname{2}%
       \stepcounter{footnote}%
       \expandafter\xdef\csname olnt:num:#1\endcsname{\the\value{footnote}}%
-      \footnotemark[\csname olnt:num:#1\endcsname]%
+      \hyperlink{olnt:#1}{\footnotemark[\csname olnt:num:#1\endcsname]}%
     \fi
   \fi}
 \newcommand{\ntradtexto}[1]{%
@@ -326,11 +344,11 @@
         \global\olntsalto\lastskip
         \ifdim\olntsalto=0pt\else\unskip\fi
         \footnotetext[\csname olnt:num:#1\endcsname]%
-          {\csname olnt:texto:#1\endcsname}%
+          {\raisebox{\ht\strutbox}{\hypertarget{olnt:#1}{}}\csname olnt:texto:#1\endcsname}%
         \ifdim\olntsalto=0pt\else\vskip\olntsalto\fi
       \else
         \footnotetext[\csname olnt:num:#1\endcsname]%
-          {\csname olnt:texto:#1\endcsname}%
+          {\raisebox{\ht\strutbox}{\hypertarget{olnt:#1}{}}\csname olnt:texto:#1\endcsname}%
       \fi
     \fi
   \fi}
@@ -402,7 +420,7 @@
 %   texto passavam a margem direita. Uma folga de emergência deixa o TeX
 %   espaçar um pouco mais só os parágrafos que, sem ela, ficariam com uma
 %   linha a passar a margem; os outros não mudam.
-\AtBeginDocument{\setlength{\emergencystretch}{2em}}
+\AtBeginDocument{\setlength{\emergencystretch}{4em}}
 
 \RequirePackage{needspace}
 
@@ -429,10 +447,13 @@
       \ifin@
         \olpt@printchaptertitle{\hspace{0pt}#1}%
       \else
-        \olpt@printchaptertitle{#1}%
+        \olpt@printchaptertitle{\olpt@cabe{#1}}%
       \fi}%
   \fi
 }
+\newcommand*{\olpt@cabe}[1]{%
+  \sbox\z@{#1}%
+  \ifdim\wd\z@>\linewidth \resizebox{\linewidth}{!}{#1}\else #1\fi}
 
 % - open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Nas figuras
 %   colocadas no meio do texto, isso cola o diagrama ao parágrafo anterior;
@@ -454,3 +475,7 @@
   }%
   \makeatother
 }
+
+% - Correções de composição que não dependem da língua (sumário,
+%   marcadores do PDF, ligações do glossário): ficheiro à parte.
+\InputIfFileExists{\olpath/locale/\ollangid/open-logic-composicao.sty}{}{}

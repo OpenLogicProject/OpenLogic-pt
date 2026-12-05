@@ -49,7 +49,7 @@ o de~$\delta_2$, então podemos dizer que o termo de prova da
 prova à esquerda se reduz (em um passo) ao termo de prova da prova à
 direita:
 \[
-  \proj{i}{\pair{N_1}{N_2}} \redone N_i
+  \proj{i}{\pair{N_1}{N_2}} \redone[\beta] N_i
 \]
 No cálculo lambda tipado, essa é a regra de \emph{beta-redução} para o
 tipo produto.
@@ -184,7 +184,7 @@ os termos de prova, i.e., os $\lambd$-termos, é:
 
 Naturalmente, podemos eliminar desvios não apenas no final de
 !!{proof}s, mas também no interior de !!{proof}s, aplicando a conversão
-de redução a uma sub-!!{proof} que termina em um desvio. De modo
+de redução a uma sub!!{proof} que termina em um desvio. De modo
 semelhante, a $\beta$-redução aplica-se a subtermos de $\lambd$-termos.
 Se $N$ é um subtermo de $M$, $N \redone N'$, podemos substituir o
 subtermo $N$ em~$M$ por $N'$ para obter $M'$. Nesse caso, também
@@ -193,7 +193,7 @@ escrevemos $M \redone M'$. Se existe uma sequência $M = M_1 \redone M_2
 $k=1$, i.e., $M = M'$), escrevemos $M \red M'$.
 
 Uma !!{proof} na qual nenhuma conversão pode ser aplicada a nenhuma
-sub-!!{proof} é chamada de \emph{normal}. De modo semelhante, um
+sub!!{proof} é chamada de \emph{normal}. De modo semelhante, um
 $\lambd$-termo ao qual nenhuma conversão pode ser aplicada (a nenhum
 subtermo) é chamado de \emph{normal}. Um $\lambd$-termo normal também é
 chamado de \emph{forma normal}.

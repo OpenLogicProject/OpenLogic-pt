@@ -69,7 +69,7 @@ aplicação, também podemos restringir a linguagem a apenas alguns
 
 \begin{ex}
 A linguagem~$\Lang L_A$ da aritmética contém um único !!{predicate} de dois lugares~$<$,
-um único !!{constant}~$\Obj 0$, um !!{function} de um lugar~$\prime$,
+um único !!{constant}~$\Obj 0$, um !!{function} de um lugar~$\prime$
 e dois !!{function}s de dois lugares~$+$ e~$\times$.
 \end{ex}
 
@@ -101,7 +101,7 @@ acima, também usamos os seguintes símbolos \emph{definidos}:
   \iftag{defAll}{\ycomma $\lforall$ (quantificador universal)}{}%
   \iftag{defEx}{\ycomma $\lexists$ (quantificador existencial)}{}%
   \iftag{defFalse}{\ycomma !!{falsity}~$\lfalse$}{}%
-  \iftag{defTrue}{\ycomma !!{truth}~$\ltrue$}}{}.
+  \iftag{defTrue}{\ycomma !!{truth}~$\ltrue$}{}.}{}
 
 \begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
 \begin{explain}
@@ -120,16 +120,16 @@ mais longas nossas provas.
 \begin{intro}
 Você pode estar familiarizado com terminologia e símbolos diferentes dos
 que usamos acima. Textos de lógica (e professores) comumente usam 
-$\sim$, $\neg$, ou~!\ para ``negação'', $\wedge$, $\cdot$, ou $\&$
+$\sim$, $\neg$ ou~!\ para ``negação'', $\wedge$, $\cdot$ ou $\&$
 para ``conjunção''.  Símbolos comumente usados para o ``condicional'' ou
 ``implicação'' são $\rightarrow$, $\Rightarrow$ e $\supset$.
-\iftag{prvIff,defIff}{Símbolos para ``bicondicional'', ``bi-implicação'',
+\iftag{prvIff,defIff}{Símbolos para ``bicondicional'', ``bi-implicação''
   ou ``equivalência (material)'' são $\leftrightarrow$,
   $\Leftrightarrow$ e $\equiv$.}{}
 \iftag{prvFalse,defFalse}{O símbolo $\lfalse$ é chamado de várias formas:
-  ``falsidade'', ``falsum'', ``absurdo'', ou ``bottom''.}{}
+  ``falsidade'', ``falsum'', ``absurdo'' ou ``bottom''.}{}
 \iftag{prvTrue,defTrue}{O símbolo $\ltrue$ é chamado de várias formas:
-  ``verdade'', ``verum'', ou ``top''.}{}
+  ``verdade'', ``verum'' ou ``top''.}{}
 
 É convencional usar letras minúsculas (p.ex., $a$, $b$, $c$) do
 início do alfabeto latino para !!{constant}s (às vezes chamados
@@ -149,7 +149,7 @@ incluem $\{ \lnot, \lor \}$, $\{ \lnot, \land \}$ e $\{ \lnot,
 \lif\}$---estes podem ser combinados com qualquer um dos quantificadores para uma
 linguagem de primeira ordem expressivamente completa.
 
-Você pode estar familiarizado com dois outros !!{operator}s: a barra de Sheffer~$|$ (em homenagem a Henry Sheffer), e a
+Você pode estar familiarizado com dois outros !!{operator}s: a barra de Sheffer~$|$ (em homenagem a Henry Sheffer) e a
 seta de Peirce~$\downarrow$, também conhecida como adaga de Quine.  Quando recebem suas
 leituras usuais de ``nand'' e ``nor'' (respectivamente), esses operadores
 são verofuncionalmente completos por si sós.

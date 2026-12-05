@@ -70,7 +70,7 @@ sejam totais e !!{lambda definable}s.
   Informalmente, a definição recursiva primitiva itera a
   aplicação da função $g$ $y$ vezes e a aplica a $f(x_1,
   \dots, x_n)$. Isso lembra a definição dos numerais de Church,
-  que também são definidos como um iterador.
+  que também são definidos como iteradores.
 
   Para simplificar, damos a definição e a prova para um único
   argumento adicional~$x$. A função $h$ é $\lambda$-definida por:
@@ -111,7 +111,8 @@ sejam totais e !!{lambda definable}s.
     & \ident (\lambd[p][
       \tuple{
         \fn{Succ} (\fn{Fst}\, p), (G \, \num{n} (\fn{Fst}\, p) (\fn{Snd}\, p))
-    }]) \tuple{\num{m}, \num{h(n,m)}}\\
+    }]) \\
+    & \qquad \tuple{\num{m}, \num{h(n,m)}}\\
     & \redone
     \tuple{\fn{Succ} (\fn{Fst}\, \tuple{\num{m}, \num{h(n,m)}}),\\
       & \qquad (G \, \num{n} (\fn{Fst}\, \tuple{\num{m}, \num{h(n,m)}}) (\fn{Snd}\, \tuple{\num{m}, \num{h(n,m)}}))}\\
@@ -125,8 +126,8 @@ sejam totais e !!{lambda definable}s.
   \begin{align*}
     H\,\num n\,\num m &\ident \lambd[x][\lambd[y][\fn{Snd} (y
         (\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G\, x\,
-          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}) \tuple{\num{0}, F x})]]\\
-    & \qquad\,\num n\, \num m\\
+          (\fn{Fst}\, p)\, (\fn{Snd}\, p))})]]\\
+    & \qquad \tuple{\num{0}, F x})\,\num n\, \num m\\
     & \red \fn{Snd} (\num m \,
     \underbrace{(\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G \,\num n\,
       (\fn{Fst}\, p) (\fn{Snd}\, p))})}_{D_n} \tuple{\num{0}, F \num n})\\

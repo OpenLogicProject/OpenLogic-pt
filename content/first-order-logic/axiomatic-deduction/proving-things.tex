@@ -15,9 +15,9 @@
 
 \begin{ex}
 Suponha que queiramos provar $(\lnot !D \lor !E) \lif (!D \lif
-!E)$. É claro que essa não é uma instância de nenhum de nossos
+!E)$. Claramente, essa não é uma instância de nenhum de nossos
 axiomas, de modo que precisamos usar a regra \MP{} para !!{derivá-la}.
-Nossa única regra é~\MP, que, dados $!A$ e $!A \lif !B$, nos permite
+Nossa única regra é~\MP, que, dadas $!A$ e $!A \lif !B$, nos permite
 justificar~$!B$. Uma estratégia seria usar a \olref[prp]{ax:lor3} com
 $!A$ igual a $\lnot !D$, $!B$ igual a $!E$ e $!C$ igual a $!D \lif
 !E$, i.e., a instância
@@ -43,7 +43,7 @@ instância da \olref[prp]{ax:lif1}. Portanto, nossa !!{derivation} é:
 Vamos tentar encontrar !!a{derivation} de $!D \lif !D$. Isso não é uma
 instância de um axioma, de modo que precisamos usar \MP{} para
 !!{derivá-lo}. A \olref[prp]{ax:lif1} é um axioma da forma~$!A \lif !B$
-ao qual poderíamos aplicar~\MP. Para ser útil, é claro, o $!B$
+ao qual poderíamos aplicar~\MP. Para ser útil, é claro, a $!B$
 que \MP{} justificaria como um passo correto nesse caso teria que
 ser~$!D \lif !D$, pois é isso que queremos !!{derivar}. Isso significa que
 $!A$ também teria que ser $!D$, i.e., poderíamos examinar esta
@@ -101,7 +101,7 @@ nessa linha é !!a{element} de~$\Gamma$.
 
 \begin{prop}
   \ollabel{prop:chain} Se $\Gamma \Proves !A \lif !B$ e $\Gamma
-  \Proves !B \lif !C$, então $\Gamma \Proves !A \lif !C$
+  \Proves !B \lif !C$, então $\Gamma \Proves !A \lif !C$.
 \end{prop}
 
 \begin{proof}

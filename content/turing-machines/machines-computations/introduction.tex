@@ -40,7 +40,7 @@ o símbolo $\TMblank$), exceto o quadrado mais à esquerda, que contém
 $\TMendtape$, e um número finito de quadrados que contêm a
 \emph{entrada}. A qualquer momento, o mecanismo está em um de um número finito de
 \emph{estados}. No início, o cabeçote examina o quadrado mais à esquerda
-e em um \emph{estado inicial} especificado. A cada passo da
+e está em um \emph{estado inicial} especificado. A cada passo da
 execução do mecanismo, o conteúdo do quadrado atualmente examinado, junto
 com o estado em que o mecanismo se encontra e o programa da máquina de Turing,
 determina o que acontece em seguida. O programa da máquina de Turing é dado por uma
@@ -63,10 +63,10 @@ três $1$, um $0$ e mais quatro $1$. O
 cabeçote está lendo o terceiro quadrado da esquerda, que contém
 um~$1$, e está no estado~$q_1$---dizemos que ``a máquina está lendo
 um $1$ no estado~$q_1$''. Se o programa da máquina de Turing
-devolver, para a entrada $\tuple{q_1, 1}$, a tripla $\tuple{q_2,
+devolvesse, para a entrada $\tuple{q_1, 1}$, a tripla $\tuple{q_2,
 0, \TMstay}$, a máquina substituiria o~$1$ no
 terceiro quadrado por um~$0$, deixaria o cabeçote de leitura/escrita onde está
-e passaria ao estado~$q_2$. Se então o programa devolver
+e passaria ao estado~$q_2$. Se então o programa devolvesse
 $\tuple{q_3, 0, \TMright}$ para a entrada $\tuple{q_2, 0}$,
 a máquina sobrescreveria o~$0$ com outro~$0$
 (efetivamente, deixando inalterado o conteúdo da fita sob o cabeçote de leitura/escrita), moveria um quadrado à direita e entraria no estado~$q_3$.
@@ -116,7 +116,7 @@ os números naturais, e assim por diante. Note que isso foi cinco
 anos inteiros antes de o primeiro computador de propósito geral em funcionamento ser construído em
 1941 (pelo alemão Konrad Zuse na sala de estar dos pais), sete
 anos antes de Turing e seus colegas em Bletchley Park construírem o
-quebrador de códigos Colossus (1943), nove anos antes do ENIAC americano
+decifrador de códigos Colossus (1943), nove anos antes do ENIAC americano
 (1945), doze anos antes de o primeiro computador britânico de propósito geral---a Manchester Small-Scale Experimental Machine---ser construído em
 Manchester (1948) e treze anos antes de os americanos testarem pela primeira vez o
 BINAC (1949). A Manchester SSEM distingue-se por

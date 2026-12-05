@@ -15,7 +15,7 @@ Para aritmetizar !!{derivation}s, precisamos representar
 sequentes nas quais cada inferência também possui um rótulo, uma
 representação recursiva é a abordagem mais óbvia: representamos
 !!a{derivation} como uma tupla cujos componentes são o sequente final,
-o rótulo e as representações das sub-!!{derivation}s que levam às
+o rótulo e as representações das sub!!{derivation}s que levam às
 premissas da última inferência.
 \end{explain}
 
@@ -134,7 +134,7 @@ recursiva primitiva dos números de G\"odel de $\pi$ e~$!A$.
   relação $\fn{FollowsBy}_R(p)$ é recursiva primitiva, em que
   $\fn{FollowsBy}_R(p)$ vale sse $p$ é o número de G\"odel de
   !!a{derivation}~$\pi$ e o sequente final de~$\pi$ decorre, por uma
-  aplicação correta de~$R$, das sub-!!{derivation}s imediatas de~$\pi$.
+  aplicação correta de~$R$, das sub!!{derivation}s imediatas de~$\pi$.
 
   Um caso simples é o da regra \RightR{\land}. Se $\pi$ termina em uma
   inferência $\RightR{\land}$ correta, ela tem esta forma:
@@ -230,8 +230,8 @@ que $p$ é apenas um sequente inicial.
   !!{derivation} com número de G\"odel~$p$ satisfaz a condição de
   variável própria, i.e., se a variável própria~$a$ de
   $\RightR{\lforall}$ não ocorre no sequente final.
-  \end{prob}
-  
+\end{prob}
+
 
 \begin{prop}
   \ollabel{prop:deriv}
@@ -242,7 +242,7 @@ que $p$ é apenas um sequente inicial.
 \begin{proof}
   !!^a{derivation}~$\pi$ é correta se cada uma de suas inferências é
   uma aplicação correta de uma regra, i.e., se cada uma de suas
-  sub-!!{derivation}s termina em uma inferência correta. Assim,
+  sub!!{derivation}s termina em uma inferência correta. Assim,
   $\fn{Deriv}(p)$ sse
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
@@ -277,7 +277,7 @@ y$. O lado esquerdo do sequente final de $\pi$ é, claro,
 automaticamente finito; só precisamos expressar que toda sentença nele
 pertence a~$\Gamma$. Assim, podemos definir $\Prf[\Gamma](x, y)$ por
 \begin{align*}
-\Prf[\Gamma](x, y) \defiff {}&
+&
 \fn{Deriv}(x) \land {} \\
 & \bforall{i <
   \len{(\fn{EndSequent}(x))_0}}{R_\Gamma(((\fn{EndSequent}(x))_0)_i)} \land {}\\

@@ -1,0 +1,89 @@
+% open-logic-composicao.sty
+% Correções de composição que não dependem da língua.
+% Lido no fim de open-logic-config.sty (com \makeatletter ativo).
+
+% - Sumário: a caixa do número de página leva quatro algarismos.
+%   (memoir: \@pnumwidth = 1.55em; a margem dos títulos, \@tocrmarg,
+%   fica igual, por isso os títulos partem nos mesmos sítios.)
+\setpnumwidth{2.05em}
+
+% - Sumário: espaço para «XVIII» antes do título das partes.
+%   (sty/open-logic.sty põe 2.7em.)
+\setlength{\cftpartnumwidth}{3.5em}
+
+% - Marcadores do PDF: letras gregas e símbolos matemáticos
+%   (λ-definível, βη-redução, Σ, ω, ℵ, Vα).
+\hypersetup{psdextra}
+
+% - Ajuste local: fotografia de uma biografia (\olphoto, uma wrapfigure
+%   logo depois do título da seção). O wrapfig só põe a fotografia na
+%   página se, além dela, couber uma folga de linha e meia e duas vezes
+%   \intextsep. Quando não cabe, adia-a para o primeiro parágrafo que
+%   comece na página seguinte e, se a seção acabar entretanto, a
+%   fotografia fica por cima do fim dessa seção e do princípio da
+%   seguinte; ou, com a página quase cheia, muda de página logo depois do
+%   título, que fica sozinho no fundo.
+%   \olphotolines{ficheiro}{n}, escrito antes da seção, diz que a
+%   fotografia ocupa n linhas estreitas: fica na página em que
+%   a seção começa desde que caibam o título e essas n linhas; se não
+%   couberem, a seção começa na página seguinte. A fotografia sobe
+%   \intextsep (fica à altura que tem no cimo de uma página), para a
+%   legenda acabar dentro das n linhas. (3.9\baselineskip: o título de
+%   seção com os seus espaços.) Num documento com entrelinha menor, em
+%   que a fotografia e a legenda não caibam em n linhas, as linhas
+%   estreitas são as necessárias para a linha seguinte não tocar na
+%   legenda. As condições são as de \olphoto: sem fotografia, o comando
+%   não faz nada.
+\let\olpt@photolines\@empty
+\newcommand*{\olphotolines}[2]{%
+  \iftag{olphotos}{%
+    \IfFileExists{\olpath/assets/photos/#1/#1-large.png}{%
+      \Needspace{\dimexpr #2\baselineskip + 3.9\baselineskip\relax}%
+      \gdef\olpt@photolines{#2}}{}}{}}
+\AddToHook{env/wrapfigure/after}{%
+  \ifx\olpt@photolines\@empty\else
+    \global\setbox\WF@box\vtop{\vskip-\intextsep\unvbox\WF@box}%
+    \@tempdima=\dimexpr\dp\WF@box+\ht\strutbox+\baselineskip-1sp\relax
+    \@tempcnta=\@tempdima \divide\@tempcnta\baselineskip
+    \ifnum\@tempcnta<\olpt@photolines\relax
+      \@tempcnta=\olpt@photolines\relax
+    \fi
+    \global\WF@size=\@tempcnta\baselineskip
+    \xdef\WF@wli{\the\@tempcnta}%
+    \global\let\olpt@photolines\@empty
+  \fi}
+
+% - Enunciados com título comprido no cabeçalho («Teorema 2.12 (Teorema
+%   da Consistência Conjunta de Robinson)»): o cabeçalho é o rótulo de
+%   um \item, uma caixa que não parte, e pode ser mais largo do que a
+%   linha. \olthmbreak, escrito no princípio do enunciado (antes da
+%   primeira palavra), desfaz essa caixa: o cabeçalho passa a fazer
+%   parte do parágrafo e parte-se nos espaços, como o texto.
+%   (\@labels contém os espaços iniciais, a caixa do rótulo e \labelsep;
+%   tira-se a caixa, deixa-se o resto para o \everypar do \item.
+%   \uchyph=0: até ao fim do enunciado, as palavras com maiúscula
+%   inicial não se dividem, para o cabeçalho não partir um nome.)
+\newcommand*{\olthmbreak}{%
+  \ifvmode\if@inlabel
+    \uchyph=\z@
+    \global\setbox\@labels\hbox{\unhbox\@labels
+      \global\skip\@ne\lastskip \unskip
+      \global\setbox\@ne\lastbox}%
+    \leavevmode
+    \ifvoid\@ne\else\unhbox\@ne\fi
+    \hskip\skip\@ne
+  \fi\fi
+  \ignorespaces}
+
+% - Derivações axiomáticas (ambiente derivation, definido nos ficheiros
+%   de ambientes, lidos depois deste): a tabela reduz-se à largura da
+%   linha quando é mais larga do que ela, e só então.
+\AtBeginDocument{%
+  \renewenvironment{derivation}{%
+    ~\begin{trivlist}\item
+      \begin{adjustbox}{max width=\linewidth}%
+      \begin{tabular}[b]{@{}rll@{}}}
+    {\end{tabular}\end{adjustbox} \end{trivlist}}%
+}
+
+\endinput

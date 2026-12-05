@@ -116,8 +116,8 @@ imediatamente acima de um sequente em !!a{proof} (i.e., os pais do nó) são
 chamados de \emph{premissas} da inferência.
 
 As !!{proof}s usadas na construção indutiva de !!a{proof} são chamadas de
-suas \emph{sub-!!{proof}s}. As sub-!!{proof}s que terminam nas premissas de
-uma inferência são chamadas de \emph{sub-!!{proof}s imediatas} da
+suas \emph{sub!!{proof}s}. As sub!!{proof}s que terminam nas premissas de
+uma inferência são chamadas de \emph{sub!!{proof}s imediatas} da
 inferência.
 
 Muitas vezes é necessário medir a complexidade das !!{proof}s por um número
@@ -132,9 +132,9 @@ indutivamente da seguinte maneira.
 \begin{enumerate}
   \item Se $\pi$ consiste em um único axioma, $\pheight{\pi} = 0$.
   \item Se $\pi$ termina em uma inferência com uma premissa cuja
-  sub-!!{proof} imediata é~$\pi_1$, então $\pheight{\pi} = \pheight{\pi_1} + 1$.
+  sub!!{proof} imediata é~$\pi_1$, então $\pheight{\pi} = \pheight{\pi_1} + 1$.
   \item Se $\pi$ termina em uma inferência com duas premissas cujas
-  sub-!!{proof}s imediatas são~$\pi_1$ e~$\pi_2$, então $\pheight{\pi} =
+  sub!!{proof}s imediatas são~$\pi_1$ e~$\pi_2$, então $\pheight{\pi} =
   \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1$.
 \end{enumerate}
 Se um sequente~$S$ tem !!a{proof} de altura $\le n$, escrevemos $\Proves[n] S$.
@@ -178,9 +178,9 @@ De $\pi_3$, por sua vez, obtemos a !!{proof}~$\pi_4$
 \DisplayProof
 \]
 usando a regra~$\LeftR{\land}$ de uma premissa (pela
-\olref{defn:proof}\olref{defn:prf:one-prem}). A sub-!!{proof} imediata da
-última inferência em~$\pi_4$ é~$\pi_3$. As sub-!!{proof}s imediatas da
-inferência $\RightR{\land}$ são $\pi_1$ e~$\pi_2$. As sub-!!{proof}s de
+\olref{defn:proof}\olref{defn:prf:one-prem}). A sub!!{proof} imediata da
+última inferência em~$\pi_4$ é~$\pi_3$. As sub!!{proof}s imediatas da
+inferência $\RightR{\land}$ são $\pi_1$ e~$\pi_2$. As sub!!{proof}s de
 $\pi_4$ são $\pi_1$, $\pi_2$, $\pi_3$ e a própria $\pi_4$. Temos
 $\pheight{\pi_1} = \pheight{\pi_2} = 0$, $\pheight{\pi_3} = 1$ e
 $\pheight{\pi_4} = 2$. Mostramos que

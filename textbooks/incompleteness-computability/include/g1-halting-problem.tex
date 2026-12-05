@@ -15,7 +15,7 @@ relações recursivas primitivas, então $\Th{T}$~é indecidível.
 \end{thm}
 
 \begin{proof}
-  Como $\Th{T}$ representa todas as funções recursivas primitivas, ela
+  Como $\Th{T}$ representa todas as relações recursivas primitivas, ela
   representa em particular o predicado~$T$ de Kleene. Isto é, há uma
   !!{formula}~$!T(e, x, s)$ tal que:
   \begin{enumerate}
@@ -24,8 +24,8 @@ relações recursivas primitivas, então $\Th{T}$~é indecidível.
     \item\ollabel{case:undef} se $\cfind{e}(n) \fundefined$, então, para todo $k \in \Nat$,
     $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$.
   \end{enumerate}
-  Mostraremos que, se $\Th{T}$ é $\omega$-consistente e representa
-  todas as relações recursivas primitivas, seríamos capazes de decidir o
+  Mostraremos que, se $\Th{T}$ é $\omega$-consistente, representa
+  todas as relações recursivas primitivas e é decidível, seríamos capazes de decidir o
   conjunto $K = \Setabs{e}{\cfind{e}(e) \fdefined}$, o ``problema da
   autoparada''.
 
@@ -38,9 +38,9 @@ relações recursivas primitivas, então $\Th{T}$~é indecidível.
   que $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ para todo $k
   \in \Nat$ e também $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
   z)]$. Assim, por \olref{case:undef}, se $\cfind{e}(e) \fundefined$, então $\Th{T} \Proves/
-  \lexists[z][!T(\num{e}, \num{n}, z)]$. Juntando tudo, temos que
+  \lexists[z][!T(\num{e}, \num{e}, z)]$. Juntando tudo, temos que
   $\cfind{e}(e) \fdefined$ sse $\Th{T} \Proves \lexists[z][!T(\num{e},
-  \num{n}, z)]$.
+  \num{e}, z)]$.
 
   Se $\Th{T}$ fosse decidível, isso nos permitiria responder
   se $\cfind{e}(e)$ está definida, i.e., se $e \in K$, decidindo

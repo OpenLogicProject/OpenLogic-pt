@@ -7,6 +7,7 @@
 \begin{document}
 
 \begin{table}
+\begin{adjustbox}{max width=\textwidth}
 \begin{tabular}{@{}c@{}c@{}}
 \Axiom$x: !A, \Gamma \fCenter !B$
 \RightLabel{\Intro{\lif}}
@@ -99,6 +100,7 @@
 \UnaryInf$\Gamma \fCenter !A$
 \DisplayProof
 \end{tabular}
+\end{adjustbox}
 \caption{Regras de \Log{N2c} e \Log{N2i}. Em $\Intro{\lforall}$ e
 $\Elim{\lexists}$, o !!{constant}~$a$ não pode ocorrer no sequente de
 conclusão. Os $\Gamma_i$~são conjuntos de !!{formula}s rotuladas~$x :

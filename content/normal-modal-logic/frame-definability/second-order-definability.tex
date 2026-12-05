@@ -1,6 +1,6 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
-% Section: standard-translation
+% Chapter: frame-definability
+% Section: second-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -48,7 +48,7 @@ um !!{predicate}~$P_i$ de um lugar para as
 Por exemplo, $\ST_x(\Box p \lif p)$ é
 $\lforall[y][(\Atom{Q}{x,y} \lif \Atom{P}{y})] \lif \Atom{P}{x}$. Toda
 !!{structure} para a linguagem de~$\ST_x(!A)$ requer um domínio, uma relação
-de dois lugares atribuída a~$Q$, e subconjuntos do domínio atribuídos aos
+de dois lugares atribuída a~$Q$ e subconjuntos do domínio atribuídos aos
 !!{predicate}s~$P_i$ de um lugar. Em outras palavras, os componentes de
 !!a{structure} assim são exatamente os de um modelo para~$!A$: o domínio é o
 conjunto de mundos, a relação de dois lugares atribuída a~$Q$ é a relação de
@@ -139,7 +139,7 @@ $\Atom{Q}{x,x}$, pois o antecedente é válido. Como $s(x)$ é arbitrário, temo
 $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$.
 
 Suponha agora que $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$ e mostre que
-$\Sat{M}{\lforall[X][\lforall[x][(\lforall[y][(\Atom{Q}{x,y} \lif
+$\Sat{M}{\lforall[X][\lforall[x][\allowbreak(\lforall[y][(\Atom{Q}{x,y} \lif
         \Atom{X}{y})] \lif \Atom{X}{x})]]}$. Escolha uma atribuição~$s$
 qualquer e suponha $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{X}{y})]}[s]$. Seja $s'$ a $y$-variante de~$s$ com
