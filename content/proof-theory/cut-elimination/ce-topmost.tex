@@ -175,7 +175,7 @@ Como trocamos a ordem de \CutCS{} e~$R$, isso é chamado de
 ``permutar um corte para cima através de~$R$''. Fazer isso diminui a altura
 da !!{proof} que termina na premissa direita de~\CutCS{} e, portanto,
 diminui a !!{height} de corte. Isto é, podemos supor que as
-sub-!!{proof}s que terminam no novo \CutCS{} têm !!{height} não maior que
+sub!!{proof}s que terminam no novo \CutCS{} têm !!{height} não maior que
 as de $\pi_1$ e $\pi_3$; assim, a !!{height} de corte é reduzida
 (removemos uma inferência à direita). A hipótese de indução agora se
 aplica e nos diz que a inferência \CutCS{} pode ser removida. Por fim,
@@ -362,7 +362,7 @@ $\pi_2$ terminam em inferências nas quais $!A$ é principal. Há seis
 casos, um para cada possível !!{main operator} de~$!A$.
 
 Em cada caso, transformamos um \CutCS{} com !!{formula} de corte~$!A$ em
-um ou mais cortes sobre sub-!!{formula}s de~$!A$, a saber, sobre as
+um ou mais cortes sobre sub!!{formula}s de~$!A$, a saber, sobre as
 !!{formula}s ativas das inferências das quais~$!A$ é a !!{formula}
 principal. Por isso, esses casos são frequentemente chamados de
 ``redução'' ou ``conversão'' da inferência de corte.
@@ -626,7 +626,7 @@ que o posto de corte de~$\pi$.
 O \olref{lem:cut-adm-G3c} estabelece que podemos eliminar de !!a{proof} uma
 única inferência \CutCS{} mais acima. Podemos mostrar que podemos
 eliminar qualquer número de inferências \CutCS{} de !!a{proof}
-aplicando-o sucessivamente às sub-!!{proof}s mais acima que terminam
+aplicando-o sucessivamente às sub!!{proof}s mais acima que terminam
 em~\CutCS.
 
 \begin{thm}\ollabel{thm:cut-elim-G3c-topmost} Toda !!{proof} $\pi$ em
@@ -636,10 +636,10 @@ $\Log{G3c} + \CutCS$ pode ser transformada em !!a{proof} em~\Log{G3c}.
 \begin{proof}
   Por indução sobre o número~$n$ de inferências \CutCS{} em~$\pi$. Se $n=0$,
   não há nada a fazer: $\pi$ já é !!a{proof} em~\Log{G3c}. Caso
-  contrário, considere a sub-!!{proof}~$\pi'$ que termina em uma
+  contrário, considere a sub!!{proof}~$\pi'$ que termina em uma
   inferência \CutCS{} mais acima. Ela contém uma única regra \CutCS{} como
   última inferência. Aplique o \olref{lem:cut-adm-G3c} para transformá-la
-  em uma prova~$\pi''$ sem \CutCS{} e substitua a sub-!!{proof}~$\pi'$
+  em uma prova~$\pi''$ sem \CutCS{} e substitua a sub!!{proof}~$\pi'$
   por~$\pi''$. O resultado é !!a{proof} que contém $n-1$ inferências
   \CutCS{}, e a hipótese de indução se aplica.
 \end{proof}

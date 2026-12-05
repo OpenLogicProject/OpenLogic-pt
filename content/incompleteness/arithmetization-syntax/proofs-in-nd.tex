@@ -15,8 +15,8 @@ Para aritmetizar !!{derivation}s, precisamos representar
 !!{formula}s nas quais cada inferência possui um ou dois rótulos, uma
 representação recursiva é a abordagem mais óbvia: representamos
 !!a{derivation} como uma tupla cujos componentes são o número de
-sub-!!{derivation}s imediatas que levam às premissas da última
-inferência, as representações dessas sub-!!{derivation}s, a
+sub!!{derivation}s imediatas que levam às premissas da última
+inferência, as representações dessas sub!!{derivation}s, a
 !!{formula} final, o rótulo de descarga da última inferência e um
 número que indica o tipo da última inferência.
 \end{explain}
@@ -40,7 +40,7 @@ número que indica o tipo da última inferência.
         k},
     \end{align*}
     respectivamente. Aqui, $\delta_1$, $\delta_2$, $\delta_3$ são as
-    sub-!!{derivation}s que terminam na(s) premissa(s) da última inferência
+    sub!!{derivation}s que terminam na(s) premissa(s) da última inferência
     em $\delta$, $!A$ é a conclusão da última inferência em~$\delta$,
     $n$ é o rótulo de descarga da última inferência ($0$ se a inferência
     não descarrega nenhuma hipótese), e $k$~é dado pela tabela a seguir,
@@ -118,11 +118,11 @@ de $\delta$ e~$!A$.
     o número de G\"odel de uma hipótese da !!{derivation} com número de
     G\"odel~$d$ rotulada por~$n$, é recursiva primitiva. Isso ocorre se
     a !!{derivation} com número de G\"odel~$\tuple{0, x, n}$ é uma
-    sub-!!{derivation} de~$d$. Note que a maneira como codificamos
+    sub!!{derivation} de~$d$. Note que a maneira como codificamos
     !!{derivation}s é um caso especial da codificação de árvores
     introduzida na \olref[cmp][rec][tre]{sec}; portanto, a função
     recursiva primitiva $\fn{SubtreeSeq}(d)$ fornece uma sequência de
-    números de G\"odel de todas as sub-!!{derivation}s de~$d$ (de
+    números de G\"odel de todas as sub!!{derivation}s de~$d$ (de
     comprimento no máximo $d$). Assim, podemos definir
     \[
     \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
@@ -147,7 +147,7 @@ de $\delta$ e~$!A$.
   relação $\fn{FollowsBy}_R(d)$ é recursiva primitiva, em que
   $\fn{FollowsBy}_R(d)$ vale sse $d$ é o número de G\"odel de
   !!a{derivation}~$\delta$ e a !!{formula} final de~$\delta$ decorre,
-  por uma aplicação correta de~$R$, das sub-!!{derivation}s imediatas
+  por uma aplicação correta de~$R$, das sub!!{derivation}s imediatas
   de~$\delta$.
 
   Um caso simples é o da regra \Intro{\land}. Se $\delta$ termina em
@@ -255,7 +255,7 @@ de $\delta$ e~$!A$.
 \begin{proof}
   !!^a{derivation}~$\delta$ é correta se cada uma de suas inferências
   é uma aplicação correta de uma regra, i.e., se cada uma de suas
-  sub-!!{derivation}s termina em uma inferência correta. Assim,
+  sub!!{derivation}s termina em uma inferência correta. Assim,
   $\fn{Deriv}(d)$ sse
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
@@ -271,7 +271,7 @@ de $\delta$ e~$!A$.
 
 \begin{proof}
   Uma ocorrência de uma hipótese é !!{discharged} se ocorre com
-  rótulo~$n$ em uma sub-!!{derivation} de~$\delta$ que termina em uma
+  rótulo~$n$ em uma sub!!{derivation} de~$\delta$ que termina em uma
   regra com rótulo de descarga~$n$. Assim, $!A$ é uma hipótese
   !!{undischarged} de~$\delta$ se ao menos uma de suas ocorrências não é
   !!{discharged} em~$\delta$. Precisamos ter cuidado: $\delta$ pode
@@ -280,19 +280,19 @@ de $\delta$ e~$!A$.
 
   Considere uma sequência $\delta_0$, \dots, $\delta_k$ na qual
   $\delta_0 = \delta$, $\delta_k$ é a hipótese $\Discharge{!A}{n}$
-  (para algum~$n$) e $\delta_{i+1}$ é uma sub-!!{derivation} imediata
+  (para algum~$n$) e $\delta_{i+1}$ é uma sub!!{derivation} imediata
   de~$\delta_i$. Se existe uma sequência assim na qual nenhum
   $\delta_i$ termina em uma inferência com rótulo de descarga~$n$,
   então $!A$ é uma hipótese !!{undischarged} de~$\delta$.
 
   A função recursiva primitiva $\fn{SubtreeSeq}(d)$ nos fornece uma
-  sequência de números de G\"odel de todas as sub-!!{derivation}s
+  sequência de números de G\"odel de todas as sub!!{derivation}s
   de~$\delta$. Toda sequência de números de G\"odel de
-  sub-!!{derivation}s de~$\delta$ é uma subsequência dela. Ser uma
+  sub!!{derivation}s de~$\delta$ é uma subsequência dela. Ser uma
   subsequência é uma relação recursiva primitiva:
   $\fn{Subseq}(s, s')$ vale sse
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$. Ser uma
-  sub-!!{derivation} imediata também é: $\fn{Subderiv}(d, d')$ sse
+  sub!!{derivation} imediata também é: $\fn{Subderiv}(d, d')$ sse
   $\bexists{j<(d')_0}{d = (d')_j}$. Assim, podemos definir
   $\fn{OpenAssum}(z, d)$ por
   \begin{multline*}

@@ -37,12 +37,12 @@ Por inspeção das provas dos
 provas foram feitas por indução sobre~$\pheight{\pi}$. No caso base,
 substituímos um axioma por outro axioma. Portanto, as condições (a) e~(b) são
 trivialmente satisfeitas. Se a última regra de~$\pi$ era~$R$, suas
-sub-!!{proof}s imediatas são as !!{proof}s~$\pi_i$ que queremos, e (a) e~(b)
+sub!!{proof}s imediatas são as !!{proof}s~$\pi_i$ que queremos, e (a) e~(b)
 são ambas satisfeitas. Em todos os outros casos, aplicamos a hipótese
-indutiva às sub-!!{proof}s imediatas de~$\pi$, i.e., às que
+indutiva às sub!!{proof}s imediatas de~$\pi$, i.e., às que
 levam à premissa ou às premissas da última inferência~$R$, e depois aplicamos
 essa mesma regra $R$ aos resultados. As condições (a) e~(b) valem para
-as sub-!!{proof}s imediatas da nova prova e, portanto, (a) e~(b) valem
+as sub!!{proof}s imediatas da nova prova e, portanto, (a) e~(b) valem
 para a prova inteira. Resta verificar o caso em que a última
 inferência é~\CutCS. Fazemos isso novamente para um único exemplo: suponha que
 $\pi$ seja !!a{proof} da conclusão $!B \land !C, \Gamma \Sequent
@@ -312,7 +312,7 @@ O \olref{lem:max-cut-red-G3c} estabelece que podemos substituir uma
 inferência \CutCS{} de posto mais alto em !!a{proof} por inferências \CutCS{} de
 posto menor. Podemos usar novamente esse lema para mostrar que podemos eliminar
 qualquer número de inferências \CutCS{} de !!a{proof} aplicando-o
-sucessivamente às sub-!!{proof}s mais acima que terminam em~\CutCS{} maximal.
+sucessivamente às sub!!{proof}s mais acima que terminam em~\CutCS{} maximal.
 
 \begin{thm}\ollabel{thm:cut-elim-G3c-largest}
 Toda !!{proof} $\pi$ em $\Log{G3c} + \CutCS$ pode ser transformada em uma prova em~\Log{G3c}.
@@ -323,7 +323,7 @@ Toda !!{proof} $\pi$ em $\Log{G3c} + \CutCS$ pode ser transformada em uma prova 
   removidos. Seja $d$ o posto maximal dos cortes que ocorrem em~$\pi$, e
   seja $n$ o número de cortes de posto~$d$. A prova é por indução
   sobre~$n$. Se $n=0$, não há nada a provar. Se $n>0$, escolha um corte
-  de posto~$d$ mais acima, e seja $\pi_1$ a sub-!!{proof} que termina
+  de posto~$d$ mais acima, e seja $\pi_1$ a sub!!{proof} que termina
   nele. Pelo \olref{lem:max-cut-red-G3c}, existe !!a{proof}~$\pi_1'$ do
   mesmo sequente final, com todos os cortes de posto $<d$. Substitua $\pi_1$
   por $\pi_1'$ em~$\pi$. O resultado é !!a{proof} que contém $n-1$ cortes

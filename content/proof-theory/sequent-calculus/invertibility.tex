@@ -89,15 +89,15 @@ $\Pi$ e $\Lambda$, se $!A \land !B, \Pi \Sequent \Lambda$ tem
 Temos dois casos: ou $!A \land
 !B$ à esquerda é principal, ou não é. Se for principal, a
 última inferência é \LeftR{\land} e a
-sub-!!{proof} imediata~$\pi_1$ termina em $!A, !B, \Gamma \Sequent \Delta$. O
+sub!!{proof} imediata~$\pi_1$ termina em $!A, !B, \Gamma \Sequent \Delta$. O
 resultado vale nesse caso, pois $\pheight{\pi_1} < \pheight{\pi}$.
 
 Se $!A \land !B$ não for principal, alguma outra !!{formula} será, e $!A
 \land !B$ pertence ao contexto da última inferência. Então a
-hipótese indutiva se aplica às sub-!!{proof}s imediatas da
+hipótese indutiva se aplica às sub!!{proof}s imediatas da
 última regra~$R$, produzindo !!a{proof}~$\pi_1'$ ou duas
 !!{proof}s~$\pi_1'$ e~$\pi_2'$ de !!{height} não maior que a(s)
-altura(s) das sub-!!{proof}s imediatas de~$\pi$. Os sequentes finais
+altura(s) das sub!!{proof}s imediatas de~$\pi$. Os sequentes finais
 de $\pi_1'$ e $\pi_2'$ contêm $!A, !B$ no contexto à esquerda
 em vez de $!A \land !B$. Aplique a regra~$R$ para obter a
 prova~$\pi'$. Por exemplo, suponha que $\pi$ termine em~\LeftR{\lif}:
@@ -165,7 +165,7 @@ ou $\lexists[x][!A(x)]$, respectivamente.
   novamente dois casos. O caso em que $\lforall[x][!A(x)]$ é
   principal é, de novo, rápido: a premissa da última
   inferência $\RightR{\lforall}$ tem a forma exigida $\Gamma
-  \Sequent \Delta, !A(a)$, e a sub-!!{proof} imediata~$\pi_1$
+  \Sequent \Delta, !A(a)$, e a sub!!{proof} imediata~$\pi_1$
   que termina nela tem $\pheight{\pi_1} < \pheight{\pi}$. Além disso, a
   condição de variável própria garante que $a$ não ocorre em
   $\Gamma$, $\Delta$ nem $\lforall[x][!A(x)]$. Como podemos supor que
@@ -238,7 +238,7 @@ se aplica se o sequente final for $!A, !A, \Gamma \Sequent
 Se $n>0$, $\pi$ termina em alguma regra~$R$. Se $!A$ não for principal nessa
 última inferência, podemos obter !!a{proof}~$\pi'$ como na prova
 do \olref{lem:G3c-invert}, aplicando a hipótese indutiva às
-sub-!!{proof}s imediatas de~$\pi$ e aplicando a mesma regra~$R$ à
+sub!!{proof}s imediatas de~$\pi$ e aplicando a mesma regra~$R$ à
 !!{proof} ou !!{proof}s resultantes. A hipótese indutiva é que, se existe
 !!a{proof} de !!{height}~$k<n$ de $\Pi \Sequent \Lambda, !D,
 !D$ ou de $!D, !D, \Pi \Sequent \Lambda$, então existe !!a{proof} de
@@ -278,7 +278,7 @@ $\pheight{\pi_1'} \le  \pheight{\pi_1}$ e $\pheight{\pi_2'} \le
 \]
 
 Se $!A$ for principal na última inferência, aplicamos o lema de
-inversão (\olref{lem:G3c-invert}) às sub-!!{proof}s imediatas
+inversão (\olref{lem:G3c-invert}) às sub!!{proof}s imediatas
 de~$\pi$, depois a hipótese indutiva e, por fim, novamente a regra~$R$. Por
 exemplo, suponha que $\pi$ prove $\Gamma \Sequent \Delta, !A, !A$, que $!A
 \ident (!B \land !C)$ e seja principal na última inferência. Então $\pi$

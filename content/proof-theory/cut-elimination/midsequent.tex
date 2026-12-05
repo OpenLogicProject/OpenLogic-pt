@@ -118,16 +118,16 @@ Daí a necessidade do teorema do sequente médio.
   fórmula principal da inferência de quantificador não pode ser ativa na
   inferência proposicional seguinte. Caso contrário, a fórmula principal
   dessa inferência teria um quantificador no escopo de um
-  conectivo proposicional. Pela propriedade da sub-!!{formula}, ela teria
-  de ser uma sub-!!{formula} de !!a{formula} no sequente final.
+  conectivo proposicional. Pela propriedade da sub!!{formula}, ela teria
+  de ser uma sub!!{formula} de !!a{formula} no sequente final.
   Assim, a !!{formula} principal da inferência de quantificador é
   !!a{element} do contexto da inferência proposicional inferior.
 
   Eis dois exemplos:
 
 Primeiro, suponha que tenhamos uma $\RightR{\lforall}$ que termina na premissa
-direita de $\LeftR{\lif}$. Então a sub-!!{proof} relevante de~$\pi$
-termina na sub-!!{proof}~$\pi_1$.
+direita de $\LeftR{\lif}$. Então a sub!!{proof} relevante de~$\pi$
+termina na sub!!{proof}~$\pi_1$.
 \[
 \AxiomC{}
 \RightLabel{$\pi_2$}
@@ -185,7 +185,7 @@ Os casos em que a inferência de quantificador é \RightR{\lexists} são ainda
 mais fáceis, pois a contração não é necessária e não há condição de variável própria
 com que se preocupar. P.ex., suponha que $\RightR{\lexists}$ seja
 seguida por $\RightR{\land}$ (desta vez como premissa esquerda). A
-sub-!!{proof} relevante é $\pi_1$:
+sub!!{proof} relevante é $\pi_1$:
 \[
 \AxiomC{}
 \RightLabel{$\pi_2$}
@@ -238,7 +238,7 @@ em uma inferência acima de~$S$. Como não é atômica, não pode ser
 principal em um axioma. Como $\lexists[x][!A(x)]$ não pode ser uma subfórmula
 própria de $!A(t_1)$ (lembre-se de que $!A(x)$ é livre de quantificadores), também
 não pode ser ativa acima de~$S$. Portanto, apagar $\lexists[x][!A(x)]$ da
-sub-!!{proof} que termina em~$S$ produz uma !!{proof} correta
+sub!!{proof} que termina em~$S$ produz uma !!{proof} correta
 de $\Sequent !A(t_1), \dots, !A(t_n)$, da qual se pode obter !!a{proof} de
 $\Sequent !A(t_1) \lor \dots \lor !A(t_n)$ por meio de $n-1$
 inferências $\RightR{\lor}$.

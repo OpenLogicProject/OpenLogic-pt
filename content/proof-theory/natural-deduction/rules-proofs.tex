@@ -46,7 +46,7 @@ assim: a conclusão é a fórmula principal; seu operador principal
 
 A notação $\Discharge{!A}{x}$ significa o seguinte. Em !!a{proof},
 a inferência \Intro{\lif} é aplicada a !!a{formula}~$!B$ como premissa.
-A sub-!!{proof} que termina em~$!B$ tem um certo número de !!{formula}s iniciais.
+A sub!!{proof} que termina em~$!B$ tem um certo número de !!{formula}s iniciais.
 Elas são chamadas de \emph{hipóteses}. !!^a{proof} de~$!B$ a partir de uma ou
 mais hipóteses da forma~$!A$ é !!a{proof} de que $!B$ é consequência
 de~$!A$. Quando aplicamos a regra \Intro{\lif}, concluímos~$!A
@@ -198,8 +198,8 @@ ela é chamada de \emph{aberta} (na inferência).
 \end{defn}
 
 As !!{proof}s usadas na construção indutiva de !!a{proof} são chamadas
-de suas \emph{sub-!!{proof}s}. As sub-!!{proof}s que terminam nas
-premissas de uma inferência são chamadas de \emph{sub-!!{proof}s
+de suas \emph{sub!!{proof}s}. As sub!!{proof}s que terminam nas
+premissas de uma inferência são chamadas de \emph{sub!!{proof}s
 imediatas} da inferência. As regras de \Log{N1c} e \Log{N1i} são
 apresentadas na \olref{tab:N1}.
 
@@ -211,11 +211,11 @@ definida indutivamente da seguinte maneira.
 \begin{enumerate}
   \item Se $\delta$ consiste em uma hipótese, $\pheight{\delta} = 0$.
   \item Se $\delta$ termina em uma inferência com uma premissa cuja
-  sub-!!{proof} imediata é~$\delta_1$, então $\pheight{\delta} = \pheight{\delta_1} + 1$.
+  sub!!{proof} imediata é~$\delta_1$, então $\pheight{\delta} = \pheight{\delta_1} + 1$.
   \item Se $\delta$ termina em uma inferência com duas premissas cujas
-  sub-!!{proof}s imediatas são~$\delta_1$ e~$\delta_2$, então $\pheight{\delta} =
+  sub!!{proof}s imediatas são~$\delta_1$ e~$\delta_2$, então $\pheight{\delta} =
   \max(\pheight{\delta_1}, \pheight{\delta_2}) + 1$.
-  \item Se $\delta$ termina em \Elim{\lor} com sub-!!{proof}s imediatas
+  \item Se $\delta$ termina em \Elim{\lor} com sub!!{proof}s imediatas
   $\delta_1$, $\delta_2$ e~$\delta_3$, então $\pheight{\delta} =
   \max(\pheight{\delta_1}, \pheight{\delta_2}, \pheight{\delta_3}) + 1$.
 \end{enumerate}
@@ -242,7 +242,7 @@ aplicando uma das duas versões de~\Elim{\land}:
 \UnaryInfC{$!A$}
 \DisplayProof
 \]
-As sub-!!{proof}s imediatas da última inferência em~$\delta_2$ e
+As sub!!{proof}s imediatas da última inferência em~$\delta_2$ e
 em~$\delta_3$ são iguais: $!A \land !B$. Ambas as !!{proof}s têm a
 ocorrência de $!A\land !B$ como hipótese aberta. Temos
 $\pheight{\delta_2} = \pheight{\delta_3} = 1$.
