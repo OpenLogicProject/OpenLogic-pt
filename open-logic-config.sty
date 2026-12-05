@@ -454,3 +454,7 @@
   }%
   \makeatother
 }
+
+% - Correções de composição que não dependem da língua (sumário,
+%   marcadores do PDF, ligações do glossário): ficheiro à parte.
+\InputIfFileExists{\olpath/locale/\ollangid/open-logic-composicao.sty}{}{}

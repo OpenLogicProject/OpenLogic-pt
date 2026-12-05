@@ -1,0 +1,28 @@
+% open-logic-composicao.sty
+% Correções de composição que não dependem da língua.
+% Lido no fim de open-logic-config.sty (com \makeatletter ativo).
+
+% - Sumário: a caixa do número de página leva quatro algarismos.
+%   (memoir: \@pnumwidth = 1.55em; a margem dos títulos, \@tocrmarg,
+%   fica igual, por isso os títulos partem nos mesmos sítios.)
+\setpnumwidth{2.05em}
+
+% - Sumário: espaço para «XVIII» antes do título das partes.
+%   (sty/open-logic.sty põe 2.7em.)
+\setlength{\cftpartnumwidth}{3.5em}
+
+% - Marcadores do PDF: letras gregas e símbolos matemáticos
+%   (λ-definível, βη-redução, Σ, ω, ℵ, Vα).
+\hypersetup{psdextra}
+
+% - Glossário (livros com glossaries, p.ex. SLC de ecrã): cada entrada
+%   impressa cria a âncora para onde apontam as ligações \gls.
+\AtBeginDocument{%
+  \@ifpackageloaded{glossaries}{%
+    \ifdefined\hypertarget
+      \renewcommand*{\glstarget}[2]{\hypertarget{\glolinkprefix##1}{##2}}%
+    \fi
+  }{}%
+}
+
+\endinput
