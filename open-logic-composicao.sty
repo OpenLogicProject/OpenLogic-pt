@@ -25,4 +25,26 @@
   }{}%
 }
 
+% - Enunciados com título comprido no cabeçalho («Teorema 2.12 (Teorema
+%   da Consistência Conjunta de Robinson)»): o cabeçalho é o rótulo de
+%   um \item, uma caixa que não parte, e pode ser mais largo do que a
+%   linha. \olthmbreak, escrito no princípio do enunciado (antes da
+%   primeira palavra), desfaz essa caixa: o cabeçalho passa a fazer
+%   parte do parágrafo e parte-se nos espaços, como o texto.
+%   (\@labels contém os espaços iniciais, a caixa do rótulo e \labelsep;
+%   tira-se a caixa, deixa-se o resto para o \everypar do \item.
+%   \uchyph=0: até ao fim do enunciado, as palavras com maiúscula
+%   inicial não se dividem, para o cabeçalho não partir um nome.)
+\newcommand*{\olthmbreak}{%
+  \ifvmode\if@inlabel
+    \uchyph=\z@
+    \global\setbox\@labels\hbox{\unhbox\@labels
+      \global\skip\@ne\lastskip \unskip
+      \global\setbox\@ne\lastbox}%
+    \leavevmode
+    \ifvoid\@ne\else\unhbox\@ne\fi
+    \hskip\skip\@ne
+  \fi\fi
+  \ignorespaces}
+
 \endinput
