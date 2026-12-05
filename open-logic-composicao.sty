@@ -15,16 +15,6 @@
 %   (λ-definível, βη-redução, Σ, ω, ℵ, Vα).
 \hypersetup{psdextra}
 
-% - Glossário (livros com glossaries, p.ex. SLC de ecrã): cada entrada
-%   impressa cria a âncora para onde apontam as ligações \gls.
-\AtBeginDocument{%
-  \@ifpackageloaded{glossaries}{%
-    \ifdefined\hypertarget
-      \renewcommand*{\glstarget}[2]{\hypertarget{\glolinkprefix#1}{#2}}%
-    \fi
-  }{}%
-}
-
 % - Enunciados com título comprido no cabeçalho («Teorema 2.12 (Teorema
 %   da Consistência Conjunta de Robinson)»): o cabeçalho é o rótulo de
 %   um \item, uma caixa que não parte, e pode ser mais largo do que a
