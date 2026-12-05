@@ -315,7 +315,7 @@
       \expandafter\gdef\csname olnt:feita:#1\endcsname{2}%
       \stepcounter{footnote}%
       \expandafter\xdef\csname olnt:num:#1\endcsname{\the\value{footnote}}%
-      \footnotemark[\csname olnt:num:#1\endcsname]%
+      \hyperlink{olnt:#1}{\footnotemark[\csname olnt:num:#1\endcsname]}%
     \fi
   \fi}
 \newcommand{\ntradtexto}[1]{%
@@ -326,11 +326,11 @@
         \global\olntsalto\lastskip
         \ifdim\olntsalto=0pt\else\unskip\fi
         \footnotetext[\csname olnt:num:#1\endcsname]%
-          {\csname olnt:texto:#1\endcsname}%
+          {\raisebox{\ht\strutbox}{\hypertarget{olnt:#1}{}}\csname olnt:texto:#1\endcsname}%
         \ifdim\olntsalto=0pt\else\vskip\olntsalto\fi
       \else
         \footnotetext[\csname olnt:num:#1\endcsname]%
-          {\csname olnt:texto:#1\endcsname}%
+          {\raisebox{\ht\strutbox}{\hypertarget{olnt:#1}{}}\csname olnt:texto:#1\endcsname}%
       \fi
     \fi
   \fi}
@@ -402,7 +402,7 @@
 %   texto passavam a margem direita. Uma folga de emergência deixa o TeX
 %   espaçar um pouco mais só os parágrafos que, sem ela, ficariam com uma
 %   linha a passar a margem; os outros não mudam.
-\AtBeginDocument{\setlength{\emergencystretch}{2em}}
+\AtBeginDocument{\setlength{\emergencystretch}{4em}}
 
 \RequirePackage{needspace}
 
@@ -429,10 +429,13 @@
       \ifin@
         \olpt@printchaptertitle{\hspace{0pt}#1}%
       \else
-        \olpt@printchaptertitle{#1}%
+        \olpt@printchaptertitle{\olpt@cabe{#1}}%
       \fi}%
   \fi
 }
+\newcommand*{\olpt@cabe}[1]{%
+  \sbox\z@{#1}%
+  \ifdim\wd\z@>\linewidth \resizebox{\linewidth}{!}{#1}\else #1\fi}
 
 % - open-logic.sty define \intextsep{0pt} (fotos em wrapfig). Nas figuras
 %   colocadas no meio do texto, isso cola o diagrama ao parágrafo anterior;
