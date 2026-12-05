@@ -148,7 +148,7 @@ de inferência dupla.)
 Caso 2: Provar $\lfalse$ a partir de $\lexists[y][a = y']$ e
 $\eq[(b'+a)][\Obj 0]$ (e dos axiomas $Q_2$, $Q_5$). Primeiro mostramos como
 derivar $\lfalse$ a partir de $\eq[a][c']$ e $\eq[(b'+a)][\Obj 0]$.
-\begin{prooftree}\footnotesize
+\begin{maxwidth}\footnotesize
   \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
   \RightLabel{\Elim\lforall}
   \UnaryInfC{$\lnot \Obj 0 = (b'+c)'$}
@@ -168,7 +168,8 @@ derivar $\lfalse$ a partir de $\eq[a][c']$ e $\eq[(b'+a)][\Obj 0]$.
   \RightLabel{\Elim\lnot}
           \insertBetweenHyps{\hskip -.5em}
   \BinaryInfC{$\lfalse$}
-\end{prooftree}
+  \DisplayProof
+\end{maxwidth}
 Chame-a de $\delta_4$. Obtemos a !!{derivation} requerida $\delta_5$
 aplicando $\Elim\lexists$ e descarregando a hipótese $\eq[a][c']$:
 \begin{prooftree}
@@ -182,7 +183,7 @@ aplicando $\Elim\lexists$ e descarregando a hipótese $\eq[a][c']$:
 
   
 Juntando tudo, a prova completa fica assim:
-\begin{prooftree}\footnotesize
+\begin{maxwidth}\footnotesize
   \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
   \AxiomC{$\begin{gathered}
   \lforall[x][(x = 0 \lor {}]\\
@@ -216,7 +217,8 @@ Juntando tudo, a prova completa fica assim:
   \DeduceC{$\lnot a<\Obj 0$}
   \RightLabel{\Intro\lforall}
   \UnaryInfC{$\lforall[x][\lnot x < \Obj 0]$}
-\end{prooftree}
+  \DisplayProof
+\end{maxwidth}
 \end{proof}
 
 Na prova do \olref[inc][inp][ros]{thm:rosser}, definimos
@@ -268,7 +270,7 @@ refutação de~$!R$, pois se supõe que $\Th{T}$ é consistente, de modo que, pa
 cada $k < n$, $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$; seja
 $\rho_k$ a !!{derivation} correspondente. Obtemos !!a{derivation} de
 $\ORProv(\gn{!R})$:
-\begin{prooftree}\footnotesize
+\begin{maxwidth}\footnotesize
   \AxiomC{}
   \RightLabel{$\delta_1$}
   \DeduceC{$\OPrf(\num{n}, \gn{!R})$}
@@ -302,7 +304,8 @@ $\ORProv(\gn{!R})$:
   \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
   \RightLabel{\Intro\lexists}
   \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
-\end{prooftree}
+  \DisplayProof
+\end{maxwidth}
 (Abreviamos acima múltiplas aplicações de $\Elim\lor$ por
 $\Elim\lor^*$.)  Mostramos que, se $\Th{T} \Proves !R$, haveria
 !!a{derivation} de~$\ORProv(\gn{!R})$.  Então, como $\Th{T} \Proves !R \liff
@@ -318,7 +321,7 @@ $\Th{T}$ é consistente, $\Th{T} \Proves/ !R$. Assim, para todo $k$, $k$ não
 é um número de G\"odel de !!a{derivation} de~$!R$, e portanto $\Th{Q} \Proves \lnot
 \OPrf(\num{k}, \gn{!R})$ por !!a{derivation}~$\pi_k$. Temos, então:
 
-\begin{prooftree}\footnotesize
+\begin{maxwidth}\footnotesize
   \AxiomC{}
   \RightLabel{$\lambda_2$}
   \DeduceC{$\begin{gathered}[b] a = \num{0} \lor \dots \lor\\
@@ -354,7 +357,8 @@ $\Th{T}$ é consistente, $\Th{T} \Proves/ !R$. Assim, para todo $k$, $k$ não
     < x \land \ORefut(z, \gn{!R})))$}
   \DeduceC{$\lnot\exists x(\OPrf(x, \gn{!R}) \land \forall z(z
     < x \lif \lnot \ORefut(z, \gn{!R})))$}
-\end{prooftree}
+  \DisplayProof
+\end{maxwidth}
 em que $\pi_k'$ é a !!{derivation}
 \begin{prooftree}
   \AxiomC{}
@@ -368,7 +372,7 @@ em que $\pi_k'$ é a !!{derivation}
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 e $\lambda_2$ é
-\begin{prooftree}\footnotesize
+\begin{maxwidth}\footnotesize
   \AxiomC{}
   \RightLabel{$\lambda_3$}
   \DeduceC{$\begin{gathered}[b](a < \num{m} \lor {}\\a = \num{m}) \lor {}\\ \num{m} < a\end{gathered}$}
@@ -404,7 +408,8 @@ e $\lambda_2$ é
   \doubleLine
   \DischargeRule{$\Elim\lor^2$}{3}
   \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
-\end{prooftree}
+  \DisplayProof
+\end{maxwidth}
 (A !!{derivation} $\lambda_3$ existe pelo
 \olref[inc][req][min]{lem:trichotomy}. Abreviamos o uso repetido de
 $\Intro\lor$ por $\Intro\lor^*$ e o uso duplo de $\Elim\lor$ para

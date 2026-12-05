@@ -46,7 +46,7 @@ Herbrand para toda !!{formula}
 $\lexists[x][!B(x)]$ tem uma disjunção de Herbrand, então é demonstrável,
 é fácil. De fato, $\lexists[x][!B(x)]$ é consequência da disjunção de Herbrand.
 P.ex., eis !!a{proof} em~$\Log{G3c}$ para o caso em que $n=2$:
-\[
+\begin{maxwidth}
 \Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \Axiom$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\LeftR{\lor}}
@@ -56,7 +56,7 @@ P.ex., eis !!a{proof} em~$\Log{G3c}$ para o caso em que $n=2$:
 \RightLabel{\RightR{\lexists}}
 \UnaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)]$
 \DisplayProof
-\]
+\end{maxwidth}
 
 Para extrair a disjunção de Herbrand de !!a{proof}~$\pi$ de~$\Sequent
 \lexists[x][!B(x)]$, considere o caso em que todas as inferências $\RightR{\lexists}$

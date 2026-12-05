@@ -35,7 +35,7 @@ regra de !!{introduction}. Poderia haver uma \Elim{\lor} ou uma
 \]
 De fato, qualquer número de \Elim{\lor} ou de
 \Elim{\lexists} pode separar a \Intro{\lif} da \Elim{\lif}, p.ex.,
-\[
+\begin{maxwidth}
 \AxiomC{}
 \DeduceC{$\lexists[x][!C(x)]$}
 \AxiomC{}
@@ -57,7 +57,7 @@ De fato, qualquer número de \Elim{\lor} ou de
 \RightLabel{\Elim{\lif}}
 \BinaryInfC{$!B$}
 \DisplayProof
-\]
+\end{maxwidth}
 Esse exemplo mostra que a mesma \Elim{\lif} pode até estar envolvida em
 vários desvios, pois sucede a mais de uma~\Intro{\lif}. Para levar em
 conta todas essas possibilidades, definimos os desvios usando certos

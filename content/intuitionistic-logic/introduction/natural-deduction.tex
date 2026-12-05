@@ -215,7 +215,7 @@ teriam a seguinte forma:
 
 \item $\Proves \lnot\lnot(!A \lor \lnot !A)$, i.e., $\Proves ((!A \lor
   (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$
-  \begin{prooftree}\hskip-3em
+  \begin{center}\begin{adjustbox}{max width=\linewidth}
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}
     \AxiomC{$\Discharge{!A}{1}$}
@@ -232,7 +232,8 @@ teriam a seguinte forma:
     \BinaryInfC{$\lfalse$}
     \DischargeRule{\Intro\lif}{2}
     \UnaryInfC{$((!A \lor (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$}
-  \end{prooftree}
+    \DisplayProof
+  \end{adjustbox}\end{center}
 \end{enumerate}
 
 \begin{prop}

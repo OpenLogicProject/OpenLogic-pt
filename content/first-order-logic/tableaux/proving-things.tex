@@ -216,7 +216,8 @@ a linha~$2$ como verificada:
 \end{oltableau}
 Agora podemos aplicar $\TRule{\False}{\lor}$ a todos os ramos que contêm
 $!A \lor !B$:
-\begin{oltableau}
+\begin{maxwidth}
+\begin{tableau}{}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
     [\sFmla{\False}{(\formula{A} \lor \formula{B}) \land
@@ -246,10 +247,12 @@ $!A \lor !B$:
       ]
     ]
   ]
-\end{oltableau}
+\end{tableau}
+\end{maxwidth}
 O ramo mais à esquerda agora está fechado. Vamos agora aplicar
 $\TRule{\False}{\lor}$ a $!A \lor !C$:
-\begin{oltableau}
+\begin{maxwidth}
+\begin{tableau}{}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
     [\sFmla{\False}{(\formula{A} \lor \formula{B}) \land
@@ -294,7 +297,8 @@ $\TRule{\False}{\lor}$ a $!A \lor !C$:
       ]
     ]
   ]
-\end{oltableau}
+\end{tableau}
+\end{maxwidth}
 Note que, para maior clareza, deslocamos para baixo o resultado da
 segunda aplicação de $\TRule{\False}{\lor}$. Neste caso isso não teria
 sido necessário, pois as justificações seriam as mesmas.
@@ -302,7 +306,8 @@ sido necessário, pois as justificações seriam as mesmas.
 Dois ramos permanecem abertos, e $\sFmla{\True}{!B \land !C}$ na
 linha~$3$ permanece sem marca de verificação. Aplicamos
 $\TRule{\True}{\land}$ a ela para obter um !!{tableau} fechado:
-\begin{oltableau}
+\begin{maxwidth}
+\begin{tableau}{}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
     [\sFmla{\False}{(\formula{A} \lor \formula{B}) \land
@@ -360,7 +365,8 @@ $\TRule{\True}{\land}$ a ela para obter um !!{tableau} fechado:
       ]
     ]
   ]
-\end{oltableau}
+\end{tableau}
+\end{maxwidth}
 
 Para comparação, eis um !!{tableau} fechado para o mesmo conjunto de
 hipóteses no qual as regras são aplicadas em uma ordem diferente:

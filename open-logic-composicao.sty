@@ -47,4 +47,15 @@
   \fi\fi
   \ignorespaces}
 
+% - Derivações axiomáticas (ambiente derivation, definido nos ficheiros
+%   de ambientes, lidos depois deste): a tabela reduz-se à largura da
+%   linha quando é mais larga do que ela, e só então.
+\AtBeginDocument{%
+  \renewenvironment{derivation}{%
+    ~\begin{trivlist}\item
+      \begin{adjustbox}{max width=\linewidth}%
+      \begin{tabular}[b]{@{}rll@{}}}
+    {\end{tabular}\end{adjustbox} \end{trivlist}}%
+}
+
 \endinput

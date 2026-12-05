@@ -185,7 +185,7 @@ Se $\delta$ termina em uma regra de inferência~$R$, distinguimos os casos:
   \item Se $!C \ident !D \lor !E$, ela deve ser a premissa maior de
   \Elim{\lor}, e essa inferência deve ser a última inferência~$R$ no
   ramo principal. Em outras palavras, $\delta$ tem a forma:
-  \[
+  \begin{center}\begin{adjustbox}{max width=\linewidth}
   \Axiom$x:!D \lor !E \fCenter !D \lor !E$
   \AxiomC{}
   \RightLabel{$\delta_1$}
@@ -196,7 +196,7 @@ Se $\delta$ termina em uma regra de inferência~$R$, distinguimos os casos:
   \RightLabel{\Elim{\lor}}
   \TrinaryInf$x:!D \lor !E, \Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
-  \]
+  \end{adjustbox}\end{center}
   A hipótese de indução se aplica às !!{proof}s $\delta_1$ e
   $\delta_2$; obtemos \Log{G2i}-!!{proof}s $\pi_1$ e $\pi_2$ de
   $!D, \Gamma_1' \Sequent !A$ e $!E, \Gamma_2' \Sequent !A$. Aplicamos
