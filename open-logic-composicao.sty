@@ -15,6 +15,36 @@
 %   (λ-definível, βη-redução, Σ, ω, ℵ, Vα).
 \hypersetup{psdextra}
 
+% - Ajuste local: fotografia de uma biografia (\olphoto, uma wrapfigure
+%   logo depois do título da seção). O wrapfig só põe a fotografia na
+%   página se, além dela, couber uma folga de linha e meia e duas vezes
+%   \intextsep. Quando não cabe, adia-a para o primeiro parágrafo que
+%   comece na página seguinte e, se a seção acabar entretanto, a
+%   fotografia fica por cima do fim dessa seção e do princípio da
+%   seguinte; ou, com a página quase cheia, muda de página logo depois do
+%   título, que fica sozinho no fundo.
+%   \olphotolines{ficheiro}{n}, escrito antes da seção, diz que a
+%   fotografia ocupa exatamente n linhas estreitas: fica na página em que
+%   a seção começa desde que caibam o título e essas n linhas; se não
+%   couberem, a seção começa na página seguinte. A fotografia sobe
+%   \intextsep (fica à altura que tem no cimo de uma página), para a
+%   legenda acabar dentro das n linhas. (3.9\baselineskip: o título de
+%   seção com os seus espaços.) As condições são as de \olphoto: sem
+%   fotografia, o comando não faz nada.
+\let\olpt@photolines\@empty
+\newcommand*{\olphotolines}[2]{%
+  \iftag{olphotos}{%
+    \IfFileExists{\olpath/assets/photos/#1/#1-large.png}{%
+      \Needspace{\dimexpr #2\baselineskip + 3.9\baselineskip\relax}%
+      \gdef\olpt@photolines{#2}}{}}{}}
+\AddToHook{env/wrapfigure/after}{%
+  \ifx\olpt@photolines\@empty\else
+    \global\setbox\WF@box\vtop{\vskip-\intextsep\unvbox\WF@box}%
+    \global\WF@size=\olpt@photolines\baselineskip
+    \xdef\WF@wli{\olpt@photolines}%
+    \global\let\olpt@photolines\@empty
+  \fi}
+
 % - Enunciados com título comprido no cabeçalho («Teorema 2.12 (Teorema
 %   da Consistência Conjunta de Robinson)»): o cabeçalho é o rótulo de
 %   um \item, uma caixa que não parte, e pode ser mais largo do que a
