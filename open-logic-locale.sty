@@ -126,6 +126,24 @@
     \textit{##1}, de ##2, tradução e adaptação de \oltranslatorname,
     está licenciado sob uma ##3.}}
 
+% Lista «Colaboradores» das páginas iniciais dos livros. A lista está
+% escrita na classe open-logic-book (\OLPfrontmatter); a entrada desta
+% edição acrescenta-se aqui, por ordem alfabética, sem tocar na classe.
+% Se a lista da classe mudar e a entrada deixar de entrar, fica um aviso
+% no registo da compilação. (O SLC tem páginas iniciais próprias, em
+% slc-config.sty, com a mesma lista.)
+
+\RequirePackage{etoolbox}
+\ifdefined\OLPfrontmatter
+  \patchcmd{\OLPfrontmatter}
+    {Zesen Qian, \emph{Carnegie Mellon University}}
+    {KokunoYumeto\par
+     Zesen Qian, \emph{Carnegie Mellon University}}
+    {}
+    {\PackageWarningNoLine{open-logic}{A lista de colaboradores da
+      classe mudou: a entrada desta edição não foi acrescentada}}
+\fi
+
 \renewcommand*{\olacknowledgements}
   {O Projeto Open Logic gostaria de agradecer o generoso apoio do
   \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute for
