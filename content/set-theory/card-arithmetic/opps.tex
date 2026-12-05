@@ -61,6 +61,37 @@ $\cardeq{(\cardfont{a} \times \cardfont{b})}{(\cardfont{b} \times
 Prove que $\cardplus$ e $\cardtimes$ são associativas.
 \end{prob}
 
+\begin{prop}\ollabel{cardopsmonotone}
+Sejam $\cardfont{a}, \cardfont{b}, \cardfont{c}$ cardinais.
+\begin{enumerate}
+	\item\ollabel{cardopsmonotone1} Se $\cardfont{b} \leq \cardfont{c}$,
+	então $\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+	\cardplus \cardfont{c}$ e $\cardfont{a} \cardtimes \cardfont{b}
+	\leq \cardfont{a} \cardtimes \cardfont{c}$.
+	\item\ollabel{cardopsmonotone2} Se $2 \leq \cardfont{b} \leq
+	\cardfont{a}$, então $\cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{b}$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+Para \olref{cardopsmonotone1}, suponha $\cardfont{b} \leq
+\cardfont{c}$. Como cardinais são ordinais, $\cardfont{b} \subseteq
+\cardfont{c}$, de modo que $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$ e $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$. A
+alegação segue pelo
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}.
+
+Para \olref{cardopsmonotone2}, suponha $2 \leq \cardfont{b} \leq
+\cardfont{a}$. Por \olref{cardopsmonotone1}, $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$. Como
+$2 = \{0, 1\}$, temos $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$, de modo que $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$. Por fim, $\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$, por \olref{cardopsmonotone1} novamente.
+\end{proof}
+
 \begin{prop}
 $A$ é infinito sse $\card{A} \cardplus 1 = 1 \cardplus \card{A} = \card{A}$.
 \end{prop}
