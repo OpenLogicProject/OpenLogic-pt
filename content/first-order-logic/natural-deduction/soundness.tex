@@ -49,7 +49,7 @@ inferências, e não há inferências.  Assim, qualquer
 que satisfaz todas as hipóteses !!{undischarged}s da prova
 também satisfaz~$!A$.
 
-Agora o passo indutivo. Suponha que $\delta$ contém~$n$
+Agora o passo indutivo. Suponha que $\delta$ contenha~$n$
 inferências. A(s) premissa(s) da inferência mais abaixo são !!{derivada}s
 usando sub!!{derivation}s, cada uma das quais contém menos de~$n$
 inferências.  Supomos a hipótese de indução: as premissas da
@@ -62,7 +62,7 @@ Distinguimos casos de acordo com o tipo da inferência mais abaixo.
 Primeiro, consideramos as possíveis inferências com apenas uma premissa.
 
 \begin{enumerate}
-\item Suponha que a última inferência é \Intro{\lnot}: a
+\item Suponha que a última inferência seja \Intro{\lnot}: a
   !!{derivation} tem a forma
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
@@ -299,7 +299,7 @@ Se $\Gamma$ é satisfatível, então é consistente.
 \end{cor}
 
 \begin{proof}
-Provamos a contrapositiva.  Suponha que $\Gamma$ não é consistente.
+Provamos a contrapositiva.  Suponha que $\Gamma$ não seja consistente.
 Então $\Gamma \Proves \lfalse$, i.e., há uma !!{derivation} de
 $\lfalse$ a partir de hipóteses !!{undischarged}s em~$\Gamma$. Pelo
 \olref{thm:soundness}, qualquer

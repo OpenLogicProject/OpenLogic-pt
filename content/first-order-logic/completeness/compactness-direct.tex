@@ -29,7 +29,7 @@ substituindo ``consistente'' por ``finitamente satisfatível''.
 
 \begin{prop}
 \ollabel{prop:fsat-ccs}
-Suponha que $\Gamma$ é !!{complete} e finitamente satisfatível. Então:
+Suponha que $\Gamma$ seja !!{complete} e finitamente satisfatível. Então:
 \begin{enumerate}
 \tagitem{prvAnd}{$(!A \land !B) \in \Gamma$
   sse tanto $!A \in \Gamma$ quanto $!B \in \Gamma$.}{}
@@ -71,7 +71,7 @@ Prove o \olref[fol][com][cpd]{lem:fsat-henkin}. (Dica: o passo crucial
 
 \iftag{FOL}{
 \begin{prop}\ollabel{prop:fsat-instances}
-Suponha que $\Gamma$ é completo, finitamente satisfatível e saturado.
+Suponha que $\Gamma$ seja completo, finitamente satisfatível e saturado.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ sse $!A(t) \in \Gamma$
   para pelo menos um termo fechado~$t$.}{}
@@ -124,7 +124,7 @@ tal que $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ para toda $!A \in \Gamma$.
 satisfaz todo subconjunto finito de~$\Gamma$, de modo que $\Gamma$ é finitamente
 satisfatível.
 
-Agora suponha que $\Gamma$ é finitamente satisfatível.\iftag{FOL}{ Pelo
+Agora suponha que $\Gamma$ seja finitamente satisfatível.\iftag{FOL}{ Pelo
   \olref{lem:fsat-henkin}, há um conjunto finitamente satisfatível e saturado
   $\Gamma' \supseteq \Gamma$.}{} Pelo \olref{lem:fsat-lindenbaum},
 $\iftag{FOL}{\Gamma'}{\Gamma}$ pode ser estendido a um conjunto !!{complete} e

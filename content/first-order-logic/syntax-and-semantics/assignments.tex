@@ -40,7 +40,7 @@ $t = x_i$, $s_1(x_i) = s_2(x_i)$ pela hipótese da proposição,
 e assim $\Value{t}{M}[s_1] = s_1(x_i) = s_2(x_i) = \Value{t}{M}[s_2]$.
 
 Para o passo indutivo, suponha que $t = \Atom{f}{t_1, \dots, t_k}$
-e que a alegação\ntrad{alegacao} vale para $t_1$, \dots, $t_k$. Então
+e que a alegação\ntrad{alegacao} valha para $t_1$, \dots, $t_k$. Então
 \begin{align*}
   \Value{t}{M}[s_1] & = \Value{\Atom{f}{t_1, \dots, t_k}}{M}[s_1] \\
   & = \Assign{f}{M}(\Value{t_1}{M}[s_1], \dots, \Value{t_k}{M}[s_1]).
@@ -257,7 +257,7 @@ Prove a \olref[fol][syn][ass]{prop:sentence-sat-true}.
 \end{prob}
 
 \begin{prop}\ollabel{prop:sat-quant}
-  Suponha que $!A(x)$ contém apenas $x$ livre, e $\Struct M$ é
+  Suponha que $!A(x)$ contenha apenas $x$ livre, e $\Struct M$ seja
   !!a{structure}. Então:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$\Sat{M}{\lexists[x][!A(x)]}$ sse $\Sat{M}{!A(x)}[s]$
@@ -277,7 +277,7 @@ Prove a \olref[fol][syn][ass]{prop:sat-quant}.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}  
-Suponha que $\Lang L$ é uma linguagem sem !!{function}s. Dada uma
+Suponha que $\Lang L$ seja uma linguagem sem !!{function}s. Dada uma
 !!{structure}~$\Struct M$, $c$ !!a{constant} e $a \in \Domain M$,
 defina $\Struct M[a/c]$ como a !!{structure} que é exatamente
 como~$\Struct M$, exceto que $\Assign{c}{M[a/c]} = a$. Defina
@@ -340,7 +340,7 @@ lógica de primeira ordem que dispensa atribuições de variáveis.)
 \end{prob}
 
 \begin{prob}
-Suponha que $f$ é um símbolo de função não presente em~$!A(x,y)$. Mostre que
+Suponha que $f$ seja um símbolo de função não presente em~$!A(x,y)$. Mostre que
 há !!a{structure}~$\Struct{M}$ tal que
 $\Sat{M}{\lforall[x][\lexists[y][!A(x,y)]]}$ sse há uma~$\Struct
 M'$ tal que $\Sat{M'}{\lforall[x][!A(x,f(x))]}$.

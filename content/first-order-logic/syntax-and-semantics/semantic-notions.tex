@@ -65,14 +65,14 @@ $\Gamma \Entails !A$ sse $\Gamma \cup \{\lnot !A\}$ é insatisfatível.
 
 \begin{proof}
 Para a direção direta, suponha $\Gamma \Entails !A$ e suponha, ao
-contrário, que há !!a{structure}~$\Struct M$ tal que $\Sat{M}{\Gamma
+contrário, que haja !!a{structure}~$\Struct M$ tal que $\Sat{M}{\Gamma
   \cup \{ \lnot !A \}}$. Como $\Sat{M}{\Gamma}$ e $\Gamma \Entails
 !A$, $\Sat{M}{!A}$. Além disso, como $\Sat{M}{\Gamma\cup \{ \lnot !A \}}$,
 $\Sat{M}{\lnot !A}$, então temos tanto $\Sat{M}{!A}$ quanto $\Sat/{M}{!A}$,
 uma contradição. Portanto, não pode haver tal !!{structure}~$\Struct M$, então
 $\Gamma \cup \{ \lnot !A \}$ é insatisfatível.
 
-Para a direção reversa, suponha que $\Gamma \cup \{ \lnot !A \}$ é
+Para a direção reversa, suponha que $\Gamma \cup \{ \lnot !A \}$ seja
 insatisfatível. Então, para toda !!{structure}~$\Struct M$, ou
 $\Sat/{M}{\Gamma}$ ou $\Sat{M}{!A}$. Portanto, para toda !!{structure}
 $\Struct M$ com $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$, então $\Gamma \Entails
@@ -83,7 +83,7 @@ $\Struct M$ com $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$, então $\Gamma \Entails
 \begin{enumerate}
 \item Mostre que $\Gamma \Entails \lfalse$ sse $\Gamma$ é insatisfatível.
 \item Mostre que $\Gamma \cup \{!A\} \Entails \lfalse$ sse $\Gamma \Entails \lnot !A$.
-\item Suponha que $c$ não ocorre em $!A$ nem em $\Gamma$. Mostre que
+\item Suponha que $c$ não ocorra em $!A$ nem em $\Gamma$. Mostre que
   $\Gamma \Entails \lforall[x][!A]$ sse $\Gamma \Entails
   \Subst{!A}{c}{x}$.
 \end{enumerate}
