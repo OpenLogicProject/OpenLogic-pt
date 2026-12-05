@@ -143,7 +143,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     M$}{!!a{valuation}~$\pAssign{v}$}.  Como, pela hipótese de indução,
   $!A, \Gamma \Sequent \Delta$ é válido, (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$, ou
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$ ou
   (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in \Delta$.
   No caso (a), $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \land !B}$, então
   há $!C \in \Theta$ (a saber, $!A \land !B$) tal que
@@ -170,7 +170,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
   Como $\Gamma \Sequent \Delta, !A$ é válido, (a)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$, ou
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma $!C \in \Gamma$ ou
   (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in \Delta$.
   No caso (a), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$.  No caso
   (b), há $!C \in \Gamma$ tal que
@@ -194,7 +194,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   \Gamma \Sequent \Delta, !B$ é válido, ao menos um dos seguintes
   casos ocorre: (a)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$,
   (b)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$,
-  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma~$!C \in \Gamma$, ou
+  (c)~$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ para alguma~$!C \in \Gamma$ ou
   (d)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ para alguma $!C \in \Delta$.
   Nos casos (a) e~(b), $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$
   e assim há uma $!C \in \Delta, !A \lif !B$ tal que
@@ -217,7 +217,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   Queremos mostrar que a conclusão $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ é válida.  Considere !!a{structure}~$\Struct M$.
   Como a premissa $!A(t), \Gamma \Sequent \Delta$ é válida,
-  (a)~$\Sat/{M}{!A(t)}$, (b)~$\Sat/{M}{!C}$ para alguma $!C \in \Gamma$,
+  (a)~$\Sat/{M}{!A(t)}$, (b)~$\Sat/{M}{!C}$ para alguma $!C \in \Gamma$
   ou (c)~$\Sat{M}{!C}$ para alguma $!C \in \Delta$.  No caso~(a), pela
   \olref[syn][sem]{prop:quant-terms}, se
   $\Sat{M}{\lforall[x][!A(x)]}$, então $\Sat{M}{!A(t)}$. Como
@@ -240,7 +240,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
   a premissa da última inferência é válida.  Temos de mostrar que
   a conclusão também é válida, i.e., que para qualquer
   !!{structure}~$\Struct M$, (a)~$\Sat{M}{\lforall[x][!A(x)]}$,
-  (b)~$\Sat/{M}{!C}$ para alguma $!C \in \Gamma$, ou (c)~$\Sat{M}{!C}$ para
+  (b)~$\Sat/{M}{!C}$ para alguma $!C \in \Gamma$ ou (c)~$\Sat{M}{!C}$ para
   alguma $!C \in \Delta$.
 
   Suponha que $\Struct{M}$ seja !!a{structure} arbitrária. Se (b) ou~(c)
