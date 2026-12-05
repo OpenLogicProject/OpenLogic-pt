@@ -109,6 +109,23 @@
 
 \renewcommand*{\olremixedby}
   {Remixado por \OLPauthor}
+
+% Crédito da tradução nos livros. \oltranslationcredit põe o nome do
+% tradutor por baixo do autor na página de rosto e no texto da licença
+% (página de créditos e contracapa). Chama-se na configuração de cada
+% livro e no ficheiro da capa de impressão, que não carrega essa
+% configuração.
+
+\newcommand*{\oltranslatorname}{Pedro Sá de Lima}
+\newcommand*{\oltranslationcredit}{%
+  \renewcommand*{\olremixedby}{%
+    Remixado por \OLPauthor\\[.5ex]
+    {\fontsize{12pt}{14pt}\selectfont
+     Tradução e adaptação de \oltranslatorname}}%
+  \renewcommand*{\ollicensetext}[3]{%
+    \textit{##1}, de ##2, tradução e adaptação de \oltranslatorname,
+    está licenciado sob uma ##3.}}
+
 \renewcommand*{\olacknowledgements}
   {O Projeto Open Logic gostaria de agradecer o generoso apoio do
   \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute for
