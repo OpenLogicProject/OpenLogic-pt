@@ -26,7 +26,7 @@ $\beta\eta$-redução.
     \item \ollabel{defn:beredpar4} Se $N \beredpar N'$ e $Q \beredpar Q'$, então
       $(\lambd[x][N])Q \beredpar \Subst{N'}{Q'}{x}$.
     \item \ollabel{defn:beredpar5} Se $N \beredpar N'$, então
-      $\lambd[x][Nx] \beredpar N'$, desde que $x \notin FV(N)$.
+      $\lambd[x][Nx] \beredpar N'$, desde que $x \notin \FV{N}$.
   \end{enumerate}
 \end{defn}
 
@@ -53,7 +53,7 @@ $\beta\eta$-redução.
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
                              \ollabel{defn:becd4} \\
     \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} & \text{se $x
-                                                      \notin FV(N)$}
+                                                      \notin \FV{N}$}
   \end{align}
 \end{defn}
 
@@ -68,7 +68,7 @@ $\beta\eta$-redução.
   Os quatro primeiros casos são exatamente como os do
   \olref[pb]{lem:comp}. Se a última regra é \olref{defn:beredpar5}, então
   $M$ é $\lambd[x][Nx]$, $M'$ é $N'$ para alguns $x$ e~$N'$, onde
-  $x \notin FV(N)$ e $N \beredpar N'$. Queremos mostrar que
+  $x \notin \FV{N}$ e $N \beredpar N'$. Queremos mostrar que
   $\Subst{(\lambd[x][Nx])}{R}{y} \beredpar \Subst{N'}{R'}{y}$, i.e.,
   $\lambd[x][\Subst{N}{R}{y} x] \beredpar \Subst{N'}{R'}{y}$. Isso decorre
   da \olref{defn:beredpar}\olref{defn:beredpar5} e da hipótese de indução.
@@ -83,7 +83,7 @@ $\beta\eta$-redução.
 
   Os quatro primeiros casos são como os do \olref[pb]{lem:cont}. Se a
   última regra é \olref{defn:beredpar5}, então $M$ é $\lambd[x][Nx]$ e $M'$
-  é $N'$ para alguns $x$, $N$, $N'$, onde $x \notin FV(N)$ e
+  é $N'$ para alguns $x$, $N$, $N'$, onde $x \notin \FV{N}$ e
   $N \beredpar N'$. Queremos mostrar que $N' \beredpar
   \becd{(\lambd[x][Nx])}$, i.e., $N' \beredpar \becd{N}$, o que é
   imediato pela hipótese de indução.
