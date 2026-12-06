@@ -1,27 +1,24 @@
 # E Se?
-# What If? (Portuguese / pt-BR)
-
-[![Capa do livro](https://builds.openlogicproject.org/textbooks/what-if/pt/wi.png)](https://builds.openlogicproject.org/textbooks/what-if/pt/wi-screen.pdf)
 
 _E Se? Uma Introdução Aberta às Lógicas Não Clássicas_ é a
 **tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _What If? An Open Introduction to Non-Classical Logics_, de Audrey Yap e
 Richard Zach: um livro-texto de lógicas não clássicas baseado no
-_[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_. É um
-trabalho em andamento e ainda não está completo!
+_[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_. O
+original inglês é um trabalho em andamento e ainda não está completo!
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
-material introdutório traduzido. O **conteúdo traduzido** está um nível
-acima, neste mesmo repositório (`locale/pt/content/`), e a compilação
+material introdutório traduzido. O **conteúdo traduzido** está na raiz
+deste mesmo repositório (`locale/pt/content/`), e a compilação
 também requer o _Open Logic Text_ inglês, para as macros comuns, os
 arquivos de classe, os recursos gráficos e o material ainda não
 traduzido.
 
-Você pode baixar o PDF da versão mais recente no [site de builds do
-Open Logic](https://builds.openlogicproject.org/textbooks/what-if/pt/):
+Os PDFs desta edição estão anexados ao release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
 
-- [Versão para tela](https://builds.openlogicproject.org/textbooks/what-if/pt/wi-screen.pdf)
-- [Versão para impressão](https://builds.openlogicproject.org/textbooks/what-if/pt/wi-print.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/wi-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/wi-print-pt.pdf)
 
 ## Como isto está organizado
 
@@ -30,15 +27,18 @@ Os livros ingleses são gerados a partir de arquivos de driver em
 localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                   # original inglês: sty/, assets/, misc/, content/
+OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                  # OpenLogic-pt (esta localização)
-        ├── content/                         # conteúdo traduzido
+    └── pt/                                    # OpenLogic-pt (esta localização)
+        ├── content/                           # conteúdo traduzido
         └── textbooks/
             ├── boxes-and-diamonds/
+            ├── incompleteness-computability/
+            ├── intermediate-logic/
+            ├── sequents-proofs-types/
             ├── set-theory/
             ├── sets-logic-computation/
-            └── what-if/                     # <-- este livro
+            └── what-if/                       # <-- este livro
 ```
 
 ## Como compilar o livro

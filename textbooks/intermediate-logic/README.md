@@ -1,7 +1,4 @@
 # Lógica Intermediária
-# Intermediate Logic (Portuguese / pt-BR)
-
-[![Capa do livro](https://builds.openlogicproject.org/textbooks/intermediate-logic/pt/il.png)](https://builds.openlogicproject.org/textbooks/intermediate-logic/pt/il-screen.pdf)
 
 _Lógica Intermediária: Uma Introdução Aberta_ é a **tradução e
 adaptação para o português (pt-BR), de Pedro Sá de Lima**, de _Intermediate
@@ -13,13 +10,16 @@ Text](https://github.com/OpenLogicProject/OpenLogic/)_.
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
 material próprio do livro traduzido (`include/`, `il-derivations.tex`).
-O **conteúdo traduzido** está um nível acima, neste mesmo repositório
+O **conteúdo traduzido** está na raiz deste mesmo repositório
 (`locale/pt/content/`), e a compilação também requer o _Open Logic Text_
 inglês, para as macros comuns, os arquivos de classe, os recursos
 gráficos e o material ainda não traduzido.
 
-Você pode baixar o [PDF
-aqui](https://builds.openlogicproject.org/textbooks/intermediate-logic/pt/il-screen.pdf).
+Os PDFs desta edição estão anexados ao release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/il-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/il-print-pt.pdf)
 
 ## Como isto está organizado
 
@@ -28,14 +28,18 @@ Os livros ingleses são gerados a partir de arquivos de driver em
 localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                   # original inglês: sty/, assets/, misc/, content/
+OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                  # OpenLogic-pt (esta localização)
-        ├── content/                         # conteúdo traduzido
+    └── pt/                                    # OpenLogic-pt (esta localização)
+        ├── content/                           # conteúdo traduzido
         └── textbooks/
-            ├── intermediate-logic/          # <-- este livro
+            ├── boxes-and-diamonds/
+            ├── incompleteness-computability/
+            ├── intermediate-logic/            # <-- este livro
+            ├── sequents-proofs-types/
             ├── set-theory/
-            └── sets-logic-computation/
+            ├── sets-logic-computation/
+            └── what-if/
 ```
 
 ## Como compilar o livro

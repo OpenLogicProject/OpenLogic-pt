@@ -1,4 +1,3 @@
-# Projeto Open Logic
 # Open Logic Project (Portuguese)
 
 This is the Portuguese (pt-BR) translation of the content files of the
@@ -22,37 +21,6 @@ $ cd pt
 $ pdflatex open-logic-complete
 ```
 
-## Textbooks (`textbooks/`)
-
-This repository also contains complete Portuguese editions of Open Logic
-textbooks, under `textbooks/`:
-
-- `textbooks/sets-logic-computation/` — _Conjuntos, Lógica, Computação_
-  (translated and adapted by Pedro Sá de Lima)
-- `textbooks/set-theory/` — _Teoria dos Conjuntos_ (translated and adapted
-  by Pedro Sá de Lima)
-
-Each course has its own `README.md` with full build instructions. In short:
-clone the English `OpenLogic` repo, clone this repo into its `locale/pt`,
-clone the `photos` and `portraits` assets into `OpenLogic/assets/`, install
-the gitinfo2 hooks (see `githooks/`), then run `make` inside the course
-directory.
-
-## Git hooks (credits page)
-
-The credits page of each book shows the Git revision and date through the
-`gitinfo2` package. Copy the hooks in `githooks/` into `.git/hooks/` so that
-`.git/gitHeadInfo.gin` is generated automatically on commit/checkout —
-otherwise the credits page shows `revisão (None)`. See
-[`githooks/README.md`](githooks/README.md).
-
-## Process reports (`relatórios/`)
-
-`relatórios/` documents the translation process of the _Sets, Logic,
-Computation_ book — planning, audits, terminology decisions and fix logs —
-in Portuguese, for the next translator. Start at
-[`relatórios/README.md`](relatórios/README.md).
-
 The requirements for localizing (translating) the Open Logic Project
 are described in
 [`locale/LOCALIZATION.md`](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)
@@ -69,8 +37,60 @@ href="https://openlogicproject.org/">project website</a> and <a
 href="https://github.com/OpenLogicProject/OpenLogic/wiki">Open Logic
 wiki</a>.
 
+The PDFs of this edition are attached to the release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt).
+
 This repository contains LaTeX source files only. Head to the <a
 href="https://builds.openlogicproject.org/">builds site to download PDFs</a>.
+
+## Textbooks (`textbooks/`)
+
+The Portuguese editions of seven Open Logic textbooks are in
+`textbooks/`, one directory per book:
+
+| Directory | Portuguese title | Original title |
+|---|---|---|
+| [`boxes-and-diamonds/`](textbooks/boxes-and-diamonds/) | _Caixas e Diamantes: Uma Introdução Aberta à Lógica Modal_ | _Boxes and Diamonds: An Open Introduction to Modal Logic_ |
+| [`incompleteness-computability/`](textbooks/incompleteness-computability/) | _Incompletude e Computabilidade: Uma Introdução Aberta aos Teoremas de Gödel_ | _Incompleteness and Computability: An Open Introduction to Gödel's Theorems_ |
+| [`intermediate-logic/`](textbooks/intermediate-logic/) | _Lógica Intermediária: Uma Introdução Aberta_ | _Intermediate Logic: An Open Introduction_ |
+| [`sequents-proofs-types/`](textbooks/sequents-proofs-types/) | _Sequentes, Provas, Tipos: Uma Introdução Aberta à Teoria da Prova_ | _Sequents, Proofs, Types: An Open Introduction to Proof Theory_ |
+| [`set-theory/`](textbooks/set-theory/) | _Teoria dos Conjuntos: Uma Introdução Aberta_ | _Set Theory: An Open Introduction_ |
+| [`sets-logic-computation/`](textbooks/sets-logic-computation/) | _Conjuntos, Lógica, Computação: Uma Introdução Aberta à Metalógica_ | _Sets, Logic, Computation: An Open Introduction to Metalogic_ |
+| [`what-if/`](textbooks/what-if/) | _E Se? Uma Introdução Aberta às Lógicas Não Clássicas_ | _What If? An Open Introduction to Non-Classical Logics_ |
+
+Each textbook directory has its own `README.md` with build
+instructions. In short:
+
+1. Clone the English [`OpenLogic`](https://github.com/OpenLogicProject/OpenLogic)
+   repository, and clone the
+   [`photos`](https://github.com/OpenLogicProject/photos) and
+   [`portraits`](https://github.com/OpenLogicProject/portraits)
+   repositories into its `assets/` directory.
+2. Clone this repository into `OpenLogic/locale/pt/`, as above.
+3. Install the Git hooks from `githooks/` (see below).
+4. Run `make` inside the textbook's directory, e.g.:
+   ```
+   $ cd textbooks/sets-logic-computation
+   $ make
+   ```
+   `make` runs `latexmk` and produces the screen version, the print
+   version and the print cover (here `slc-screen.pdf`, `slc-print.pdf`
+   and `slc-print-cover.pdf`).
+
+## Verification (`verificação/`)
+
+`verificação/` shows pages side by side: places where the English text
+of version 26.12 has an error that the Portuguese edition corrects, and
+layout repairs made since the Portuguese edition of 30 November 2026.
+Start at [`verificação/README.md`](verificação/README.md).
+
+## Git hooks (credits page)
+
+The credits page of each book shows the Git revision and date through the
+`gitinfo2` package. Copy the hooks in `githooks/` into `.git/hooks/` so that
+`.git/gitHeadInfo.gin` is generated automatically on commit/checkout —
+otherwise the credits page shows `revisão (None)`. See
+[`githooks/README.md`](githooks/README.md).
 
 ## Credits and provenance
 
@@ -92,6 +112,14 @@ translator's notes, the credits and the page layout, where the Portuguese
 text differs from the original, the difference corresponds to a recorded
 error or inconsistency in the English, in the great majority confirmed by
 two independent checks or already corrected in the original.
+
+## Reports from the July 2026 delivery
+
+`relatórios/` contains the reports of the first delivery (_Sets, Logic,
+Computation_, July 2026), kept as they were. Start at
+[`relatórios/README.md`](relatórios/README.md).
+
+---
 
 Author(s): The Open Logic Project
 

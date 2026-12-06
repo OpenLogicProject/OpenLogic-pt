@@ -1,7 +1,4 @@
 # Caixas e Diamantes
-# Boxes and Diamonds (Portuguese / pt-BR)
-
-[![Capa do livro](https://bd.openlogicproject.org/pt/bd.png)](https://bd.openlogicproject.org/pt/bd-screen.pdf)
 
 _Caixas e Diamantes: Uma Introdução Aberta à Lógica Modal_ é a
 **tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
@@ -13,17 +10,17 @@ de prova axiomáticos e de tableaux, a lógica intuicionista e os
 condicionais contrafactuais.
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
-material introdutório traduzido. O **conteúdo traduzido** está um nível
-acima, neste mesmo repositório (`locale/pt/content/`), e a compilação
+material introdutório traduzido. O **conteúdo traduzido** está na raiz
+deste mesmo repositório (`locale/pt/content/`), e a compilação
 também requer o _Open Logic Text_ inglês, para as macros comuns, os
 arquivos de classe, os recursos gráficos e o material ainda não
 traduzido.
 
-Você pode baixar o PDF da versão mais recente no [site de builds do
-Open Logic](https://builds.openlogicproject.org/):
+Os PDFs desta edição estão anexados ao release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
 
-- [Versão para tela](https://bd.openlogicproject.org/pt/bd-screen.pdf)
-- [Versão para impressão](https://bd.openlogicproject.org/pt/bd-print.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/bd-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/bd-print-pt.pdf)
 
 ## Como isto está organizado
 
@@ -32,14 +29,18 @@ Os livros ingleses são gerados a partir de arquivos de driver em
 localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                   # original inglês: sty/, assets/, misc/, content/
+OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                  # OpenLogic-pt (esta localização)
-        ├── content/                         # conteúdo traduzido
+    └── pt/                                    # OpenLogic-pt (esta localização)
+        ├── content/                           # conteúdo traduzido
         └── textbooks/
-            ├── boxes-and-diamonds/          # <-- este livro
+            ├── boxes-and-diamonds/            # <-- este livro
+            ├── incompleteness-computability/
+            ├── intermediate-logic/
+            ├── sequents-proofs-types/
             ├── set-theory/
-            └── sets-logic-computation/
+            ├── sets-logic-computation/
+            └── what-if/
 ```
 
 ## Como compilar o livro

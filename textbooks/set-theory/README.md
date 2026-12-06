@@ -1,7 +1,6 @@
 # Teoria dos Conjuntos
-# Set Theory (Portuguese / pt-BR)
 
-[![Book Cover](https://st.openlogicproject.org/pt/settheory.png)](https://st.openlogicproject.org/pt/settheory-screen.pdf)
+[![Book Cover](https://st.openlogicproject.org/pt/settheory.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-screen-pt.pdf)
 
 _Teoria dos Conjuntos_ is the Portuguese (pt-BR) **translation and
 adaptation, by Pedro Sá de Lima**, of _Set Theory: An Open Introduction_ by Tim
@@ -10,16 +9,16 @@ _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_.
 
 This directory contains only the LaTeX driver files, configuration,
 translated front matter, and book-specific figures (`assets/diagrams/`).
-The **translated content** lives one level up in this same repository
+The **translated content** lives at the root of this same repository
 (`locale/pt/content/`), and the build also requires the English _Open
 Logic Text_ for shared macros, class files, assets, and any not-yet
 translated material.
 
-You can download the PDF of the most recent version from the [Open
-Logic builds site](https://builds.openlogicproject.org/):
+The PDFs of this edition are attached to the release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
 
-- [Screen version](https://st.openlogicproject.org/pt/settheory-screen.pdf)
-- [Print version](https://st.openlogicproject.org/pt/settheory-print.pdf)
+- [Screen version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-screen-pt.pdf)
+- [Print version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-print-pt.pdf)
 
 ## How this is organized (consolidated layout)
 
@@ -28,13 +27,18 @@ The English books are generated from driver files in
 localization repository `OpenLogic-pt`, which is cloned into `locale/pt/`:
 
 ```
-OpenLogic/                                   # English upstream: sty/, assets/, misc/, content/
+OpenLogic/                                     # English upstream: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                  # OpenLogic-pt (this localization)
-        ├── content/                         # translated content
+    └── pt/                                    # OpenLogic-pt (this localization)
+        ├── content/                           # translated content
         └── textbooks/
-            ├── set-theory/               # <-- this book
-            └── sets-logic-computation/
+            ├── boxes-and-diamonds/
+            ├── incompleteness-computability/
+            ├── intermediate-logic/
+            ├── sequents-proofs-types/
+            ├── set-theory/                    # <-- this book
+            ├── sets-logic-computation/
+            └── what-if/
 ```
 
 ## Building the book
