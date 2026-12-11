@@ -40,8 +40,10 @@ wiki</a>.
 The PDFs of this edition are attached to the release
 [`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt).
 
-This repository contains LaTeX source files only. Head to the <a
-href="https://builds.openlogicproject.org/">builds site to download PDFs</a>.
+This repository contains the LaTeX sources of the edition, together with
+its documentation and the page images in `verificação/`. For PDFs, use the
+release above or the <a href="https://builds.openlogicproject.org/">builds
+site</a>.
 
 ## Textbooks (`textbooks/`)
 
