@@ -1,10 +1,9 @@
 # Conjuntos, Lógica, Computação
-# Sets, Logic, Computation (Portuguese / pt-BR)
 
-[![Book Cover](https://slc.openlogicproject.org/pt/slc.png)](https://slc.openlogicproject.org/pt/slc-screen.pdf)
+[![Book Cover](https://slc.openlogicproject.org/pt/slc.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/slc-screen-pt.pdf)
 
 _Conjuntos, Lógica, Computação_ is the Portuguese (pt-BR) **translation
-and adaptation, by Pedro Lima**, of _Sets, Logic, Computation_ by Richard
+and adaptation, by Pedro Sá de Lima**, of _Sets, Logic, Computation_ by Richard
 Zach — itself a remix of the _[Open Logic
 Text](https://github.com/OpenLogicProject/OpenLogic/)_. It is an
 introductory textbook on metalogic: naive set theory, first-order logic,
@@ -13,16 +12,16 @@ Löwenheim–Skolem theorems, Turing machines, and undecidability.
 
 This directory contains only the LaTeX driver files, configuration,
 translated front matter, and book-specific figures. The **translated
-content** lives one level up in this same repository
+content** lives at the root of this same repository
 (`locale/pt/content/`), and the build also requires the English _Open
 Logic Text_ for shared macros, class files, assets, and any not-yet
 translated material.
 
-You can download the PDF of the most recent version from the [Open
-Logic builds site](https://builds.openlogicproject.org/):
+The PDFs of this edition are attached to the release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
 
-- [Screen version](https://slc.openlogicproject.org/pt/slc-screen.pdf)
-- [Print version](https://slc.openlogicproject.org/pt/slc-print.pdf)
+- [Screen version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/slc-screen-pt.pdf)
+- [Print version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/slc-print-pt.pdf)
 
 
 ## How this is organized (consolidated layout)
@@ -32,13 +31,18 @@ The English books are generated from driver files in
 localization repository `OpenLogic-pt`, which is cloned into `locale/pt/`:
 
 ```
-OpenLogic/                                   # English upstream: sty/, assets/, misc/, content/
+OpenLogic/                                     # English upstream: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                  # OpenLogic-pt (this localization)
-        ├── content/                         # translated content
+    └── pt/                                    # OpenLogic-pt (this localization)
+        ├── content/                           # translated content
         └── textbooks/
-            ├── sets-logic-computation/   # <-- this book
-            └── set-theory/
+            ├── boxes-and-diamonds/
+            ├── incompleteness-computability/
+            ├── intermediate-logic/
+            ├── sequents-proofs-types/
+            ├── set-theory/
+            ├── sets-logic-computation/        # <-- this book
+            └── what-if/
 ```
 
 ## Building the book
@@ -85,7 +89,7 @@ The English original (and public PDFs) are at
 [![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 _Sets, Logic, Computation_ by [Richard Zach](https://richardzach.org/),
-translated and adapted into Portuguese by Pedro Lima, is licensed under a
+translated and adapted into Portuguese by Pedro Sá de Lima, is licensed under a
 [Creative Commons Attribution 4.0 International
 License](https://creativecommons.org/licenses/by/4.0/). It is based on
 _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by

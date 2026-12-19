@@ -1,25 +1,24 @@
 # Teoria dos Conjuntos
-# Set Theory (Portuguese / pt-BR)
 
-[![Book Cover](https://st.openlogicproject.org/pt/settheory.png)](https://st.openlogicproject.org/pt/settheory-screen.pdf)
+[![Book Cover](https://st.openlogicproject.org/pt/settheory.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-screen-pt.pdf)
 
 _Teoria dos Conjuntos_ is the Portuguese (pt-BR) **translation and
-adaptation, by Pedro Lima**, of _Set Theory: An Open Introduction_ by Tim
+adaptation, by Pedro Sá de Lima**, of _Set Theory: An Open Introduction_ by Tim
 Button — a brief introduction to the philosophy of set theory, built on the
 _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_.
 
 This directory contains only the LaTeX driver files, configuration,
 translated front matter, and book-specific figures (`assets/diagrams/`).
-The **translated content** lives one level up in this same repository
+The **translated content** lives at the root of this same repository
 (`locale/pt/content/`), and the build also requires the English _Open
 Logic Text_ for shared macros, class files, assets, and any not-yet
 translated material.
 
-You can download the PDF of the most recent version from the [Open
-Logic builds site](https://builds.openlogicproject.org/):
+The PDFs of this edition are attached to the release
+[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
 
-- [Screen version](https://st.openlogicproject.org/pt/settheory-screen.pdf)
-- [Print version](https://st.openlogicproject.org/pt/settheory-print.pdf)
+- [Screen version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-screen-pt.pdf)
+- [Print version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-print-pt.pdf)
 
 ## How this is organized (consolidated layout)
 
@@ -28,13 +27,18 @@ The English books are generated from driver files in
 localization repository `OpenLogic-pt`, which is cloned into `locale/pt/`:
 
 ```
-OpenLogic/                                   # English upstream: sty/, assets/, misc/, content/
+OpenLogic/                                     # English upstream: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                  # OpenLogic-pt (this localization)
-        ├── content/                         # translated content
+    └── pt/                                    # OpenLogic-pt (this localization)
+        ├── content/                           # translated content
         └── textbooks/
-            ├── set-theory/               # <-- this book
-            └── sets-logic-computation/
+            ├── boxes-and-diamonds/
+            ├── incompleteness-computability/
+            ├── intermediate-logic/
+            ├── sequents-proofs-types/
+            ├── set-theory/                    # <-- this book
+            ├── sets-logic-computation/
+            └── what-if/
 ```
 
 ## Building the book
@@ -80,7 +84,7 @@ The English original (and public PDFs) are at
 [![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 _Set Theory_ by [Tim Button](http://nottub.com/), translated and adapted
-into Portuguese by Pedro Lima, is licensed under a [Creative Commons
+into Portuguese by Pedro Sá de Lima, is licensed under a [Creative Commons
 Attribution 4.0 International
 License](https://creativecommons.org/licenses/by/4.0/). It is based on
 _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by
