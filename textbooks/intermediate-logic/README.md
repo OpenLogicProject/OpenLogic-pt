@@ -99,3 +99,16 @@ Internacional](https://creativecommons.org/licenses/by/4.0/). Baseia-se
 em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
 do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma
 Licença Creative Commons Atribuição 4.0 Internacional.
+
+---
+title:  'Lógica Intermediária: Uma Introdução Aberta'
+lang: pt-BR
+author:
+- Pedro Sá de Lima
+- Michael Hallett
+- Richard Zach
+- Open Logic Project
+description: |
+  Lógica Intermediária é um livro-texto de teoria básica dos
+  conjuntos, lógica de primeira ordem e teoremas da incompletude de Gödel
+---

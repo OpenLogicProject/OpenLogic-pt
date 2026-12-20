@@ -95,3 +95,14 @@ License](https://creativecommons.org/licenses/by/4.0/). It is based on
 _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by
 the [Open Logic Project](https://openlogicproject.org/), used under a
 Creative Commons Attribution 4.0 International License.
+
+---
+title: 'Conjuntos, Lógica, Computação'
+lang: en-US
+author:
+- Pedro Sá de Lima
+- Richard Zach
+- Open Logic Project
+description: |
+  Conjuntos, Lógica, Computação is an open textbook on metalogic, covering the proof and model theory of first-order logic, the completeness theorem, computability by Turing machines, and the undecidability of first-order logic
+---

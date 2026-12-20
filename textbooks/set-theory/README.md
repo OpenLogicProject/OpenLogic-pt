@@ -90,3 +90,14 @@ License](https://creativecommons.org/licenses/by/4.0/). It is based on
 _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by
 the [Open Logic Project](https://openlogicproject.org/), used under a
 Creative Commons Attribution 4.0 International License.
+
+---
+title:  'Teoria dos Conjuntos'
+lang: en-US
+author:
+- Pedro Sá de Lima
+- Tim Button
+- Open Logic Project
+description: |
+  Teoria dos Conjuntos is an open textbook on set theory and its philosophy
+---
