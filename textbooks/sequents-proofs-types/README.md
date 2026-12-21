@@ -90,3 +90,13 @@ Commons Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/
 Baseia-se em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
 do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma
 Licença Creative Commons Atribuição 4.0 Internacional.
+
+---
+title:  'Sequentes, Provas, Tipos: Uma Introdução Aberta à Teoria da Prova'
+lang: en-US
+author:
+- Pedro Sá de Lima
+- Open Logic Project
+description: |
+  Sequentes, Provas, Tipos é um livro-texto de teoria da prova
+---

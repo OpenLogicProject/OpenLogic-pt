@@ -104,3 +104,15 @@ Internacional](https://creativecommons.org/licenses/by/4.0/). Baseia-se
 em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
 do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma
 Licença Creative Commons Atribuição 4.0 Internacional.
+
+---
+title: "Incompletude e Computabilidade: Uma Introdução Aberta aos Teoremas de Gödel"
+lang: pt-BR
+author:
+- Pedro Sá de Lima
+- Richard Zach
+- Open Logic Project
+description: |
+  Incompletude e Computabilidade é um livro-texto sobre os teoremas da
+  incompletude de Gödel e a teoria da computabilidade
+---
