@@ -206,3 +206,30 @@
   translationin = {tradução em},
   englishtranslationin = {tradução inglesa em},
   reprintedtranslatedin = {reimpresso e traduzido em}}
+
+% Três valores que bib/open-logic.bib traz em inglês e que esta edição
+% sempre imprimiu em português: o tipo da tese de Gödel (1929), que
+% passa a ser o das outras teses, e as datas de duas atas.
+
+\DefineBibliographyStrings{brazilian}{%
+  phdthesis = {tese de doutorado}}
+
+\DeclareSourcemap{
+  \maps[datatype=bibtex]{
+    \map{
+      \step[fieldsource=type,
+            match=\regexp{\ADissertation\z},
+            replace={phdthesis}]
+    }
+    \map{
+      \step[fieldsource=note,
+            match=\regexp{July\s+1963},
+            replace={julho de 1963}]
+    }
+    \map{
+      \step[fieldsource=note,
+            match=\regexp{July--August\s+1967},
+            replace={julho--agosto de 1967}]
+    }
+  }
+}
