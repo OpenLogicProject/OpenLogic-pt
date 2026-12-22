@@ -140,32 +140,20 @@
 % configuração.
 
 \newcommand*{\oltranslatorname}{Pedro Sá de Lima}
+\newcommand*{\oltranslatoraffiliation}{Faculdade de Letras da Universidade de Lisboa}
+% Linha «Tradução e adaptação» das páginas de rosto (livros e texto
+% completo): o nome do tradutor e, na linha seguinte, a afiliação.
+\newcommand*{\oltranslationline}{%
+  Tradução e adaptação de \oltranslatorname\\
+  \oltranslatoraffiliation}
 \newcommand*{\oltranslationcredit}{%
   \renewcommand*{\olremixedby}{%
     Remixado por \OLPauthor\\[.5ex]
     {\fontsize{12pt}{14pt}\selectfont
-     Tradução e adaptação de \oltranslatorname}}%
+     \oltranslationline}}%
   \renewcommand*{\ollicensetext}[3]{%
     \textit{##1}, de ##2, tradução e adaptação de \oltranslatorname,
     está licenciado sob uma ##3.}}
-
-% Lista «Colaboradores» das páginas iniciais dos livros. A lista está
-% escrita na classe open-logic-book (\OLPfrontmatter); a entrada desta
-% edição acrescenta-se aqui, por ordem alfabética, sem tocar na classe.
-% Se a lista da classe mudar e a entrada deixar de entrar, fica um aviso
-% no registo da compilação. (O SLC tem páginas iniciais próprias, em
-% slc-config.sty, com a mesma lista.)
-
-\RequirePackage{etoolbox}
-\ifdefined\OLPfrontmatter
-  \patchcmd{\OLPfrontmatter}
-    {Zesen Qian, \emph{Carnegie Mellon University}}
-    {KokunoYumeto\par
-     Zesen Qian, \emph{Carnegie Mellon University}}
-    {}
-    {\PackageWarningNoLine{open-logic}{A lista de colaboradores da
-      classe mudou: a entrada desta edição não foi acrescentada}}
-\fi
 
 % Capas de impressão: a largura da lombada depende do número de páginas.
 % \setOLPpagenumberfrom{<pdf>}{<n>} lê esse número do PDF de impressão do
