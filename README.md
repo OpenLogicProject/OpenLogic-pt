@@ -15,11 +15,15 @@ $ git clone git@github.com:OpenLogicProject/OpenLogic-pt.git pt
 `locale/pt/`.)
 
 You can then compile the files in the resulting directory
-`locale/pt/`, e.g.,
+`locale/pt/` with `latexmk`, e.g.,
 ```
 $ cd pt
-$ pdflatex open-logic-complete
+$ latexmk open-logic-complete
+$ latexmk open-logic-debug
 ```
+`latexmk` runs pdfLaTeX and `biber` as often as needed. The PDFs are
+`open-logic-complete-pt.pdf` and `open-logic-debug-pt.pdf`: the
+`latexmkrc` in this directory adds the language to the file names.
 
 The requirements for localizing (translating) the Open Logic Project
 are described in
