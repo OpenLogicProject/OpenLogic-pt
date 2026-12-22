@@ -400,14 +400,14 @@
 % ----------------------------------------------------------------------
 
 % - Cabeçalho corrente dos livros (estilo de página OLPpage, definido pela
-%   classe open-logic-book no início do documento): os títulos em
-%   português são mais longos e alcançavam o número de página em \small;
-%   \footnotesize dá folga. Só se aplica quando o estilo existe.
+%   classe open-logic-book no início do documento): título do capítulo à
+%   esquerda e número da página à direita, nas páginas pares e ímpares, no
+%   tamanho da classe (\small). Só se aplica quando o estilo existe.
 \AtBeginDocument{%
   \ifcsname ps@OLPpage\endcsname
-    \makeoddhead{OLPpage}{\footnotesize\sffamily\color{OLPcolor}\leftmark}{}%
+    \makeoddhead{OLPpage}{\small\sffamily\color{OLPcolor}\leftmark}{}%
       {\color{OLPcolor}\sffamily\bfseries\thepage}%
-    \makeevenhead{OLPpage}{\footnotesize\sffamily\color{OLPcolor}\leftmark}{}%
+    \makeevenhead{OLPpage}{\small\sffamily\color{OLPcolor}\leftmark}{}%
       {\color{OLPcolor}\sffamily\bfseries\thepage}%
   \fi
 }
