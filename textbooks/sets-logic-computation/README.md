@@ -72,7 +72,7 @@ make                     # or: latexmk -pdf slc-screen
 
 `make` runs `latexmk` with the glossary and bibliography. Building by
 hand also works, but then also run `makeglossaries slc-screen` and
-`bibtex slc-screen`.
+`biber slc-screen`.
 
 - `slc-screen.tex` — color version with links, for screen reading.
 - `slc-print.tex` — black-and-white version for printing.

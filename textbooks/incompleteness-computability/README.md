@@ -72,7 +72,7 @@ make                     # ou: latexmk -pdf ic-screen
 
 `make` executa o `latexmk` com a bibliografia. Também é possível compilar
 à mão (`pdflatex ic-screen`), mas então é preciso executar também
-`bibtex ic-screen` para a bibliografia.
+`biber ic-screen` para a bibliografia.
 
 O arquivo `ic-screen.tex` produz uma versão em cores do texto, com
 margens menores, para leitura na tela. `ic-print.tex` produz uma versão

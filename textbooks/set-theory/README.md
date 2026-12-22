@@ -67,7 +67,7 @@ make                     # or: latexmk -pdf settheory-screen
 ```
 
 `make` runs `latexmk` with the bibliography. Building by hand also
-works, but then also run `bibtex settheory-screen` for the
+works, but then also run `biber settheory-screen` for the
 bibliography.
 
 `settheory-screen.tex` produces the color on-screen version;
