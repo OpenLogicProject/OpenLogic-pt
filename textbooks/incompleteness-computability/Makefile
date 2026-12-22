@@ -1,11 +1,16 @@
-.PHONY: FORCE_MAKE
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
+
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
+
+.PHONY: FORCE_MAKE all print clean
 
 all: ic-screen-pt.pdf ic-print-pt.pdf ic-print-cover-pt.pdf index.html
 
-# a capa lê o número de páginas do PDF de impressão
-ic-print-cover-pt.pdf: ic-print-pt.pdf
+print: ic-print-pt.pdf ic-print-cover-pt.pdf
 
-print: ic-print-pt.pdf
+ic-print-cover-pt.pdf: ic-print-pt.pdf
 
 %-pt.pdf: %.tex FORCE_MAKE
 	latexmk -r ../../latexmkrc $<
@@ -16,4 +21,3 @@ index.html: README.md ../../../../misc/index-template.html ic-screen-pt.pdf
 
 clean:
 	latexmk -r ../../latexmkrc -c ic-screen.tex ic-print.tex ic-print-cover.tex
-

@@ -1,19 +1,15 @@
-# Sets, Logic, Computation text based on OLP
-# Makefile
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
 
 # YOU DO NOT HAVE TO USE THIS MAKEFILE
-# Just run pdflatex on whichever tex file you want to compile
-# The job of this makefile is to compile *everything*
- 
-# Requires latexmk https://www.ctan.org/pkg/latexmk/
-# The PDF of the open-logic-config documentation also requires
-# pandoc http://pandoc.org/
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-.PHONY : FORCE_MAKE
+.PHONY: FORCE_MAKE all print clean
 
 all: slc-screen-pt.pdf slc-print-pt.pdf slc-print-cover-pt.pdf index.html
 
-# a capa lê o número de páginas do PDF de impressão
+print: slc-print-pt.pdf slc-print-cover-pt.pdf
+
 slc-print-cover-pt.pdf: slc-print-pt.pdf
 
 %-pt.pdf: %.tex FORCE_MAKE

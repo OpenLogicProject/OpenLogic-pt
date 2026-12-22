@@ -9,6 +9,9 @@ $postscript_mode = 0;
 # Acrescenta a língua ao nome do PDF: settheory-screen-pt.pdf
 $jobname = '%A-pt';
 
+# Passa sempre para a pasta do texto que se compila
+$do_cd = 1;
+
 # Glossário (sets-logic-computation): gera <nome>.gls a partir de <nome>.glo
 add_cus_dep('glo', 'gls', 0, 'makeglossaries_from_glo');
 sub makeglossaries_from_glo {
