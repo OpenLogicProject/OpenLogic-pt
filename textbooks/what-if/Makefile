@@ -1,16 +1,16 @@
 .PHONY: FORCE_MAKE
 
-all: wi-screen.pdf wi-print.pdf wi-print-cover.pdf index.html
+all: wi-screen-pt.pdf wi-print-pt.pdf wi-print-cover-pt.pdf index.html
 
 # a capa lê o número de páginas do PDF de impressão
-wi-print-cover.pdf: wi-print.pdf
+wi-print-cover-pt.pdf: wi-print-pt.pdf
 
-print: wi-print.pdf
+print: wi-print-pt.pdf
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -dvi- -ps- -pdf $<
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
 
-index.html: README.md ../../../../misc/index-template.html wi-screen.pdf
-	convert wi-screen.pdf[0] wi.png
+index.html: README.md ../../../../misc/index-template.html wi-screen-pt.pdf
+	convert wi-screen-pt.pdf[0] wi.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
 

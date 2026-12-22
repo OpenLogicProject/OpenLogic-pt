@@ -11,17 +11,17 @@
 
 .PHONY : FORCE_MAKE
 
-all: slc-screen.pdf slc-print.pdf slc-print-cover.pdf index.html
+all: slc-screen-pt.pdf slc-print-pt.pdf slc-print-cover-pt.pdf index.html
 
 # a capa lê o número de páginas do PDF de impressão
-slc-print-cover.pdf: slc-print.pdf
+slc-print-cover-pt.pdf: slc-print-pt.pdf
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -pdf -dvi- -ps- $<
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
 
-index.html: README.md ../../../../misc/index-template.html slc-screen.pdf
-	convert slc-screen.pdf[0] slc.png
+index.html: README.md ../../../../misc/index-template.html slc-screen-pt.pdf
+	convert slc-screen-pt.pdf[0] slc.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
 
 clean:
-	latexmk -c slc-screen.tex slc-print.tex slc-print-cover.tex
+	latexmk -r ../../latexmkrc -c slc-screen.tex slc-print.tex slc-print-cover.tex
