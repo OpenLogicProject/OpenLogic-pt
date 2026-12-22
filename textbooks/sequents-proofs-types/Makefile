@@ -11,5 +11,5 @@ print: spt-print-pt.pdf
 	latexmk -r ../../latexmkrc $<
 
 index.html: README.md ../../../../misc/index-template.html spt-screen-pt.pdf
-	convert spt-screen-pt.pdf[0] sp.png
+	convert spt-screen-pt.pdf[0] spt.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
