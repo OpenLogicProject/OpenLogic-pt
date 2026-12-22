@@ -1,12 +1,13 @@
 # Incompletude e Computabilidade
 
+[![Capa do livro](https://builds.openlogicproject.org/locale/pt/textbooks/incompleteness-computability/ic.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/ic-screen-pt.pdf)
+
 _Incompletude e Computabilidade: Uma Introdução Aberta aos Teoremas de
 Gödel_ é a **tradução e adaptação para o português (pt-BR), de Pedro
 Sá de Lima**, de _Incompleteness and Computability: An Open Introduction to
 Gödel's Theorems_, de Richard Zach: um livro-texto sobre os teoremas da
 incompletude de Gödel e a teoria da computabilidade, desenvolvido para o
-curso Logic III de Calgary e baseado no _[Open Logic
-Text](https://github.com/OpenLogicProject/OpenLogic/)_. Ele cobre a
+curso Logic III de Calgary e baseado no Open Logic Project. Ele cobre a
 teoria das funções recursivas, a aritmetização da sintaxe, o primeiro e o
 segundo teoremas da incompletude, os modelos da aritmética, a lógica de
 segunda ordem e o cálculo lambda.
@@ -18,11 +19,12 @@ traduzido** está na raiz deste mesmo repositório
 inglês, para as macros comuns, os arquivos de classe, os recursos
 gráficos e o material ainda não traduzido.
 
-Os PDFs desta edição estão anexados ao release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/ic-screen-pt.pdf)
-- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/ic-print-pt.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/ic-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/ic-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/ic-print-cover-pt.pdf)
 
 ## Como isto está organizado
 
@@ -67,12 +69,16 @@ git checkout HEAD        # gera .git/gitHeadInfo.gin
 
 # 4. Compilar
 cd textbooks/incompleteness-computability
-make                     # ou: latexmk -pdf ic-screen
+make                     # ou: latexmk -r ../../latexmkrc ic-screen
 ```
 
 `make` executa o `latexmk` com a bibliografia. Também é possível compilar
-à mão (`pdflatex ic-screen`), mas então é preciso executar também
-`bibtex ic-screen` para a bibliografia.
+à mão (`pdflatex -jobname=ic-screen-pt ic-screen`), mas então é preciso executar também
+`bibtex ic-screen-pt` para a bibliografia.
+
+Os PDFs saem com a língua no nome (`ic-screen-pt.pdf`,
+`ic-print-pt.pdf` e `ic-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
 O arquivo `ic-screen.tex` produz uma versão em cores do texto, com
 margens menores, para leitura na tela. `ic-print.tex` produz uma versão
@@ -82,7 +88,7 @@ capa); `ic-print-cover.tex` produz a capa da versão impressa.
 As duas versões carregam `ic.tex`, que contém o material propriamente
 dito. Ele, por sua vez, inclui outros arquivos, a maioria deles do
 diretório `content/`, por isso o livro só compila a partir desta pasta,
-num checkout completo de `OpenLogic` + `locale/pt`.
+em um checkout completo de `OpenLogic` + `locale/pt`.
 
 O original inglês (e os PDFs públicos) está em
 <https://ic.openlogicproject.org/>; o exemplar impresso do original pode
@@ -113,6 +119,7 @@ author:
 - Richard Zach
 - Open Logic Project
 description: |
-  Incompletude e Computabilidade é um livro-texto sobre os teoremas da
-  incompletude de Gödel e a teoria da computabilidade
+  Incompletude e Computabilidade é um livro-texto aberto sobre a teoria
+  das funções recursivas, o teorema da incompletude de Gödel, os modelos
+  da aritmética, a lógica de segunda ordem e o cálculo lambda
 ---

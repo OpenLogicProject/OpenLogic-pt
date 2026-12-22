@@ -1,11 +1,13 @@
 # E Se?
 
+[![Capa do livro](https://builds.openlogicproject.org/locale/pt/textbooks/what-if/wi.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/wi-screen-pt.pdf)
+
 _E Se? Uma Introdução Aberta às Lógicas Não Clássicas_ é a
 **tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _What If? An Open Introduction to Non-Classical Logics_, de Audrey Yap e
-Richard Zach: um livro-texto de lógicas não clássicas baseado no
-_[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_. O
-original inglês é um trabalho em andamento e ainda não está completo!
+Richard Zach: um livro-texto de lógicas não clássicas baseado no Open
+Logic Project. O original inglês é um trabalho em andamento e ainda não
+está completo!
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
 material introdutório traduzido. O **conteúdo traduzido** está na raiz
@@ -14,11 +16,12 @@ também requer o _Open Logic Text_ inglês, para as macros comuns, os
 arquivos de classe, os recursos gráficos e o material ainda não
 traduzido.
 
-Os PDFs desta edição estão anexados ao release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/wi-screen-pt.pdf)
-- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/wi-print-pt.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/wi-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/wi-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/wi-print-cover-pt.pdf)
 
 ## Como isto está organizado
 
@@ -63,8 +66,12 @@ git checkout HEAD        # gera .git/gitHeadInfo.gin
 
 # 4. Compilar
 cd textbooks/what-if
-make                     # ou: latexmk -pdf wi-screen
+make                     # ou: latexmk -r ../../latexmkrc wi-screen
 ```
+
+Os PDFs saem com a língua no nome (`wi-screen-pt.pdf`,
+`wi-print-pt.pdf` e `wi-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
 O arquivo `wi-screen.tex` produz uma versão em cores do texto, com
 margens menores, para leitura na tela. `wi-print.tex` produz uma versão
@@ -74,7 +81,7 @@ capa); `wi-print-cover.tex` produz a capa da versão impressa.
 As duas versões carregam `wi.tex`, que contém o material propriamente
 dito. Ele, por sua vez, inclui outros arquivos, a maioria deles do
 diretório `content/`, por isso o livro só compila a partir desta pasta,
-num checkout completo de `OpenLogic` + `locale/pt`.
+em um checkout completo de `OpenLogic` + `locale/pt`.
 
 O original inglês (e os PDFs públicos) está em
 <https://builds.openlogicproject.org/textbooks/what-if/>.

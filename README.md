@@ -76,8 +76,9 @@ instructions. In short:
    $ make
    ```
    `make` runs `latexmk` and produces the screen version, the print
-   version and the print cover (here `slc-screen.pdf`, `slc-print.pdf`
-   and `slc-print-cover.pdf`).
+   version and the print cover (here `slc-screen-pt.pdf`,
+   `slc-print-pt.pdf` and `slc-print-cover-pt.pdf`: the `latexmkrc` at the
+   root of this repository adds the language to the file names).
 
 ## Verification (`verificação/`)
 

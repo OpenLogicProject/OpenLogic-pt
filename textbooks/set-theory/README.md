@@ -1,103 +1,130 @@
 # Teoria dos Conjuntos
 
-[![Book Cover](https://st.openlogicproject.org/pt/settheory.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-screen-pt.pdf)
+[![Capa do livro](https://st.openlogicproject.org/pt/settheory.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/settheory-screen-pt.pdf)
 
-_Teoria dos Conjuntos_ is the Portuguese (pt-BR) **translation and
-adaptation, by Pedro Sá de Lima**, of _Set Theory: An Open Introduction_ by Tim
-Button — a brief introduction to the philosophy of set theory, built on the
-_[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_.
+_Teoria dos Conjuntos: Uma Introdução Aberta_ é a **tradução e
+adaptação para o português (pt-BR), de Pedro Sá de Lima**, de _Set Theory:
+An Open Introduction_, de Tim Button: uma breve introdução à filosofia
+da teoria dos conjuntos. O livro foi escrito para estudantes com um pouco
+de conhecimento de lógica e alguma matemática do ensino médio. Ao final
+deste livro, os estudantes que o lerem poderão ter uma noção:
 
-This directory contains only the LaTeX driver files, configuration,
-translated front matter, and book-specific figures (`assets/diagrams/`).
-The **translated content** lives at the root of this same repository
-(`locale/pt/content/`), and the build also requires the English _Open
-Logic Text_ for shared macros, class files, assets, and any not-yet
-translated material.
+- de por que a teoria dos conjuntos surgiu;
+- de como reduzir grandes partes da matemática à teoria dos conjuntos + aritmética;
+- de como incorporar a aritmética na teoria dos conjuntos;
+- do que vem a ser a concepção cumulativa iterativa de conjunto;
+- de como se poderia tentar justificar os axiomas de ZFC.
 
-The PDFs of this edition are attached to the release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+A maior parte do material que compõe o texto vem de _Open Set Theory_,
+de [Tim Button](http://www.nottub.com/).
 
-- [Screen version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-screen-pt.pdf)
-- [Print version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/settheory-print-pt.pdf)
+Esta pasta contém apenas os arquivos de driver LaTeX, a configuração, o
+material introdutório traduzido e as figuras próprias do livro
+(`assets/diagrams/`). O **conteúdo traduzido** está na raiz deste mesmo
+repositório (`locale/pt/content/`), e a compilação também requer o
+_[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_
+inglês, para as macros comuns, os arquivos de classe, os recursos
+gráficos e o material ainda não traduzido.
 
-## How this is organized (consolidated layout)
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-The English books are generated from driver files in
-`OpenLogic/textbooks/`. The **Portuguese** editions live inside the
-localization repository `OpenLogic-pt`, which is cloned into `locale/pt/`:
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/settheory-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/settheory-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/settheory-print-cover-pt.pdf)
+
+## Como isto está organizado
+
+Os livros ingleses são gerados a partir de arquivos de driver em
+`OpenLogic/textbooks/`. As edições **portuguesas** ficam no repositório de
+localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                     # English upstream: sty/, assets/, misc/, content/
+OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                    # OpenLogic-pt (this localization)
-        ├── content/                           # translated content
+    └── pt/                                    # OpenLogic-pt (esta localização)
+        ├── content/                           # conteúdo traduzido
         └── textbooks/
             ├── boxes-and-diamonds/
             ├── incompleteness-computability/
             ├── intermediate-logic/
             ├── sequents-proofs-types/
-            ├── set-theory/                    # <-- this book
+            ├── set-theory/                    # <-- este livro
             ├── sets-logic-computation/
             └── what-if/
 ```
 
-## Building the book
+## Como compilar o livro
 
 ```
-# 1. English upstream + shared cover/photo assets
+# 1. Original inglês + recursos comuns da capa e das fotografias
 git clone https://github.com/OpenLogicProject/OpenLogic.git
 cd OpenLogic/assets
 git clone https://github.com/OpenLogicProject/photos.git
 git clone https://github.com/OpenLogicProject/portraits.git
 cd ..
 
-# 2. This localization, into locale/pt
+# 2. Esta localização, em locale/pt
 cd locale
 git clone https://github.com/OpenLogicProject/OpenLogic-pt.git pt
 cd pt
 
-# 3. gitinfo2 hooks, so the credits page shows the real Git revision/date
-#    (see githooks/README.md for details)
+# 3. Hooks do gitinfo2, para a página de créditos mostrar a revisão e a
+#    data reais do Git (veja githooks/README.md)
 cp githooks/post-commit githooks/post-checkout githooks/post-merge .git/hooks/
-git checkout HEAD        # generates .git/gitHeadInfo.gin
+git checkout HEAD        # gera .git/gitHeadInfo.gin
 
-# 4. Build
+# 4. Compilar
 cd textbooks/set-theory
-make                     # or: latexmk -pdf settheory-screen
+make                     # ou: latexmk -r ../../latexmkrc settheory-screen
 ```
 
-`make` runs `latexmk` with the bibliography. Building by hand also
-works, but then also run `bibtex settheory-screen` for the
-bibliography.
+`make` executa o `latexmk` com a bibliografia. Também é possível compilar
+à mão (`pdflatex -jobname=settheory-screen-pt settheory-screen`), mas então é preciso executar também
+`bibtex settheory-screen-pt` para a bibliografia.
 
-`settheory-screen.tex` produces the color on-screen version;
-`settheory-print.tex` the print version. Both load `settheory.tex`, which
-pulls most of its material from the `OpenLogic` repository, so the book only
-compiles from within this directory of a full `OpenLogic` + `locale/pt`
-checkout.
+Os PDFs saem com a língua no nome (`settheory-screen-pt.pdf`,
+`settheory-print-pt.pdf` e `settheory-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
-The English original (and public PDFs) are at
-<https://builds.openlogicproject.org/>.
+O arquivo `settheory-screen.tex` produz uma versão em cores do texto,
+com margens menores, para leitura na tela. `settheory-print.tex` produz
+a versão para impressão; `settheory-print-cover.tex` produz a capa da
+versão impressa.
 
-## License
+As duas versões carregam `settheory.tex`, que contém o material
+propriamente dito. Ele, por sua vez, inclui outros arquivos, a maioria
+deles do diretório `content/`, por isso o livro só compila a partir
+desta pasta, em um checkout completo de `OpenLogic` + `locale/pt`.
 
-[![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
+O original inglês (e os PDFs públicos) está em
+<https://st.openlogicproject.org/>; o exemplar impresso da edição do
+segundo semestre de 2021 do original pode ser encomendado na Amazon
+[[EUA](https://www.amazon.com/dp/B09KN65FFQ)]
+[[Canadá](https://www.amazon.ca/dp/B09KN65FFQ)]
+[[Reino Unido](https://www.amazon.co.uk/dp/B09KN65FFQ)]
+[[Alemanha](https://www.amazon.de/dp/B09KN65FFQ)]
+[[Austrália](https://www.amazon.com.au/dp/B09KN65FFQ)].
 
-_Set Theory_ by [Tim Button](http://nottub.com/), translated and adapted
-into Portuguese by Pedro Sá de Lima, is licensed under a [Creative Commons
-Attribution 4.0 International
-License](https://creativecommons.org/licenses/by/4.0/). It is based on
-_[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by
-the [Open Logic Project](https://openlogicproject.org/), used under a
-Creative Commons Attribution 4.0 International License.
+## Licença
+
+[![Licença Creative Commons](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
+
+_[Set Theory](https://st.openlogicproject.org/)_, de [Tim
+Button](http://nottub.com/), traduzido e adaptado para o português por
+Pedro Sá de Lima, está licenciado sob uma [Licença Creative Commons
+Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/).
+Baseia-se em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
+do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma
+Licença Creative Commons Atribuição 4.0 Internacional.
 
 ---
-title:  'Teoria dos Conjuntos'
-lang: en-US
+title:  'Teoria dos Conjuntos: Uma Introdução Aberta'
+lang: pt-BR
 author:
 - Pedro Sá de Lima
 - Tim Button
 - Open Logic Project
 description: |
-  Teoria dos Conjuntos is an open textbook on set theory and its philosophy
+  Teoria dos Conjuntos é um livro-texto aberto de teoria dos conjuntos e de sua filosofia
 ---

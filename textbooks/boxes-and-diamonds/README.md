@@ -1,13 +1,14 @@
 # Caixas e Diamantes
 
+[![Capa do livro](https://builds.openlogicproject.org/locale/pt/textbooks/boxes-and-diamonds/bd.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/bd-screen-pt.pdf)
+
 _Caixas e Diamantes: Uma Introdução Aberta à Lógica Modal_ é a
 **tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _Boxes and Diamonds: An Open Introduction to Modal Logic_, de Richard
 Zach: um livro-texto de lógica modal e de outras lógicas intensionais
-baseado no _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_.
-Ele cobre as lógicas modais normais, a semântica relacional, os sistemas
-de prova axiomáticos e de tableaux, a lógica intuicionista e os
-condicionais contrafactuais.
+baseado no Open Logic Project. Ele cobre as lógicas modais normais, a
+semântica relacional, os sistemas de prova axiomáticos e de tableaux, a
+lógica intuicionista e os condicionais contrafactuais.
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
 material introdutório traduzido. O **conteúdo traduzido** está na raiz
@@ -16,11 +17,12 @@ também requer o _Open Logic Text_ inglês, para as macros comuns, os
 arquivos de classe, os recursos gráficos e o material ainda não
 traduzido.
 
-Os PDFs desta edição estão anexados ao release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/bd-screen-pt.pdf)
-- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/bd-print-pt.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/bd-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/bd-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/bd-print-cover-pt.pdf)
 
 ## Como isto está organizado
 
@@ -65,8 +67,12 @@ git checkout HEAD        # gera .git/gitHeadInfo.gin
 
 # 4. Compilar
 cd textbooks/boxes-and-diamonds
-make                     # ou: latexmk -pdf bd-screen
+make                     # ou: latexmk -r ../../latexmkrc bd-screen
 ```
+
+Os PDFs saem com a língua no nome (`bd-screen-pt.pdf`,
+`bd-print-pt.pdf` e `bd-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
 O arquivo `bd-screen.tex` produz uma versão em cores do texto, com
 margens menores, para leitura na tela. `bd-print.tex` produz uma versão
@@ -76,10 +82,16 @@ capa); `bd-print-cover.tex` produz a capa da versão impressa.
 As duas versões carregam `bd.tex`, que contém o material propriamente
 dito. Ele, por sua vez, inclui outros arquivos, a maioria deles do
 diretório `content/`, por isso o livro só compila a partir desta pasta,
-num checkout completo de `OpenLogic` + `locale/pt`.
+em um checkout completo de `OpenLogic` + `locale/pt`.
 
 O original inglês (e os PDFs públicos) está em
-<https://bd.openlogicproject.org/>.
+<https://bd.openlogicproject.org/>; o exemplar impresso do original pode
+ser encomendado na Amazon
+[[EUA](https://www.amazon.com/dp/1077321384)]
+[[Canadá](https://www.amazon.ca/dp/1077321384)]
+[[Reino Unido](https://www.amazon.co.uk/dp/1077321384)]
+[[Alemanha](https://www.amazon.de/dp/1077321384)]. A versão da Amazon
+costuma ser menos atual que o PDF.
 
 ## Licença
 
@@ -101,5 +113,5 @@ author:
 - Pedro Sá de Lima
 - Open Logic Project
 description: |
-  Caixas e Diamantes é um livro-texto de lógica modal e de outras lógicas intensionais
+  Caixas e Diamantes é um livro-texto aberto de lógica modal e de outras lógicas intensionais
 ---

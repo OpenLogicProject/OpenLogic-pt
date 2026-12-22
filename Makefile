@@ -43,9 +43,9 @@ clean-all:
 index.html: FORCE_MAKE
 	git checkout main
 	cp INDEX.md index.md
-	echo "<h2>Parts, Chapters, Sections</h2>" >> index.md
+	echo "<h2>Partes, capítulos, seções</h2>" >> index.md
 	misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-pt.pdf>/g' >> index.md
-	echo "<p>Generated from Git revision <code>" >> index.md
+	echo "<p>Revisão Git <code>" >> index.md
 	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index.md
 	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index.md
 	echo "</code></p>" >> index.md
