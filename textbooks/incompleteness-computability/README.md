@@ -74,7 +74,7 @@ make                     # ou: latexmk -r ../../latexmkrc ic-screen
 
 `make` executa o `latexmk` com a bibliografia. Também é possível compilar
 à mão (`pdflatex -jobname=ic-screen-pt ic-screen`), mas então é preciso executar também
-`bibtex ic-screen-pt` para a bibliografia.
+`biber ic-screen-pt` para a bibliografia.
 
 Os PDFs saem com a língua no nome (`ic-screen-pt.pdf`,
 `ic-print-pt.pdf` e `ic-print-cover-pt.pdf`): quem a acrescenta é o

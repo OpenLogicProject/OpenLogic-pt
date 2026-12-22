@@ -77,7 +77,7 @@ make                     # ou: latexmk -r ../../latexmkrc slc-screen
 `make` executa o `latexmk` com o glossário e a bibliografia. Também é
 possível compilar à mão (`pdflatex -jobname=slc-screen-pt slc-screen`), mas então é preciso
 executar também `makeglossaries slc-screen-pt` para o glossário e
-`bibtex slc-screen-pt` para a bibliografia.
+`biber slc-screen-pt` para a bibliografia.
 
 Os PDFs saem com a língua no nome (`slc-screen-pt.pdf`,
 `slc-print-pt.pdf` e `slc-print-cover-pt.pdf`): quem a acrescenta é o

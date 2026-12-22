@@ -71,7 +71,7 @@ make                     # ou: latexmk -r ../../latexmkrc il-screen
 
 `make` executa o `latexmk` com a bibliografia. Também é possível compilar
 à mão (`pdflatex -jobname=il-screen-pt il-screen`), mas então é preciso executar também
-`bibtex il-screen-pt` para a bibliografia.
+`biber il-screen-pt` para a bibliografia.
 
 Os PDFs saem com a língua no nome (`il-screen-pt.pdf`,
 `il-print-pt.pdf` e `il-print-cover-pt.pdf`): quem a acrescenta é o

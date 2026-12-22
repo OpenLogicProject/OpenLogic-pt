@@ -15,3 +15,7 @@ sub makeglossaries_from_glo {
     my ($base) = fileparse( $_[0] );
     system("makeglossaries", $base);
 }
+
+# Com o biblatex, o texto completo precisa de mais passagens do que as 5 que
+# o latexmk faz por omissão.
+$max_repeat = 8;

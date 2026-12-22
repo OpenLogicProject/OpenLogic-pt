@@ -81,7 +81,7 @@ make                     # ou: latexmk -r ../../latexmkrc settheory-screen
 
 `make` executa o `latexmk` com a bibliografia. Também é possível compilar
 à mão (`pdflatex -jobname=settheory-screen-pt settheory-screen`), mas então é preciso executar também
-`bibtex settheory-screen-pt` para a bibliografia.
+`biber settheory-screen-pt` para a bibliografia.
 
 Os PDFs saem com a língua no nome (`settheory-screen-pt.pdf`,
 `settheory-print-pt.pdf` e `settheory-print-cover-pt.pdf`): quem a acrescenta é o
