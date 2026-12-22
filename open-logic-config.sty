@@ -292,12 +292,8 @@
 %   ativas e o terceiro caso contrário:
 %     \iftagplural{prfSC,prfND}{Pelas}{Pela}
 %     \tagrefs{prfSC/{...},prfND/{...}}
-\newcounter{oltagsativas}
-\newcommand{\iftagplural}[3]{%
-  \setcounter{oltagsativas}{0}%
-  \def\do##1{\iftoggle{##1}{\stepcounter{oltagsativas}}{}}%
-  \docsvlist{#1}%
-  \ifnumgreater{\value{oltagsativas}}{1}{#2}{#3}}
+%   (\iftagplural é definido em sty/open-logic-selective.sty, no
+%   repositório principal.)
 
 % - Rodapé de revisão do pacote gitinfo2 (estilos giplain, giruled,
 %   giheadings): «Versão» em vez de «Release». Só se aplica quando o
