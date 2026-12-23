@@ -20,9 +20,9 @@ subconjunto de~$\Domain{M}$ ser finito ou infinito, !!{enumerable} ou
 \begin{prop}
 A fórmula $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 é satisfeita em relação a uma atribuição de variáveis~$s$ sse $s(X)$ é
 infinito.
@@ -31,9 +31,10 @@ infinito.
 \begin{prop}
 A fórmula $\fn{Count}(X) \ident $
 \begin{multline*}
+\lforall[x][\lnot X(x)] \lor {} \\
 \lexists[z][\lexists[u][(X(z) \land 
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 é satisfeita em relação a uma atribuição de variáveis~$s$ sse $s(X)$ é
 !!{enumerable}.
@@ -50,12 +51,12 @@ infinita, chamada~$\aleph_0$ (``aleph zero''). O próximo tamanho infinito
 (i.e., de tamanho~$\aleph_0$). Podemos definir ``$X$ tem tamanho
 $\aleph_0$'' como
 $\fn{Aleph}_0(X) \ident \fn{Inf}(X) \land \fn{Count}(X)$. $X$ tem tamanho
-$\aleph_1$ sse todos os seus subconjuntos são finitos ou têm
-tamanho~$\aleph_0$, mas ele próprio não tem tamanho~$\aleph_0$. Logo, podemos
-expressar isso pela fórmula $\fn{Aleph}_1(X) \ident
-\lforall[Y][(Y \subseteq X \lif
-  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$. Ter tamanho $\aleph_2$ é definido de modo semelhante, etc.
+$\aleph_1$ sse é infinito, não tem tamanho~$\aleph_0$, e todo
+subconjunto não equinumeroso com ele é finito ou tem tamanho~$\aleph_0$.
+Logo, podemos expressar isso pela fórmula
+$\fn{Aleph}_1(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$. Ter tamanho $\aleph_2$ é definido de modo semelhante, etc.
 
 Há um tamanho de interesse especial, a chamada cardinalidade do contínuo.
 É o tamanho de $\Pow{\Nat}$ ou, equivalentemente, o tamanho de~$\Real$.

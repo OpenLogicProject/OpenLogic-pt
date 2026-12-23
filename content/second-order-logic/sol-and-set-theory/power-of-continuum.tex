@@ -97,7 +97,8 @@ reta real,~$\Real$. Se o !!{domain} é grande o bastante para codificar o
 conjunto potência de um conjunto !!{denumerable}, podemos expressar que um
 conjunto tem o tamanho do contínuo dizendo que ele é equinumeroso com
 qualquer conjunto~$Y$ que codifique o conjunto potência de um conjunto~$X$
-de tamanho~$\aleph_0$. (Se o domínio não for grande o bastante, i.e., se
+de tamanho~$\aleph_0$ e no qual não haja dois !!{element}s que codifiquem
+o mesmo conjunto. (Se o domínio não for grande o bastante, i.e., se
 não contiver nenhum subconjunto equinumeroso com~$\Real$, tampouco poderá
 haver uma relação que codifique~$\Pow{X}$.)
 \end{explain}
@@ -127,8 +128,8 @@ expressa que $\cardeq{s(Y)}{\Real}$.
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ sse
 \begin{multline*}
-  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}
   \end{prop}
 
