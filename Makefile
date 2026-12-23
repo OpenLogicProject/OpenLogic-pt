@@ -41,9 +41,9 @@ clean-all:
 
 index.html: FORCE_MAKE
 	cp INDEX.md index-pt.md
-	echo "<h2>Partes, capítulos, seções</h2>" >> index-pt.md
+	echo "<h2>Partes, cap&iacute;tulos, se&ccedil;&otilde;es</h2>" >> index-pt.md
 	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-pt.pdf>/g' >> index-pt.md
-	echo "<p>Revisão Git <code>" >> index-pt.md
+	echo "<p>Revis&atilde;o Git <code>" >> index-pt.md
 	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index-pt.md
 	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index-pt.md
 	echo "</code></p>" >> index-pt.md
