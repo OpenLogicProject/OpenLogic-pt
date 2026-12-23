@@ -31,7 +31,7 @@ Os livros ingleses são gerados a partir de arquivos de driver em
 localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
+OpenLogic/                                     # original: sty/, assets/, misc/, content/
 └── locale/
     └── pt/                                    # OpenLogic-pt (esta localização)
         ├── content/                           # conteúdo traduzido
