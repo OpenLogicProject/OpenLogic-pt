@@ -1,24 +1,23 @@
-# Configuração do latexmk para toda a edição em português: o texto completo e os livros.
-# Nesta pasta o latexmk lê este ficheiro sozinho. Num livro: latexmk -r ../../latexmkrc settheory-screen
+# latexmkrc for a localized OLP
+# place in locale/pt
+# refer to it using latexmk -r
 
-# pdfLaTeX, sem DVI nem PostScript
-$pdf_mode = 1;
-$dvi_mode = 0;
-$postscript_mode = 0;
-
-# Acrescenta a língua ao nome do PDF: settheory-screen-pt.pdf
+# Add '-pt' to names of output files
 $jobname = '%A-pt';
 
-# Passa sempre para a pasta do texto que se compila
+# pdf_mode=1 uses PDFLaTeX. Change if you need to use a different
+# engine, e.g., 4 for LuaLaTeX or 5 for XeLaTeX
+$pdf_mode=1;
+
+# always change to directory of source file
 $do_cd = 1;
 
-# Glossário (sets-logic-computation): gera <nome>.gls a partir de <nome>.glo
+# make any changes necessary to ensure latexmk works for your language
 add_cus_dep('glo', 'gls', 0, 'makeglossaries_from_glo');
 sub makeglossaries_from_glo {
     my ($base) = fileparse( $_[0] );
     system("makeglossaries", $base);
 }
 
-# Com o biblatex, o texto completo precisa de mais passagens do que as 5 que
-# o latexmk faz por omissão.
+# With biblatex, a text needs a few more passes than the default of 5
 $max_repeat = 8;

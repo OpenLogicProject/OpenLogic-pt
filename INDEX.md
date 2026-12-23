@@ -3,7 +3,7 @@
 Este site contém PDFs compilados a partir dos [arquivos-fonte
 LaTeX](https://github.com/OpenLogicProject/OpenLogic-pt) da versão mais
 recente da edição em português do [Open Logic
-Text](https://openlogicproject.org/).
+Text](http://openlogicproject.org/locale/pt/).
 
 O OLP está disponível em [várias
 línguas](https://builds.openlogicproject.org/locale/).
@@ -48,7 +48,7 @@ problemas estão reunidos no fim dos capítulos.
 - [slc-print-cover-pt.pdf](textbooks/sets-logic-computation/slc-print-cover-pt.pdf)
   com a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/sets-logic-computation)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ### [*Incompletude e Computabilidade (Incompleteness and Computability)*](textbooks/incompleteness-computability/)
 
@@ -69,7 +69,7 @@ também inclui resumos dos capítulos.
 - [ic-print-cover-pt.pdf](textbooks/incompleteness-computability/ic-print-cover-pt.pdf)
   com a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/incompleteness-computability)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ### [*Caixas e Diamantes (Boxes and Diamonds)*](textbooks/boxes-and-diamonds/)
 
@@ -87,7 +87,7 @@ conjuntos e lógica proposicional clássica.
 - [bd-print-cover-pt.pdf](textbooks/boxes-and-diamonds/bd-print-cover-pt.pdf)
   com a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/boxes-and-diamonds)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ### [*Teoria dos Conjuntos: Uma Introdução Aberta (Set Theory: An Open Introduction)*](textbooks/set-theory/)
 
@@ -108,7 +108,7 @@ os axiomas de ZFC. A maior parte do material que compõe o texto vem de
 - [settheory-print-cover-pt.pdf](textbooks/set-theory/settheory-print-cover-pt.pdf)
   com a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/set-theory)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ### [*Lógica Intermediária (Intermediate Logic)*](textbooks/intermediate-logic/)
 
@@ -128,7 +128,7 @@ inclui resumos dos capítulos.
 - [il-print-cover-pt.pdf](textbooks/intermediate-logic/il-print-cover-pt.pdf)
   com a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/intermediate-logic)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ### [*E Se? (What If?)*](textbooks/what-if/)
 
@@ -147,7 +147,7 @@ Atualmente, é um rascunho incompleto.
 - [wi-print-cover-pt.pdf](textbooks/what-if/wi-print-cover-pt.pdf) com
   a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/what-if)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ### [*Sequentes, Provas, Tipos (Sequents, Proofs, Types)*](textbooks/sequents-proofs-types/)
 
@@ -165,7 +165,7 @@ intuicionista e provas-como-tipos.
 - [spt-print-cover-pt.pdf](textbooks/sequents-proofs-types/spt-print-cover-pt.pdf)
   com a capa da versão para impressão
 - O [código-fonte](https://github.com/OpenLogicProject/OpenLogic-pt/tree/main/textbooks/sequents-proofs-types)
-  para gerar este livro-texto está no GitHub, na pasta `textbooks/`.
+  para gerar este livro-texto está no GitHub, na pasta \`textbooks/\`.
 
 ---
 title:  'Open Logic Project em português'

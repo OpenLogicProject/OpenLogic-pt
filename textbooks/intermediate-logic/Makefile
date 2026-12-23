@@ -1,5 +1,6 @@
 # Localized Textbook Makefile
 # Requires a localized latexmkrc in locale/pt
+# Change as needed and place in locale/pt/textbooks/intermediate-logic/
 
 # YOU DO NOT HAVE TO USE THIS MAKEFILE
 # Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
