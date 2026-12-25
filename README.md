@@ -42,15 +42,14 @@ href="https://github.com/OpenLogicProject/OpenLogic/wiki">Open Logic
 wiki</a>.
 
 The PDFs of this edition are attached to the release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt).
+[`26.12-pt.2`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt.2).
 
-**State on 25 December 2026.** The text follows the English `master` at
-`dd0d645` (23 December 2026) and has the two corrections of pull request
-500. The corrections merged into the English `master` on 23 and 25
-December 2026 (pull requests 473, 474, 475, 480 and 481) have not yet
-been carried into the Portuguese text, which already had some of them;
-the rest come in a second round, which starts on 26 December 2026. The
-PDFs attached to release `26.12-pt` are those of 5 December 2026.
+**State on 26 December 2026.** The text follows the English `master` at
+`b929c0f` (25 December 2026): the corrections merged there on 23 and 25
+December 2026 (pull requests 473, 474, 475, 480 and 481) have been
+carried into the Portuguese text, which already had some of them. The
+PDFs attached to release `26.12-pt.2` were compiled from this text;
+those of release `26.12-pt` are those of 5 December 2026.
 
 This repository contains the LaTeX sources of the edition, together with
 its documentation and the page images in `verificação/`. For PDFs, use the
