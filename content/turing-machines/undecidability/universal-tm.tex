@@ -85,7 +85,10 @@ Um resultado notável é o seguinte:
   $\TMstroke$ é~$3$, sendo $1$ o número de~$\TMendtape$ e $2$ o número
   de~$\TMblank$). Na extremidade esquerda dessa sequência de blocos
   (separados por símbolos $\TMblank$ na fita de~$U$), ela escreve um
-  único~$\TMstroke$, o código de~$\TMendtape$.
+  único~$\TMstroke$, o código de~$\TMendtape$. Ela também acrescenta um
+  bloco de dois traços para um quadrado inicial em branco; sempre que o
+  cabeçote simulado vai além da fita representada, ela acrescenta outro
+  bloco desse tipo.
 
   $U$ agora tem em sua fita: o índice~$e$, o número~$n$, o número de
   código do estado inicial (o ``estado atual''), o número da posição
@@ -124,14 +127,18 @@ Um resultado notável é o seguinte:
   Se no passo~\olref{find-inst} acontecer de a descrição de~$M_e$ não
   conter nenhuma instrução para o par ``estado''/``símbolo'' atual,
   então $M_e$ pararia. Se isso acontecer, $U$ apaga a parte de sua
-  fita à esquerda da ``fita''. Para cada bloco de três~$\TMstroke$
+  fita à esquerda da ``fita'' e o código de~$\TMendtape$ no início
+  da ``fita''. Para cada bloco de três~$\TMstroke$
   (representando um~$\TMstroke$ na fita de~$M_e$), ela escreve um
   $\TMstroke$ na extremidade esquerda de sua própria fita, e apaga
-  sucessivamente a ``fita''. Quando isso está concluído, a fita de~$U$
+  sucessivamente a ``fita''. Se restam apenas blocos de
+  dois~$\TMstroke$ (representando~$\TMblank$), ela também os apaga.
+  Quando isso está concluído, a fita de~$U$
   contém um único bloco de~$\TMstroke$ de comprimento~$m$.
   
-  Se $U$ encontrar algo diferente de um bloco de três~$\TMstroke$ na
-  ``fita'', ela para imediatamente. Como a fita de~$U$ nesse caso não
+  Se $U$ encontrar qualquer outra coisa na ``fita'', ela apaga o resto
+  da ``fita'', escreve $\TMblank\TMstroke$ à direita dos~$\TMstroke$
+  que já escreveu, e para. Como a fita de~$U$ nesse caso não
   contém um único bloco de~$\TMstroke$, sua saída não é um número
   natural, i.e., $f(e,n)$ é indefinida nesse caso.
 \end{proof}

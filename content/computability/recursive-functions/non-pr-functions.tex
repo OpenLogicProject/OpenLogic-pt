@@ -59,8 +59,8 @@ maneira:
 \end{align*}
 Aqui usamos o fato de que toda sequência de números pode ser vista como
 um número natural, por meio dos códigos da seção anterior. O resultado
-é que cada notação recebe um número natural. Naturalmente, algumas
-sequências (e, portanto, alguns números) não correspondem a notações;
+é que cada notação recebe um código que é um número natural. Naturalmente,
+algumas sequências (e, portanto, alguns números) não correspondem a notações;
 mas podemos tomar $f_i$ como a função recursiva primitiva unária cuja
 notação tem código $i$, se $i$ codificar tal notação, e como a função
 constante de valor $0$ caso contrário. O resultado final é um modo
@@ -69,10 +69,10 @@ explícito de enumerar as funções recursivas primitivas unárias.
 (De fato, algumas funções, como a função constante zero, aparecerão
 mais de uma vez na lista. Isso não é apenas um artefato de nossa
 codificação, mas também decorre do fato de que a função constante zero
-tem mais de uma notação. Veremos mais adiante que não se pode evitar
-computavelmente essas repetições; por exemplo, não existe uma função
-computável que decida se uma dada notação representa ou não a função
-constante zero.)
+tem mais de uma notação. Veremos mais adiante que não se pode decidir
+computavelmente quais notações representam a mesma função; por exemplo,
+não existe uma função computável que decida se uma dada notação
+representa ou não a função constante zero.)
 
 Podemos agora tomar a função $g(x,y)$ como sendo dada por $f_x(y)$,
 em que $f_x$ se refere à enumeração que acabamos de descrever. Como

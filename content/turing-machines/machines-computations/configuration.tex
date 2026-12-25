@@ -52,13 +52,14 @@ fim esquerdo) e o mecanismo está no estado inicial designado~$q_0$.
 \begin{defn}[Configuração inicial]
 A \emph{configuração inicial} de $M$ para a entrada $I \in \Sigma^*$ é
 \[
-\tuple{\TMendtape \frown I, 1, q_0}.
+\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
 \]
 \end{defn}
 
 \begin{explain}
 O símbolo~$\frown$ denota \emph{concatenação}---a cadeia de entrada
-começa imediatamente após o marcador de fim esquerdo.
+começa imediatamente após o marcador de fim esquerdo. O~$\TMblank$
+final garante que o quadrado~$1$ existe mesmo que a entrada seja vazia.
 \end{explain}
 
 \begin{defn}

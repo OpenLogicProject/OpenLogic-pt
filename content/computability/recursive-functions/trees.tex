@@ -40,12 +40,13 @@ $l_2$, $l_3$) seria codificada por $\tuple{2,
   é recursiva primitiva e devolve os códigos das subárvores imediatas
   de uma árvore~$t$. Agora podemos definir uma função auxiliar
   $\fn{hSubtreeSeq}(t,n)$ que computa a sequência de todas as subárvores
-  que estão a $n$ nós de distância da raiz. A sequência das subárvores
+  que estão a no máximo $n$ nós de distância da raiz. A sequência das subárvores
   de~$t$ que está a $0$ nós de distância da raiz---em outras palavras,
   que começa na raiz de~$t$---é a sequência formada apenas por~$t$.
-  Para obter uma sequência de todas as subárvores de nível~$n+1$ de
-  $t$, concatenamos as subárvores de nível $n$ com uma sequência formada
-  por todas as subárvores imediatas das subárvores de nível $n$. Para
+  Para obter uma sequência de todas as subárvores de~$t$ que estão a no
+  máximo $n+1$ nós de distância da raiz, concatenamos a sequência
+  para~$n$ com uma sequência formada por todas as subárvores imediatas
+  de seus !!{element}s. Para
   obter uma lista de todas elas, note que, se $f(x)$ é uma função
   recursiva primitiva que devolve códigos de sequências, então
   $g_f(s, k) = f((s)_0) \concat \dots \concat f((s)_k)$ também é

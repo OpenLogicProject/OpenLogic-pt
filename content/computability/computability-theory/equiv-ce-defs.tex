@@ -59,7 +59,7 @@ $\cfind{e}$. Se $S$ for vazio, terminamos. Caso contrário, seja $a$ um
 elemento qualquer de~$S$. Pelo teorema da forma normal de Kleene,
 podemos escrever
 \[
-\cfind{e}(x) = U(\umin{s}{T(e, x, s)}).
+\cfind{e}(x) \simeq U(\umin{s}{T(e, x, s)}).
 \]
 Em particular, $\cfind{e}(x) \fdefined$ e $= y$ se, e somente se,
 existe um $s$ tal que $T(e, x, s)$ e $U(s) = y$. Defina $f(z)$ por
@@ -70,8 +70,7 @@ f(z) = \begin{cases}
 \end{cases}
 \]
 Então $f$ é recursiva primitiva, pois $T$ e $U$
-o são. \iftag{TMs}{Em termos de máquinas de Turing, se $z$ codifica
-  um par $\tuple{(z)_0, (z)_1}$ tal que $(z)_1$ é uma computação da
+o são. \iftag{TMs}{Em termos de máquinas de Turing, se $(z)_1$ é uma computação da
   máquina~$M_e$ que para na entrada $(z)_0$, então $f$ devolve a saída
   da computação; caso contrário, devolve~$a$.}{}
 

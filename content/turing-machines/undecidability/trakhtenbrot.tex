@@ -35,7 +35,7 @@
   na entrada~$w$, podemos construir um modelo finito~$\Struct M'$ da
   mesma maneira. Suponha que $M$ iniciada na entrada~$w$ pare após~$k$
   passos. Tome como domínio~$\Domain{M'}$ o conjunto $\{0, \dots, n\}$,
-  em que $n$ é o maior entre~$k$ e o comprimento de~$w$, e seja
+  em que $n$ é o maior entre~$k$ e o comprimento de~$w$, mais~$1$, e seja
   \[
     \Assign{\prime}{M'}(x) = 
     \begin{cases}
@@ -117,7 +117,7 @@ Para o que segue, seja $!A(x, y)$ como antes, e seja
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x, y))) \land {}\\
+!A(x', y) \land !B(y'))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -181,7 +181,7 @@ máquina de Turing~$M$ e a entrada~$w$.
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{sse $x < y$ ou $x = y = n$,}
   \end{align*}
-  em que $n = \max(k,\len{w})$ e $k$~é o menor número tal que
+  em que $n = \max(k,\len{w}) + 1$ e $k$~é o menor número tal que
   $M$ iniciada na entrada~$w$ parou após~$k$ passos. Deixamos como
   exercício a verificação de que $\Sat{M'}{!T'(M,w) \land !E(M,w)}$.
 \end{proof}
@@ -204,9 +204,10 @@ máquina de Turing~$M$ e a entrada~$w$.
   
   Podemos provar, tal como no \olref[ver]{lem:config}, que se~$M$,
   iniciada na entrada~$w$, não parou após~$n$ passos, então $!T'(M,w)
-  \Entails !C(M, w, n) \land !B(\num{n})$. Como $M$ iniciada na
+  \Entails !C(M, w, n)$, e também $!T'(M,w) \Entails !B(\num{n})$ se
+  $n > 0$. Como $M$ iniciada na
   entrada~$w$ não para, $!T'(M,w) \Entails !C(M, w, n) \land
-  !B(\num{n})$ para todo~$n \in \Nat$. Note que, pela
+  !B(\num{n})$ para todo~$n > 0$. Note que, pela
   \olref[rep]{prop:mlessk}, $!T'(M,w) \Entails \num{k} < \num{n}$ para
   todo~$k < n$. Além disso, $!B(\num{n}) \Entails \num{k} < \num{n} \lif
   \eq/[\num{k}][\num{n}]$. Assim, $\Sat{M}{\eq/[\num{k}][\num{n}]}$ para
@@ -218,8 +219,8 @@ máquina de Turing~$M$ e a entrada~$w$.
 
 \begin{prob}
   Complete a prova do \olref[tur][und][tra]{lem:sat-halts} provando
-  que se~$M$, iniciada na entrada~$w$, não parou após~$n$ passos,
-  então $!T'(M,w) \Entails !B(\num{n})$.
+  que se~$M$, iniciada na entrada~$w$, não parou após~$n$ passos
+  e $n > 0$, então $!T'(M,w) \Entails !B(\num{n})$.
 \end{prob}
 
 \begin{thm}[Teorema de Trakhtenbrot]

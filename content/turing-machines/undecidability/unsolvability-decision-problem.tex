@@ -23,7 +23,8 @@ houvesse uma máquina de Turing~$D$. Então poderíamos resolver o
 problema da parada como segue. Construímos uma máquina de Turing~$E$
 que, dado como entrada o número~$e$ da máquina de Turing~$M_e$ e a
 entrada~$w$, computa a !!{sentence} correspondente~$!T(M_e, w) \lif
-!E(M_e, w)$ e para, examinando o quadrado mais à esquerda na fita.  A
+!E(M_e, w)$ e para, examinando o quadrado~$1$, o primeiro
+quadrado de sua saída.  A
 máquina $E \concat D$ então, dada a entrada $e$ e $w$, primeiro
 computaria~$!T(M_e, w) \lif !E(M_e, w)$ e depois executaria a
 máquina~$D$ do problema da decisão nessa entrada.  $D$ para com saída~$1$
