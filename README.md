@@ -45,7 +45,7 @@ The PDFs of this edition are attached to the release
 [`26.12-pt.2`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt.2).
 
 **State on 26 December 2026.** The text follows the English `master` at
-`b929c0f` (25 December 2026): the corrections merged there on 23 and 25
+`f7692cb` (25 December 2026): the corrections merged there on 23 and 25
 December 2026 (pull requests 473, 474, 475, 480 and 481) have been
 carried into the Portuguese text, which already had some of them. The
 PDFs attached to release `26.12-pt.2` were compiled from this text;
