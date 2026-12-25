@@ -11,7 +11,7 @@
 \olsection{Lógica de \L ukasiewicz}
 
 Uma das primeiras propostas publicadas e desenvolvidas de uma lógica
-polivalente deve-se ao filósofo polonês Jan \L ukasiewicz, em 1921. \L
+polivalente deve-se ao filósofo polonês Jan \L ukasiewicz, em 1920. \L
 ukasiewicz foi motivado pelo problema aristotélico da batalha naval: parece
 que, \emph{hoje}, a sentença ``Haverá uma batalha naval
 amanhã'' não é verdadeira nem falsa: seu valor de verdade ainda não está
@@ -78,7 +78,7 @@ estipulou $\tf{\lif}(\Undef, \Undef) =
 \begin{defn}\ollabel{def:lukasiewicz}
 A lógica trivalente de \L ukasiewicz é definida pela matriz:
 \begin{enumerate}
-  \item A linguagem proposicional padrão $\Lang L_0$ com
+  \item A sublinguagem de $\Lang L_0$ que contém apenas
   $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
   \item $\True$ é o único valor designado, i.e., $V^+ = \{\True\}$.
@@ -235,7 +235,7 @@ acabar sendo verdadeira. Portanto, mesmo que não esteja resolvida agora (e seja
 indeterminada), ela deveria contar como impossível, i.e., $\lnot \Diamond(p
 \land \lnot p)$ deveria ser uma tautologia. No entanto, se $\pAssign v(p) =
 \Undef$, então $\pValue v(\lnot \Diamond(p \land \lnot p)) =
-\Undef$. Embora \L ukasiewicz estivesse certo ao afirmar que dois valores de
+\False$. Embora \L ukasiewicz estivesse certo ao afirmar que dois valores de
 verdade não bastariam para acomodar distinções modais como
 possibilidade e necessidade, introduzir um terceiro valor de verdade tampouco
 basta.

@@ -33,8 +33,10 @@ exatamente as funções de verdade clássicas.
     se $x, y \in \{\True, \False\}$.
   \end{enumerate}
   Então, para qualquer valoração $\pAssign v$ em~$V$ tal que $\pAssign
-  v(p) \in \{\True,\False\}$, $\pValue v[\Log L](!A) = \pValue
-  v[\LogCL](!A)$.
+  v(p) \in \{\True,\False\}$ para toda !!{propositional variable}~$p$,
+  $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$ para toda
+  !!{formula}~$!A$ construída a partir de !!{propositional variable}s
+  usando apenas esses conectivos.
 \end{prop}
 
 \begin{proof}
@@ -82,8 +84,8 @@ são semelhantes.
   \False \in V$, a !!{valuation}~$\pAssign v$ também é !!a{valuation}
   para~$\Log L$. Pela \olref{prop:mvl-cl}, $\pValue v[\Log L](!A) =
   \True$ para toda $!A \in \Gamma$ e $\pValue v[\Log L](!B) = \False$.
-  Como $\True \in V^+$ e $\False \notin V^+$, isso significa que $\pAssign v
-  \Entails[\Log L] \Gamma$ e $\pAssign v \Entails/[\Log L] !B$,
+  Como $\True \in V^+$ e $\False \notin V^+$, isso significa que
+  $\pSat{v}{\Gamma}[\Log L]$ e $\pSat/{v}{!B}[\Log L]$,
   i.e., $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}
