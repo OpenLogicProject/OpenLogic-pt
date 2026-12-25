@@ -29,7 +29,9 @@ lado---neste caso um ramo se divide em dois, com as duas !!{signed
   formula}s adicionadas formando os finais dos dois ramos.
 
 Uma regra aplicada a uma !!{signed formula} complexa resulta na adição
-de !!{signed formula}s que são sub!!{formula}s imediatas. Elas vêm
+de !!{signed formula}s que são sub!!{formula}s imediatas\iftag{FOL}{
+(ou, no caso dos quantificadores, instâncias de substituição delas)}{}.
+As regras vêm
 em pares, uma regra para cada um dos dois sinais.  Por exemplo, a
 regra $\TRule{\True}{\land}$ se aplica a $\sFmla{\True}{!A \land !B}$,
 e permite a adição das duas !!{signed formula}s
@@ -39,7 +41,9 @@ $\TRule{\False}{\land}$ permite que um ramo seja dividido
 adicionando $\sFmla{\False}{!A}$ e $\sFmla{\False}{!B}$ lado a lado.
 !!^a{tableau} é fechado se cada um de seus ramos contém um
 par correspondente de !!{signed formula}s $\sFmla{\True}{!A}$ e
-$\sFmla{\False}{!A}$.
+$\sFmla{\False}{!A}$\iftag{prvTrue}{, ou
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, ou
+$\sFmla{\True}{\lfalse}$}{}.
 
 A relação $\Proves$ baseada em !!{tableau}s é definida da seguinte
 forma: $\Gamma \Proves !A$ sse há algum conjunto
@@ -78,10 +82,12 @@ por computador. No entanto, um !!{tableau} é frequentemente difícil de
 ler e sua conexão com provas às vezes não é fácil de ver. A abordagem
 também é bastante geral, e muitas lógicas diferentes têm sistemas de
 !!{tableau}. Os !!{tableau}s também nos ajudam a encontrar
-!!{structure}s que satisfazem !!{sentence}s (ou conjuntos de
+\iftag{FOL}{!!{structure}s}{!!{valuation}s} que satisfazem
+!!{sentence}s (ou conjuntos de
 !!{sentence}s) dadas: se o conjunto é satisfatível, ele não terá um
 !!{tableau} fechado, i.e., qualquer !!{tableau} terá um ramo aberto.
-A !!{structure} que satisfaz o conjunto pode ser ``lida'' de um ramo aberto,
+A \iftag{FOL}{!!{structure}}{!!{valuation}} que satisfaz
+o conjunto pode ser ``lida'' de um ramo aberto,
 desde que toda regra que seja possível aplicar tenha sido aplicada
 naquele ramo.  Há também uma conexão muito estreita com o cálculo de
 sequentes: essencialmente, um !!{tableau} fechado é uma

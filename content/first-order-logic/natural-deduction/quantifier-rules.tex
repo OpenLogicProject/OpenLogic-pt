@@ -55,10 +55,8 @@ nenhuma hipótese que esteja !!{undischarged} nas !!{derivation}s que terminam
 com as duas premissas (além das hipóteses $!A(a)$). Chamamos
 $a$ de \emph{variável própria} da inferência \Elim{\lexists}.
 
-A condição de que uma variável própria não ocorra nem nas premissas nem
-em nenhuma hipótese que esteja !!{undischarged} nas !!{derivation}s
-que levam às premissas para a inferência \Intro{\lforall} ou \Elim{\lexists}
-é chamada de \emph{condição de variável própria}.
+Essas restrições sobre~$a$ nas inferências \Intro{\lforall} e
+\Elim{\lexists} são chamadas de \emph{condição de variável própria}.
 
 \begin{explain}
 Lembre-se da convenção de que, quando $!A$ é !!a{formula} com a
@@ -97,7 +95,7 @@ condição, o seguinte seria permitido:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 Contudo, $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

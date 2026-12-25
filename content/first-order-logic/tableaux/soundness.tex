@@ -33,8 +33,8 @@ Como todas essas propriedades prova-teoréticas são definidas via
 !!{tableau}s fechados de um tipo ou de outro, provar (1)--(3) acima requer
 provar algo sobre as propriedades semânticas dos
 !!{tableau}s fechados.  Primeiro definiremos o que significa !!a{signed
-  formula} ser satisfeita em uma estrutura, e então mostraremos que, se um
-!!{tableau} é fechado, nenhuma estrutura satisfaz todas as suas hipóteses.
+  formula} ser satisfeita em \iftag{FOL}{!!a{structure}}{!!a{valuation}}, e então mostraremos que, se um
+!!{tableau} é fechado, nenhuma \iftag{FOL}{!!{structure}}{!!{valuation}} satisfaz todas as suas hipóteses.
 (1)--(3) seguem-se então como corolários desse resultado.
 \end{explain}
 
@@ -66,9 +66,11 @@ Isso provará o teorema: qualquer !!{tableau} fechado resulta da
 aplicação de regras de inferência ao !!{tableau} que consiste apenas em
 hipóteses de~$\Gamma$. Assim, se $\Gamma$ fosse satisfatível, qualquer
 !!{tableau} para ele seria satisfatível. Um !!{tableau} fechado,
-porém, claramente não é satisfatível: todo ramo contém tanto
-$\sFmla{\True}{!A}$ quanto $\sFmla{\False}{!A}$, e nenhuma estrutura pode
-ao mesmo tempo satisfazer e não satisfazer~$!A$.
+porém, claramente não é satisfatível: nenhuma \iftag{FOL}{!!{structure}}{!!{valuation}}
+pode satisfazer tanto $\sFmla{\True}{!A}$ quanto $\sFmla{\False}{!A}$.
+\iftag{prvTrue}{Tampouco pode satisfazer $\sFmla{\False}{\ltrue}$.}{}
+\iftag{prvFalse}{Tampouco pode satisfazer $\sFmla{\True}{\lfalse}$.}{}
+Assim, todo ramo fechado é insatisfatível.
 
 Suponha que tenhamos um !!{tableau} satisfatível, i.e., !!a{tableau} com pelo
 menos um ramo satisfatível. A aplicação de uma regra de inferência ou acrescenta
@@ -79,8 +81,8 @@ da regra em questão, ele permanece um ramo satisfatível no
 precisamos considerar apenas o caso em que uma regra é aplicada a um
 ramo satisfatível.
 
-Seja $\Gamma$ o conjunto de !!{signed formula}s nesse ramo, e
-seja $\sFmla{S}{!A} \in \Gamma$ a !!{signed formula} à qual a
+Seja $\Gamma$ o conjunto de !!{signed formula}s nesse ramo, e,
+exceto no caso de \Cut, seja $\sFmla{S}{!A} \in \Gamma$ a !!{signed formula} à qual a
 regra é aplicada. Se a regra não resulta na divisão do ramo, temos de
 mostrar que o ramo estendido, i.e., $\Gamma$ juntamente com
 as conclusões da regra, ainda é satisfatível. Se a regra resulta

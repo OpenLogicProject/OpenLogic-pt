@@ -28,13 +28,12 @@ seguintes condições:
 \item As !!{sentence}s mais acima na árvore ou estão em $\Gamma$ ou
   são !!{discharged}s por uma inferência na árvore.
 \item A !!{sentence} mais abaixo na árvore é~$!A$.
-\item Toda !!{sentence} na árvore exceto a sentença~$!A$ na
-  base é uma premissa de uma aplicação correta de uma regra de inferência
-  cuja conclusão está diretamente abaixo daquela !!{sentence} na
-  árvore.
+\item Toda !!{sentence} na árvore que não seja uma das mais acima é a
+  conclusão de uma aplicação correta de uma regra de inferência cujas
+  premissas são as !!{sentence}s diretamente acima dela na árvore.
 \end{enumerate}
 Dizemos então que $!A$ é a \emph{conclusão} da !!{derivation}
-e $\Gamma$, suas hipóteses !!{undischarged}s.
+e que suas hipóteses !!{undischarged}s pertencem a $\Gamma$.
 
 Se existe !!a{derivation} de $!A$ a partir de~$\Gamma$, dizemos que $!A$ é
 \emph{!!{derivable}} a partir de~$\Gamma$, ou, em símbolos: $\Gamma \Proves

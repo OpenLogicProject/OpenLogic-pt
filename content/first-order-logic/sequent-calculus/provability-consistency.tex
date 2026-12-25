@@ -49,22 +49,24 @@ $\Gamma \Proves !A$ sse $\Gamma \cup \{\lnot !A\}$ é inconsistente.
 
 \begin{proof}
 Primeiro, suponha $\Gamma \Proves !A$, i.e., há
-!!a{derivation}~$\pi_0$ de $\Gamma \Sequent !A$. Acrescentando uma
-regra $\LeftR{\lnot}$, obtemos !!a{derivation} de~$\lnot !A, \Gamma
+!!a{derivation}~$\pi_0$ de $\Gamma_0 \Sequent !A$ para algum
+$\Gamma_0 \subseteq \Gamma$ finito. Acrescentando uma
+regra $\LeftR{\lnot}$, obtemos !!a{derivation} de~$\lnot !A, \Gamma_0
 \Sequent \quad$, i.e., $\Gamma \cup \{\lnot !A\}$ é inconsistente.
 
 Se $\Gamma \cup \{\lnot !A\}$ é inconsistente, há
-!!a{derivation}~$\pi_1$ de $\lnot !A, \Gamma \Sequent \quad$. O
-seguinte é !!a{derivation} de $\Gamma \Sequent !A$:
+!!a{derivation}~$\pi_1$ de $\lnot !A, \Gamma_0 \Sequent \quad$ para
+algum $\Gamma_0 \subseteq \Gamma$ finito. O
+seguinte é !!a{derivation} de $\Gamma_0 \Sequent !A$:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

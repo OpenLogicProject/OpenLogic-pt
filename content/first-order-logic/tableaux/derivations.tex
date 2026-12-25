@@ -29,10 +29,13 @@ uma árvore finita de !!{signed formula}s que satisfaz as seguintes condições:
   $\sFmla{S_i}{!A_i}$, uma abaixo da outra.
 \item Toda !!{signed formula} na árvore que não seja uma das
   hipóteses resulta de uma aplicação correta de uma regra de inferência
-  a !!a{signed formula} no ramo acima dela.
+  no ramo acima dela; se a regra divide o ramo, a árvore contém ambos os
+  ramos resultantes.
 \end{enumerate}
 Um ramo de !!a{tableau} é \emph{fechado} sse contém tanto
-$\sFmla{\True}{!A}$ quanto~$\sFmla{\False}{!A}$, e é \emph{aberto}
+$\sFmla{\True}{!A}$ quanto~$\sFmla{\False}{!A}$\iftag{prvTrue}{, ou contém
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, ou contém
+$\sFmla{\True}{\lfalse}$}{}, e é \emph{aberto}
 caso contrário. !!^a{tableau} em que todo ramo é fechado é um
 \emph{!!{tableau} fechado} (para seu conjunto de hipóteses). Se !!a{tableau} não
 é fechado, i.e., se contém pelo menos um ramo aberto, ele é
@@ -43,13 +46,15 @@ caso contrário. !!^a{tableau} em que todo ramo é fechado é um
   Todo conjunto de hipóteses, por si só, é !!a{tableau}, mas em geral
   não será fechado. (Obviamente, ele só é fechado se as hipóteses
   já contêm um par de !!{signed formula}s
-  $\sFmla{\True}{!A}$ e~$\sFmla{\False}{!A}$.)
+  $\sFmla{\True}{!A}$ e~$\sFmla{\False}{!A}$\iftag{prvTrue}{, ou
+  $\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, ou
+  $\sFmla{\True}{\lfalse}$}{}.)
 
   A partir de !!a{tableau} (aberto ou fechado), podemos obter outro,
   novo e maior, aplicando uma das regras de inferência a
   !!a{signed formula}~$\sFmla{S}{!A}$ nele. A regra acrescentará uma ou mais
   !!{signed formula}s ao final de qualquer ramo que contenha a ocorrência
-  de~$!A$ à qual aplicamos a regra.
+  de~$\sFmla{S}{!A}$ à qual aplicamos a regra.
 
   Por exemplo, considere a hipótese $\sFmla{\True}{!A \land \lnot
     !A}$. Aqui está o !!{tableau} (aberto) que consiste apenas nessa

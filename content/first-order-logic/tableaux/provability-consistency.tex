@@ -30,7 +30,10 @@ Há $\Gamma_0 = \{!B_1, \dots, !B_n\}$ e $\Gamma_1
     \{\sFmla{\True}{!A}, &
     \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
   \end{align*}
-  têm !!{tableau}s fechados. Usando a regra \Cut{} em $!A$, podemos
+  têm !!{tableau}s fechados. \iftag{FOL}{Como na prova da
+  \olref[ptn]{prop:transitivity}, podemos supor que nenhum !!{constant}
+  usado como variável própria em um deles ocorre nas hipóteses do
+  outro.}{} Usando a regra \Cut{} em $!A$, podemos
   combiná-los em um único !!{tableau} fechado que mostra que $\Gamma_0
   \cup \Gamma_1$ é inconsistente. Como $\Gamma_0
   \subseteq \Gamma$ e $\Gamma_1 \subseteq \Gamma$, $\Gamma_0 \cup
@@ -57,20 +60,14 @@ Usando a regra $\TRule{\True}{\lnot}$, ele pode ser transformado em um
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
 \]
 
-Por outro lado, se há um !!{tableau} fechado para o último,
-podemos transformá-lo em um !!{tableau} fechado do primeiro removendo
-toda fórmula que resulte da aplicação de \TRule{\True}{\lnot} à primeira
-hipótese~$\sFmla{\True}{\lnot !A}$, bem como essa hipótese, e
-acrescentando a hipótese $\sFmla{\False}{!A}$. Pois, se um ramo
-estava fechado antes porque continha a conclusão de \TRule{\True}{\lnot}
-aplicada a $\sFmla{\True}{\lnot !A}$, i.e., $\sFmla{\False}{!A}$, o
-ramo correspondente no novo !!{tableau} também está fechado. Se um ramo
-do tableau antigo estava fechado porque continha a hipótese
-$\sFmla{\True}{\lnot !A}$, assim como $\sFmla{\False}{\lnot !A}$,
-podemos transformá-lo em um ramo fechado aplicando
-$\TRule{\False}{\lnot}$ a $\sFmla{\False}{\lnot !A}$ para obter
-$\sFmla{\True}{!A}$. Isso fecha o ramo, pois acrescentamos
-$\sFmla{\False}{!A}$ como hipótese.
+Por outro lado, suponha que haja um !!{tableau} fechado para o último.
+Comece com as hipóteses do primeiro e aplique a regra \Cut{}
+em~$\lnot !A$. No ramo com $\sFmla{\True}{\lnot !A}$, todas as
+hipóteses do !!{tableau} fechado estão disponíveis, de modo que podemos
+acrescentar a parte dele que fica abaixo de suas hipóteses, e todo ramo
+se fecha. No ramo com $\sFmla{\False}{\lnot !A}$, aplique
+$\TRule{\False}{\lnot}$ para obter $\sFmla{\True}{!A}$. Esse ramo está
+fechado, pois $\sFmla{\False}{!A}$ é uma das hipóteses.
 \end{proof}
 
 \begin{prob}
@@ -93,7 +90,7 @@ $\Gamma \cup \{!A\}$ é inconsistente.
   \sFmla{\True}{\lnot !A} e insira, depois das hipóteses, a conclusão de
   \TRule{\True}{\lnot} aplicada a \sFmla{\True}{\lnot !A}. Qualquer
   !!{sentence} no !!{tableau} justificada por referência à linha~$1$ do
-  !!{tableau} antigo passa a ser justificada por referência à linha~$n+1$.
+  !!{tableau} antigo passa a ser justificada por referência à linha~$n+2$.
   Portanto, se o !!{tableau} antigo era fechado, o novo também é. Ele mostra
   que $\Gamma$ é inconsistente, pois todas as hipóteses estão
   em~$\Gamma$.
@@ -120,30 +117,22 @@ $\Gamma \cup \{!A\}$ é inconsistente.
   aplicação da regra \Cut{}. Isso produz dois ramos, um começando com
   $\sFmla{\True}{!A}$ e o outro com $\sFmla{\False}{!A}$.  
   
+  \iftag{FOL}{Como na prova da \olref[ptn]{prop:transitivity}, podemos
+  supor que nenhum !!{constant} usado como variável própria em um dos dois
+  !!{tableau}s dados ocorre nas hipóteses do outro.}{}
   No lado esquerdo, acrescente a parte do primeiro !!{tableau}
   abaixo de suas hipóteses. Aqui, toda aplicação de regra continua correta,
   pois cada uma das hipóteses do primeiro !!{tableau}, inclusive
   $\sFmla{\True}{!A}$, está disponível. Assim, todo ramo abaixo de
   $\sFmla{\True}{!A}$ se fecha. 
   
-  No lado direito, acrescente a parte do segundo !!{tableau} abaixo de suas
-  hipóteses, removendo os resultados de quaisquer aplicações
-  de~$\TRule{\True}{\lnot}$ a $\sFmla{\True}{\lnot !A}$. A conclusão de
-  $\TRule{\True}{\lnot}$ aplicada a $\sFmla{\True}{\lnot !A}$ é
-  $\sFmla{\False}{!A}$, que, não obstante, está disponível, pois é a
-  conclusão da regra \Cut{} no lado direito do !!{tableau} combinado.
-
-  Se um ramo do segundo tableau estava fechado porque continha a hipótese
-  $\sFmla{\True}{\lnot !A}$ (que não aparece mais como hipótese no
-  !!{tableau} combinado), bem como $\sFmla{\False}{\lnot !A}$, podemos
-  aplicar $\TRule{\False}{\lnot}$ a $\sFmla{\False}{\lnot !A}$ para obter
-  $\sFmla{\True}{!A}$. Agora o ramo correspondente do !!{tableau} combinado
-  também se fecha, pois contém a conclusão do lado direito da regra \Cut{},
-  $\sFmla{\False}{!A}$. Se um ramo do segundo !!{tableau} se fechava por
-  qualquer outro motivo, o ramo correspondente do !!{tableau} combinado
-  também se fecha, pois quaisquer !!{signed formula}s diferentes de
-  $\sFmla{\True}{\lnot !A}$ que ocorram no ramo do segundo !!{tableau}
-  antigo também ocorrem no ramo correspondente do !!{tableau} combinado.
+  No lado direito, aplique novamente a regra \Cut{}, desta vez em~$\lnot
+  !A$. No ramo com $\sFmla{\True}{\lnot !A}$, todas as hipóteses do
+  segundo !!{tableau} estão disponíveis, de modo que podemos acrescentar a
+  parte dele que fica abaixo de suas hipóteses, e todo ramo se fecha. No
+  ramo com $\sFmla{\False}{\lnot !A}$, aplique $\TRule{\False}{\lnot}$ para
+  obter $\sFmla{\True}{!A}$. Esse ramo está fechado, pois também
+  contém~$\sFmla{\False}{!A}$.
   \end{proof}
 
 \end{document}

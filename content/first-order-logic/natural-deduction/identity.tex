@@ -36,7 +36,10 @@ adicionais.
 
 Nas regras acima, $t$, $t_1$ e $t_2$ são termos fechados. A regra
 \Intro{\eq} nos permite derivar qualquer afirmação de identidade da
-forma $\eq[t][t]$ diretamente, sem hipóteses.
+forma $\eq[t][t]$ diretamente, sem hipóteses. Assim, em !!{derivation}s
+com~$\eq$, uma das !!{sentence}s mais acima também pode ser da
+forma~$\eq[t][t]$, justificada por \Intro{\eq}. Nesse caso, ela não é uma
+hipótese e não precisa estar em~$\Gamma$ nem ser !!{discharged}.
 
 \begin{ex}
 Se $s$ e $t$ são termos fechados, então $!A(s), \eq[s][t] \Proves !A(t)$:
