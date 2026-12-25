@@ -1,108 +1,137 @@
 # Conjuntos, Lógica, Computação
 
-[![Book Cover](https://slc.openlogicproject.org/pt/slc.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/slc-screen-pt.pdf)
+[![Capa do livro](https://slc.openlogicproject.org/pt/slc.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/slc-screen-pt.pdf)
 
-_Conjuntos, Lógica, Computação_ is the Portuguese (pt-BR) **translation
-and adaptation, by Pedro Sá de Lima**, of _Sets, Logic, Computation_ by Richard
-Zach — itself a remix of the _[Open Logic
-Text](https://github.com/OpenLogicProject/OpenLogic/)_. It is an
-introductory textbook on metalogic: naive set theory, first-order logic,
-sequent calculus and natural deduction, the completeness, compactness and
-Löwenheim–Skolem theorems, Turing machines, and undecidability.
+_Conjuntos, Lógica, Computação: Uma Introdução Aberta à Metalógica_ é a
+**tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
+_Sets, Logic, Computation: An Open Introduction to Metalogic_, de Richard
+Zach: um livro-texto introdutório de metalógica. Ele cobre a teoria
+ingênua dos conjuntos, a lógica de primeira ordem, o cálculo de sequentes
+e a dedução natural, os teoremas da completude, da compacidade e de
+Löwenheim–Skolem, as máquinas de Turing e a indecidibilidade do problema
+da parada e da lógica de primeira ordem. O público são estudantes de
+graduação com alguma formação em lógica formal, por exemplo o que é
+coberto por _[forall x](https://forallx.openlogicproject.org)_.
 
-This directory contains only the LaTeX driver files, configuration,
-translated front matter, and book-specific figures. The **translated
-content** lives at the root of this same repository
-(`locale/pt/content/`), and the build also requires the English _Open
-Logic Text_ for shared macros, class files, assets, and any not-yet
-translated material.
+Esta pasta contém apenas os arquivos de driver LaTeX, a configuração, o
+material introdutório traduzido e as ilustrações próprias do livro. O
+**conteúdo traduzido** está na raiz deste mesmo repositório
+(`locale/pt/content/`), e a compilação também requer o _[Open Logic
+Text](https://github.com/OpenLogicProject/OpenLogic/)_ inglês, para as
+macros comuns, os arquivos de classe, os recursos gráficos e o material
+ainda não traduzido.
 
-The PDFs of this edition are attached to the release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-- [Screen version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/slc-screen-pt.pdf)
-- [Print version](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/slc-print-pt.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/slc-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/slc-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/slc-print-cover-pt.pdf)
 
+## Como isto está organizado
 
-## How this is organized (consolidated layout)
-
-The English books are generated from driver files in
-`OpenLogic/textbooks/`. The **Portuguese** editions live inside the
-localization repository `OpenLogic-pt`, which is cloned into `locale/pt/`:
+Os livros ingleses são gerados a partir de arquivos de driver em
+`OpenLogic/textbooks/`. As edições **portuguesas** ficam no repositório de
+localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                     # English upstream: sty/, assets/, misc/, content/
+OpenLogic/                                     # original: sty/, assets/, misc/, content/
 └── locale/
-    └── pt/                                    # OpenLogic-pt (this localization)
-        ├── content/                           # translated content
+    └── pt/                                    # OpenLogic-pt (esta localização)
+        ├── content/                           # conteúdo traduzido
         └── textbooks/
             ├── boxes-and-diamonds/
             ├── incompleteness-computability/
             ├── intermediate-logic/
             ├── sequents-proofs-types/
             ├── set-theory/
-            ├── sets-logic-computation/        # <-- this book
+            ├── sets-logic-computation/        # <-- este livro
             └── what-if/
 ```
 
-## Building the book
+## Como compilar o livro
 
 ```
-# 1. English upstream + shared cover/photo assets
+# 1. Original inglês + recursos comuns da capa e das fotografias
 git clone https://github.com/OpenLogicProject/OpenLogic.git
 cd OpenLogic/assets
 git clone https://github.com/OpenLogicProject/photos.git
 git clone https://github.com/OpenLogicProject/portraits.git
 cd ..
 
-# 2. This localization, into locale/pt
+# 2. Esta localização, em locale/pt
 cd locale
 git clone https://github.com/OpenLogicProject/OpenLogic-pt.git pt
 cd pt
 
-# 3. gitinfo2 hooks, so the credits page shows the real Git revision/date
-#    (see githooks/README.md for details)
+# 3. Hooks do gitinfo2, para a página de créditos mostrar a revisão e a
+#    data reais do Git (veja githooks/README.md)
 cp githooks/post-commit githooks/post-checkout githooks/post-merge .git/hooks/
-git checkout HEAD        # generates .git/gitHeadInfo.gin
+git checkout HEAD        # gera .git/gitHeadInfo.gin
 
-# 4. Build
+# 4. Compilar
 cd textbooks/sets-logic-computation
-make                     # or: latexmk -pdf slc-screen
+make                     # ou: latexmk -r ../../latexmkrc slc-screen
 ```
 
-`make` runs `latexmk` with the glossary and bibliography. Building by
-hand also works, but then also run `makeglossaries slc-screen` and
-`bibtex slc-screen`.
+`make` executa o `latexmk` com o glossário e a bibliografia. Também é
+possível compilar à mão (`pdflatex -jobname=slc-screen-pt slc-screen`), mas então é preciso
+executar também `makeglossaries slc-screen-pt` para o glossário e
+`biber slc-screen-pt` para a bibliografia.
 
-- `slc-screen.tex` — color version with links, for screen reading.
-- `slc-print.tex` — black-and-white version for printing.
+Os PDFs saem com a língua no nome (`slc-screen-pt.pdf`,
+`slc-print-pt.pdf` e `slc-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
-Both load `slc.tex`, which pulls most of its material from the `OpenLogic`
-repository, so the book only compiles from within this directory of a full
-`OpenLogic` + `locale/pt` checkout.
+O arquivo `slc-screen.tex` produz uma versão em cores do texto, com
+margens menores, para leitura na tela. `slc-print.tex` produz uma versão
+em preto e branco pensada para impressão em formato Crown Quarto (sem
+capa); `slc-print-cover.tex` produz a capa da versão impressa.
 
-The English original (and public PDFs) are at
-<https://builds.openlogicproject.org/>.
+As duas versões carregam `slc.tex`, que contém o material propriamente
+dito. Ele, por sua vez, inclui outros arquivos, a maioria deles do
+diretório `content/`, por isso o livro só compila a partir desta pasta,
+em um checkout completo de `OpenLogic` + `locale/pt`.
 
-## License
+O original inglês (e os PDFs públicos) está em
+<https://slc.openlogicproject.org/>. Há também versões arquivadas do
+original: [segundo semestre de
+2025](https://slc.openlogicproject.org/archives/f25/slc-screen.pdf),
+[segundo semestre de
+2021](https://slc.openlogicproject.org/archives/f21/slc-screen.pdf),
+[segundo semestre de
+2019](https://slc.openlogicproject.org/archives/f19/slc-screen.pdf) e
+[segundo semestre de
+2016](https://slc.openlogicproject.org/archives/f16/slc-screen.pdf). O
+exemplar impresso do original pode ser encomendado na Amazon
+[[EUA](https://www.amazon.com/dp/B099C47ND8)]
+[[Canadá](https://www.amazon.ca/dp/B099C47ND8)]
+[[Reino Unido](https://www.amazon.co.uk/dp/B099C47ND8)]
+[[Alemanha](https://www.amazon.de/dp/B099C47ND8)]
+[[Austrália](https://www.amazon.com.au/dp/B099C47ND8)]. A versão da
+Amazon não é atualizada regularmente e, por isso, pode não corresponder
+ao PDF mais recente.
 
-[![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
+## Licença
 
-_Sets, Logic, Computation_ by [Richard Zach](https://richardzach.org/),
-translated and adapted into Portuguese by Pedro Sá de Lima, is licensed under a
-[Creative Commons Attribution 4.0 International
-License](https://creativecommons.org/licenses/by/4.0/). It is based on
-_[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_ by
-the [Open Logic Project](https://openlogicproject.org/), used under a
-Creative Commons Attribution 4.0 International License.
+[![Licença Creative Commons](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
+
+_[Sets, Logic, Computation](https://slc.openlogicproject.org/)_, de
+[Richard Zach](https://richardzach.org/), traduzido e adaptado para o
+português por Pedro Sá de Lima, está licenciado sob uma [Licença Creative
+Commons Atribuição 4.0
+Internacional](https://creativecommons.org/licenses/by/4.0/). Baseia-se
+em _[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic)_,
+do [Projeto Open Logic](https://openlogicproject.org/), usado sob uma
+Licença Creative Commons Atribuição 4.0 Internacional.
 
 ---
-title: 'Conjuntos, Lógica, Computação'
-lang: en-US
+title: 'Conjuntos, Lógica, Computação: Uma Introdução Aberta à Metalógica'
+lang: pt-BR
 author:
 - Pedro Sá de Lima
 - Richard Zach
 - Open Logic Project
 description: |
-  Conjuntos, Lógica, Computação is an open textbook on metalogic, covering the proof and model theory of first-order logic, the completeness theorem, computability by Turing machines, and the undecidability of first-order logic
+  Conjuntos, Lógica, Computação é um livro-texto aberto de metalógica, que cobre a teoria da prova e a teoria dos modelos da lógica de primeira ordem, o teorema da completude, a computabilidade por máquinas de Turing e a indecidibilidade da lógica de primeira ordem
 ---

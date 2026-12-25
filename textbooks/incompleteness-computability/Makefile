@@ -1,19 +1,24 @@
-.PHONY: FORCE_MAKE
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
+# Change as needed and place in locale/pt/textbooks/incompleteness-computability/
 
-all: ic-screen.pdf ic-print.pdf ic-print-cover.pdf index.html
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-# a capa lê o número de páginas do PDF de impressão
-ic-print-cover.pdf: ic-print.pdf
+.PHONY: FORCE_MAKE all print clean
 
-print: ic-print.pdf
+all: ic-screen-pt.pdf ic-print-pt.pdf ic-print-cover-pt.pdf index.html
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -dvi- -ps- -pdf $<
+print: ic-print-pt.pdf ic-print-cover-pt.pdf
 
-index.html: README.md ../../../../misc/index-template.html ic-screen.pdf
-	convert ic-screen.pdf[0] ic.png
+ic-print-cover-pt.pdf: ic-print-pt.pdf
+
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+index.html: README.md ../../../../misc/index-template.html ic-screen-pt.pdf
+	convert ic-screen-pt.pdf[0] ic.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
 
 clean:
-	latexmk -c ic-screen.tex ic-print.tex ic-print-cover.tex
-
+	latexmk -r ../../latexmkrc -c ic-screen.tex ic-print.tex ic-print-cover.tex

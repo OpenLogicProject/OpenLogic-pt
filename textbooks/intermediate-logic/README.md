@@ -1,12 +1,13 @@
 # Lógica Intermediária
 
+[![Capa do livro](https://builds.openlogicproject.org/locale/pt/textbooks/intermediate-logic/il.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/il-screen-pt.pdf)
+
 _Lógica Intermediária: Uma Introdução Aberta_ é a **tradução e
 adaptação para o português (pt-BR), de Pedro Sá de Lima**, de _Intermediate
 Logic: An Open Introduction_, de Michael Hallett e Richard Zach: um
 livro-texto de teoria básica dos conjuntos, lógica de primeira ordem e
 teoremas da incompletude de Gödel, desenvolvido para o curso
-Intermediate Logic da McGill e baseado no _[Open Logic
-Text](https://github.com/OpenLogicProject/OpenLogic/)_.
+Intermediate Logic da McGill e baseado no Open Logic Project.
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
 material próprio do livro traduzido (`include/`, `il-derivations.tex`).
@@ -15,11 +16,12 @@ O **conteúdo traduzido** está na raiz deste mesmo repositório
 inglês, para as macros comuns, os arquivos de classe, os recursos
 gráficos e o material ainda não traduzido.
 
-Os PDFs desta edição estão anexados ao release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/il-screen-pt.pdf)
-- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/il-print-pt.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/il-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/il-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/il-print-cover-pt.pdf)
 
 ## Como isto está organizado
 
@@ -28,7 +30,7 @@ Os livros ingleses são gerados a partir de arquivos de driver em
 localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
+OpenLogic/                                     # original: sty/, assets/, misc/, content/
 └── locale/
     └── pt/                                    # OpenLogic-pt (esta localização)
         ├── content/                           # conteúdo traduzido
@@ -64,12 +66,16 @@ git checkout HEAD        # gera .git/gitHeadInfo.gin
 
 # 4. Compilar
 cd textbooks/intermediate-logic
-make                     # ou: latexmk -pdf il-screen
+make                     # ou: latexmk -r ../../latexmkrc il-screen
 ```
 
 `make` executa o `latexmk` com a bibliografia. Também é possível compilar
-à mão (`pdflatex il-screen`), mas então é preciso executar também
-`bibtex il-screen` para a bibliografia.
+à mão (`pdflatex -jobname=il-screen-pt il-screen`), mas então é preciso executar também
+`biber il-screen-pt` para a bibliografia.
+
+Os PDFs saem com a língua no nome (`il-screen-pt.pdf`,
+`il-print-pt.pdf` e `il-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
 O arquivo `il-screen.tex` produz uma versão em cores do texto, com
 margens menores, para leitura na tela. `il-print.tex` produz uma versão
@@ -79,7 +85,7 @@ capa); `il-print-cover.tex` produz a capa da versão impressa.
 As duas versões carregam `il.tex`, que contém o material propriamente
 dito. Ele, por sua vez, inclui outros arquivos, a maioria deles do
 diretório `content/`, por isso o livro só compila a partir desta pasta,
-num checkout completo de `OpenLogic` + `locale/pt`.
+em um checkout completo de `OpenLogic` + `locale/pt`.
 
 O original inglês (e os PDFs públicos) está em
 <https://builds.openlogicproject.org/textbooks/intermediate-logic/>.
@@ -109,6 +115,6 @@ author:
 - Richard Zach
 - Open Logic Project
 description: |
-  Lógica Intermediária é um livro-texto de teoria básica dos
+  Lógica Intermediária é um livro-texto aberto de teoria básica dos
   conjuntos, lógica de primeira ordem e teoremas da incompletude de Gödel
 ---

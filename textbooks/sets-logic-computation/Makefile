@@ -1,27 +1,24 @@
-# Sets, Logic, Computation text based on OLP
-# Makefile
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
+# Change as needed and place in locale/pt/textbooks/sets-logic-computation/
 
 # YOU DO NOT HAVE TO USE THIS MAKEFILE
-# Just run pdflatex on whichever tex file you want to compile
-# The job of this makefile is to compile *everything*
- 
-# Requires latexmk https://www.ctan.org/pkg/latexmk/
-# The PDF of the open-logic-config documentation also requires
-# pandoc http://pandoc.org/
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-.PHONY : FORCE_MAKE
+.PHONY: FORCE_MAKE all print clean
 
-all: slc-screen.pdf slc-print.pdf slc-print-cover.pdf index.html
+all: slc-screen-pt.pdf slc-print-pt.pdf slc-print-cover-pt.pdf index.html
 
-# a capa lê o número de páginas do PDF de impressão
-slc-print-cover.pdf: slc-print.pdf
+print: slc-print-pt.pdf slc-print-cover-pt.pdf
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -pdf -dvi- -ps- $<
+slc-print-cover-pt.pdf: slc-print-pt.pdf
 
-index.html: README.md ../../../../misc/index-template.html slc-screen.pdf
-	convert slc-screen.pdf[0] slc.png
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+index.html: README.md ../../../../misc/index-template.html slc-screen-pt.pdf
+	convert slc-screen-pt.pdf[0] slc.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
 
 clean:
-	latexmk -c slc-screen.tex slc-print.tex slc-print-cover.tex
+	latexmk -r ../../latexmkrc -c slc-screen.tex slc-print.tex slc-print-cover.tex

@@ -59,14 +59,14 @@ Um conjunto $M$ é !!{enumerable} se existe uma enumeração
 \[
 m_0, m_1, m_2, \dots
 \]
-de seus !!{element}s (sem repetições, mas possivelmente finita). Tal
+de seus !!{element}s (sem repetições, mas possivelmente finita). Para~$M$ não vazio, tal
 enumeração existe sse há !!a{element} $z \in M$ e uma função
 $f\colon M \to M$ tais que $z$, $f(z)$, $f(f(z))$, \dots, são todos os
 !!{element}s de~$M$. Pois, se existe a enumeração, $z = m_0$ e
 $f(m_k) = m_{k+1}$ (ou $f(m_k) = m_k$ se $m_k$ é o último !!{element} da
 enumeração) são o !!{element} e a função requeridos. Por outro lado, se
-existem tais $z$ e $f$, então $z$, $f(z)$, $f(f(z))$, \dots, é uma
-enumeração de~$M$, e $M$ é !!{enumerable}. Podemos expressar a existência de
+existem tais $z$ e $f$, então remover repetições de $z$, $f(z)$,
+$f(f(z))$, \dots, dá uma enumeração de~$M$, e $M$ é !!{enumerable}. Podemos expressar a existência de
 $z$ e~$f$ na lógica de segunda ordem para produzir uma !!{sentence}
 verdadeira em !!a{structure} sse a !!{structure} é !!{enumerable}:
 \[
@@ -82,7 +82,8 @@ $\Sat{M}{\fn{Count}}$ sse $\Domain{M}$ é !!{enumerable}.
 \begin{proof}
 Suponha que $\Domain{M}$ seja !!{enumerable}, e sejam $m_0$, $m_1$, \dots,
 uma enumeração. Removendo repetições, podemos garantir que nenhum $m_k$
-apareça duas vezes. Defina $f(m_k) = m_{k+1}$ e tome $s(z) = m_0$ e
+apareça duas vezes. Defina $f(m_k) = m_{k+1}$ (ou $f(m_k) = m_k$ se $m_k$ é o último
+!!{element} da enumeração) e tome $s(z) = m_0$ e
 $s(u) = f$. Mostramos que
 \[
 \Sat{M}{\lforall[X][((X(z) \land \lforall[x][(X(x) \lif X(u(x)))])

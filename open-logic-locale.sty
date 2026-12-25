@@ -44,36 +44,59 @@
 \setlocalecaption{brazilian}{bib}{Bibliografia}
 
 
-% These are the names of the environments that `\cref` adds
-% automatically. `thmtools` should do that as well, but sometimes it
-% doesn't work, and it can't do it automatically in languages other
-% than brazilian, so we set them explicitly.  Redefine, e.g., if you
-% want references to "Prop. 5.4"
+% These are the names of the environments that `\zcref` adds
+% automatically. The reference type of each environment is set by
+% `countertype`; the names of the types come from the language file of
+% `zref-clever` (Teorema, Lema, Proposição, Corolário, Definição,
+% Exemplo, Observação, Figura, Tabela, Seção, Capítulo, Parte,
+% Apêndice). The types that file does not have, or for which another
+% form is wanted, are set here with `\zcLanguageSetup`.
+% `rangetopair = false`: a range of two consecutive items is printed as
+% a range («Capítulos 3 a 4»), not as a pair.
+% `counterresetby`: the environments that share the counter of `thm`
+% are numbered within chapters like `thm`, but `zref-clever` cannot see
+% that by itself; without it, a list of references is sorted by the
+% last number only («Proposições E.16 e D.23»).
 
-% If you are working on a translation, change the command
-% `\addto\extrasbrazilian` to `\addto\extras<language>` where
-% `<language>` is the babel name for your language. Then change the
-% names of the environments to the appropriate translations, e.g.,
-% `\crefname{thm}{Satz}{Sätze}` for German.
+% If you are working on a translation, change `brazilian` in
+% `\zcLanguageSetup{brazilian}` to the babel name for your language.
 
-\addto\extrasbrazilian{%
-% execute whenever the language switches to brazilian
-\Crefname{page}{p.}{pp.}%
-\Crefname{thm}{Teorema}{Teoremas}%
-\Crefname{ex}{Exemplo}{Exemplos}%
-\Crefname{defn}{Definição}{Definições}%
-\Crefname{lem}{Lema}{Lemas}%
-\Crefname{prop}{Proposição}{Proposições}%
-\Crefname{cor}{Corolário}{Corolários}%
-\Crefname{prob}{Problema}{Problemas}%
-\Crefname{rem}{Observação}{Observações}%
-\Crefname{axiom}{Axioma}{Axiomas}%
-\Crefname{note}{Nota}{Notas}%
-\Crefname{case}{Caso}{Casos}%
-\Crefname{conv}{Convenção}{Convenções}%
-\Crefname{figure}{Figura}{Figuras}%
-\Crefname{table}{Tabela}{Tabelas}%
+\zcsetup{
+  cap,
+  rangetopair = false,
+  countertype = {
+    ex = example ,
+    defn = definition,
+    lem = lemma,
+    prop = proposition,
+    thm = theorem,
+    cor = corollary,
+    prob = problem,
+    probd = problem,
+    rem = remark
+  },
+  counterresetby = {
+    ex = chapter,
+    defn = chapter,
+    lem = chapter,
+    prop = chapter,
+    cor = chapter
+}}
+
+\zcLanguageSetup{brazilian}{
+  type = problem,
+    gender = m,
+    Name-sg = Problema,
+    name-sg = problema,
+    Name-pl = Problemas,
+    name-pl = problemas,
 }
+\zcLanguageSetup{brazilian}{
+  type = page,
+    Name-sg = p.,
+    name-sg = p.,
+    Name-pl = pp.,
+    name-pl = pp.}
 
 % Boilerplate texts for licenses, etc. You can customize these for
 % your translation. In that case, change each `\newcommand` to
@@ -88,7 +111,7 @@
   está licenciado sob uma
   #3.}
 \renewcommand*{\olshortlicensetext}[1]
-  {\textit{\href{\OLTlinkname}{\jobname}}
+  {\textit{\href{\OLTlinkname}{\oljobname}}
   \ifgitinfo\ 
   por #1 /
   \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
@@ -117,32 +140,20 @@
 % configuração.
 
 \newcommand*{\oltranslatorname}{Pedro Sá de Lima}
+\newcommand*{\oltranslatoraffiliation}{Faculdade de Letras da Universidade de Lisboa}
+% Linha «Tradução e adaptação» das páginas de rosto (livros e texto
+% completo): o nome do tradutor e, na linha seguinte, a afiliação.
+\newcommand*{\oltranslationline}{%
+  Tradução e adaptação de \oltranslatorname\\
+  \oltranslatoraffiliation}
 \newcommand*{\oltranslationcredit}{%
   \renewcommand*{\olremixedby}{%
     Remixado por \OLPauthor\\[.5ex]
     {\fontsize{12pt}{14pt}\selectfont
-     Tradução e adaptação de \oltranslatorname}}%
+     \oltranslationline}}%
   \renewcommand*{\ollicensetext}[3]{%
     \textit{##1}, de ##2, tradução e adaptação de \oltranslatorname,
     está licenciado sob uma ##3.}}
-
-% Lista «Colaboradores» das páginas iniciais dos livros. A lista está
-% escrita na classe open-logic-book (\OLPfrontmatter); a entrada desta
-% edição acrescenta-se aqui, por ordem alfabética, sem tocar na classe.
-% Se a lista da classe mudar e a entrada deixar de entrar, fica um aviso
-% no registo da compilação. (O SLC tem páginas iniciais próprias, em
-% slc-config.sty, com a mesma lista.)
-
-\RequirePackage{etoolbox}
-\ifdefined\OLPfrontmatter
-  \patchcmd{\OLPfrontmatter}
-    {Zesen Qian, \emph{Carnegie Mellon University}}
-    {KokunoYumeto\par
-     Zesen Qian, \emph{Carnegie Mellon University}}
-    {}
-    {\PackageWarningNoLine{open-logic}{A lista de colaboradores da
-      classe mudou: a entrada desta edição não foi acrescentada}}
-\fi
 
 % Capas de impressão: a largura da lombada depende do número de páginas.
 % \setOLPpagenumberfrom{<pdf>}{<n>} lê esse número do PDF de impressão do
@@ -161,10 +172,11 @@
 
 \renewcommand*{\olacknowledgements}
   {O Projeto Open Logic gostaria de agradecer o generoso apoio do
-  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute for
-  Teaching and Learning} da University of Calgary e da Alberta Open
-  Educational Resources (ABOER) Initiative, tornada possível por um
-  investimento do governo de Alberta.}
+  Taylor Institute for Teaching and Learning da University of
+  Calgary, da Alberta Open Educational Resources (ABOER) Initiative,
+  tornada possível por um investimento do governo de Alberta, e o
+  apoio do Natural Sciences and Engineering Research Council of
+  Canada (NSERC).}
 \renewcommand*{\olillustrations}
   {Ilustrações da capa por \href{http://mattleadbeater.com}{Matthew
   Leadbeater}, usadas sob uma
@@ -177,3 +189,47 @@
   \gitAbbrevHash{} (\gitAuthorDate) do Projeto Open Logic. Download
   gratuito em:\\[.5ex]
   \url{\OLPsourcelink}}
+
+% Bibliografia: o biblatex já traz as suas palavras em português («e»,
+% «ed.», «pp.»). Aqui ficam só as das notas de bib/open-logic.bib.
+
+\DefineBibliographyStrings{brazilian}{%
+  interview = {entrevista},
+  videointerview = {entrevista em vídeo},
+  videolecture = {palestra em vídeo},
+  podcast = {áudio de podcast},
+  audiorecording = {gravação de áudio},
+  audiobooks = {coleção de audiolivros em domínio público},
+  motionpicture = {filme},
+  correctedreprint = {reimpressão corrigida},
+  correctedreprintof = {reimpressão corrigida de},
+  translationin = {tradução em},
+  englishtranslationin = {tradução inglesa em},
+  reprintedtranslatedin = {reimpresso e traduzido em}}
+
+% Três valores que bib/open-logic.bib traz em inglês e que esta edição
+% sempre imprimiu em português: o tipo da tese de Gödel (1929), que
+% passa a ser o das outras teses, e as datas de duas atas.
+
+\DefineBibliographyStrings{brazilian}{%
+  phdthesis = {tese de doutorado}}
+
+\DeclareSourcemap{
+  \maps[datatype=bibtex]{
+    \map{
+      \step[fieldsource=type,
+            match=\regexp{\ADissertation\z},
+            replace={phdthesis}]
+    }
+    \map{
+      \step[fieldsource=note,
+            match=\regexp{July\s+1963},
+            replace={julho de 1963}]
+    }
+    \map{
+      \step[fieldsource=note,
+            match=\regexp{July--August\s+1967},
+            replace={julho--agosto de 1967}]
+    }
+  }
+}

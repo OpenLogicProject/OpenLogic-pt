@@ -1,16 +1,24 @@
-.PHONY: FORCE_MAKE
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
+# Change as needed and place in locale/pt/textbooks/what-if/
 
-all: wi-screen.pdf wi-print.pdf wi-print-cover.pdf index.html
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-# a capa lê o número de páginas do PDF de impressão
-wi-print-cover.pdf: wi-print.pdf
+.PHONY: FORCE_MAKE all print clean
 
-print: wi-print.pdf
+all: wi-screen-pt.pdf wi-print-pt.pdf wi-print-cover-pt.pdf index.html
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -dvi- -ps- -pdf $<
+print: wi-print-pt.pdf wi-print-cover-pt.pdf
 
-index.html: README.md ../../../../misc/index-template.html wi-screen.pdf
-	convert wi-screen.pdf[0] wi.png
+wi-print-cover-pt.pdf: wi-print-pt.pdf
+
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+index.html: README.md ../../../../misc/index-template.html wi-screen-pt.pdf
+	convert wi-screen-pt.pdf[0] wi.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
 
+clean:
+	latexmk -r ../../latexmkrc -c wi-screen.tex wi-print.tex wi-print-cover.tex

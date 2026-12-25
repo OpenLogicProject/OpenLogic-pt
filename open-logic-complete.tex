@@ -25,6 +25,9 @@
 
 \usepackage{gitinfo2}
 
+% O PDF chama-se open-logic-complete-pt (latexmkrc); assim
+% open-logic-complete-config.sty continua a ser carregado.
+\providecommand*{\oljobname}{open-logic-complete}
 \input{\olpath/sty/open-logic.sty}
 \input{\olpath/sty/open-logic-defer.sty}
 
@@ -53,10 +56,10 @@ Compilação Completa
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 1.5ex
 \Large
-Tradução e adaptação de \oltranslatorname
+\oltranslationline
 \vskip 4ex
 \Large
-Revisão\gitRel: \gitAbbrevHash{} (\gitBranch)\\
+Revisão\gitRels: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
@@ -76,8 +79,6 @@ Revisão\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \end{titlingpage}
 
 \pagestyle{giheadings}
-\makeevenhead{giheadings}{}{}{\footnotesize\slshape\leftmark}
-\makeoddhead{giheadings}{\footnotesize\slshape\rightmark}{}{}
 
 \include{content/open-logic-about}
 
@@ -87,7 +88,6 @@ Revisão\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 
 \photocredits
 
-\bibliographystyle{\olpath/locale/pt/bib/natbib-oup-pt}
 \bibliography{\olpath/bib/open-logic}
 
 \end{document}

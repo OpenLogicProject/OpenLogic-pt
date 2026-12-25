@@ -1,16 +1,24 @@
-.PHONY: FORCE_MAKE
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
+# Change as needed and place in locale/pt/textbooks/boxes-and-diamonds/
 
-all: bd-screen.pdf bd-print.pdf bd-print-cover.pdf index.html
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-# a capa lê o número de páginas do PDF de impressão
-bd-print-cover.pdf: bd-print.pdf
+.PHONY: FORCE_MAKE all print clean
 
-print: bd-print.pdf
+all: bd-screen-pt.pdf bd-print-pt.pdf bd-print-cover-pt.pdf index.html
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -dvi- -ps- -pdf $<
+print: bd-print-pt.pdf bd-print-cover-pt.pdf
 
-index.html: README.md ../../../../misc/index-template.html bd-screen.pdf
-	convert bd-screen.pdf[0] bd.png
+bd-print-cover-pt.pdf: bd-print-pt.pdf
+
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+index.html: README.md ../../../../misc/index-template.html bd-screen-pt.pdf
+	convert bd-screen-pt.pdf[0] bd.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
 
+clean:
+	latexmk -r ../../latexmkrc -c bd-screen.tex bd-print.tex bd-print-cover.tex

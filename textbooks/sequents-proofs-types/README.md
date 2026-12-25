@@ -1,11 +1,13 @@
 # Sequentes, Provas, Tipos
 
+[![Capa do livro](https://builds.openlogicproject.org/locale/pt/textbooks/sequents-proofs-types/spt.png)](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/spt-screen-pt.pdf)
+
 _Sequentes, Provas, Tipos: Uma Introdução Aberta à Teoria da Prova_ é a
 **tradução e adaptação para o português (pt-BR), de Pedro Sá de Lima**, de
 _Sequents, Proofs, Types: An Open Introduction to Proof Theory_, de
-Richard Zach: um livro-texto de teoria da prova baseado no _[Open Logic
-Text](https://github.com/OpenLogicProject/OpenLogic/)_. O original inglês
-ainda é, em grande medida, um trabalho em andamento!
+Richard Zach: um livro-texto de teoria da prova baseado no Open Logic
+Project. O original inglês ainda é, em grande medida, um trabalho em
+andamento!
 
 Esta pasta contém apenas os arquivos de driver LaTeX, a configuração e o
 material introdutório traduzido. O **conteúdo traduzido** está na raiz
@@ -14,11 +16,12 @@ também requer o _Open Logic Text_ inglês, para as macros comuns, os
 arquivos de classe, os recursos gráficos e o material ainda não
 traduzido.
 
-Os PDFs desta edição estão anexados ao release
-[`26.12-pt`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt):
+Os PDFs da edição mais recente estão anexados ao [release mais
+recente](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest):
 
-- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/spt-screen-pt.pdf)
-- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/download/26.12-pt/spt-print-pt.pdf)
+- [Versão para tela](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/spt-screen-pt.pdf)
+- [Versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/spt-print-pt.pdf)
+- [Capa da versão para impressão](https://github.com/OpenLogicProject/OpenLogic-pt/releases/latest/download/spt-print-cover-pt.pdf)
 
 ## Como isto está organizado
 
@@ -27,7 +30,7 @@ Os livros ingleses são gerados a partir de arquivos de driver em
 localização `OpenLogic-pt`, clonado em `locale/pt/`:
 
 ```
-OpenLogic/                                     # original inglês: sty/, assets/, misc/, content/
+OpenLogic/                                     # original: sty/, assets/, misc/, content/
 └── locale/
     └── pt/                                    # OpenLogic-pt (esta localização)
         ├── content/                           # conteúdo traduzido
@@ -63,8 +66,12 @@ git checkout HEAD        # gera .git/gitHeadInfo.gin
 
 # 4. Compilar
 cd textbooks/sequents-proofs-types
-make                     # ou: latexmk -pdf spt-screen
+make                     # ou: latexmk -r ../../latexmkrc spt-screen
 ```
+
+Os PDFs saem com a língua no nome (`spt-screen-pt.pdf`,
+`spt-print-pt.pdf` e `spt-print-cover-pt.pdf`): quem a acrescenta é o
+`latexmkrc` da raiz desta localização.
 
 O arquivo `spt-screen.tex` produz uma versão em cores do texto, com
 margens menores, para leitura na tela. `spt-print.tex` produz uma versão
@@ -74,7 +81,7 @@ capa); `spt-print-cover.tex` produz a capa da versão impressa.
 As duas versões carregam `spt.tex`, que contém o material propriamente
 dito. Ele, por sua vez, inclui outros arquivos, a maioria deles do
 diretório `content/`, por isso o livro só compila a partir desta pasta,
-num checkout completo de `OpenLogic` + `locale/pt`.
+em um checkout completo de `OpenLogic` + `locale/pt`.
 
 O original inglês (e os PDFs públicos) está em
 <https://builds.openlogicproject.org/textbooks/sequents-proofs-types/>.
@@ -93,10 +100,10 @@ Licença Creative Commons Atribuição 4.0 Internacional.
 
 ---
 title:  'Sequentes, Provas, Tipos: Uma Introdução Aberta à Teoria da Prova'
-lang: en-US
+lang: pt-BR
 author:
 - Pedro Sá de Lima
 - Open Logic Project
 description: |
-  Sequentes, Provas, Tipos é um livro-texto de teoria da prova
+  Sequentes, Provas, Tipos é um livro-texto de teoria da prova baseado no Open Logic Project
 ---

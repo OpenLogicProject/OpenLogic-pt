@@ -137,3 +137,7 @@ sympy-plots-for-*.tex/
 # html etc. files
 *.html
 *.css
+
+# feitos pelas regras index.html dos Makefiles
+/index-pt.md
+/textbooks/*/*.png

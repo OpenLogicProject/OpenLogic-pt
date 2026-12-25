@@ -1,15 +1,24 @@
-.PHONY: FORCE_MAKE
+# Localized Textbook Makefile
+# Requires a localized latexmkrc in locale/pt
+# Change as needed and place in locale/pt/textbooks/sequents-proofs-types/
 
-all: spt-screen.pdf spt-print.pdf spt-print-cover.pdf index.html
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-# a capa lê o número de páginas do PDF de impressão
-spt-print-cover.pdf: spt-print.pdf
+.PHONY: FORCE_MAKE all print clean
 
-print: spt-print.pdf
+all: spt-screen-pt.pdf spt-print-pt.pdf spt-print-cover-pt.pdf index.html
 
-%.pdf: %.tex FORCE_MAKE
-	latexmk -dvi- -ps- -pdf $<
+print: spt-print-pt.pdf spt-print-cover-pt.pdf
 
-index.html: README.md ../../../../misc/index-template.html spt-screen.pdf
-	convert spt-screen.pdf[0] sp.png
+spt-print-cover-pt.pdf: spt-print-pt.pdf
+
+%-pt.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+index.html: README.md ../../../../misc/index-template.html spt-screen-pt.pdf
+	convert spt-screen-pt.pdf[0] spt.png
 	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
+
+clean:
+	latexmk -r ../../latexmkrc -c spt-screen.tex spt-print.tex spt-print-cover.tex
