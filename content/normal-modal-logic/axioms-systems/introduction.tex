@@ -31,9 +31,10 @@ Nos sistemas de !!{derivation} do tipo Hilbert, !!a{derivation} de
 !!a{formula} é uma sequência de !!{formula}s que parte de certos axiomas e,
 por meio de um punhado de regras de inferência, chega à !!{formula} em questão. Como
 queremos que o sistema de !!{derivation} corresponda à semântica, precisamos
-garantir que o conjunto de fórmulas !!{derivable}s seja verdadeiro em todos os
-modelos (ou verdadeiro em todos os modelos nos quais todos os axiomas são
-verdadeiros). Primeiro isolaremos algumas propriedades das lógicas modais
+garantir que todas as fórmulas !!{derivable}s sejam verdadeiras em todos os
+modelos (ou verdadeiras em todos os modelos nos quais toda instância de
+substituição de todo axioma é verdadeira). Primeiro isolaremos
+algumas propriedades das lógicas modais
 necessárias para que isso funcione: as lógicas modais ``normais''. Para lógicas
 modais normais, só é preciso supor duas regras de inferência: modus ponens e
 necessitação. Como axiomas, tomamos todas as (instâncias de substituição de)
@@ -81,9 +82,11 @@ Se existe !!a{derivation} desse tipo com $!B_n \ident !A$, dizemos que $!A$ é
 \emph{!!{derivable} de $\Sigma$}, em símbolos, $\Sigma \Proves !A$.
 \end{defn}
 
-Com essa definição, veremos que o conjunto de fórmulas !!{derivable}s forma uma
-lógica modal normal, e que toda !!{formula} !!{derivable} é verdadeira em todo
-modelo no qual todo axioma é verdadeiro. Essa propriedade das
+Com essa definição, se $\Sigma$ inclui $\Ax{K}$\iftag{prvDiamond}{
+e $\Dual$}{}, o conjunto de fórmulas !!{derivable}s forma uma
+lógica modal normal. Toda !!{formula} !!{derivable} é verdadeira em todo
+modelo no qual toda instância de substituição de todo axioma é
+verdadeira. Essa propriedade das
 !!{derivation}s é chamada de \emph{correção}. A conversa\ntrad{conversa}, a
 \emph{completude}, é mais difícil de provar.
 

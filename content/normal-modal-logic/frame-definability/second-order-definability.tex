@@ -24,7 +24,8 @@ um !!{predicate}~$P_i$ de um lugar para as
 
 \begin{defn}
   A \emph{tradução padrão}~$\ST_x(!A)$ é definida indutivamente da seguinte
-  maneira:
+  maneira. Nas cláusulas modais, escolha uma variável nova~$y$, renomeando
+  as variáveis ligadas conforme necessário:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
@@ -88,7 +89,8 @@ correspondente:
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ sse para toda !!{structure}~$\mModel{M'}$ na
+  $\Sat{F'}{!A'}$ sse para toda expansão~$\Struct{M'}$ de $\Struct{F'}$,
+  com $\Domain{M'}=W$ e $\Assign{Q}{M'}=R$, na
   qual $\Assign{P_i}{M'} \subseteq W$ para $i = 1$, \dots,~$n$, e para todo
   $s$ com $s(x) \in W$, $\Sat{M'}{\ST_x(!A)}[s]$. Pela \olref{prop:st}, isso
   ocorre sse para todos os modelos~$\mModel{M}$ baseados
@@ -99,8 +101,8 @@ correspondente:
 \begin{defn}
   Uma classe~$\mClass{F}$ de quadros é \emph{definível em segunda ordem} se
   existe !!a{sentence}~$!A$ na linguagem de segunda ordem com um único
-  !!{predicate}~$Q$ de dois lugares e quantificadores apenas sobre variáveis
-  monádicas de conjuntos, tal que
+  !!{predicate}~$Q$ de dois lugares e quantificadores de segunda ordem
+  apenas sobre variáveis monádicas de conjuntos, tal que
   $\mModel{F} = \tuple{W, R} \in \mClass{F}$ sse $\Sat{M}{!A}$
   na !!{structure}~$\Struct{M}$ com $\Domain{M} = W$ e
   $\Assign{Q}{M} = R$.
@@ -131,7 +133,7 @@ sentença de segunda ordem seja verdadeira em !!a{structure}~$\Struct{M}$.
 Como $x$ e $X$ são universalmente quantificados, o restante deve valer para
 qualquer $x \in W$ e qualquer conjunto~$X \subseteq W$, p.ex., o
 conjunto $\Setabs{z}{Rxz}$, onde $R = \Assign{Q}{M}$. Assim, para todo~$s$ com
-$s(x) \in W$ e $s(X) = \Setabs{z}{Rxz}$, temos $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
+$s(x) \in W$ e $s(X) = \Setabs{z}{R s(x) z}$, temos $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{X}{y})] \lif \Atom{X}{x}}[s]$. Mas, pela maneira como escolhemos
 $s(X)$, isso significa $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$, que é equivalente a

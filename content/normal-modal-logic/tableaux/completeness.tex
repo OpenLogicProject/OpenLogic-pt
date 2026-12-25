@@ -60,7 +60,8 @@ $\sigma.n$ seja usado no ramo.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  Todo $\Gamma$ finito tem !!a{tableau} no qual todo ramo é completo.
+  Todo $\Gamma$ finito tem !!a{tableau} no qual todo ramo é fechado ou
+  completo.
 \end{prop}
 
 \begin{proof}
@@ -74,18 +75,18 @@ $\sigma.n$ seja usado no ramo.
   prefixadas restantes. Como o número de !!{formula}s prefixadas é finito
   e o número de prefixos usados no ramo é finito, esse procedimento
   eventualmente\ntrad{eventualmente} produz (possivelmente muitos) ramos que estendem o ramo original.
-  Aplique o procedimento a cada um e repita. Mas, por construção, todo
-  ramo é completo.
+  Aplique o procedimento a cada um e repita. Por construção, todo
+  ramo que permanece aberto é completo.
 \end{proof}
 
 \begin{thm}[Completude]
   \ollabel{thm:tableau-completeness}
-  Se $\Gamma$ não tem !!{tableau} fechado, $\Gamma$ é satisfatível.
+  Se $\Gamma$ é finito e não tem !!{tableau} fechado, $\Gamma$ é satisfatível.
 \end{thm}
 
 \begin{proof}
-Pela proposição, $\Gamma$ tem !!a{tableau} no qual todo ramo é completo.
-Como não tem !!{tableau} fechado, tem, portanto, !!a{tableau} no qual ao
+Pela proposição, $\Gamma$ tem !!a{tableau} no qual todo ramo é fechado
+ou completo. Como não tem !!{tableau} fechado, ao
 menos um ramo é aberto e completo. Seja $\Delta$ o conjunto das !!{formula}s
 prefixadas no ramo e seja $P(\Delta)$ o conjunto dos prefixos que nele
 ocorrem.
@@ -108,6 +109,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$, então
 $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma]
+    \notin \Delta$, pois, do contrário, o ramo seria fechado. E
+    $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ por definição.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma]
+    \notin \Delta$, pois, do contrário, o ramo seria fechado. E
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$ por definição.}}{}
   \item \indcase{!A}{p}{Se $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
     então $\sigma \in V(p)$ (pela definição de~$V$) e, portanto,
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -208,7 +215,7 @@ Complete a prova do \olref[nml][tab][cpl]{thm:tableau-completeness}.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-Se $\Gamma \Entails !A$, então $\Gamma \Proves !A$.
+Se $\Gamma$ é finito e $\Gamma \Entails !A$, então $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{cor}

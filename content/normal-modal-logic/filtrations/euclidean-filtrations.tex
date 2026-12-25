@@ -13,7 +13,8 @@
 A abordagem da \olref[acc]{sec} não funciona para modelos euclidianos,
 ou seriais e euclidianos. Considere o modelo no topo da
 \olref{fig:ser-eucl}, que é tanto euclidiano quanto serial. Seja
-$\Gamma = \{p, \Box p \}$. Ao tomar uma filtração por $\Gamma$,
+\iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p,
+\Diamond\lnot p, \Box p\}$}. Ao tomar uma filtração por $\Gamma$,
 temos $[w_1] = [w_3]$, pois $w_1$ e $w_3$ são os únicos mundos que
 concordam em~$\Gamma$. Toda filtração também terá a seta herdada de
 $\mModel{M}$, como representado na \olref{fig:ser-eucl2}. Esse modelo não é
@@ -67,6 +68,7 @@ verdadeira em~$[w_2]$, ao passo que $p$ é falsa em~$[w_5]$.
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$}; 
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},

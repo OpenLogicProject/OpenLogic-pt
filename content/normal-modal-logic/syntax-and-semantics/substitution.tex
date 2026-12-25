@@ -11,8 +11,9 @@
 \olsection{Substituição Simultânea}
 
 Uma \emph{instância} de !!a{formula}~$!A$ é o resultado de substituir
-todas as ocorrências de !!a{propositional variable} em~$!A$ por alguma
-outra !!{formula}. Faremos referência frequente a instâncias de
+todas as ocorrências de uma ou mais !!{propositional variable}s em~$!A$
+pelas respectivas !!{formula}s, simultaneamente. Faremos referência
+frequente a instâncias de
 !!{formula}s, tanto ao discutir a validade quanto ao discutir a
 !!{derivability}. Por isso, é útil definir a noção com precisão.
 
@@ -86,12 +87,12 @@ outra !!{formula}. Faremos referência frequente a instâncias de
       o mesmo que a substituição iterada, p.ex., compare
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ acima com
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$, que é:}
-    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ i.e.,}\\
+    & \Subst{(\Diamond(p_2 \lif p_3) \lif \Box(\Diamond(p_2 \lif p_3) \land p_2))}{\lnot\Box p_1}{p_2}, \text{ i.e.,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{e com $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$:}
-    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ i.e.,}\\
+    & \Subst{(p_1 \lif \Box(p_1 \land \lnot\Box p_1))}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ i.e.,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).
