@@ -65,12 +65,12 @@ se uma delas estivesse em~$\Gamma$.
 
 Isso sugere a seguinte ideia: adicionamos mais !!{formula}s
 a~$\Gamma$ de modo a (a)~manter o conjunto resultante consistente e
-(b)~garantir que, para toda !!{sentence}~$!A$ atômica possível,
+(b)~garantir que, para toda !!{sentence}~$!A$ possível,
 ou $!A$ está no conjunto resultante, ou $\lnot !A$ está, e (c)~tais que,
 sempre que $!A \land !B$ está no conjunto, então tanto $!A$ quanto $!B$
 também estão; se $!A \lor !B$ está no conjunto, pelo menos uma dentre $!A$
 ou $!B$ também está, etc.  Continuamos fazendo isso (potencialmente para
-sempre).  Chame o conjunto de todas as
+sempre).  Chame o conjunto formado por $\Gamma$ e por todas as
 !!{formula}s assim adicionadas de~$\Gamma^*$.  Então a nossa construção acima
 nos forneceria \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
 para a qual poderíamos provar, por indução, que ela satisfaz todas as sentenças
@@ -105,26 +105,26 @@ tudo funcionar.  Então, aqui vai outro truque: em vez de usar $i$ para
 interpretar $\Obj c_i$, basta tomar o próprio conjunto de !!{constant}s como o
 domínio.  Então $\Struct M$ pode atribuir cada !!{constant} a si mesmo:
 $\Assign{\Obj c_i}{M} = \Obj c_i$.  Mas por que não ir até o fim: seja
-$\Domain{M}$ o conjunto de todos os \emph{termos} da linguagem!{} Se fizermos isso,
+$\Domain{M}$ o conjunto de todos os \emph{termos fechados} da linguagem!{} Se fizermos isso,
 há uma atribuição óbvia de funções (que tomam termos como
 argumentos e têm termos como valores) aos !!{function}s: atribuímos ao
-!!{function}~$\Obj f^n_i$ a função que, dados $n$ termos $t_1$,
+!!{function}~$\Obj f^n_i$ a função que, dados $n$ termos fechados $t_1$,
 \dots,~$t_n$ como entrada, produz o termo $\Obj f^n_i(t_1, \dots, t_n)$
 como valor.
 
 A última peça do quebra-cabeça é o que fazer com~$\eq$.  O
 !!{predicate}~$\eq$ tem uma interpretação fixa: $\Sat{M}{\eq[t][t']}$
 sse $\Value{t}{M} = \Value{t'}{M}$.  Agora, se ajustarmos as coisas de modo que o
-!!{value} de um termo~$t$ seja o próprio $t$, então esta !!{structure}
+!!{value} de um termo fechado~$t$ seja o próprio $t$, então esta !!{structure}
 não tornará verdadeira \emph{nenhuma} sentença da forma $\eq[t][t']$
 a menos que $t$ e $t'$ sejam um único e mesmo termo.  E, claro,
 isso é um problema, já que basicamente toda teoria interessante em
 uma linguagem com !!{function}s terá como teoremas sentenças
 $\eq[t][t']$ onde $t$ e $t'$ não são o mesmo termo (p.ex., em
 teorias da aritmética: $\eq[(\Obj 0+ \Obj 0)][\Obj 0]$).  Para resolver
-este problema, mudamos o domínio de~$\Struct M$: em vez de usar termos como
-os objetos em~$\Domain{M}$, usamos conjuntos de termos, e cada conjunto é tal
-que contém todos aqueles termos que as sentenças em~$\Gamma$
+este problema, mudamos o domínio de~$\Struct M$: em vez de usar termos fechados como
+os objetos em~$\Domain{M}$, usamos conjuntos de termos, e cada conjunto
+contém todos aqueles termos que as sentenças em~$\Gamma^*$
 exigem que sejam iguais.  Assim, p.ex., se $\Gamma$ é uma teoria da aritmética,
 um desses conjuntos conterá: $\Obj 0$, $(\Obj 0 + \Obj 0)$, $(\Obj
 0 \times \Obj 0)$, etc.  Este será o conjunto que atribuímos a $\Obj 0$,

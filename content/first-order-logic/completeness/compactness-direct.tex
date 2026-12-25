@@ -138,6 +138,14 @@ A prova do Lema da Verdade (\olref[mod]{lem:truth}) funciona se
 substituirmos referências à \olref[ccs]{prop:ccs}\iftag{FOL}{ e à
 \olref[hen]{prop:saturated-instances}}{} por referências à
 \olref{prop:fsat-ccs}\iftag{FOL}{ e à \olref{prop:fsat-instances}, respectivamente}{}.
+\iftag{FOL}{Se $\Gamma$ contém~$\eq$, usamos, em vez disso, a !!{structure}
+$\Struct{\equivclass{M}{\approx}}$ da
+\olref[ide]{defn:term-model-factor} e o \olref[ide]{lem:truth}. A
+\olref[ide]{prop:approx-equiv} também vale para um conjunto !!{complete} e
+finitamente satisfatível~$\Gamma^*$: se uma das propriedades ali listadas
+falhasse, $\Gamma^*$ teria um subconjunto finito insatisfatível, p.ex.,
+$\{\eq[t][t'], \eq[t'][t''], \eq/[t][t'']\}$ se $\approx$ não fosse
+transitiva.}{}
 \end{proof}
 
 \tagprob{FOL}

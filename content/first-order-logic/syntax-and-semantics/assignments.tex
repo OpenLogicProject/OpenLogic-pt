@@ -104,8 +104,9 @@ Nos dois últimos casos, demonstramos apenas a direção direta do
     então $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
 
-Agora suponha $\Sat{M}{!B}[s_1]$ sse $\Sat{M}{!B}[s_2]$ para todas as
-!!{formula}s $!B$ menos complexas que~$!A$. O passo de indução procede
+Agora suponha, para todas as !!{formula}s $!B$ menos complexas que~$!A$ e
+todas as atribuições de variáveis $s_1$, $s_2$ que concordam nas variáveis
+livres de~$!B$, que $\Sat{M}{!B}[s_1]$ sse $\Sat{M}{!B}[s_2]$. O passo de indução procede
 por casos determinados pelo operador principal de~$!A$. Em cada caso,
 demonstramos apenas a direção direta do !!{biconditional}; a
 prova da direção reversa é simétrica. Em todos os casos exceto
@@ -277,7 +278,8 @@ Prove a \olref[fol][syn][ass]{prop:sat-quant}.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}  
-Suponha que $\Lang L$ seja uma linguagem sem !!{function}s. Dada uma
+Suponha que $\Lang L$ seja uma linguagem com infinitos !!{constant}s, mas
+sem !!{function}s. Dada uma
 !!{structure}~$\Struct M$, $c$ !!a{constant} e $a \in \Domain M$,
 defina $\Struct M[a/c]$ como a !!{structure} que é exatamente
 como~$\Struct M$, exceto que $\Assign{c}{M[a/c]} = a$. Defina
@@ -329,7 +331,7 @@ $\Struct M \VDash !A$ para !!{sentence}s~$!A$ por:
   em~$!B$.}}{}
 \end{enumerate}
 Sejam $x_1$, \dots, $x_n$ todas as !!{variable}s livres em~$!A$,
-$c_1$, \dots, $c_n$ símbolos de constante não presentes em~$!A$,
+$c_1$, \dots, $c_n$ símbolos de constante distintos dois a dois e não presentes em~$!A$,
 $a_1$, \dots, $a_n \in \Domain M$ e $s(x_i) = a_i$.
 
 Mostre que $\Sat{M}{!A}[s]$ sse $\Struct M[a_1/c_1,\dots,a_n/c_n]
