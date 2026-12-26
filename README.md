@@ -51,6 +51,11 @@ carried into the Portuguese text, which already had some of them. The
 PDFs attached to release `26.12-pt.2` were compiled from this text;
 those of release `26.12-pt` are those of 5 December 2026.
 
+What was found in this round, in the English text at `b929c0f`, on the
+pages that change and in the Portuguese text outside the corrected
+passages, is in the report attached to release
+[`reports-2026-12-26`](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/reports-2026-12-26).
+
 This repository contains the LaTeX sources of the edition, together with
 its documentation and the page images in `verificação/`. For PDFs, use the
 release above or the <a href="https://builds.openlogicproject.org/">builds
