@@ -37,8 +37,9 @@
   Seja $P$ algum conjunto de prefixos, i.e., $P \subseteq (\PosInt)^*
   \setminus \{\emptyseq\}$, e seja $\mModel{M}$ um modelo. Uma
   função~$f\colon P \to W$ é uma \emph{interpretação de}~$P$
-  em~$\mModel{M}$ se, sempre que $\sigma$ e $\sigma.n$ pertencem ambos
-  a~$P$, então $Rf(\sigma)f(\sigma.n)$.
+  em~$\mModel{M}$ se, sempre que $\sigma$ e $\sigma'$ pertencem ambos
+  a~$P$ e $\sigma'$ estende $\sigma$, então
+  $Rf(\sigma)f(\sigma')$.
 
   Em relação a uma interpretação de prefixos~$P$, podemos definir:
   \begin{enumerate}
@@ -49,9 +50,9 @@
   \end{enumerate}
 \end{defn}
 
-Note que, como $R$ é reflexiva e transitiva e $\sigma.{*}$
-denota $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots, também temos
-$Rf(\sigma)f(\sigma.{*})$. 
+Assim, sempre que $\sigma$ e $\sigma.{*}$ pertencem a~$P$, temos
+$Rf(\sigma)f(\sigma.{*})$; o caso de uma extensão vazia também
+segue da reflexividade de~$R$. 
 
 \begin{defn}
   Seja $\Gamma$ um conjunto de !!{formula}s prefixadas, e seja $P(\Gamma)$
@@ -157,14 +158,19 @@ ramos resultantes é satisfatível.
   que $Rf(\sigma)w$ e tal que $\mSat{M}{!B}[w]$ e
   $\mSat/{M}{!C}[w]$. Seja $f'$ igual a $f$, exceto que $f'(\sigma.n)
   = w$. Como $f'(\sigma) = f(\sigma)$ e $Rf(\sigma)w$, temos
-  $Rf'(\sigma)f'(\sigma.n)$, de modo que $f'$ é uma interpretação de
+  $Rf'(\sigma)f'(\sigma.n)$. Se $\sigma$ estende algum $\sigma' \in
+  P(\Gamma)$, então $Rf(\sigma')f(\sigma)$ e, portanto, também
+  $Rf'(\sigma')f'(\sigma.n)$, pois $R$ é transitiva. Nenhum prefixo
+  em~$P(\Gamma)$ estende~$\sigma.n$: como todas as hipóteses têm o mesmo
+  prefixo, um prefixo $\sigma.n.k$ só pode ser introduzido em um ramo no
+  qual $\sigma.n$ já ocorre, mas $\sigma.n$ é novo. Assim, $f'$ é uma interpretação de
   $P(\Gamma) \cup \{\sigma.n\}$. Obviamente,
   $\mSat{M}{!B}[f'(\sigma.n)]$ e $\mSat/{M}{!C}[f'(\sigma.n)]$.
   Como $f(\sigma') = f'(\sigma')$ para todos os prefixos $\sigma' \in
   P(\Gamma)$, $\mSat{M}{\Gamma}[f']$. Portanto, $\mModel{M}, f'$ satisfaz
   $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$.
 \end{enumerate}
-Consideremos agora as inferências possíveis com duas conclusões.
+Consideremos agora as inferências possíveis que dividem um ramo em dois.
 \begin{enumerate}
 \item O ramo é expandido aplicando-se $\TRule{\False}{\land}$ a
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, o que produz

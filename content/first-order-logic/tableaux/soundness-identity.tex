@@ -11,8 +11,9 @@
 \olsection{Correção com \usetoken{T}{identity}}
 
 \begin{prop}
-!!^{tableau}s com regras para a identidade são corretos: nenhum
-  !!{tableau} fechado é satisfatível.
+!!^{tableau}s com regras para a identidade são corretos: se um
+  conjunto de !!{signed formula}s~$\Gamma$ tem um !!{tableau} fechado,
+  então $\Gamma$ é insatisfatível.
 \end{prop}
 
 \begin{proof}
@@ -28,7 +29,7 @@ $\Sat{M}{\eq[t][t]}$, portanto $\Struct{M}$ também satisfaz $\Gamma \cup
 \{\sFmla{\True}{\eq[t][t]}\}$.
 
 Se o ramo é expandido usando $\TRule{\True}{\eq}$, acrescentamos uma
-!!{formula} assinada~$\sFmla{S}{!A(t_2)}$, mas $\Gamma$ contém
+!!{formula} assinada~$\sFmla{\True}{!A(t_2)}$, mas $\Gamma$ contém
 tanto~$\sFmla{\True}{\eq[t_1][t_2]}$ quanto $\sFmla{\True}{!A(t_1)}$. Assim,
 temos $\Sat{M}{\eq[t_1][t_2]}$ e $\Sat{M}{!A(t_1)}$. Seja $s$ uma
 atribuição de variáveis com $s(x) = \Value{t_1}{M}$.  Pela

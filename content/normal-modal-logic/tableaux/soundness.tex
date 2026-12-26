@@ -72,13 +72,19 @@
 \begin{prop}
   Se $\Gamma$ contém tanto $\sFmla{\True}{!A}[\sigma]$ quanto
   $\sFmla{\False}{!A}[\sigma]$, para alguma !!{formula}~$!A$ e algum
-  prefixo~$\sigma$, então $\Gamma$ é insatisfatível.
+  prefixo~$\sigma$\iftag{prvFalse}{, ou contém
+  $\sFmla{\True}{\lfalse}[\sigma]$}{}\iftag{prvTrue}{, ou contém
+  $\sFmla{\False}{\ltrue}[\sigma]$}{}, então $\Gamma$ é insatisfatível.
 \end{prop}
 
 \begin{proof}
   Não pode haver um modelo~$\mModel{M}$ e uma interpretação~$f$ de
   $P(\Gamma)$ tais que valham tanto $\mSat{M}{!A}[f(\sigma)]$ quanto
-  $\mSat/{M}{!A}[f(\sigma)]$.
+  $\mSat/{M}{!A}[f(\sigma)]$.\iftag{prvFalse}{ Sempre temos
+  $\mSat/{M}{\lfalse}[f(\sigma)]$; logo, $\mModel{M}$ também não pode
+  satisfazer $\sFmla{\True}{\lfalse}[\sigma]$.}{}\iftag{prvTrue}{ Sempre
+  temos $\mSat{M}{\ltrue}[f(\sigma)]$; logo, $\mModel{M}$ também não pode
+  satisfazer $\sFmla{\False}{\ltrue}[\sigma]$.}{}
 \end{proof}
 
 \begin{thm}[Correção]
@@ -114,8 +120,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ a !!{signed formula} à qual a regra
 estendido, i.e., $\Gamma$ juntamente com as conclusões da regra, ainda
 é satisfatível. Se a regra divide o ramo, precisamos mostrar que ao menos
 um dos dois ramos resultantes é satisfatível.
-\tagfalse{prvDiamond}
-Primeiro, consideramos as inferências possíveis com apenas uma premissa.
+Primeiro, consideramos as regras que não ramificam.
 \begin{enumerate}
 \item O ramo é expandido aplicando-se $\TRule{\True}{\lnot}$ a
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. O ramo estendido contém,
@@ -214,7 +219,7 @@ Primeiro, consideramos as inferências possíveis com apenas uma premissa.
     $\mModel{M}, f$ satisfaz $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Consideremos agora as inferências possíveis com duas conclusões.
+Consideremos agora as regras que ramificam.
 \begin{enumerate}
 \item O ramo é expandido aplicando-se $\TRule{\False}{\land}$ a
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, o que produz dois

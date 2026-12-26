@@ -121,10 +121,10 @@ $(!A \lor !B) \in \Gamma$ sse $!A \in \Gamma$ ou $!B \in \Gamma$.
 
 Para a contrapositiva da direção direta, suponha que $!A
 \notin \Gamma$ e $!B \notin \Gamma$. Queremos mostrar que $(!A \lor
-!B) \notin \Gamma$. Como $\Gamma$ é maximalmente consistente, $\Gamma
-\cup \{!A\} \Proves \lfalse$ e $\Gamma \cup \{!B\} \Proves \lfalse$.
+!B) \notin \Gamma$. Por \olref{prop:mcs-either-or}, $\lnot !A \in
+\Gamma$ e $\lnot !B \in \Gamma$.
 \iftagplural{prfSC,prfND}{Pelas}{Pela}
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \cup \{(!A \lor !B)\}$ é inconsistente. Logo, $(!A \lor !B)
 \notin \Gamma$, como requerido.
 

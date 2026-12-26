@@ -11,10 +11,10 @@
 \olsection{Exemplos de Filtrações}
 
 Ainda não mostramos que existe alguma filtração. Mas, de fato, para
-qualquer modelo $\mModel{M}$, há muitas filtrações de $\mModel{M}$ por
-$\Gamma$. Identificamos duas, em particular: a filtração mais fina e a
-mais grossa. Filtrações dos mesmos modelos diferem em sua relação de
-acessibilidade
+qualquer modelo $\mModel{M}$, há pelo menos uma filtração de $\mModel{M}$ por
+$\Gamma$. Apresentamos duas construções extremas, a filtração mais fina e a
+mais grossa, que podem coincidir. Filtrações dos mesmos modelos
+diferem em sua relação de acessibilidade
 (pois a \olref[fil]{defn:filtration} estipula diretamente como devem ser
 $W^*$ e~$V^*$). A filtração mais fina terá o menor número possível de
 mundos relacionados, ao passo que a mais grossa terá o maior número
@@ -138,7 +138,8 @@ possível.
   \end{figure}
   
   Seja agora $\Gamma$ o conjunto das sub!!{formula}s de~$\Box p \lif p$,
-  i.e., $\{p, \Box p, \Box p \lif p\}$. $p$ é verdadeira em todos
+  i.e., \iftag{prvBox}{$\{p, \Box p, \Box p \lif p\}$}{$\{p, \lnot p,
+  \Diamond\lnot p, \Box p, \Box p \lif p\}$}. $p$ é verdadeira em todos
   e somente os números pares, $\Box p$ é verdadeira em todos e somente
   os números ímpares; logo, $\Box p \lif p$ é verdadeira em todos e
   somente os números pares. Em outras palavras, todo número ímpar torna
@@ -155,7 +156,9 @@ possível.
   $R23$, devemos ter $R^*[2][3]$, e $[3]=[1]$. Ela não pode incluir
   $\tuple{[1],[1]}$: se incluísse, teríamos $R^*[1][1]$,
   $\mSat{M}{\Box p}[1]$, mas $\mSat/{M}{p}[1]$, em contradição com
-  \olref[fil]{defn:filtration-R2}. Nada exige nem exclui que
+  \iftag{prvBox}{\olref[fil]{defn:filtration-R2}}{\olref[fil]{defn:filtration-R3}
+  aplicada a $\Diamond\lnot p$: $\lnot p$ é verdadeira em $1$, mas
+  $\Diamond\lnot p$ é falsa ali}. Nada exige nem exclui que
   $R^*[2][2]$. Há, portanto, duas filtrações possíveis
   de~$\mModel{M}$, correspondentes às duas relações de acessibilidade
   \[

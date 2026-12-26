@@ -131,7 +131,7 @@ Seja $\Struct M(\Gamma^*)$ o modelo de termos da \olref{defn:termmodel}.
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ sse para pelo menos uma
     atribuição de variáveis~$s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Como
     $\Domain{M(\Gamma^*)}$ consiste nos termos fechados de~$\Lang{L}$,
-    este é o caso sse há pelo menos um termo fechado~$t$ tal
+    este é o caso sse há uma atribuição de variáveis~$s$ e um termo fechado~$t$ tais
     que $s(x) = t$ e $\Sat{M(\Gamma^*)}{!A(x)}[s]$.  Pela
     \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ sse $\Sat{M(\Gamma^*)}{!A(t)}[s]$,
@@ -143,8 +143,8 @@ Seja $\Struct M(\Gamma^*)$ o modelo de termos da \olref{defn:termmodel}.
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ sse para toda
     atribuição de variáveis $s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Lembre que
     $\Domain{M(\Gamma^*)}$ consiste nos termos fechados de~$\Lang{L}$,
-    de modo que, para todo termo fechado~$t$, $s(x) = t$ é uma tal atribuição de
-    variáveis, e, para qualquer atribuição de variáveis, $s(x)$ é algum termo
+    de modo que, para todo termo fechado~$t$, há uma atribuição de variáveis~$s$
+    tal que $s(x) = t$, e, para qualquer atribuição de variáveis, $s(x)$ é algum termo
     fechado~$t$.  Pela \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ sse $\Sat{M(\Gamma^*)}{!A(t)}[s]$,
     onde $s(x) = t$.  Pela \olref[fol][syn][ass]{prop:sentence-sat-true},
@@ -240,9 +240,9 @@ Provamos ambas as direções simultaneamente e por indução sobre $!A$.
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ sse
-      $\Sat{M(\Gamma^*)}{!B(t)}$ para todos os termos~$t$
+      $\Sat{M(\Gamma^*)}{!B(t)}$ para todos os termos fechados~$t$
       (\olref{prop:quant-termmodel}).  Por hipótese de indução, este
-      é o caso sse $!B(t) \in \Gamma^*$ para todos os termos~$t$; pela
+      é o caso sse $!B(t) \in \Gamma^*$ para todos os termos fechados~$t$; pela
       \olref[hen]{prop:saturated-instances}, isto, por sua vez, é o caso
       sse $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
 
@@ -250,9 +250,9 @@ Provamos ambas as direções simultaneamente e por indução sobre $!A$.
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ sse
-      $\Sat{M(\Gamma^*)}{!B(t)}$ para pelo menos um termo~$t$
+      $\Sat{M(\Gamma^*)}{!B(t)}$ para pelo menos um termo fechado~$t$
       (\olref{prop:quant-termmodel}).  Por hipótese de indução, este
-      é o caso sse $!B(t) \in \Gamma^*$ para pelo menos um termo~$t$.
+      é o caso sse $!B(t) \in \Gamma^*$ para pelo menos um termo fechado~$t$.
       Pela \olref[hen]{prop:saturated-instances}, isto, por sua vez, é o
       caso sse $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}

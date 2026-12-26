@@ -115,11 +115,17 @@ comum. Talvez seja surpreendente que a resposta seja não. E, de fato, é
 possível anunciar de modo verídico !!{formula}s que deixarão de ser
 verdadeiras assim que forem anunciadas. Considere, por exemplo, os efeitos
 de anunciar $p \land \lnot \Knows_b p$ em~$w_1$ na
-\olref{fig:announcement-example}. De fato, $\mModel M \mid p$ e
-$\mModel M \mid (p \land \lnot \Knows_b p)$ são o mesmo modelo.
-Entretanto, como já observamos, $\mSat{M \mid p}{\Knows_b
-p}[w'_1]$. Portanto, $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$; assim, essa é !!a{formula} que se
+\olref{fig:announcement-example}. Como $\mSat{M}{\Knows_b p}[w_3]$,
+$\mModel M \mid (p \land \lnot \Knows_b p)$ é $\mModel M \mid p$
+sem~$w'_3$. Em ambos os modelos, $w'_1$ é o único mundo
+$b$-acessível a partir de~$w'_1$; assim, do mesmo modo que
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$, também
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$. Portanto,
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
+(p \land \lnot \Knows_b p)}[w'_1],
+\]
+de modo que essa é !!a{formula} que se
 torna falsa depois de ser anunciada. 
 
 \end{document}

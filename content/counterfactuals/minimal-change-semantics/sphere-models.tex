@@ -33,7 +33,7 @@ relação de subconjunto.
 \end{defn}
 
 A intuição por trás de $O_w$ é que os mundos ``ao redor'' de $w$ são
-estratificados de acordo com sua distância de~$w$. A esfera mais interna
+estratificados de acordo com sua distância de~$w$. A esfera não vazia mais interna
 é apenas o próprio $w$, i.e., o conjunto~$\{w\}$: $w$ está mais próximo
 de~$w$ do que os mundos em qualquer outra esfera. Se $S \subsetneq S'$, então
 os mundos em $S' \setminus S$ estão mais distantes de $w$ do que os
@@ -99,13 +99,14 @@ $!B \lif !C$ é verdadeiro em todos os mundos dessa esfera que
 esfera \emph{mais interna} que admite $!B$, ao contrário do que se poderia
 esperar da explicação intuitiva. Mas, se a condição
 em~\olref{sphere-nonvac} é satisfeita por alguma esfera~$S$, então ela também é
-satisfeita por todas as esferas contidas em~$S$ que admitem $!B$ e, portanto, em particular,
-pela mais interna delas.
+satisfeita por todas as esferas contidas em~$S$ que admitem $!B$ e, portanto,
+pela mais interna delas, se existir.
 
 Note também que a definição de modelos de esferas não exige que
 \emph{exista} uma esfera mais interna que admita $!B$: podemos ter uma
 sequência infinita $S_1 \supsetneq S_2 \supsetneq \dots \supsetneq
-\{w\}$ de esferas que admitem $!B$ e, portanto, nenhuma esfera mais interna
+\{w\}$ de esferas que admitem $!B$ e cuja interseção é $\{w\}$, sendo $!B$
+falsa em~$w$. Então não existe uma esfera mais interna
 que admita $!B$. Nesse caso, $\mSat{M}{!B \cif !C}[w]$ sse
 $!B \lif !C$ vale em todas as esferas $S_i$, $S_{i+1}$, \dots, para
 algum~$i$.

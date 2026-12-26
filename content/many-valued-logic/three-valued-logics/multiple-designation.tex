@@ -19,7 +19,7 @@ matriz, p.ex., que $V^+ = \{\True, \Undef\}$.
 \begin{defn}
 A \emph{lógica do paradoxo}~$\LogLP$ é definida pela matriz:
 \begin{enumerate}
-  \item A linguagem proposicional padrão $\Lang L_0$ com
+  \item A sublinguagem de $\Lang L_0$ que contém apenas
   $\lnot$, $\land$, $\lor$, $\lif$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
   \item $\True$ e $\Undef$ são designados, i.e., $V^+ = \{\True, \Undef\}$.
@@ -30,8 +30,8 @@ A \emph{lógica do paradoxo}~$\LogLP$ é definida pela matriz:
 \begin{defn}
 A \emph{lógica do sem-sentido}~$\LogHal$ de Halld\'en é definida pela matriz:
 \begin{enumerate}
-  \item A linguagem proposicional padrão $\Lang L_0$ com
-  $\lnot$, $\land$, $\lor$, $\lif$ e um conectivo de $1$ lugar~$+$.
+  \item A sublinguagem de $\Lang L_0$ que contém apenas
+  $\lnot$, $\land$, $\lor$, $\lif$, estendida com um conectivo de $1$ lugar~$+$.
   \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
   \item $\True$ e $\Undef$ são designados, i.e., $V^+ = \{\True, \Undef\}$.
   \item As funções de verdade são as mesmas da lógica fraca de Kleene, acrescidas do
@@ -85,7 +85,8 @@ estas \emph{têm} tautologias.
   \begin{enumerate}
     \item Base da indução: $!A \ident p$. Pela
     \olref[syn][val]{defn:pValue}, $\pValue v(!A)[\LogKs]
-    = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$, o que implica tanto (a)
+    = \pAssign v(p)$ e $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$, e
+    $\pAssign {v'}(p) = \pAssign v(p)$ se $\pAssign v(p) \in \{\True, \False\}$, o que implica tanto (a)
     quanto~(b).
     
     Para o passo de indução, considere os casos:
@@ -156,7 +157,7 @@ tautologia.)
   \end{enumerate}
 \end{prob}
 
-E se você tornar $\Undef$ designado em $\LogLuk[3]$?
+Há outras lógicas interessantes com $\Undef$ designado, como~$\LogRM[3]$.
 
 \begin{defn}
   A lógica \emph{R-Mingle 3-valente}~$\LogRM[3]$ é definida pela matriz:
@@ -165,7 +166,18 @@ E se você tornar $\Undef$ designado em $\LogLuk[3]$?
     $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
     \item O conjunto de valores de verdade $V = \{\True, \Undef, \False\}$.
     \item $\True$ e $\Undef$ são designados, i.e., $V^+ = \{\True, \Undef\}$.
-    \item As funções de verdade são as mesmas da lógica de \L ukasiewicz~$\LogLuk[3]$.
+    \item A função de verdade de~$\lif$ é dada por
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    e as demais funções de verdade são as mesmas da lógica de \L ukasiewicz~$\LogLuk[3]$
+    (com $\tf{\lfalse} = \False$).
   \end{enumerate}
 \end{defn}
 

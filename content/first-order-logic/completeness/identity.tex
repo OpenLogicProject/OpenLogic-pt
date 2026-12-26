@@ -86,11 +86,11 @@ Complete a prova da~\olref[fol][com][ide]{prop:approx-equiv}.
 \begin{defn}
 Suponha que $\Gamma^*$ seja um conjunto consistente e !!{complete} em uma
 linguagem~$\Lang L$, $t$ seja um termo fechado e $\approx$ como na
-definição anterior. Então:
+definição anterior. Seja $T_0$ o conjunto de termos fechados de~$\Lang L$. Então:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-e $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+e $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$.
 \end{defn}
 
 \begin{defn}
@@ -99,7 +99,7 @@ Seja $\Struct M = \Struct M(\Gamma^*)$ o modelo de termos
 para~$\Gamma^*$ da \olref[mod]{defn:termmodel}.  Então $\Struct{\equivclass{M}{\approx}}$ é a seguinte
 !!{structure}:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -113,7 +113,7 @@ para~$\Gamma^*$ da \olref[mod]{defn:termmodel}.  Então $\Struct{\equivclass{M}{
 \begin{explain}
 Note que definimos $\Assign{f}{\equivclass{M}{\approx}}$ e
 $\Assign{R}{\equivclass{M}{\approx}}$ para elementos de
-$\equivclass{\Trm[L]}{\approx}$ referindo-nos a eles como
+$\equivclass{T_0}{\approx}$ referindo-nos a eles como
 $\equivrep{t}{\approx}$, i.e., por meio de \emph{representantes}~$t \in
 \equivrep{t}{\approx}$.  Temos que nos assegurar de que essas definições
 não dependam da escolha desses representantes, i.e., de que, para

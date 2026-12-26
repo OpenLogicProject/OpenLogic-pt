@@ -21,7 +21,8 @@ lista de ``sortes''\ntrad{sorte}---a ``sorte'' de um objeto indica o
 ``!!{domain}'' que ele deveria habitar. Tem-se então !!{variable}s
 e quantificadores para cada sorte e (geralmente) um !!{identity} para cada
 sorte. Funções e relações também são ``tipadas'' pelas sortes dos
-objetos que podem receber como argumentos. De resto, mantêm-se as regras
+objetos que podem receber como argumentos; cada função também tem uma
+sorte de resultado especificada. De resto, mantêm-se as regras
 usuais da lógica de primeira ordem, com versões das regras de quantificadores
 repetidas para cada sorte.
 
@@ -55,7 +56,11 @@ Precisamos adicionar axiomas que garantam que as sortes sejam separadas---p.ex.,
 $\lforall[x][\lnot (\Atom{\Obj{Alem\tilde{a}o}}{x} \land
   \Atom{\Obj{Franc\hat{e}s}}{x})]$---, bem como axiomas que garantam que
 ``bebe vinho'' só vale para objetos que satisfazem o predicado
-$\Atom{\Obj{Franc\hat{e}s}}{x}$, etc. Com essas convenções e axiomas, não
+$\Atom{\Obj{Franc\hat{e}s}}{x}$, etc. Também precisamos de axiomas que
+afirmem que cada sorte é não vazia, p.ex.,
+$\lexists[x][\Atom{\Obj{Alem\tilde{a}o}}{x}]$, que os !!{constant}s denotam
+objetos da sorte certa e que os valores dos !!{function}s são da sorte certa
+sempre que os argumentos o são. Com essas convenções e axiomas, não
 é difícil mostrar que !!{sentence}s polissortidas traduzem-se em
 !!{sentence}s de primeira ordem, e !!{derivation}s polissortidas traduzem-se
 em !!{derivation}s de primeira ordem. Além disso, !!{structure}s polissortidas

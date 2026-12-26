@@ -25,9 +25,9 @@
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     e }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}%
   \iftag{notprvBox,notprvDiamond}{, regra que também só tem de ser
-    aplicada uma vez (e produz um único prefixo novo)}{, regras que
-    também só têm de ser aplicadas uma vez (e produzem um único prefixo
-    novo)}.
+    aplicada uma vez (e produz um único prefixo novo)}{; cada
+    uma dessas regras também só tem de ser aplicada uma vez (e produz um
+    único prefixo novo)}.
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     e }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{tem de ser aplicada}{têm de ser
@@ -41,8 +41,8 @@
   que satisfaz o conjunto original de !!{formula}s prefixadas. Portanto,
   não apenas ocorre que, se $\Gamma \Entails !A$, então existe um
   !!{tableau} fechado e $\Gamma \Proves !A$, como também, se procurarmos o
-  !!{tableau} fechado da maneira correta e terminarmos com um !!{tableau}
-  ``completo'', não só saberemos que $\Gamma \Entails/ !A$, mas poderemos
+  !!{tableau} fechado da maneira correta para $\Gamma$ finito e obtivermos um
+  ramo aberto completo, não só saberemos que $\Gamma \Entails/ !A$, mas poderemos
   de fato construir um contramodelo.
 \end{explain}
 
@@ -76,7 +76,7 @@
   É claro que o !!{tableau} ainda não está terminado. No passo seguinte,
   consideramos a única linha sem marca de verificação: a !!{formula}
   prefixada $\sFmla{\True}{\Box(p \lor q)}[1]$ na linha~$2$. A construção
-  do tableau fechado determina a aplicação da regra
+  do tableau completo determina a aplicação da regra
   $\TRule{\True}{\Box}$ a todo prefixo usado no ramo, i.e., tanto a
   $1.1$ quanto a $1.2$:
   \begin{oltableau}
@@ -208,7 +208,7 @@
   É claro que o !!{tableau} ainda não está terminado. No passo seguinte,
   consideramos a única linha sem marca de verificação: a !!{formula}
   prefixada $\sFmla{\False}{\Diamond(p \land q)}[1]$ na linha~$3$. A construção
-  do tableau fechado determina a aplicação da regra
+  do tableau completo determina a aplicação da regra
   $\TRule{\False}{\Diamond}$ a todo prefixo usado no ramo, i.e., tanto a
   $1.1$ quanto a $1.2$:
   \begin{oltableau}

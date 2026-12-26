@@ -64,7 +64,7 @@ fórmula que não seja válida, eventualmente\ntrad{eventualmente} determinaremo
 válida. Nosso procedimento não terminará se a fórmula for válida. Se,
 além disso, pudermos mostrar que existe algum tamanho máximo que o
 modelo finito fornecido por nosso procedimento pode ter, e que esse
-tamanho máximo depende apenas da !!{formula}~$!A$, teremos um tamanho
+tamanho máximo é computável a partir da !!{formula}~$!A$, teremos um tamanho
 até o qual devemos testar modelos finitos em nossa busca por
 contramodelos. Se até então não tivermos encontrado um contramodelo,
 não há nenhum. Nosso procedimento decidirá então, de fato, a
@@ -77,8 +77,8 @@ Se há infinitos mundos em~$\mModel{M}$ que se comportam da mesma
 maneira nos aspectos relevantes, talvez possamos reunir \emph{todos}
 os mundos em um número finito de ``classes'' (possivelmente infinitas)
 de tais mundos. Em outras palavras, poderíamos tentar particionar o conjunto de
-mundos da maneira correta, i.e., de modo que cada partição contenha
-infinitos mundos, mas haja apenas um número finito de partições. Definimos
+mundos da maneira correta, i.e., de modo que haja apenas um número
+finito de partições, cada uma das quais pode conter infinitos mundos. Definimos
 então um novo modelo~$\mModel{M^*}$ cujos mundos são as partições. Um
 número finito de partições no modelo antigo nos dá um número finito de
 mundos no modelo novo, i.e., um modelo finito. Chamemos de~$[w]$ a
@@ -89,12 +89,12 @@ era. Isso exige que definamos da maneira correta tanto a partição
 quanto a relação de acessibilidade de~$\mModel{M^*}$.
 
 Para ver como isso funcionaria, imagine primeiro que não temos relação
-de acessibilidade. $\mSat{M}{\Box !B}[w]$ sse para todo
+de acessibilidade. Então $\mSat{M}{\Box !B}[w]$ sse para todo
 $v \in W$, $\mSat{M}{!B}[v]$, e o mesmo vale para
 $\mModel{M^*}$, mas com $[w]$ e $[v]$. Como primeira ideia, digamos que
 dois mundos $u$ e $v$ são equivalentes (pertencem à mesma partição) se
-concordam em todas as !!{propositional variable}s em~$\mModel{M}$,
-i.e., $\mSat{M}{p}[u]$ sse $\mSat{M}{p}[v]$. Seja
+concordam em todas as !!{propositional variable}s que ocorrem em~$!A$,
+i.e., $\mSat{M}{p}[u]$ sse $\mSat{M}{p}[v]$ para cada~$p$ desse tipo. Seja
 $V^*(p) = \Setabs{[w]}{\mSat{M}{p}[w]}$. Nosso objetivo é mostrar que
 $\mSat{M}{!A}[w]$ sse $\mSat{M^*}{!A}[{[w]}]$.
 Obviamente, provaríamos isso por indução: o caso base seria
@@ -103,8 +103,8 @@ $[w] \in V^*(p)$ por definição, logo $\mSat{M^*}{p}[{[w]}]$. Suponha
 agora que $\mSat{M^*}{p}[{[w]}]$. Isso significa que
 $[w] \in V^*(p)$, i.e., para algum $v$ equivalente a~$w$,
 $\mSat{M}{p}[v]$. Mas ``$w$ equivalente a $v$'' significa ``$w$ e
-$v$ tornam verdadeiras exatamente as mesmas !!{propositional variable}s'',
-logo $\mSat{M}{p}[w]$. Agora, para o passo indutivo, p.ex.,
+$v$ tornam verdadeiras as mesmas !!{propositional variable}s dentre as que
+ocorrem em~$!A$'', logo $\mSat{M}{p}[w]$. Agora, para o passo indutivo, p.ex.,
 $!A \ident \lnot !B$. Então $\mSat{M}{\lnot !B}[w]$ sse
 $\mSat/{M}{!B}[w]$ sse $\mSat/{M^*}{!B}[{[w]}]$ (pela
 hipótese indutiva) sse $\mSat{M^*}{\lnot !B}[{[w]}]$.
@@ -125,7 +125,7 @@ devemos mostrar que \emph{existem} filtrações, i.e., que podemos
 definir~$R^*$ de modo que ela satisfaça as condições exigidas. Para que
 isso funcione, contudo, devemos exigir que os mundos $u$, $v$ contem
 como equivalentes não apenas quando concordam em todas as
-!!{propositional variable}s, mas em todas as sub!!{formula}s
+!!{propositional variable}s em~$!A$, mas em todas as sub!!{formula}s
 de~$!A$. Como $!A$ tem apenas um número finito de sub!!{formula}s,
 isso ainda garantirá que a filtração seja finita. Não há apenas uma
 maneira de definir uma filtração e, para garantir que a relação de

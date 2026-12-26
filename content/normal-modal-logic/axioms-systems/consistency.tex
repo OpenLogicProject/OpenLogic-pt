@@ -14,7 +14,8 @@ A consistência é uma propriedade importante dos conjuntos de
 !!{formula}s. Um conjunto de !!{formula}s é inconsistente se uma
 contradição, como~$\lfalse$, é !!{derivable} a partir dele; caso
 contrário, é consistente. Se um conjunto é inconsistente, suas
-!!{formula}s não podem ser todas verdadeiras em um mundo de um modelo.
+!!{formula}s não podem ser todas verdadeiras em um mundo de um modelo
+no qual todos os axiomas do sistema são verdadeiros.
 Para o teorema da completude, provamos a conversa: todo conjunto
 consistente é verdadeiro em um mundo de um modelo, a saber, no
 ``modelo canônico''.
@@ -54,7 +55,7 @@ $\{ \Diamond p, \Box\Diamond p \lif q, \lnot q \}$ não é
   Apresentamos o argumento para \olref{prop:consistencyfacts-c}.
   Proceda por contraposição e suponha que nem $\Gamma \cup \{ !A \}$
   nem $\Gamma \cup \{ \lnot!A \}$ seja $\Sigma$-consistente. Então,
-  por \olref{prop:consistencyfacts-b}, tanto
+  pela definição de inconsistência, tanto
   $\Gamma, !A \Proves[\Sigma] \lfalse$ quanto
   $\Gamma, \lnot !A \Proves[\Sigma] \lfalse$. Pelo teorema da dedução,
   $\Gamma \Proves[\Sigma] !A \to \lfalse$ e

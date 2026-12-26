@@ -16,8 +16,10 @@ de prefixos. Em cada caso, a regra aplicada a uma !!{formula} assinada
 $\sFmla{S}{!A}[\sigma]$ produz novas !!{formula}s, também prefixadas
 por~$\sigma$. Isso deve ser intuitivamente claro: p.ex., se
 $!A \land !B$ é verdadeira em (um mundo nomeado por)~$\sigma$, então
-$!A$ e $!B$ são verdadeiras em~$\sigma$ (e não em outro mundo qualquer).
-Reunimos as regras proposicionais na \olref{tab:prop-rules}.
+$!A$ e $!B$ são verdadeiras em~$\sigma$ (a regra nada afirma sobre outros
+mundos). Reunimos as regras proposicionais na
+\olref{tab:prop-rules}.\iftag{prvIff}{ (Tomamos $!A \liff !B$ como
+abreviação de $(!A \lif !B) \land (!B \lif !A)$.)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -87,7 +89,9 @@ prefixos. Assim, um ramo é fechado se contém tanto
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{quanto}\quad \sFmla{\False}{!A}[\sigma]
 \]
-para algum prefixo $\sigma$ e alguma !!{formula}~$!A$.
+para algum prefixo $\sigma$ e alguma !!{formula}~$!A$\iftag{prvFalse}{, ou se
+contém $\sFmla{\True}{\lfalse}[\sigma]$}{}\iftag{prvTrue}{, ou se
+contém $\sFmla{\False}{\ltrue}[\sigma]$}{}.
 
 As regras para estabelecer hipóteses também são as mesmas dos
 !!{tableau}s ordinários, exceto que, para hipóteses, usamos sempre o

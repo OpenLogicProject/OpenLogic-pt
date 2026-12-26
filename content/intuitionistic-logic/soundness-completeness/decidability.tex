@@ -21,25 +21,23 @@ conjunto finito de mundos).
 \end{thm}
 
 \begin{proof}
-  Suponha que $\mModel{M}=\tuple{W, R, V}$ seja tal que $\mSat/{M}{!A}$ e que $P$ 
-  seja o conjunto das !!{propositional variable}s que ocorrem em~$!A$. Defina
+  Suponha que $\mModel{M}=\tuple{W, R, V}$ seja tal que $\mSat/{M}{!A}$ e que $\Sigma$
+  seja o conjunto das !!{subformula}s de~$!A$. Defina
   $\mModel{M'}=\tuple{W', R', V'}$ tomando $W' = \Setabs{[w]}{w \in W}$,
-  em que $[w] = \Setabs{p \in P}{w \in V(p)}$, $R'$ como a relação de subconjunto
+  em que $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$, $R'$ como a relação de subconjunto
   e $V'(p)=\Setabs{[w]}{p \in [w]}$. Deve estar claro que $W'$ é um
   conjunto finito e que $\mModel{M'}$ é !!a{relational model}.
 
-  Pode-se mostrar, por indução sobre~$!A$, que 
+  Pode-se mostrar, por indução sobre~$!B$, que 
   \[
-    \mSat{M}{!A}[w] \text{ sse } \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ sse } \mSat{M'}{!B}[{[w]}]
   \]
-  para todas as !!{formula}s $!A$ que contenham apenas !!{propositional variable}s
-  de~$P$. Isso é deixado como exercício para o leitor.
+  para toda $!B \in \Sigma$. Isso é deixado como exercício para o leitor.
 \end{proof}
 
 \begin{prob}
 Complete a prova do \olref[int][sc][dec]{thm:decidability} mostrando
-que $\mSat{M,w}{!A}$ sse $\mSat{M',[w]}{!A}$ para todas as !!{formula}s~$!A$
-que contenham apenas variáveis proposicionais de~$P$. 
+que $\mSat{M,w}{!B}$ sse $\mSat{M',[w]}{!B}$ para toda $!B \in \Sigma$. 
 \end{prob}
 
 Do \olref{thm:decidability} segue-se que existe um algoritmo para

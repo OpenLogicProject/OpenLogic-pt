@@ -67,9 +67,10 @@ Seja $!C(M, w, n)$ a !!{sentence}
 \] 
 em que $q$ é o estado de $M$ no instante~$n$, $M$ está examinando o
 quadrado~$m$ no instante~$n$, o quadrado~$i$ contém o símbolo~$\sigma_i$
-no instante~$n$ para $0 \le i \le k$, e $k$ é o quadrado não em branco
-mais à direita da fita no instante~$0$, ou o quadrado mais à direita
-que o cabeçote da fita visitou após $n$ passos, o que for maior.
+no instante~$n$ para $0 \le i \le k$, e $k$ é o maior entre o
+comprimento da palavra de entrada~$w$ completa e o quadrado mais à direita
+que o cabeçote da fita visitou até o instante~$n$ (incluindo sua posição
+inicial~$1$).
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -93,8 +94,8 @@ Essas cláusulas juntas implicam $!E(M, w)$:
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
 já que $\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
-\num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
-\num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$, pois
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$, pois
 $\tuple{q,\sigma} \in X$.
 \end{proof}
 
@@ -106,21 +107,26 @@ instante~$n$, $!T(M, w) \Entails !C(M, w, n)$.
 
 \begin{lem}
 \ollabel{lem:config}
-Para cada $n$, se $M$ não parou após $n$ passos, $!T(M, w)
+Para cada $n$, se $M$ não parou antes do $n$-ésimo passo, $!T(M, w)
 \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-Base da indução: Se $n = 0$, então os conjuntandos de $!C(M,
+Base da indução: Se $n = 0$ e $w$ não é vazia, então os conjuntandos de $!C(M,
 w, 0)$ são também conjuntandos de $!T(M, w)$, logo consequências
-dela.
+dela. Se $w$ é vazia, então $!C(M, w, 0)$ contém $\Obj S_\TMblank(\num{1},
+\num{0})$ e $\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x,
+\num{0}))]$, enquanto $!T(M, w)$ contém $\lforall[x][(\num{0} < x \lif
+\Obj S_\TMblank(x, \num{0}))]$. As duas primeiras são consequências desta última, pois,
+pelos axiomas para~$<$, temos $\num{0} < \num{1}$, e $\num{0} < x$
+sempre que $\num{1} < x$.
 
 Hipótese indutiva: Se $M$ não parou antes do $n$-ésimo passo,
 então $!T(M,w) \Entails !C(M, w, n)$. Temos de mostrar que (a menos
 que $!C(M, w, n)$ descreva uma configuração de parada), $!T(M, w)
 \Entails !C(M, w, n+1)$.
 
-Suponha $n > 0$ e que, após $n$ passos, $M$ iniciada em $w$ esteja no
+Suponha que, após $n$ passos, $M$ iniciada em $w$ esteja no
 estado~$q$ examinando o quadrado~$m$. Como $M$ não para após~$n$
 passos, deve haver no programa de~$M$ uma instrução de uma das três
 formas seguintes:
@@ -206,7 +212,7 @@ exercício.)
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
 & \lforall[y][((\Obj Q_{q}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
@@ -217,7 +223,7 @@ exercício.)
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{Caso contrário, seja $l = m = 0$ e considere a seguinte
   !!{sentence}, que é consequência do segundo conjuntando:}
 & ((\Obj Q_{q}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
@@ -247,7 +253,8 @@ Complete o caso~\olref[tur][und][ver]{stay} da prova do
 
 \begin{prob}
 Dê !!a{derivation} de $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ a partir de
-$\Obj S_{\sigma_i}(\num{i}, \num{n})$ e $!A(m, n)$ (supondo $i \neq
+$\Obj S_{\sigma_i}(\num{i}, \num{n})$ e $!A(\num{m}, \num{n})$,
+junto com os axiomas para~$<$ em~$!T(M, w)$ (supondo $i \neq
 m$, i.e., $i < m$ ou $m < i$).
 \end{prob}
 

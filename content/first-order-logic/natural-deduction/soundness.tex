@@ -188,7 +188,8 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
   atribuição de variáveis~$s$, $\Sat{M}{!A(x)}[s]$
   (\olref[syn][ass]{prop:sat-quant}). Como $\Gamma$ consiste inteiramente
   em sentenças, $\Sat{M}{!B}[s]$ para toda $!B \in \Gamma$ pela
-  \olref[syn][sat]{defn:satisfaction}.  Seja $\Struct{M'}$ como
+  \olref[syn][ass]{defn:sat} e pela
+  \olref[syn][ass]{defn:satisfaction}.  Seja $\Struct{M'}$ como
   $\Struct{M}$, exceto que $\Assign{a}{M'} = s(x)$.  Como $a$ não
   ocorre em~$\Gamma$, $\Sat{M'}{\Gamma}$ pelo
   \olref[syn][ext]{cor:extensionality-sent}. Como $\Gamma \Entails
@@ -209,8 +210,8 @@ Primeiro, consideramos as possíveis inferências com apenas uma premissa.
 \end{enumerate}
 
 Agora consideremos as possíveis inferências com várias premissas:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, \Elim{\lnot} e
-  \Elim{\lexists}}{\Elim{\lif} e \Elim{\lnot}}.
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}\iftag{FOL}{, \Elim{\lif} e
+  \Elim{\lexists}}{ e \Elim{\lif}}.
 \begin{enumerate}
 
 \item A última inferência é \Intro{\land}. $!A \land !B$ é inferida

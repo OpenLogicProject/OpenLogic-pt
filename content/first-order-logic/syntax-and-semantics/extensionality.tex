@@ -14,7 +14,7 @@
 A extensionalidade, às vezes chamada de relevância, pode ser expressa
 informalmente da seguinte forma: os únicos fatores que influenciam a
 satisfação de !!a{formula}~$!A$ em !!a{structure}~$\Struct M$
-em relação a uma atribuição de !!{variable}s~$s$ são o tamanho do
+em relação a uma atribuição de !!{variable}s~$s$ são o
 !!{domain} e as atribuições feitas por~$\Struct M$ e~$s$ aos
 elementos da linguagem que aparecem de fato em~$!A$.
 
@@ -37,7 +37,8 @@ $!A$ em si é verdadeira ou não.
 \end{prop}
 
 \begin{proof}
-  Primeiro prove (por indução sobre~$t$) que, para todo termo,
+  Primeiro prove (por indução sobre~$t$) que, para todo termo
+  cujas constantes e símbolos de função ocorrem em~$!A$,
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$. Então prove a proposição
   por indução sobre~$!A$, fazendo uso da alegação que acabamos de provar para a
   base da indução (onde $!A$ é atômica).

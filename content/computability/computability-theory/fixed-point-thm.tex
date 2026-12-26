@@ -79,8 +79,8 @@ $(1) \Rightarrow (2)$: Dada $f$, defina $g$ por
 $g(x,y) \simeq \fn{Un}(f(x),y)$. Use (1) para obter um índice~$e$ tal
 que, para todo~$y$,
 \begin{align*}
-\cfind{e}(y) & = \fn{Un}(f(e),y) \\
-& = \cfind{f(e)}(y).
+\cfind{e}(y) & \simeq \fn{Un}(f(e),y) \\
+& \simeq \cfind{f(e)}(y).
 \end{align*}
 
 $(2) \Rightarrow (1)$: Dada $g$, use o teorema $s$-$m$-$n$ para obter
@@ -88,8 +88,8 @@ $f$ tal que, para todos $x$ e~$y$,
 $\cfind{f(x)}(y) \simeq g(x,y)$. Use (2) para obter um índice~$e$ tal
 que
 \begin{align*}
-\cfind{e}(y) & = \cfind{f(e)}(y) \\
-& = g(e,y).
+\cfind{e}(y) & \simeq \cfind{f(e)}(y) \\
+& \simeq g(e,y).
 \end{align*}
 Isso conclui a prova.
 \end{proof}
@@ -191,7 +191,8 @@ e imprima repetidamente a cadeia $x$, $y$ vezes. Então o ``programa''
 \begin{quote}
 \begin{verbatim}
 getinput(y);
-print(diag('getinput(y); print(diag(x), y)'), y)
+print(diag('getinput(y);
+            print(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
 imprime a si próprio $y$ vezes na entrada $y$. Substituir o esqueleto
@@ -218,7 +219,8 @@ ele funciona.
 \begin{digress}
 A mesma ideia pode ser usada para obter um combinador de ``ponto fixo''.
 Suponha que você tenha um termo lambda $g$ e queira outro termo $k$ com
-a propriedade de que $k$ é $\beta$-equivalente a $gk$. Defina os termos
+a propriedade de que $k$ é $\beta$-equivalente a $gk$. Escolha $x$
+que não seja livre em $g$ e defina os termos
 \[
 \fn{diag}(x) = xx
 \]

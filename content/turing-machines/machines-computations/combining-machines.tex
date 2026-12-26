@@ -36,7 +36,7 @@ $M \frown M'$ que faz isso, faça o seguinte:
     \item A função de transição é a função $\delta''$ dada por:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{se $q \in Q$}\\
+      \delta(q,\sigma) & \text{se $q \in Q$ e $\delta(q,\sigma)$ é definida}\\
       \delta'(q,\sigma) & \text{se $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{se $q \in Q$ e
       $\delta(q,\sigma)$ é indefinida}
@@ -152,14 +152,16 @@ diagrama final deve ter a aparência da \olref{fig:combined}.
 \begin{prop}
     Se $M$ e $M'$ são disciplinadas e computam as funções $f\colon
     \Nat^k \to \Nat$ e $f'\colon \Nat \to \Nat$, respectivamente, então
-    $M \frown M'$ é disciplinada e computa~$\comp{f}{f'}$.
+    $M \frown M'$ computa~$\comp{f}{f'}$. Se $M$ e $M'$ têm o mesmo
+    alfabeto da fita, $M \frown M'$ também é disciplinada.
 \end{prop}
 
 \begin{proof}
     Como $M$ é disciplinada, quando para com
     saída~$f(n_1,\dots,n_k) = m$, o cabeçote está examinando o quadrado~$1$. Se
     agora entrarmos no estado inicial de~$M'$, a máquina parará com
-    saída $f'(m)$, novamente examinando o quadrado~$1$. As demais condições da
+    saída $f'(m)$, novamente examinando o quadrado~$1$. Se os alfabetos da
+    fita coincidem, as demais condições da
     \olref[dis]{defn:disciplined} também são satisfeitas.
 \end{proof}
 

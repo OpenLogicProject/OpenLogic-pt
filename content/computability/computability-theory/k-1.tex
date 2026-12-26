@@ -76,9 +76,15 @@ Em particular, temos
 Em outras palavras, $\tuple{x, y} \in K_0$ se, e somente se,
 $s(e,x,y) \in K_1$. Logo, a função $g$ definida por
 \[
-g(w) = s(e,(w)_0,(w)_1)
+g(w) =
+\begin{cases}
+s(e,(w)_0,(w)_1) & \text{se $w = \tuple{(w)_0, (w)_1}$}\\
+a & \text{caso contrário,}
+\end{cases}
 \]
-é uma redução de $K_0$ a~$K_1$.
+em que $a$ é um índice da função que não está definida em ponto algum,
+é uma redução de $K_0$ a~$K_1$. (Se $w$ não codifica um par, então
+$w \notin K_0$ e $g(w) = a \notin K_1$.)
 \end{proof}
 
 \end{document}

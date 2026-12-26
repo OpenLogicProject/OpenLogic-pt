@@ -55,7 +55,7 @@ de conjunto primo de fórmulas:
   todas as !!{formula}s da forma~$!B \lor !C$. Definiremos uma
   sequência crescente de conjuntos de !!{formula}s~$\Gamma_n$, na
   qual cada $\Gamma_{n+1}$ é definido como $\Gamma_n$ juntamente com
-  uma nova !!{formula}. $\Gamma^*$ será a união de todos
+  no máximo uma nova !!{formula}. $\Gamma^*$ será a união de todos
   os~$\Gamma_n$. As novas !!{formula}s são escolhidas de modo a garantir
   que $\Gamma^*$ seja primo e que ainda $\Gamma^* \Proves/ !A$. Isso
   significa que, em cada passo, devemos encontrar a primeira
@@ -84,7 +84,7 @@ de conjunto primo de fórmulas:
 
   Primeiro mostramos que, para todo $n$, $\Gamma_n \Proves/ !A$.
   Procedemos por indução sobre~$n$. Para $n = 0$, a alegação vale pela
-  hipótese do teorema, i.e., $\Gamma \Proves/ !A$. Se $n>0$,
+  hipótese do teorema, i.e., $\Gamma \Proves/ !A$. Para $n \ge 0$,
   precisamos mostrar que, se $\Gamma_n \Proves/ !A$, então
   $\Gamma_{n+1} \Proves/ !A$. Se $i(n)$ não está definido,
   $\Gamma_{n+1} = \Gamma_n$ e nada há a provar. Suponha, então, que
@@ -128,10 +128,11 @@ de conjunto primo de fórmulas:
   na enumeração de todas as disjunções, digamos como
   $!B_j \lor !C_j$. $!B_j \lor !C_j$ satisfaz as propriedades na
   definição de $i(n)$, a saber, temos $\Gamma_n \Proves !B_j \lor !C_j$,
-  enquanto $!B_j \notin \Gamma_n$ e $!C_j \notin \Gamma_n$. Em cada
-  estágio, o número de disjunções $!B_i \lor !C_i$ que satisfazem as
-  condições diminui em pelo menos um (pois, em cada estágio,
-  acrescentamos ou $!B_i$ ou $!C_i$);
+  enquanto $!B_j \notin \Gamma_n$ e $!C_j \notin \Gamma_n$. Em todo
+  estágio posterior, $j$ continua elegível até ser escolhido. O menor
+  índice elegível é, portanto, no máximo~$j$. Cada índice menor pode ser
+  escolhido no máximo uma vez, pois um de seus disjuntandos é então
+  acrescentado permanentemente. Há apenas um número finito de índices menores;
   assim, em algum estágio~$m$, teremos $j = i(m)$. Mas então ou
   $!B \in \Gamma_{m+1}$ ou $!C \in \Gamma_{m+1}$, contrariando a
   suposição de que $!B \notin \Gamma^*$ e $!C \notin \Gamma^*$.

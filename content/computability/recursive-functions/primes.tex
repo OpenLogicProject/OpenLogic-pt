@@ -16,8 +16,8 @@ $y$'', escrita $x \mid y$. A relação $x \mid y$ vale se a divisão de
 $y$ por~$x$ é possível sem resto, i.e., se $y$ é um múltiplo inteiro
 de~$x$. (Se ela não vale, i.e., o resto da divisão de $y$
 por $x$ é $> 0$, escrevemos $x \nmid y$.) Em outras palavras, $x \mid y$
-sse para algum~$z$, $x \cdot z = y$. Obviamente, qualquer
-$z$ desse tipo, se existir, deve ser $\leq y$. Assim, temos que $x \mid y$
+sse para algum~$z$, $x \cdot z = y$. Obviamente, se existe
+um $z$ desse tipo, existe um que é $\leq y$. Assim, temos que $x \mid y$
 sse para algum $z \le y$, $x \cdot z = y$. Podemos definir a relação
 $x \mid y$ por quantificação existencial limitada a partir de $=$ e da
 multiplicação:
@@ -63,7 +63,8 @@ Isso mostra que $\fn{nextPrime}(x)$ e, portanto, $p(x)$ são (não apenas
 computáveis, mas) recursivas primitivas.
 
 (Se você estiver curioso, eis uma prova rápida do teorema de
-Euclides. Suponha que $p_n$ seja o maior primo $\le x$ e considere o
+Euclides. Para $x=0$ ou $x=1$, o primo $2$ tem a propriedade requerida.
+Caso contrário, suponha que $p_n$ seja o maior primo $\le x$ e considere o
 produto $p = p_0\cdot p_1 \cdot \dots \cdot p_n$ de todos os
 primos~$\le x$. Ou $p+1$ é primo, ou existe um primo entre $x$
 e~$p+1$. Por quê? Suponha que $p+1$ não seja primo. Então algum número
